@@ -35,3 +35,7 @@
 - Corner Pub Cool Springs — https://www.cornerpubtn.com/happy-hour
 - Sip & Sound — https://www.sipandsound.com/
 - Stable Reserve — https://www.stablereservespirits.com/
+
+## Removed after the merge (correction files)
+Added by an earlier zone run, then taken out by a later `-corr` file (apply_corrections.py).
+- 55 South (`nv-55-south-7031`) = Google listing: "Permanently closed" (read 2026-12-08), removed 2026-12-08. fix37 C3 closure check: Panel: Located in CityPark Brentwood. — https://www.google.com/search?q=55+South+7031+Executive+Center+Dr+Ste+101%2C+Brentwood%2C+TN+37027

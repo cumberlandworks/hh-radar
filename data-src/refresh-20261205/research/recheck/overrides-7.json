@@ -1,0 +1,274 @@
+[
+ {
+  "id": "nv-silo-920",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM: $8 Draft Beer + Slice, $8 Red Wine Feature + Slice, $8 White Wine Feature + Slice, $8 Whipped Feta, $8 Calamari, $8 Brussels Sprouts",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Days are daily, not Mon-Thu. Times and all deal prices unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "Daily Specials + Happy Hour flyer image on homepage, read in screenshot"
+   },
+   {
+    "url": "https://www.silogulch.com/menu-1",
+    "what": "only dinner and brunch menus, no happy hour menu"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/",
+  "set": {
+   "notes": "Deals from the venue's homepage flyer (\"HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM\")."
+  }
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 1,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM (same six $8 deals)",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "22:00",
+   "end": "23:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Late window is daily, not Mon-Thu. Times and deals unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "flyer shows one deal list for both 2-6PM and 10-11PM, daily"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/",
+  "confidence": "low",
+  "verify_reason": "The venue's flyer says daily 10–11pm, but its posted hours end at 10pm most nights",
+  "set": {
+   "notes": "Deals from the venue's homepage flyer, which lists a daily 10–11pm happy hour."
+  }
+ },
+ {
+  "result": "changed",
+  "source_opened": "https://www.thegumbobros.com/menu-2-1-1",
+  "quote": "MON–FRI 3–6 PM + ALL DAY TUESDAY; $5 bites ... $10 bites ... $6 drinks ... $9 drinks",
+  "new": {
+   "days": [
+    "MON",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$6 select drafts",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "$6 well liquor",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "$6 house wine",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "$9 hurricanes and frozen drinks",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "$5 bites: red beans and rice, chicken and sausage gumbo, fried pickles, fried okra",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$10 bites: debris fries, crawfish queso",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "Mon only: $1 wings",
+     "price": "$1"
+    },
+    {
+     "type": "drink",
+     "desc": "Wed only: buy one get one wine glasses",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Fri only: $16 burger with a draft",
+     "price": "$16"
+    }
+   ]
+  },
+  "what_changed": "food 'discounted food' -> $5 bites (4 items) and $10 bites (debris fries, crawfish queso); added day specials Mon $1 wings, Wed BOGO wine glasses, Fri $16 burger with a draft",
+  "posted_week_now": null,
+  "venue_source": "https://www.thegumbobros.com/menu-2-1-1",
+  "tried": [],
+  "gone_evidence": null,
+  "id": "nv-the-gumbo-bros-505",
+  "index": 0,
+  "set": {
+   "notes": "Deals from the venue's menu. The Mon, Wed and Fri lines are that day's extras."
+  }
+ },
+ {
+  "result": "same",
+  "source_opened": "https://www.thegumbobros.com/menu-2-1-1",
+  "quote": "FAT TUESDAY - ALL DAY HAPPY HOUR",
+  "new": null,
+  "what_changed": null,
+  "posted_week_now": null,
+  "venue_source": "https://www.thegumbobros.com/menu-2-1-1",
+  "tried": [],
+  "gone_evidence": null,
+  "id": "nv-the-gumbo-bros-505",
+  "index": 1,
+  "set": {
+   "notes": "All day Tuesday (\"Fat Tuesday\"): 11:00 is its posted Tuesday opening. Deals from the venue's menu."
+  }
+ },
+ {
+  "id": "nv-commons-club-1",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+  "quote": "Daily at Commons Club 3 pm - 6 pm. $2 oysters, $8 glasses of wine, $5 drafts, and $10 classic cocktails",
+  "tried": [
+   {
+    "url": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+    "what": "loads in Chrome; 'Happy Hour Daily | 3pm - 6pm'"
+   },
+   {
+    "url": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+    "what": "Local Love Happy Hour page, daily 3-6pm; deals match except $9 bites not mentioned"
+   }
+  ],
+  "venue_source": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+  "note": "Virgin Hotels page: daily 3-6pm, $2 oysters, $8 wine, $5 drafts, $10 classic cocktails; the $9 bites are not in its text (Nashville Guru)",
+  "set": {
+   "notes": "Deals from the hotel's Local Love Happy Hour page; the $9 bites are from Nashville Guru."
+  }
+ },
+ {
+  "result": "same",
+  "source_opened": "http://germantown.streetcartaps.com/specials",
+  "quote": "Tuesday Dec 8, Wednesday Dec 9, Thursday Dec 10, Friday Dec 11, Monday Dec 14: Happy Hour! 03:00 PM - 06:00 PM",
+  "new": null,
+  "what_changed": null,
+  "posted_week_now": {
+   "from": "2026-12-08",
+   "to": "2026-12-14"
+  },
+  "venue_source": null,
+  "tried": [
+   {
+    "url": "https://nashvilleguru.com/businesses/streetcar-taps-and-garden-germantown",
+    "what": "Mon-Fri 3-6pm: half-priced drafts, $5 Garden Maggies, $5 espresso martinis, $10 wines, $10 wings (confirmed 10/26/26)"
+   }
+  ],
+  "gone_evidence": null,
+  "id": "nv-streetcar-taps-and-garden-germantown-1325",
+  "index": 0,
+  "set": {
+   "notes": "Deals as listed by Nashville Guru, confirmed 2026-10-26. Check with the venue. Schedule as posted for specific dates (Dec 8–11 and Dec 14) on the venue's specials page."
+  }
+ }
+]

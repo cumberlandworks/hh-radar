@@ -1,0 +1,1458 @@
+{
+ "meta": "# total_locations=12125 tn=223 pulled_at=Tue Dec 08 2026 17:07:36 GMT-0600 (Central Standard Time) source=GET https://app.inkind.com/api/v5/map same-origin tab in TJ's Chrome",
+ "tn_rows": 223,
+ "metro_rows": 181,
+ "status_counts": {
+  "Open": 223
+ },
+ "metro_by_city": {
+  "Nashville": 133,
+  " Nashville": 1,
+  "Franklin": 17,
+  "Mt. Juliet": 6,
+  "Murfreesboro": 7,
+  "Hendersonville": 2,
+  "Smyrna": 3,
+  "Brentwood": 3,
+  "Dickson": 1,
+  "Gallatin": 2,
+  "Spring Hill": 1,
+  "Antioch": 1,
+  "Nashville ": 1,
+  "Nolensville": 2,
+  "Lewisburg": 1
+ },
+ "outside_metro_by_city": {
+  "Chattanooga": 3,
+  "Knoxville": 11,
+  "Ooltewah": 1,
+  "Cookeville": 1,
+  "Germantown": 1,
+  "Lakeland": 1,
+  "Collierville": 1,
+  "Seymour": 1,
+  "Bristol": 1,
+  "Memphis": 10,
+  "Estill Springs": 1,
+  "Johnson City": 2,
+  "Alcoa": 1,
+  "Manchester": 1,
+  "Pulaski": 1,
+  "Madison": 1,
+  "Chuckey": 1,
+  "Clarksville": 1,
+  "Riceville": 1,
+  "Cordova": 1
+ },
+ "gone": [
+  {
+   "id": "ik-11237",
+   "name": "Connie's Upscale Dive",
+   "zone": "gulch",
+   "address": "210 Louise Avenue",
+   "city": "Nashville",
+   "why": "not on the roster"
+  }
+ ],
+ "not_open": [],
+ "new": [
+  {
+   "inkind_id": 14555,
+   "name": "615chuTNey",
+   "city": "Nashville",
+   "address": "7075 Highway 70 South",
+   "zip": "37221",
+   "lat": "36.0731702",
+   "lon": "-86.9187224",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://615chutneyapiae.inkind.com/",
+   "brand_slug": "615chutneyapiae_615chutney"
+  },
+  {
+   "inkind_id": 19234,
+   "name": "The Coffee House Cool Springs",
+   "city": "Franklin",
+   "address": "6700 Tower Cir",
+   "zip": "37067",
+   "lat": "35.934897",
+   "lon": "-86.8166276",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://the-coffee-house-at-second-and-bridge.inkind.com/",
+   "brand_slug": "thecoffeehouseatsecondandbridge_thecoffeehouseatsecondandbridge"
+  },
+  {
+   "inkind_id": 20892,
+   "name": "Noodles & Company - Cool Springs",
+   "city": "Franklin",
+   "address": "995 Meridian Blvd, Suite 104",
+   "zip": "37067",
+   "lat": "35.9507819",
+   "lon": "-86.8076519",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://rivercityrestaurantgroupffiaw.inkind.com/",
+   "brand_slug": "rivercityrestaurantgroupffiaw_noodlescompany"
+  },
+  {
+   "inkind_id": 21257,
+   "name": "The Glade Diner",
+   "city": "Mt. Juliet",
+   "address": "8975 Stewarts Ferry Pike",
+   "zip": "37122",
+   "lat": "36.1128629",
+   "lon": "-86.4164282",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://mj-hospitality.inkind.com/",
+   "brand_slug": "mjhospitality_thegladediner"
+  },
+  {
+   "inkind_id": 21258,
+   "name": "The Glade Scoops & Sweets",
+   "city": "Mt. Juliet",
+   "address": "8965 Stewarts Ferry Pike",
+   "zip": "37122",
+   "lat": "36.1130401",
+   "lon": "-86.4165903",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://mj-hospitality.inkind.com/",
+   "brand_slug": "mjhospitality_thegladescoopssweets"
+  },
+  {
+   "inkind_id": 21259,
+   "name": "Ziggy's Pizza & Sandwich Shop",
+   "city": "Mt. Juliet",
+   "address": "8995 Stewarts Ferry Pike",
+   "zip": "37122",
+   "lat": "36.1128203",
+   "lon": "-86.4161108",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://mj-hospitality.inkind.com/",
+   "brand_slug": "mjhospitality_ziggyspizzasandwichshop"
+  },
+  {
+   "inkind_id": 22072,
+   "name": "AVO",
+   "city": "Nashville",
+   "address": "4 City Boulevard #104",
+   "zip": "37209",
+   "lat": "36.1520031",
+   "lon": "-86.8195542",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://avofoiav.inkind.com/",
+   "brand_slug": "avofoiav_avo"
+  },
+  {
+   "inkind_id": 22248,
+   "name": "Grain and Berry - Nashville",
+   "city": "Nashville",
+   "address": "1806 20th Ave S",
+   "zip": "37212",
+   "lat": "36.1363584",
+   "lon": "-86.7994138",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://grain-and-berry-nashville.inkind.com/",
+   "brand_slug": "grainandberrynashville_grainandberrynashville"
+  },
+  {
+   "inkind_id": 22400,
+   "name": "Up-Down Arcade Bar - Nashville",
+   "city": "Nashville",
+   "address": "927 Woodland Street",
+   "zip": "37206",
+   "lat": "36.1759361",
+   "lon": "-86.7546388",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://jrsmanagementzxian.inkind.com/",
+   "brand_slug": "jrsmanagementzxian_updownarcadebar"
+  },
+  {
+   "inkind_id": 22446,
+   "name": "Steam Boys - Franklin",
+   "city": "Franklin",
+   "address": "4000 Longpoint Way",
+   "zip": "37064",
+   "lat": "35.8853573",
+   "lon": "-86.817421",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "brand_slug": "steamboysfdiaz_steamboys"
+  },
+  {
+   "inkind_id": 22447,
+   "name": "Steam Boys - Nolensville",
+   "city": "Nolensville",
+   "address": "3 Burkitt Commons Avenue",
+   "zip": "37135",
+   "lat": "35.9890408",
+   "lon": "-86.6806853",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "brand_slug": "steamboysfdiaz_steamboys"
+  },
+  {
+   "inkind_id": 22448,
+   "name": "Steam Boys - Hermitage",
+   "city": "Nashville",
+   "address": "3907 Lebanon Pike",
+   "zip": "37076",
+   "lat": "36.1943832",
+   "lon": "-86.6217494",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "brand_slug": "steamboysfdiaz_steamboys"
+  },
+  {
+   "inkind_id": 22449,
+   "name": "Steam Boys - Germantown",
+   "city": "Nashville",
+   "address": "1200 2nd Avenue North",
+   "zip": "37208",
+   "lat": "36.1769571",
+   "lon": "-86.784489",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "brand_slug": "steamboysfdiaz_steamboys"
+  },
+  {
+   "inkind_id": 22450,
+   "name": "Steam Boys - Harding Place",
+   "city": "Nashville",
+   "address": "412 Harding Place",
+   "zip": "37211",
+   "lat": "36.07934",
+   "lon": "-86.728551",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "brand_slug": "steamboysfdiaz_steamboys"
+  },
+  {
+   "inkind_id": 22889,
+   "name": "Surefire Coffee Co. - Brentwood",
+   "city": "Brentwood",
+   "address": "7777 Concord Road",
+   "zip": "37027",
+   "lat": "35.9957293",
+   "lon": "-86.8019388",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "brand_slug": "surefirecoffeecortiau_surefirecoffeeco"
+  },
+  {
+   "inkind_id": 22890,
+   "name": "Surefire Coffee Co. - Germantown",
+   "city": "Nashville",
+   "address": "1421B 2nd Avenue North",
+   "zip": "37208",
+   "lat": "36.1806919",
+   "lon": "-86.7872699",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "brand_slug": "surefirecoffeecortiau_surefirecoffeeco"
+  },
+  {
+   "inkind_id": 22891,
+   "name": "Surefire Coffee Co. - Bellevue",
+   "city": "Nashville",
+   "address": "8063 SR-100",
+   "zip": "37221",
+   "lat": "36.0443967",
+   "lon": "-86.9554061",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "brand_slug": "surefirecoffeecortiau_surefirecoffeeco"
+  },
+  {
+   "inkind_id": 22892,
+   "name": "Surefire Coffee Co. - Broadway",
+   "city": "Nashville",
+   "address": "601 Broadway A",
+   "zip": "37203",
+   "lat": "36.1592851",
+   "lon": "-86.7802121",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "brand_slug": "surefirecoffeecortiau_surefirecoffeeco"
+  },
+  {
+   "inkind_id": 22893,
+   "name": "Surefire Coffee Co. - Old Hickory",
+   "city": "Nashville",
+   "address": "1243 Robinson Road",
+   "zip": "37138",
+   "lat": "36.2588788",
+   "lon": "-86.6576734",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "brand_slug": "surefirecoffeecortiau_surefirecoffeeco"
+  },
+  {
+   "inkind_id": 22894,
+   "name": "Surefire Coffee Co. - East Nashville",
+   "city": "Nashville",
+   "address": "1102 McKennie Avenue",
+   "zip": "37206",
+   "lat": "36.1917149",
+   "lon": "-86.7445154",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "brand_slug": "surefirecoffeecortiau_surefirecoffeeco"
+  },
+  {
+   "inkind_id": 22895,
+   "name": "Surefire Coffee Co. - East Bank",
+   "city": "Nashville",
+   "address": "299 Cowan Street",
+   "zip": "37213",
+   "lat": "36.1757724",
+   "lon": "-86.7774039",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "brand_slug": "surefirecoffeecortiau_surefirecoffeeco"
+  },
+  {
+   "inkind_id": 22896,
+   "name": "Surefire Coffee Co. - Crieve Hall",
+   "city": "Nashville",
+   "address": "4741 Trousdale Drive",
+   "zip": "37220",
+   "lat": "36.0788502",
+   "lon": "-86.7590804",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "brand_slug": "surefirecoffeecortiau_surefirecoffeeco"
+  },
+  {
+   "inkind_id": 23266,
+   "name": "Charmers",
+   "city": "Nashville",
+   "address": "1316 Adams St Ste 25",
+   "zip": "37208",
+   "lat": "36.1804318",
+   "lon": "-86.7835428",
+   "status": "Open",
+   "selling": "true",
+   "inkind_url": "https://charmers.inkind.com/",
+   "brand_slug": "charmers_charmers"
+  }
+ ],
+ "changed": [
+  {
+   "id": "ik-2562",
+   "name": "Bakersfield - Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-2613",
+   "name": "The Hampton Social - Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-3346",
+   "name": "Electric Jane",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203 "
+    ]
+   }
+  },
+  {
+   "id": "ik-5323",
+   "name": "Nicky's Coal Fired Pizza",
+   "zone": "west",
+   "diffs": {
+    "zip": [
+     "",
+     "37209"
+    ]
+   }
+  },
+  {
+   "id": "ik-6336",
+   "name": "True Food Kitchen - Nashville",
+   "zone": "south",
+   "diffs": {
+    "zip": [
+     "",
+     "37215"
+    ]
+   }
+  },
+  {
+   "id": "ik-7261",
+   "name": "Slim & Husky's - Nashville/Buchanan Arts District",
+   "zone": "north",
+   "diffs": {
+    "city": [
+     "Nashville",
+     "Nashville "
+    ],
+    "zip": [
+     "",
+     "37208"
+    ]
+   }
+  },
+  {
+   "id": "ik-7263",
+   "name": "Slim & Husky's - Antioch",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     " 37013"
+    ]
+   }
+  },
+  {
+   "id": "ik-8922",
+   "name": "Gregorys Coffee - Opry Mills",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37214"
+    ]
+   }
+  },
+  {
+   "id": "ik-8946",
+   "name": "Two Hands - Franklin",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37064"
+    ]
+   }
+  },
+  {
+   "id": "ik-9130",
+   "name": "Ocean Prime - Nashville",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ],
+    "latlon": [
+     [
+      36.1592,
+      -86.7858
+     ],
+     [
+      36.2015546,
+      -86.7835095
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ik-9314",
+   "name": "Saint Anejo",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-9315",
+   "name": "Kayne Prime",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-9318",
+   "name": "Virago",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-9357",
+   "name": "Philippe Chow - Nashville",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-9525",
+   "name": "Sushi By Bou - Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37219"
+    ]
+   }
+  },
+  {
+   "id": "ik-9972",
+   "name": "Goodnight Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-10292",
+   "name": "St. Vito Focacceria",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-10736",
+   "name": "The Salty - 12 South",
+   "zone": "south",
+   "diffs": {
+    "zip": [
+     "",
+     "37204"
+    ]
+   }
+  },
+  {
+   "id": "ik-10983",
+   "name": "Slim & Husky's - Franklin",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37064"
+    ]
+   }
+  },
+  {
+   "id": "ik-11136",
+   "name": "Pokemoto - Nashville",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37066"
+    ]
+   }
+  },
+  {
+   "id": "ik-11286",
+   "name": "Just Love Coffee - Dickson",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37055"
+    ]
+   }
+  },
+  {
+   "id": "ik-11289",
+   "name": "Just Love Coffee - The Fountains",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37129"
+    ]
+   }
+  },
+  {
+   "id": "ik-11292",
+   "name": "Just Love Coffee - Hendersonville",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37076"
+    ]
+   }
+  },
+  {
+   "id": "ik-11297",
+   "name": "Just Love Coffee - McEwen",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37067"
+    ]
+   }
+  },
+  {
+   "id": "ik-11302",
+   "name": "Just Love Coffee - Murfreesboro East",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37129"
+    ]
+   }
+  },
+  {
+   "id": "ik-11311",
+   "name": "Just Love Coffee - Smyrna",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37167"
+    ]
+   }
+  },
+  {
+   "id": "ik-11576",
+   "name": "Blue Coast Burrito - Cool Springs",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37067"
+    ]
+   }
+  },
+  {
+   "id": "ik-11580",
+   "name": "Blue Coast Burrito - Mount Juliet",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37122"
+    ]
+   }
+  },
+  {
+   "id": "ik-11583",
+   "name": "Blue Coast Burrito - Nashville West Shopping Center",
+   "zone": "west",
+   "diffs": {
+    "zip": [
+     "",
+     "37209"
+    ]
+   }
+  },
+  {
+   "id": "ik-11585",
+   "name": "Blue Coast Burrito - Murfreesboro Memorial",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37129"
+    ]
+   }
+  },
+  {
+   "id": "ik-11586",
+   "name": "Blue Coast Burrito - Hendersonville",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37075"
+    ]
+   }
+  },
+  {
+   "id": "ik-11587",
+   "name": "Blue Coast Burrito - Murfreesboro Fortress",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37128"
+    ]
+   }
+  },
+  {
+   "id": "ik-11588",
+   "name": "Blue Coast Burrito - Smyrna",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37167"
+    ]
+   }
+  },
+  {
+   "id": "ik-11677",
+   "name": "The Pancake Pantry - Hillsboro Village",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37212"
+    ]
+   }
+  },
+  {
+   "id": "ik-11678",
+   "name": "The Pancake Pantry - Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-11912",
+   "name": "The Authentique",
+   "zone": "east",
+   "diffs": {
+    "zip": [
+     "",
+     "37206"
+    ]
+   }
+  },
+  {
+   "id": "ik-11920",
+   "name": "Close Company - Nashville",
+   "zone": "north",
+   "diffs": {
+    "zip": [
+     "",
+     "37208"
+    ]
+   }
+  },
+  {
+   "id": "ik-11987",
+   "name": "Riddim N Spice",
+   "zone": "north",
+   "diffs": {
+    "zip": [
+     "",
+     "37208"
+    ]
+   }
+  },
+  {
+   "id": "ik-12184",
+   "name": "Black Tap Craft Burgers & Beer - Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-12245",
+   "name": "Live Oak",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-12500",
+   "name": "Bad-Ass Breakfast Burritos - East Nashville (Biergarten)",
+   "zone": "east",
+   "diffs": {
+    "zip": [
+     "",
+     "37206"
+    ]
+   }
+  },
+  {
+   "id": "ik-12534",
+   "name": "Van Leeuwen Ice Cream - Gulch",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-12587",
+   "name": "Van Leeuwen Ice Cream - Edgehill Village",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37212"
+    ]
+   }
+  },
+  {
+   "id": "ik-12588",
+   "name": "Van Leeuwen Ice Cream - Neuhoff",
+   "zone": "north",
+   "diffs": {
+    "zip": [
+     "",
+     "37208"
+    ]
+   }
+  },
+  {
+   "id": "ik-12668",
+   "name": "The Mockingbird",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-12722",
+   "name": "Prince's Hot Chicken - South",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37211"
+    ]
+   }
+  },
+  {
+   "id": "ik-12723",
+   "name": "Prince's Hot Chicken - Tanger Outlets",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37013"
+    ]
+   }
+  },
+  {
+   "id": "ik-13144",
+   "name": "V Modern Italian - Nashville",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-13852",
+   "name": "koshō",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-13929",
+   "name": "51 North Taproom",
+   "zone": "west",
+   "diffs": {
+    "zip": [
+     "",
+     "37209"
+    ]
+   }
+  },
+  {
+   "id": "ik-14096",
+   "name": "Flour Your Dreams Bakery & Cafe",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37076"
+    ]
+   }
+  },
+  {
+   "id": "ik-14146",
+   "name": "Butterfly - Nashville",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-14147",
+   "name": "Bar Mar - Nashville",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-14440",
+   "name": "JBJ's Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-14441",
+   "name": "Hank Williams Jr Boogie Bar",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-14528",
+   "name": "The Fox Bar & Cocktail Club",
+   "zone": "east",
+   "diffs": {
+    "zip": [
+     "",
+     "37216"
+    ]
+   }
+  },
+  {
+   "id": "ik-15711",
+   "name": "Nashville Barrel Company - HQ",
+   "zone": "east",
+   "diffs": {
+    "zip": [
+     "",
+     "37210"
+    ]
+   }
+  },
+  {
+   "id": "ik-15712",
+   "name": "Nashville Barrel Company - Tasting Room",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37219"
+    ]
+   }
+  },
+  {
+   "id": "ik-15723",
+   "name": "E+ROSE - 12South",
+   "zone": "south",
+   "diffs": {
+    "zip": [
+     "",
+     "37204"
+    ]
+   }
+  },
+  {
+   "id": "ik-15727",
+   "name": "E+ROSE - Germantown",
+   "zone": "north",
+   "diffs": {
+    "zip": [
+     "",
+     "37208"
+    ]
+   }
+  },
+  {
+   "id": "ik-15731",
+   "name": "E+ROSE - 505",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37219"
+    ]
+   }
+  },
+  {
+   "id": "ik-15734",
+   "name": "E+ROSE - East Nashville",
+   "zone": "east",
+   "diffs": {
+    "zip": [
+     "",
+     "37216"
+    ]
+   }
+  },
+  {
+   "id": "ik-15735",
+   "name": "E+ROSE - Wedgewood-Houston",
+   "zone": "south",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-15740",
+   "name": "E+ROSE - OneC1ty",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37209"
+    ]
+   }
+  },
+  {
+   "id": "ik-15741",
+   "name": "E+ROSE - Brentwood",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37027"
+    ]
+   }
+  },
+  {
+   "id": "ik-15742",
+   "name": "E+ROSE - Peabody Plaza",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37210"
+    ]
+   }
+  },
+  {
+   "id": "ik-15743",
+   "name": "E+ROSE - The Gulch",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-15989",
+   "name": "Bad-Ass Breakfast Burritos - Franklin (Biergarten)",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37067"
+    ]
+   }
+  },
+  {
+   "id": "ik-16087",
+   "name": "Acme Feed & Seed",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-16088",
+   "name": "Saffire Restaurant",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37064"
+    ]
+   }
+  },
+  {
+   "id": "ik-16090",
+   "name": "Southernaire Market & Deli",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-16195",
+   "name": "Prince St. Pizza - Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-16483",
+   "name": "Puttshack - Nashville",
+   "zone": "gulch",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-16747",
+   "name": "Tío Fun Taqueria!",
+   "zone": "north",
+   "diffs": {
+    "zip": [
+     "",
+     "37208"
+    ]
+   }
+  },
+  {
+   "id": "ik-16864",
+   "name": "ELEVEN11",
+   "zone": "north",
+   "diffs": {
+    "zip": [
+     "",
+     "37207"
+    ]
+   }
+  },
+  {
+   "id": "ik-16869",
+   "name": "Mr. J's Original - Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37210"
+    ]
+   }
+  },
+  {
+   "id": "ik-16870",
+   "name": "Mr. J's Original - Franklin",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37067"
+    ]
+   }
+  },
+  {
+   "id": "ik-17384",
+   "name": "The Side Piece Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-17387",
+   "name": "Taste of NY - Brentwood",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37211"
+    ]
+   }
+  },
+  {
+   "id": "ik-17388",
+   "name": "Taste of NY - Downtown",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37219"
+    ]
+   }
+  },
+  {
+   "id": "ik-17389",
+   "name": "Salvo's Pizza - Gallatin",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37066"
+    ]
+   }
+  },
+  {
+   "id": "ik-17390",
+   "name": "Salvo's Pizza - Hermitage",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37076"
+    ]
+   }
+  },
+  {
+   "id": "ik-17391",
+   "name": "Salvo's Pizza - Spring",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37174"
+    ]
+   }
+  },
+  {
+   "id": "ik-17392",
+   "name": "Salvo's Pizza - Franklin",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37064"
+    ]
+   }
+  },
+  {
+   "id": "ik-17393",
+   "name": "Salvo's Pizza - Mt. Juliet",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37122"
+    ]
+   }
+  },
+  {
+   "id": "ik-17394",
+   "name": "Salvo's Pizza - Smyrna",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37167"
+    ]
+   }
+  },
+  {
+   "id": "ik-17561",
+   "name": "Alla Vita - Nashville",
+   "zone": "south",
+   "diffs": {
+    "city": [
+     "Nashville",
+     " Nashville"
+    ],
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-17564",
+   "name": "Middleman",
+   "zone": "south",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-17565",
+   "name": "Momotaro - Nashville",
+   "zone": "south",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-18153",
+   "name": "Pete's Dueling Piano Bar - Nashville",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37201"
+    ]
+   }
+  },
+  {
+   "id": "ik-18202",
+   "name": "Bag Lady's Fry Joint",
+   "zone": "north",
+   "diffs": {
+    "zip": [
+     "",
+     "37208"
+    ]
+   }
+  },
+  {
+   "id": "ik-18503",
+   "name": "Butcher & Bee",
+   "zone": "east",
+   "diffs": {
+    "zip": [
+     "",
+     "37206"
+    ]
+   }
+  },
+  {
+   "id": "ik-18504",
+   "name": "Fancypants",
+   "zone": "north",
+   "diffs": {
+    "zip": [
+     "",
+     "37207"
+    ]
+   }
+  },
+  {
+   "id": "ik-18917",
+   "name": "Legendary Wings",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37210"
+    ]
+   }
+  },
+  {
+   "id": "ik-18918",
+   "name": "The Urban Perk",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37210"
+    ]
+   }
+  },
+  {
+   "id": "ik-18919",
+   "name": "The Herban Perk & Pantry",
+   "zone": "downtown",
+   "diffs": {
+    "zip": [
+     "",
+     "37203"
+    ]
+   }
+  },
+  {
+   "id": "ik-19232",
+   "name": "The Coffee House at Second and Bridge",
+   "zone": "franklin",
+   "diffs": {
+    "zip": [
+     "",
+     "37064"
+    ]
+   }
+  },
+  {
+   "id": "ik-19233",
+   "name": "The Coffee House Lewisburg",
+   "zone": "outer",
+   "diffs": {
+    "zip": [
+     "",
+     "37091"
+    ]
+   }
+  }
+ ],
+ "unchanged": 60
+}

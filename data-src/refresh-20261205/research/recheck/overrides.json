@@ -1,0 +1,2061 @@
+[
+ {
+  "id": "nv-sunda-new-asian-592",
+  "remove_venue": true,
+  "reason": "closed (the venue: \"Our last service is planned for November 14th\")",
+  "url": "https://sundanewasian.com/nashville/",
+  "why": "fix37 C2: the venue page and its happy-hour page say Sunda Nashville is closed"
+ },
+ {
+  "id": "nv-jwb-grill-425",
+  "index": 0,
+  "result": "changed",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$12 specialty cocktails",
+     "price": 12
+    },
+    {
+     "type": "drink",
+     "desc": "$5 all beers",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "$10 Fins Up Margarita",
+     "price": 10
+    },
+    {
+     "type": "drink",
+     "desc": "$12 by the glass (*)",
+     "price": 12
+    }
+   ]
+  },
+  "what_changed": "16:00-18:00 -> 17:00-19:00 per the venue; the venue lists no deals, so the deals stay from Nashville Guru (June 2026)",
+  "confidence": "low",
+  "verify_reason": "The venue now posts 5–7pm; the deals are from an older guide listing"
+ },
+ {
+  "id": "nv-pinewood-social-33",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://nashvilleguru.com/businesses/pinewood-social",
+  "venue_source": "https://pinewoodsocial.com",
+  "confidence": "low",
+  "verify_reason": "The venue's page says both Mon–Thu and every day, 3–5pm",
+  "note": "venue page text says Mon-Thu 3-5, its banner says every day 3-5; Nashville Guru (confirmed 10/20/26) says daily with these deals; kept daily"
+ },
+ {
+  "id": "nv-barrel-proof-1010",
+  "add_window": {
+   "days": [
+    "MON"
+   ],
+   "start": "11:00",
+   "end": "close",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$7 mini frozen margaritas",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$7 daiquiris",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$7 old fashioneds",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$7 scotch highballs",
+     "price": 7
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.barrelproofnash.com/menu",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ],
+   "corroborated": false,
+   "confidence": "med",
+   "notes": "All day Monday.",
+   "research_notes": "Dec 2026 re-check: the menu says \"MONDAY - ALL DAY HAPPY HOUR\" and lists the $7 happy-hour drinks without separate Monday prices; from the 11am opening."
+  },
+  "why": "Monday all-day happy hour, new on the menu"
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 0,
+  "result": "changed",
+  "venue_source": "https://www.silogulch.com/",
+  "source_opened": "https://www.silogulch.com/",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer & slice combo",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Red or white wine feature & slice combo",
+     "price": 8
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": 8
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": 8
+    },
+    {
+     "type": "food",
+     "desc": "Crispy Brussels sprouts",
+     "price": 8
+    }
+   ]
+  },
+  "what_changed": "Mon-Thu -> daily (the venue: \"HAPPY HOUR 2PM - 6PM DAILY\"); deals still from Nashville Guru (June 2026)",
+  "confidence": "low",
+  "verify_reason": "Times from the venue's site; the deals are from an older guide listing"
+ },
+ {
+  "id": "ik-9475",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+  "note": "Google's listing read again Dec 8: the same happy-hour rows (Mon-Thu 4-6, Fri-Sat 3-5, Sun 4-6); the venue's site still doesn't mention a happy hour"
+ },
+ {
+  "id": "ik-9475",
+  "index": 1,
+  "result": "same",
+  "source_opened": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+  "note": "Google's listing read again Dec 8: the same happy-hour rows (Mon-Thu 4-6, Fri-Sat 3-5, Sun 4-6); the venue's site still doesn't mention a happy hour"
+ },
+ {
+  "id": "ik-9475",
+  "index": 2,
+  "result": "same",
+  "source_opened": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+  "note": "Google's listing read again Dec 8: the same happy-hour rows (Mon-Thu 4-6, Fri-Sat 3-5, Sun 4-6); the venue's site still doesn't mention a happy hour"
+ },
+ {
+  "id": "ik-9475",
+  "hours": {
+   "result": "changed",
+   "source": "https://brugadabar.com/",
+   "new_hours": {
+    "MON": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "quote": "Friday-Saturday 10 am - 2 am (venue site; Google agrees). Mon-Thu kept at the venue's 4:30-9pm (TJ, v2.7.2)"
+  }
+ },
+ {
+  "id": "nv-prime-proper-1000",
+  "hours": {
+   "result": "changed",
+   "source": "https://primeandproperrestaurants.com/nashville/",
+   "new_hours": {
+    "SUN": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "MON": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "23:00"
+     ]
+    ]
+   },
+   "quote": "Bar opens at 4pm daily (venue); dining room 5-10pm Sun-Thu, 4:30-11pm Fri-Sat"
+  }
+ },
+ {
+  "id": "nv-answer-132",
+  "hours": {
+   "result": "changed",
+   "source": "https://www.answerrestaurant.com/",
+   "new_hours": {
+    "MON": [
+     [
+      "16:15",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:15",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:15",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:15",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:15",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:15",
+      "22:00"
+     ]
+    ]
+   },
+   "quote": "Dinner Mon-Wed 4:30-9pm, Thu-Sat 4:30-10pm (venue); Google listing opens 4:15pm Mon-Sat with happy hours 4:15-6pm"
+  }
+ },
+ {
+  "id": "nv-miel-restaurant-343",
+  "hours": {
+   "result": "changed",
+   "source": "https://www.mielrestaurant.com/",
+   "new_hours": {
+    "TUE": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:30",
+      "22:00"
+     ]
+    ]
+   },
+   "quote": "Venue: dinner Tue-Thu 5:30-9pm, Fri-Sat 5:30-10pm; happy hour Tue-Fri 4:30-6 (bar page); Google: Tue-Fri 4:30-10pm, happy hours Tue-Fri 4:30-6pm"
+  }
+ },
+ {
+  "id": "nv-tailor-620",
+  "hours": {
+   "result": "changed",
+   "source": "Google listing 2026-12-08",
+   "new_hours": {
+    "THU": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ]
+   },
+   "quote": "Google: Thu-Sat 4:30-10PM, Sun 4:30-9PM; the venue site says 4:30pm Living Room and a 6pm footer"
+  }
+ },
+ {
+  "id": "ik-19205",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "http://www.nowherespecialnash.com/happy-hour",
+  "quote": "EVERY FRIDAY | 5PM - 9PM",
+  "new": {
+   "days": [
+    "FRI"
+   ],
+   "start": "17:00",
+   "end": "21:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Don Julio reposado 2-4-1",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "Well shots",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Wines",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "Select signature cocktails",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Cajun queso & chips",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "Seasoned fries",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "Mozzarella sticks",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "Soul roll",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Philly cheesesteak egg roll",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Wings",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Mini Cajun pasta",
+     "price": "$11"
+    },
+    {
+     "type": "food",
+     "desc": "Smash burger tacos (2)",
+     "price": "$11"
+    },
+    {
+     "type": "drink",
+     "desc": "Premium shishas half off",
+     "price": null
+    }
+   ]
+  },
+  "what_changed": "Time now 5-9PM (was 4-7PM); soul roll and egg roll $7 (were $5); new items; caesar, tacos $8, oxtail grilled cheese, oyster Rockefeller not seen.",
+  "tried": [
+   {
+    "url": "http://www.nowherespecialnash.com/happy-hour",
+    "what": "read flyer image by screenshot/zoom; text below the shisha line not scrolled"
+   }
+  ]
+ },
+ {
+  "id": "ik-16870",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.mrjsoriginal.com/menu#dinner",
+  "quote": "BEER OR RANCH WATER $3.50",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "close",
+   "area": null,
+   "kind": "special",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Beer or Ranch Water",
+     "price": "$3.50"
+    },
+    {
+     "type": "food",
+     "desc": "Fried Pickles with ranch",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Chicken Quesadilla",
+     "price": "$13"
+    },
+    {
+     "type": "food",
+     "desc": "Short Rib Quesadilla",
+     "price": "$14"
+    },
+    {
+     "type": "food",
+     "desc": "Cheeseburger Fries",
+     "price": "$12.50"
+    },
+    {
+     "type": "food",
+     "desc": "Fried Chicken Fries",
+     "price": "$12.50"
+    },
+    {
+     "type": "food",
+     "desc": "2 Chocolate Cookies & Vanilla Ice Cream",
+     "price": "$9"
+    }
+   ]
+  },
+  "what_changed": "Dinner Specials tab exists with same item prices, but shows no days or hours and no Beer Bucket; days/times in new are carried from the radar, unconfirmed. Page notes prices may vary between Nashville and Franklin.",
+  "tried": [
+   {
+    "url": "https://mrjsoriginal.com/menu",
+    "what": "Dinner Specials tab opened"
+   },
+   {
+    "url": "https://mrjsoriginal.com/menus",
+    "what": "404"
+   }
+  ]
+ },
+ {
+  "id": "nv-sedona-taphouse-1120",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://sedonataphouse.com/wp-content/uploads/2019/01/HappyHourMenu_Nashville_11.09.26.pdf",
+  "quote": "MONDAY - FRIDAY 3PM - 6:30PM",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:30",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "50% off all drafts, bottled and canned beers, house wine by the glass",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "Red or white sangria by the glass",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "Old Fashioned (smoked +2)",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "Mojito, BYO Mule, Classic Daiquiri, any HH liquor + 1 mixer, Pomegranate Margarita Spritzer",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Vodka or gin martini, Lemon Drop, Manhattan, Cosmopolitan",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Santa Fe Shrimp Taco",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "Guacamole, Hummus Duo, Buffalo Cauliflower",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Truffle fries, flatbreads, wings, goat cheese bruschetta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Devil's Pass Dip, Kobe Beef sliders, Spicy Thai Shrimp",
+     "price": "$9"
+    }
+   ]
+  },
+  "what_changed": "Days and times same, but the current Nov 9 2026 menu has $7 Old Fashioned and $8 cocktails/martinis (radar: $8 craft cocktails/martinis), $5/$7/$8/$9 bites (radar: truffle fries and flatbreads $7, nachos/shrimp $9), and no canyon nachos. Sangria $6 and 50% off drafts/bottles/wine unchanged. Location page also lists Tuesday Bourbon + Bubbles $5, Wednesday half-price wine bottles.",
+  "tried": [
+   {
+    "url": "https://sedonataphouse.com/locations/nashville-tn/",
+    "what": "loads now; Happier Hours Mon-Fri 3pm-6:30pm"
+   },
+   {
+    "url": "https://sedonataphouse.com/wp-content/uploads/2019/01/HappyHourMenu_Nashville_11.09.26.pdf",
+    "what": "PDF read by screenshot"
+   }
+  ]
+ },
+ {
+  "id": "nv-p-f-changs-439",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://www.pfchangs.com/menu/happy-hour",
+  "quote": "$6 Beer & Wine | $9 Cocktails & Sake | $12 Appetizers & Whisky | $15 Sushi & Sip",
+  "tried": [
+   {
+    "url": "https://locations.pfchangs.com/us/tn/franklin/439-cool-springs-blvd/9914-cool-springs.html",
+    "what": "redirects to a locator page, no text"
+   },
+   {
+    "url": "https://www.pfchangs.com/menu/happy-hour",
+    "what": "chain page: four tiers match; no days/times in page text; participating locations only"
+   },
+   {
+    "url": "google search",
+    "what": "snippet of the chain page says Monday - Friday every week; a press article says 3 to 6PM"
+   }
+  ],
+  "note": "chain happy-hour page (tiers match); Mon-Fri 3-6 from a press article, no Franklin page"
+ },
+ {
+  "id": "ik-16088",
+  "index": 1,
+  "result": "same",
+  "source_opened": "https://www.saffirerestaurant.com/",
+  "quote": "Live music accompanying Wine Down Wednesday is paused for the winter season.",
+  "tried": [
+   {
+    "url": "https://www.saffirerestaurant.com/",
+    "what": "Wine Down Wednesday named; no price or hours"
+   },
+   {
+    "url": "https://www.instagram.com/saffirefranklin/",
+    "what": "guessed handle, profile not available"
+   },
+   {
+    "url": "google search",
+    "what": "snippets from Franklin Frontline, FranklinIs, Woohootown event listings: half price wine by the bottle all day, event on Dec 9; a Facebook post says after 5 pm with food purchase"
+   }
+  ],
+  "note": "venue site confirms Wine Down Wednesday (live music paused for winter); half-price bottles from event listings"
+ },
+ {
+  "id": "nv-beyond-the-edge-112",
+  "index": 4,
+  "result": "same",
+  "source_opened": "https://docs.google.com/document/d/1Xefr42tOMcbAv1rjceFdZ1iUtPMZVXzB/edit",
+  "quote": "LATE NIGHT HAPPY HOUR 11PM-2AM 2-for-1 DOMESTICS",
+  "tried": [
+   {
+    "url": "https://docs.google.com/document/d/1Xefr42tOMcbAv1rjceFdZ1iUtPMZVXzB/edit",
+    "what": "read BTE BEER MENU image by scrolling screenshots; bottom of right column"
+   }
+  ]
+ },
+ {
+  "id": "ik-13114",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://www.360bistro.com/menus/happy-hour",
+  "quote": "$8 Wines-By-The-Glass; HH Featured Cocktails $12; $7 Wells; $2 Off All Bottles/Cans Of Beer",
+  "tried": [
+   {
+    "url": "https://www.360bistro.com/menus/happy-hour",
+    "what": "loads now; all 8 deals and prices match; page text shows no days, times or bar-only note"
+   }
+  ],
+  "note": "happy-hour page deals and prices match; the page text shows no days or times"
+ },
+ {
+  "id": "ik-12668",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://www.mockingbirdnashville.com/menus/happy-hour-ordering",
+  "quote": "FOOD- HAPPY HOUR DAILY 4PM-6PM",
+  "tried": [
+   {
+    "url": "https://www.mockingbirdnashville.com/menus/happy-hour-ordering",
+    "what": "loads: daily 4-6PM; all 11 food items and prices match the radar"
+   },
+   {
+    "url": "https://www.mockingbirdnashville.com/menu#menu=drinks-ordering",
+    "what": "regular drinks menu only; no happy hour drink prices"
+   }
+  ],
+  "note": "happy-hour page (browser): food daily 4-6pm, all 11 items at the same prices; the drink deals are not on that page"
+ },
+ {
+  "id": "ik-12245",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://liveoaknashville.com/menu",
+  "quote": "MONDAY- FRIDAY UNTIL 6PM",
+  "new": {
+   "days": [
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "11:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Tito's Vodka",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "Desnuda Tequila",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Domestic bottles",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Jell-O Shots",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "Busch Light cans",
+     "price": "$4"
+    },
+    {
+     "type": "drink",
+     "desc": "Fireball",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Rumple Minze",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Chica Chida",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "PBR cans",
+     "price": "$4"
+    },
+    {
+     "type": "drink",
+     "desc": "Espresso Tini Shots",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "32oz draft beer",
+     "price": "$5"
+    }
+   ]
+  },
+  "what_changed": "drink menu: \"Monday- Friday until 6PM\" (no start; from the 11am opening) and the site now says closed Mon-Tue, so Wed-Fri 11am-6pm; Tito's $5 -> $6; tea shots and $1 off drafts gone; new $4-$5 drinks"
+ },
+ {
+  "id": "ik-12245",
+  "index": 1,
+  "result": "gone",
+  "source_opened": "https://liveoaknashville.com/menu",
+  "gone_evidence": "folded into the one Mon-Fri until 6PM happy hour (window 0)"
+ },
+ {
+  "id": "ik-12245",
+  "hours": {
+   "result": "changed",
+   "source": "https://liveoaknashville.com/",
+   "new_hours": {
+    "WED": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "quote": "Mon-Tue Closed, Wed-Thu 11AM-12AM, Fri-Sat 11AM-1AM, Sun 11AM-12AM (browser, 2026-12-08)"
+  }
+ },
+ {
+  "id": "ik-14558",
+  "index": 0,
+  "result": "couldnt_load",
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's menus no longer show a happy hour",
+  "tried": [
+   {
+    "url": "https://www.chauhannashville.com/",
+    "what": "loads now (Popmenu site); no happy hour text"
+   },
+   {
+    "url": "https://www.chauhannashville.com/menu",
+    "what": "Dinner menu; menu dropdown has no Happy Hour entry"
+   },
+   {
+    "url": "https://www.chauhannashville.com/happy-hour",
+    "what": "404 Sorry page"
+   },
+   {
+    "url": "https://www.chauhannashville.com/beverages",
+    "what": "404"
+   }
+  ]
+ },
+ {
+  "id": "ik-14947",
+  "index": 0,
+  "result": "couldnt_load",
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's post is behind Instagram's login",
+  "tried": [
+   {
+    "url": "https://www.instagram.com/p/DfPau4nASTq/",
+    "what": "login wall, age-restricted"
+   },
+   {
+    "url": "https://www.instagram.com/jojosfishhouse/",
+    "what": "profile loads behind a login modal; no captions readable"
+   }
+  ]
+ },
+ {
+  "id": "ik-18632",
+  "index": 0,
+  "result": "couldnt_load",
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's menu page didn't show its lunch plate",
+  "tried": [
+   {
+    "url": "https://singletreebbq.com/menu",
+    "what": "loads now; lazy-loaded Popmenu, only Snacks visible, no lunch plate found"
+   },
+   {
+    "url": "https://singletreebbq.com",
+    "what": "loads; hours Mon-Sat 11-8, Sun 11-3; no lunch special text"
+   }
+  ]
+ },
+ {
+  "id": "ik-13745",
+  "index": 0,
+  "result": "couldnt_load",
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's happy-hour page is a placeholder",
+  "tried": [
+   {
+    "url": "https://vintagevine100.com/happy-hour",
+    "what": "placeholder page, no content"
+   },
+   {
+    "url": "https://www.vintagevine100.com/menu",
+    "what": "regular menu only; no happy hour; regular cocktails $12-15"
+   }
+  ]
+ },
+ {
+  "id": "nv-ramones-oyster-bar-and-citrus-club-625",
+  "index": 0,
+  "result": "couldnt_load",
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's page no longer shows a happy hour",
+  "tried": [
+   {
+    "url": "https://www.mercadobtown.com/ramones",
+    "what": "redirects to Rooftop page; hours Mon-Sat 4pm-10pm; no happy hour"
+   },
+   {
+    "url": "https://www.mercadobtown.com/menu",
+    "what": "Mercado dinner menu with its own bar happy hour M-Th 4-6 (oysters $2); no Ramone's items"
+   },
+   {
+    "url": "https://www.mercadobtown.com/",
+    "what": "no happy hour graphic found in the part scrolled"
+   }
+  ]
+ },
+ {
+  "id": "nv-ramones-oyster-bar-and-citrus-club-625",
+  "index": 1,
+  "result": "couldnt_load",
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's page no longer shows a happy hour",
+  "tried": [
+   {
+    "url": "https://www.mercadobtown.com/happy-hour",
+    "what": "404 (per first pass)"
+   },
+   {
+    "url": "https://www.mercadobtown.com/",
+    "what": "no happy hour graphic found"
+   }
+  ]
+ },
+ {
+  "id": "ik-6336",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-8-Summer.pdf",
+  "quote": "HAPPY HOUR MONDAY-FRIDAY 3PM-6PM $5 beers & glasses of proprietary wine, $3 off all cocktails & pizzas, $2 off edamame dumplings & hummus",
+  "tried": [
+   {
+    "url": "https://www.truefoodkitchen.com/menus/happy-hour/",
+    "what": "loads; generic chain page says M-F 3-6PM, $5 beers & wine, $3 off cocktails, $3 off pizzas, $3 off dumplings & hummus, 'offers & times vary by location'"
+   },
+   {
+    "url": "https://www.truefoodkitchen.com/locations/nashville/",
+    "what": "loads; no happy hour text"
+   },
+   {
+    "url": "PDF Combo-8-Summer.pdf page 2",
+    "what": "read in screenshot; matches radar deal for deal ($2 off dumplings/hummus)"
+   }
+  ],
+  "note": "chain happy-hour PDF (summer 2026) matches; the chain page says $3 off dumplings and hummus, the PDF $2 off"
+ },
+ {
+  "id": "ik-2613",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://thehamptonsocial.com/events/weekday-happy-hour",
+  "quote": "Monday - Friday from 3-6 PM. $9 Specialty Cocktails, $6 select beers, $9 select wines. $9 bites... $1.50 Fresh Oysters",
+  "tried": [
+   {
+    "url": "https://thehamptonsocial.com/events/weekday-happy-hour",
+    "what": "loads in Chrome; Nashville, TN is among listed locations; '*available at select areas of the restaurant'"
+   }
+  ]
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM: $8 Draft Beer + Slice, $8 Red Wine Feature + Slice, $8 White Wine Feature + Slice, $8 Whipped Feta, $8 Calamari, $8 Brussels Sprouts",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Days are daily, not Mon-Thu. Times and all deal prices unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "Daily Specials + Happy Hour flyer image on homepage, read in screenshot"
+   },
+   {
+    "url": "https://www.silogulch.com/menu-1",
+    "what": "only dinner and brunch menus, no happy hour menu"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/"
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 1,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM (same six $8 deals)",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "22:00",
+   "end": "23:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Late window is daily, not Mon-Thu. Times and deals unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "flyer shows one deal list for both 2-6PM and 10-11PM, daily"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/"
+ },
+ {
+  "id": "nv-commons-club-1",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+  "quote": "Daily at Commons Club 3 pm - 6 pm. $2 oysters, $8 glasses of wine, $5 drafts, and $10 classic cocktails",
+  "tried": [
+   {
+    "url": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+    "what": "loads in Chrome; 'Happy Hour Daily | 3pm - 6pm'"
+   },
+   {
+    "url": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+    "what": "Local Love Happy Hour page, daily 3-6pm; deals match except $9 bites not mentioned"
+   }
+  ],
+  "venue_source": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+  "note": "Virgin Hotels page: daily 3-6pm, $2 oysters, $8 wine, $5 drafts, $10 classic cocktails; the $9 bites are not in its text (Nashville Guru)"
+ },
+ {
+  "id": "ik-4949",
+  "index": 1,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+  "quote": "Snacky Hour 4 - 6 pm, every day",
+  "tried": [
+   {
+    "url": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+    "what": "all menu tabs read; no Wine Down Wednesday"
+   },
+   {
+    "url": "https://www.instagram.com/twohandsnashville/",
+    "what": "profile shows 17 followers, no posts visible; likely not the official account"
+   }
+  ],
+  "gone_evidence": "the venue page lists no Wine Down Wednesday (browser, Dec 8)"
+ },
+ {
+  "id": "ik-4949",
+  "index": 2,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+  "quote": "Brunch 8am - 5pm (no bottomless bloody mary listed)",
+  "tried": [
+   {
+    "url": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+    "what": "brunch menu and drinks tabs have no bottomless bloody mary; Mimosa Carafe is a classic cocktail item with no price shown"
+   }
+  ],
+  "gone_evidence": "the venue page lists brunch 8am-5pm with no bottomless bloody mary (browser, Dec 8)"
+ },
+ {
+  "id": "ik-8946",
+  "index": 2,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+  "quote": "Mimosa Carafe (listed only as a classics item; no price or all-day special)",
+  "tried": [
+   {
+    "url": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+    "what": "no $39 mimosa carafe special text; Mimosa Carafe appears only as a cocktail menu item with no price"
+   }
+  ],
+  "gone_evidence": "the mimosa carafe is a regular menu item; no all-day $39 offer (venue page, browser, Dec 8)"
+ },
+ {
+  "id": "ik-8946",
+  "index": 3,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+  "quote": "(no bottomless bloody mary text found on page)",
+  "tried": [
+   {
+    "url": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+    "what": "search for bottomless/special text returned nothing; socials not checked"
+   }
+  ],
+  "gone_evidence": "no bottomless bloody mary on the venue page (browser, Dec 8)"
+ },
+ {
+  "id": "ik-9318",
+  "index": 1,
+  "result": "gone",
+  "source_opened": "https://www.viragonashville.com/menu",
+  "quote": "MENU: Dinner, Maki-Sake Monday, Spirits, Wine, Cocktails",
+  "tried": [
+   {
+    "url": "https://www.viragonashville.com/",
+    "what": "loads in Chrome; no happy hour text"
+   },
+   {
+    "url": "https://www.viragonashville.com/menus/maki-sake-monday?location=virago",
+    "what": "loads; only 'Maki-Sake Monday - Half price shefu'"
+   },
+   {
+    "url": "https://www.instagram.com/viragonashville/",
+    "what": "loads; highlights Cocktails/Info/Maki-Sake/Makimono/Hours; no post captions readable, no happy hour mention"
+   }
+  ],
+  "gone_evidence": "the venue's menu tabs (Dinner, Maki-Sake Monday, Spirits, Wine, Cocktails) show no daily 5-7pm happy hour; Nashville Guru (Oct 27) lists only Maki-Sake Monday"
+ },
+ {
+  "id": "nv-coa-nashville-920",
+  "index": 0,
+  "result": "gone",
+  "source_opened": "https://www.coagulch.com/menu",
+  "quote": "Home: Tuesday-Thursday 4PM-11PM; menu cocktails $15-17, no Golden Hour",
+  "tried": [
+   {
+    "url": "https://www.coagulch.com/",
+    "what": "rendered homepage; hours and events only (bottomless tacos & margs $45 weekends), no Golden Hour"
+   },
+   {
+    "url": "https://www.coagulch.com/menu",
+    "what": "image menus (cocktails, margaritas, brunch, antojitos, dessert) at regular prices; no happy hour panel seen"
+   }
+  ],
+  "gone_evidence": "the venue site and menu (browser, Dec 8) show no Golden Hour; on Nov 4 the same site listed Mon-Thu 4-6pm. Nashville Guru still has it (confirmed Sep 17, older than the venue page)"
+ },
+ {
+  "id": "nv-coa-nashville-920",
+  "remove_venue": true,
+  "reason": "no happy hour any more (the Golden Hour is gone from the venue site, Dec 2026 re-check)",
+  "url": "https://www.coagulch.com/menu",
+  "why": "fix37 C2: gone on the venue site and menu in a browser; Instagram not checked"
+ },
+ {
+  "id": "ik-14440",
+  "index": 2,
+  "result": "couldnt_load",
+  "source_opened": "https://www.opentable.com/r/jbjs-nashville",
+  "quote": "JBJ's Nashville is as much an entertainment destination as a restaurant, offering live multi-level music, a rooftop scene",
+  "tried": [
+   {
+    "url": "https://www.opentable.com/r/jbjs-nashville",
+    "what": "loads now; menu and FAQ only, no game-day $8 drinks / $10 food text; specials FAQ answer lists no deals"
+   },
+   {
+    "url": "https://www.jbjsnash.com/full-menu/brunch-menu",
+    "what": "loads; no football specials"
+   },
+   {
+    "url": "https://www.jbjsnash.com/faq",
+    "what": "404"
+   }
+  ],
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's site doesn't list its game-day specials"
+ },
+ {
+  "id": "ik-14440",
+  "index": 3,
+  "result": "couldnt_load",
+  "source_opened": "https://www.jbjsnash.com/full-menu/brunch-menu",
+  "quote": "BRUNCH AT JBJ'S ... AVOCADO TOAST 16 ... CHICKEN WAFFLES 19",
+  "tried": [
+   {
+    "url": "https://www.jbjsnash.com/full-menu/brunch-menu",
+    "what": "brunch menu with food prices only; no Bottoms Up Brunch, no $55 package, no days/times"
+   },
+   {
+    "url": "https://www.opentable.com/r/jbjs-nashville",
+    "what": "no Bottoms Up Brunch text; JBJ MIMOSA listed on drinks menu only"
+   }
+  ],
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's brunch page doesn't list this package"
+ },
+ {
+  "id": "ik-17384",
+  "index": 0,
+  "result": "couldnt_load",
+  "source_opened": "https://www.thesidepiecenashville.com/events-2-1",
+  "quote": "Includes Late Night Happy Hour",
+  "tried": [
+   {
+    "url": "https://www.thesidepiecenashville.com/events-2-1",
+    "what": "events page has no happy hour flyer or text; only a Feb 2026 event note 'Includes Late Night Happy Hour'"
+   },
+   {
+    "url": "https://www.thesidepiecenashville.com/menus",
+    "what": "image-based; no readable happy hour"
+   },
+   {
+    "url": "http://facebook.com/TheSidePieceNashville",
+    "what": "login wall"
+   }
+  ],
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's happy-hour flyer is no longer on its site"
+ },
+ {
+  "id": "ik-14096",
+  "no_hh": {
+   "result": "still_none",
+   "source_opened": "https://www.flouryourdreamsbakery.com/menu",
+   "quote": "Bakery and cafe ordering site; no happy hour or specials text found",
+   "window": null
+  }
+ },
+ {
+  "id": "ik-19233",
+  "no_hh": {
+   "result": "still_none",
+   "source_opened": "https://www.thecoffeehousefranklinshop.com/lewisburg-menu",
+   "quote": "Home nav: Welcome Home, Locations, Menus, Gift Cards, Rent Our Spaces; no happy hour link",
+   "window": null
+  }
+ },
+ {
+  "id": "ik-19232",
+  "no_hh": {
+   "result": "still_none",
+   "source_opened": "https://www.thecoffeehousefranklinshop.com/downtown-franklin-menu",
+   "quote": "Home nav: Welcome Home, Locations, Menus, Gift Cards, Rent Our Spaces; no happy hour link",
+   "window": null
+  }
+ },
+ {
+  "id": "ik-17388",
+  "no_hh": {
+   "result": "still_none",
+   "source_opened": "https://tastenypizza.com",
+   "quote": "Site lists pizza, pasta, catering, hours; no happy hour or specials text",
+   "window": null
+  }
+ },
+ {
+  "id": "ik-20004",
+  "index": 1,
+  "result": "same",
+  "source_opened": "https://pearldivernashville.com/specials",
+  "quote": "Wing Wednesday (Dec 9): 75 cent wings, six-wing minimum",
+  "posted_week_now": {
+   "from": "2026-12-08",
+   "to": "2026-12-14"
+  },
+  "confidence": "med",
+  "note": "Wing Wednesday is on the specials page again for Dec 9, so it recurs; a week-specific post (posted_week), med per the fix35 rule"
+ },
+ {
+  "id": "ik-16870",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.mrjsoriginal.com/menu#dinner",
+  "quote": "BEER OR RANCH WATER $3.50",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "close",
+   "area": null,
+   "kind": "special",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Beer or Ranch Water",
+     "price": "$3.50"
+    },
+    {
+     "type": "food",
+     "desc": "Fried Pickles with ranch",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Chicken Quesadilla",
+     "price": "$13"
+    },
+    {
+     "type": "food",
+     "desc": "Short Rib Quesadilla",
+     "price": "$14"
+    },
+    {
+     "type": "food",
+     "desc": "Cheeseburger Fries",
+     "price": "$12.50"
+    },
+    {
+     "type": "food",
+     "desc": "Fried Chicken Fries",
+     "price": "$12.50"
+    },
+    {
+     "type": "food",
+     "desc": "2 Chocolate Cookies & Vanilla Ice Cream",
+     "price": "$9"
+    }
+   ]
+  },
+  "what_changed": "Dinner Specials tab exists with same item prices, but shows no days or hours and no Beer Bucket; days/times in new are carried from the radar, unconfirmed. Page notes prices may vary between Nashville and Franklin.",
+  "tried": [
+   {
+    "url": "https://mrjsoriginal.com/menu",
+    "what": "Dinner Specials tab opened"
+   },
+   {
+    "url": "https://mrjsoriginal.com/menus",
+    "what": "404"
+   }
+  ],
+  "confidence": "low",
+  "verify_reason": "The venue's specials page no longer gives days or times"
+ },
+ {
+  "id": "ik-16869",
+  "index": 0,
+  "result": "changed",
+  "confidence": "low",
+  "verify_reason": "The venue's specials page no longer gives days or times"
+ },
+ {
+  "id": "nv-lola-spanish-restaurant-and-bar-4401",
+  "index": 0,
+  "result": "changed",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Ginger soda (non-alcoholic)",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "Surely non-alc sparkling white wine",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Paloma Almave (non-alcoholic)",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Sgt. Pink Peppercorn (non-alcoholic)",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Ghia Spritz",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Best Day Brewing non-alc beer",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Old Fashioned",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Margarita",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Cosmo",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Mini Lola Martini",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Rotating lager",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Wines: Glup Glup (Garnacha), Dona Flor Vinho Verde, Sol Real Rose, Chic Barcelona Cava Brut",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "Deviled eggs",
+     "price": "$6"
+    },
+    {
+     "type": "food",
+     "desc": "Papas bravas",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Spanish antipasto",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Golden beets",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "menu replaced: wines $10 -> $9; Estrella $5 now rotating lager $5; G&T gone; NA drinks re-priced (Ghia $8, Paloma $10, new Surely sparkling $8, Sgt Pink Peppercorn $10, NA beer $5); added Mini Lola Martini $5; papas bravas $8 -> $7; veggie gildas gone; added deviled eggs $6, antipasto $8, golden beets $8; wine list per the menu (Glup Glup Garnacha, not Rio Madre); $6 ginger soda (C5 round 2)"
+ },
+ {
+  "id": "nv-lyra-935",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://lyranashville.com/s/Happy-Hour-Spring-2025.pdf",
+  "note": "the venue still links only the Spring 2025 happy-hour PDF, which lists these food and drink prices (C5 round 2 read it in full)"
+ },
+ {
+  "id": "ik-10507",
+  "index": 0,
+  "result": "changed",
+  "confidence": "low",
+  "verify_reason": "The venue's page gives the times but no days"
+ },
+ {
+  "id": "ik-12184",
+  "skip_window": 0,
+  "why": "its only re-check source is a 2023 press article; dates and badge stay as they were"
+ },
+ {
+  "id": "ik-18564",
+  "skip_window": 0,
+  "why": "its only re-check source is a media article; dates stay as they were"
+ },
+ {
+  "id": "ik-8946",
+  "index": 1,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+  "gone_evidence": "the venue page no longer lists Wine Down Wednesday (as at Two Hands Nashville); the only listing is a May 27, 2026 Factory at Franklin event"
+ },
+ {
+  "id": "ik-12245",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://liveoaknashville.com/menu",
+  "quote": "MONDAY- FRIDAY UNTIL 6PM",
+  "new": {
+   "days": [
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "11:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Tito's Vodka",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "Desnuda Tequila",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Domestic bottles",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Jell-O Shots",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "Busch Light cans",
+     "price": "$4"
+    },
+    {
+     "type": "drink",
+     "desc": "Fireball",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Rumple Minze",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Chica Chida",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "PBR cans",
+     "price": "$4"
+    },
+    {
+     "type": "drink",
+     "desc": "Espresso Tini Shots",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "32oz draft beer",
+     "price": "$5"
+    }
+   ]
+  },
+  "what_changed": "drink menu: \"Monday- Friday until 6PM\" (no start; from the 11am opening) and the site now says closed Mon-Tue, so Wed-Fri 11am-6pm; Tito's $5 -> $6; tea shots and $1 off drafts gone; new $4-$5 drinks",
+  "confidence": "med",
+  "verify_reason": null,
+  "set": {
+   "notes": "Drink menu (read in a browser, Dec 8): \"Monday- Friday until 6PM\", with no start time, so from the 11am opening; the site lists Mon-Tue as closed."
+  }
+ },
+ {
+  "id": "nv-cafe-roze-1115",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.caferoze.com/menus",
+  "venue_source": "https://www.caferoze.com/menus",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$9 martinis",
+     "price": "$9"
+    },
+    {
+     "type": "drink",
+     "desc": "$7 prosecco",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "$8 Lambrusco",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "$2 oysters",
+     "price": "$2"
+    },
+    {
+     "type": "food",
+     "desc": "$5 crudite",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$3 fries",
+     "price": "$3"
+    }
+   ]
+  },
+  "what_changed": "the venue's menus page now lists the Salt & Spirit Happy Hour, Mon-Fri 4-6pm, with prices (was Nashville Guru only)",
+  "confidence": "med",
+  "set": {
+   "notes": "Salt & Spirit Happy Hour."
+  }
+ },
+ {
+  "id": "nv-martha-my-dear-2503",
+  "index": 0,
+  "result": "same",
+  "source_opened": "http://www.marthasnashville.com/",
+  "set": {
+   "notes": "Deals from the venue's home page; the times are from Nashville Guru (confirmed 2026-10-27). Check the times with the venue."
+  },
+  "note": "the venue's home page: 'Happy Hour Daily! $10 Cocktails, $2 off Wine, $1 off Beer' (no times)"
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 1,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM (same six $8 deals)",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "22:00",
+   "end": "23:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Late window is daily, not Mon-Thu. Times and deals unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "flyer shows one deal list for both 2-6PM and 10-11PM, daily"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/",
+  "confidence": "low",
+  "verify_reason": "The venue's flyer says daily 10–11pm, but its posted hours end at 10pm most nights"
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM: $8 Draft Beer + Slice, $8 Red Wine Feature + Slice, $8 White Wine Feature + Slice, $8 Whipped Feta, $8 Calamari, $8 Brussels Sprouts",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Days are daily, not Mon-Thu. Times and all deal prices unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "Daily Specials + Happy Hour flyer image on homepage, read in screenshot"
+   },
+   {
+    "url": "https://www.silogulch.com/menu-1",
+    "what": "only dinner and brunch menus, no happy hour menu"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/",
+  "set": {
+   "notes": "Deals from the venue's homepage flyer (\"HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM\")."
+  }
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 1,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM (same six $8 deals)",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "22:00",
+   "end": "23:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Late window is daily, not Mon-Thu. Times and deals unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "flyer shows one deal list for both 2-6PM and 10-11PM, daily"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/",
+  "confidence": "low",
+  "verify_reason": "The venue's flyer says daily 10–11pm, but its posted hours end at 10pm most nights",
+  "set": {
+   "notes": "Deals from the venue's homepage flyer, which lists a daily 10–11pm happy hour."
+  }
+ },
+ {
+  "result": "changed",
+  "source_opened": "https://www.thegumbobros.com/menu-2-1-1",
+  "quote": "MON–FRI 3–6 PM + ALL DAY TUESDAY; $5 bites ... $10 bites ... $6 drinks ... $9 drinks",
+  "new": {
+   "days": [
+    "MON",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$6 select drafts",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "$6 well liquor",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "$6 house wine",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "$9 hurricanes and frozen drinks",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "$5 bites: red beans and rice, chicken and sausage gumbo, fried pickles, fried okra",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$10 bites: debris fries, crawfish queso",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "Mon only: $1 wings",
+     "price": "$1"
+    },
+    {
+     "type": "drink",
+     "desc": "Wed only: buy one get one wine glasses",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Fri only: $16 burger with a draft",
+     "price": "$16"
+    }
+   ]
+  },
+  "what_changed": "food 'discounted food' -> $5 bites (4 items) and $10 bites (debris fries, crawfish queso); added day specials Mon $1 wings, Wed BOGO wine glasses, Fri $16 burger with a draft",
+  "posted_week_now": null,
+  "venue_source": "https://www.thegumbobros.com/menu-2-1-1",
+  "tried": [],
+  "gone_evidence": null,
+  "id": "nv-the-gumbo-bros-505",
+  "index": 0,
+  "set": {
+   "notes": "Deals from the venue's menu. The Mon, Wed and Fri lines are that day's extras."
+  }
+ },
+ {
+  "result": "same",
+  "source_opened": "https://www.thegumbobros.com/menu-2-1-1",
+  "quote": "FAT TUESDAY - ALL DAY HAPPY HOUR",
+  "new": null,
+  "what_changed": null,
+  "posted_week_now": null,
+  "venue_source": "https://www.thegumbobros.com/menu-2-1-1",
+  "tried": [],
+  "gone_evidence": null,
+  "id": "nv-the-gumbo-bros-505",
+  "index": 1,
+  "set": {
+   "notes": "All day Tuesday (\"Fat Tuesday\"): 11:00 is its posted Tuesday opening. Deals from the venue's menu."
+  }
+ },
+ {
+  "id": "nv-commons-club-1",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+  "quote": "Daily at Commons Club 3 pm - 6 pm. $2 oysters, $8 glasses of wine, $5 drafts, and $10 classic cocktails",
+  "tried": [
+   {
+    "url": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+    "what": "loads in Chrome; 'Happy Hour Daily | 3pm - 6pm'"
+   },
+   {
+    "url": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+    "what": "Local Love Happy Hour page, daily 3-6pm; deals match except $9 bites not mentioned"
+   }
+  ],
+  "venue_source": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+  "note": "Virgin Hotels page: daily 3-6pm, $2 oysters, $8 wine, $5 drafts, $10 classic cocktails; the $9 bites are not in its text (Nashville Guru)",
+  "set": {
+   "notes": "Deals from the hotel's Local Love Happy Hour page; the $9 bites are from Nashville Guru."
+  }
+ },
+ {
+  "result": "same",
+  "source_opened": "http://germantown.streetcartaps.com/specials",
+  "quote": "Tuesday Dec 8, Wednesday Dec 9, Thursday Dec 10, Friday Dec 11, Monday Dec 14: Happy Hour! 03:00 PM - 06:00 PM",
+  "new": null,
+  "what_changed": null,
+  "posted_week_now": {
+   "from": "2026-12-08",
+   "to": "2026-12-14"
+  },
+  "venue_source": null,
+  "tried": [
+   {
+    "url": "https://nashvilleguru.com/businesses/streetcar-taps-and-garden-germantown",
+    "what": "Mon-Fri 3-6pm: half-priced drafts, $5 Garden Maggies, $5 espresso martinis, $10 wines, $10 wings (confirmed 10/26/26)"
+   }
+  ],
+  "gone_evidence": null,
+  "id": "nv-streetcar-taps-and-garden-germantown-1325",
+  "index": 0,
+  "set": {
+   "notes": "Deals as listed by Nashville Guru, confirmed 2026-10-26. Check with the venue. Schedule as posted for specific dates (Dec 8–11 and Dec 14) on the venue's specials page."
+  }
+ }
+]

@@ -1,80 +1,115 @@
 # Refresh watchlist (hh-radar v2)
 
-Started 2026-11-04 in fix31 (BLOCK-hh-radar-fix31, from the fix30 notes). The monthly refresh checks these
-windows FIRST: each comes from a week-specific post or a pre-2026 menu (brief step 14), so it is
-`confidence: "low"` (week posts: `posted_week`, since fix35) and goes stale on its own. Each zone run appends its new ones (none from South, fix31; West, fix32: answer.'s 2020 menu, plus the new
-"Hours mismatch" section).
-When a refresh re-checks one, update its row (or remove it if the source is no longer dated) and say so in the
-CHANGELOG.
+Started 2026-11-04 in fix31; **rewritten 2026-12-08 by fix37** (the December re-check) with what is left. The monthly
+refresh checks these first. Each zone run or refresh appends its own; when a refresh re-checks one, update its row (or
+remove it) and say so in the CHANGELOG. fix37 settled, and so removed: Kokomo's and Granite City's re-check (still
+closed, below), Silo and COA (off guide-only: Silo is on its own site now; COA's Golden Hour is gone, so COA left the
+radar), the Prime + Proper, answer. and Miel hours mismatches (see "Settled in fix37"), and the Grandpa Bar image.
 
 ## Week-specific posts
 
-| Venue | Zone | id | Window # | Days / times | Dated by |
-|---|---|---|---|---|---|
-| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 0 | MON,TUE,FRI 11:00–18:00 | As posted for the week of Nov 3-9; the schedule can change weekly |
-| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 1 | WED 11:00–close | All day, as posted for the week of Nov 3-9; the schedule can change weekly |
-| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 2 | MON 18:00–close | As posted for the week of Nov 3-9 |
-| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 3 | TUE 18:00–close | As posted for the week of Nov 3-9 |
-| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 4 | THU 18:00–close | As posted for the week of Nov 3-9 |
-| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 5 | SAT 11:00–close | As posted for the week of Nov 3-9 |
-| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 6 | SUN 11:00–18:00 | As posted for the week of Nov 3-9 |
-| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 7 | SUN 11:00–close | As posted for the week of Nov 3-9 |
-| Germantown Pub | north | nv-germantown-pub-708 | 0 | MON,TUE,WED 15:00–18:00 | Schedule as posted for the week of Nov 3-9 |
-| Germantown Pub | north | nv-germantown-pub-708 | 1 | FRI 14:00–18:00 | Schedule as posted for the week of Nov 3-9 |
-| Streetcar Taps and Garden (Germantown) | north | nv-streetcar-taps-and-garden-germantown-1325 | 0 | MON,TUE,WED,THU,FRI 15:00–18:00 | Specials page lists happy hour only for dated days (Nov 3-6 and Nov 9) |
+`posted_week` at `confidence: "med"` (fix35 rule): no badge inside the week; after `to`, the badge returns with
+"Posted schedule was for <from>–<to>". On re-check, update `posted_week` to the week then posted.
 
-Posted week: Noble's and Germantown Pub, Nov 3–9, 2026; Streetcar, dated days Nov 3–6 and Nov 9, 2026
-(all seen 2026-11-03).
-
-fix35 (TJ: "Drop badge for this week"): these windows now carry `posted_week` (2026-11-03 to 2026-11-09) at
-`confidence: "med"`. No badge inside that week; after Nov 9 the badge returns with "Posted schedule was for Nov 3–9",
-and they stay on this list. On re-check, update `posted_week` to the week then posted.
+| Venue | Zone | id | Windows | Posted week (seen 2026-12-08) |
+|---|---|---|---|---|
+| Noble's Kitchen & Beer Hall (East) | east | nv-nobles-kitchen-and-beer-hall-east-974 | 0–7 (8 windows) | Dec 8–14, 2026; all 8 matched the new week |
+| Germantown Pub | north | nv-germantown-pub-708 | 0–1 | Dec 8–14, 2026; no Thursday happy hour that week |
+| Streetcar Taps and Garden (Germantown) | north | nv-streetcar-taps-and-garden-germantown-1325 | 0 | Dated days Dec 8–11 and Dec 14, 3–6pm; deals still from Nashville Guru |
+| Pearl Diver (new in fix37) | east | ik-20004 | 0–1 | Dec 8–14, 2026; its specials page is a weekly schedule like Germantown Pub's. Wing Wednesday is listed again, so it recurs |
 
 ## Pre-2026 menus
 
-| Venue | Zone | id | Window # | Days / times | Dated by |
+| Venue | Zone | id | Window | Dated by |
+|---|---|---|---|---|
+| Lyra | east | nv-lyra-935 | 0 | Prices from the Spring 2025 happy-hour PDF (`Happy-Hour-Spring-2025.pdf`), still the only menu the site links (2026-12-08). Food $8/$6/$4, drinks $7 cocktails and drafts, $6 wine. `low` |
+| answer. | west | nv-answer-132 | 0 | The "HH Menu 2020 to Print" PDF (modified 2025-03-04), still the only one linked (2026-12-08); it matches the window |
+
+## Hours mismatch
+
+| Venue | Zone | id | Happy hour | Posted hours | Status |
 |---|---|---|---|---|---|
-| Lyra | east | nv-lyra-935 | 0 | MON,TUE,WED,THU,FRI,SAT 17:00–18:00 | Prices from the venue's Spring 2025 happy hour menu, which its site still links |
+| Tailor | north | nv-tailor-620 | THU–SUN 16:30–close (Nashville Guru only) | Google: Thu–Sat 4:30–10pm, Sun 4:30–9pm; the venue's site says 4:30pm Living Room and a 6pm footer | Open: the happy hour still covers every open hour and only the guide has it |
+| Brugada Kitchen & Bar | downtown | ik-9475 | Mon–Thu 4–6, Fri–Sat 3–5, Sun 4–6 (Google's "Happy hours" rows, re-read 2026-12-08) | The venue's site: Mon–Thu 4:30–9pm; Google: Mon–Thu 4–10pm | Kept as TJ ruled in v2.7.2 (hours stay the venue's; the card's heads-up line stays). The venue's site still doesn't mention a happy hour |
+| Philippe Chow (new in fix37) | gulch | ik-9357 | Daily 4:30–6pm at the bar (the venue's menu page, Dec 2026) | 5pm daily (Google listing, checked 2026-10-25) | New: re-check the opening time; the bar likely opens before the dining room |
+| Silo (new in fix37) | gulch | nv-silo-920 | Daily 10–11pm (the homepage flyer image) | The site's text: 6:30am–10pm most nights (Google: to 11pm Thu–Sat) | New: `low` with that reason |
 
-Menu date: Lyra, the Spring 2025 happy-hour PDF (`Happy-Hour-Spring-2025.pdf`), still linked from its site
-(re-checked 2026-11-03).
+### Settled in fix37
+- Prime + Proper: the venue's site says "Bar opens at 4pm daily", and Google lists happy hours daily from 4pm. Hours now
+  open at 16:00 with an `hours_notes` line.
+- answer.: Google's listing opens at 4:15pm Mon–Sat with happy hours 4:15–6pm. Hours now open at 16:15 (closing times
+  from the venue's site), with an `hours_notes` line.
+- Miel: Google's listing opens at 4:30pm Tue–Fri with happy hours 4:30–6pm. Hours now open at 16:30 Tue–Fri, with an
+  `hours_notes` line.
 
-## Pre-2026 menus (fix32, West)
+## Couldn't re-check in December (fix37)
 
-| Venue | Zone | id | Window # | Days / times | Dated by |
-|---|---|---|---|---|---|
-| answer. | west | nv-answer-132 | 0 | MON,TUE,WED,THU,FRI,SAT 16:15–18:00 | Deals from the venue's "HH Menu 2020 to Print" PDF (modified 2025-03-04), still linked from its site |
+`confidence: "low"` with a `verify_reason` that starts "Couldn't re-check in Dec 2026". The fetch tools and a browser
+both failed on these; check them first next time (socials in a signed-in browser may help).
 
-## Hours mismatch (fix32, TJ 2026-11-04)
+| Venue | Zone | id | Window | What blocked it |
+|---|---|---|---|---|
+| Chauhan Ale & Masala House | gulch | ik-14558 | 0 | Its menus show no happy hour any more (Brunch, Dinner, Beverages); not enough to call it gone |
+| JoJo's Fish House | outer | ik-14947 | 0 | The source post is behind Instagram's age/login wall; the venue's hours page shows every day "Closed" (Google: open daily) |
+| Single Tree BBQ | outer | ik-18632 | 0 (lunch) | The menu page renders only Snacks |
+| Vintage Vine 100 | franklin | ik-13745 | 0 | Its happy-hour page is a placeholder ("Content coming in a future build phase") |
+| Ramone's Oyster Bar & Citrus Club | south | nv-ramones-oyster-bar-and-citrus-club-625 | 0, 1 | The site redirects to a rooftop page with no happy hour; no Google panel of its own (it's the rooftop bar inside Mercado) |
+| JBJ's Nashville | downtown | ik-14440 | 2, 3 | Game-day specials and the Bottoms Up Brunch aren't on its site or OpenTable; socials not checked |
+| The Side Piece Nashville | downtown | ik-17384 | 0 | The happy-hour flyer is gone from its site; Facebook is a login wall |
+| WeHo Provisions Co | south | nv-weho-provisions-co-601 | 0 | Temporarily closed (below) |
 
-A happy hour that starts before the venue's posted opening, or that runs from the opening to close every open day.
-These keep their happy hours (they post real happy-hour times; TJ's all-day rule applies only where the venue
-itself calls an everyday menu "all day"). Re-check the opening time and the happy-hour times together.
+Also `low` with a reason from this re-check: JWB Grill (the venue posts 5–7pm but no deals; the deals are from an older
+guide listing), Pinewood Social (its page says both Mon–Thu and every day), Mr. J's Original Nashville and Franklin (the
+specials page no longer gives days or times), Present Tense (times but no days), Martha My Dear (deals from the venue,
+times from the guide).
 
-| Venue | Zone | id | Window # | Happy hour | Posted hours |
-|---|---|---|---|---|---|
-| Prime + Proper | gulch | nv-prime-proper-1000 | 0 | daily 16:00–close (Nashville Guru, confirmed 2026-10-27) | Sun–Thu 17:00–22:00, Fri–Sat 16:30–23:00: the happy hour covers every open hour |
-| Tailor | north | nv-tailor-620 | 0 | THU–SUN 16:30–close (Nashville Guru, confirmed 2026-10-21) | THU–SUN 16:30–22:00: the happy hour covers every open hour |
-| answer. | west | nv-answer-132 | 0 | MON–SAT 16:15–18:00, bar top | MON–SAT 16:30–22:00 (dinner hours) |
-| Miel Restaurant | west | nv-miel-restaurant-343 | 0 | TUE–FRI 16:30–18:00 | TUE–THU 17:30–21:00, FRI–SAT 17:30–22:00 |
+**Venue hours not re-checked** (own site refused the fetch tools; left as they were): Kayne Prime, Moto, Saint Anejo,
+Virago, Nacho Daddy, The Mockingbird, The Hampton Social, 360 Bistro, True Food Kitchen, Sedona Taphouse, P.F. Chang's.
 
 ## inKind link has no venue page (v2.7.1, TJ 2026-11-04)
 
-Kayne Prime (`ik-9315`), Moto (`ik-9316`), Saint Anejo (`ik-9314`), Virago (`ik-9318`) and Brugada (`ik-9475`) are on the roster,
-Open and selling, but `mstreet.inkind.com` and `brugadakitchenandbar.inkind.com` land on inKind's generic download page. They
-carry `inkind_app_only`. At each roster pull, open the link; once it shows the venue's page, take the flag off.
+Kayne Prime (`ik-9315`), Moto (`ik-9316`), Saint Anejo (`ik-9314`), Virago (`ik-9318`) and Brugada (`ik-9475`) are on the
+roster, Open and selling (2026-12-08). `mstreet.inkind.com` and `brugadakitchenandbar.inkind.com` still land on inKind's
+generic download page (re-opened 2026-12-08), so `inkind_app_only` stays. At each roster pull, open the link; once it
+shows the venue's page, take the flag off.
+
+## Temporarily closed
+
+Not on the radar (TJ's rule, 2026-11-04: not added while closed). Re-check at the next refresh; research the happy hour
+if one reopens.
+- Kokomo Trading Company, 158 Front St #100, Franklin: Google "Temporarily closed" (re-read 2026-12-08); its own site and
+  Yelp still show hours; no reopening date.
+- Granite City Food & Brewery, 1864 W McEwen Dr, Franklin: Google "Temporarily closed" (2026-12-08); a Yelp result says
+  it is scheduled to reopen **January 31, 2027**.
+- Curio Brewing Company, 216 Noah Dr #140, Franklin: Google "Temporarily closed"; the Noah Dr taproom closed July 29,
+  2026 and a new location is promised, still with no address (2026-12-08).
+
+On the radar with a `temp_closed` range (open-ended; the card says "Temporarily closed"):
+- Playdate (`ik-14442`, south): the home page says "CLOSED FOR THE SEASON", no reopening date (seen 2026-12-08).
+- WeHo Provisions Co (`nv-weho-provisions-co-601`, south): "temporarily closed as of Monday, December 7th, to focus on
+  TheMixRoom", no reopening date (seen 2026-12-08).
+
+## Closing
+
+- Henrietta Red (`nv-henrietta-red-1200`, north): closes when its lease ends in **April 2027** (What Now Nashville
+  2026-11-04; Nashville Post, Scene, Tennessean, WKRN Nov 3–4). Open with no banner on 2026-12-08. Remove it once a source
+  gives the last day and it has passed.
 
 ## Near misses (not low, but worth a look)
 
-- Grandpa Bar (North, inKind, `ik-11135`): its menus page shows the happy hour only as an image; days, times and
-  prices were carried over from the 2026-09-05 pass (image + Nashville Lifestyles 2025-07). Confidence med.
-
-## Temporarily closed (fix33, Franklin & Brentwood)
-Not added: the Google listing says "Temporarily closed" (TJ's rule, 2026-11-04: not added, on this list with the date seen). Re-check at the next refresh; research the happy hour if one reopens.
-- Kokomo Trading Company, 158 Front St #100, Franklin (seen 2026-11-04): the venue's site and Facebook say "temporarily closed" (undated); Google "Temporarily closed".
-- Granite City Food & Brewery, 1864 W McEwen Dr, Franklin (seen 2026-11-04): fire July 5, 2025 (Williamson Source); gcfb.com and Google "Temporarily closed".
-- Curio Brewing Company, 216 Noah Dr #140, Franklin (seen 2026-11-04): closed the Noah Drive taproom July 29, 2026 and promises a new location (no address yet); Google still says "Temporarily closed". Research the new address when it is posted.
-
-## Near misses (fix33, Franklin & Brentwood)
-- Mojo's Tacos (The Factory, `nv-mojos-tacos-230`): the home page's "Happy Hour Monday-Friday 3-6" doesn't name a location (Mojo's also has East Nashville); med.
-- Sportsman's Grille (Brentwood): the home page's "Happy Hour (2-6 PM daily)" sits under "Locations in Brentwood & Nashville"; the Brentwood menu PDF (May 2025) has no happy-hour page, the Belle Meade one does. Med.
+- Mojo's Tacos (`nv-mojos-tacos-230`, franklin): the home page's "Happy Hour Monday-Friday 3-6" still names no location;
+  the site lists a Franklin Road location at 230 Franklin Rd (the Factory) whose hours match. Med.
+- Sportsman's Grille (`nv-sportsmans-grille-1640`, franklin): "Happy Hour (2-6 PM daily)" still sits under "Locations in
+  Brentwood & Nashville". Med.
+- Grandpa Bar (`ik-11135`, north): fix37 read the menu image: "Happy Hour 3-6PM", cocktails $9, wine $8, Coors Banquet
+  $4, matching the radar; the image gives no days (the days are from the 2026-09-05 pass). Med.
+- STK Nashville: its pages list a late-night happy hour the radar doesn't have, with two different times (Sun–Thu 9–11pm
+  and Fri–Sat 10pm–12am on one page; Sun–Thu 10pm–close on the other). Not added.
+- Turkey and The Wolf Icehouse (`nv-turkey-and-the-wolf-icehouse-800`): `official_site` is the New Orleans shop's site;
+  the Nashville Icehouse needs its own.
+- Black Tap (`ik-12184`) and Music Row Bar & Grill (`ik-18564`): their only re-check sources were a 2023 press article
+  and a media article, so their dates were left as they were.
+- The Salty - 12 South (`ik-10736`): the brand's locations page still says "coming soon!", but Google shows it open
+  (opened May 2025). Nothing to change.
+- Guide-only windows: 44 left after fix37 switched 20 to a venue source (24 non-inKind, 20 inKind; fix34 #18 counted
+  about 35 and 20).

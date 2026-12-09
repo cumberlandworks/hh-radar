@@ -1,0 +1,543 @@
+{
+ "1799 Kitchen & Bar Room": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Searched closed/closing 2026; no closure source. MapQuest shows Closed (undated, Infogroup 2025 data); OpenTable latest dated item is 2025. No dated 2026 activity found."
+ },
+ "55 South": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Two searches; no closure news and no dated 2026 activity for the Brentwood location (Executive Center Dr). Only undated guide/listing pages."
+ },
+ "888": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure or 2026 activity found for 800 Clark Place; 2026 Nashville closure roundups do not name it."
+ },
+ "Aladdin's Hookah Lounge & Bar": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. MapQuest reviews Oct 2024 and undated Nashville Guru listing; no dated 2026 activity."
+ },
+ "Alligator Bar": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/life-at-the-lodge-at-alligator-bar",
+    "date": "2026-11-20",
+    "quote": "Life at the Lodge at Alligator Bar opened Friday, November 20"
+   }
+  ],
+  "note": "No closure source; Union Station Hotel dining page still lists it and a holiday pop-up ran at the bar from Nov 20, 2026."
+ },
+ "Amerigo": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for 1920 West End; only undated OpenTable/listing pages, no dated 2026 activity."
+ },
+ "answer.": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. Sluurpy asks users to confirm permanent closure and shows closed in one language version; MapQuest mixed; latest review June 2025. Aggregator hints only."
+ },
+ "Antler Bar at Gathre": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source and no dated 2026 activity found; 2026 Nashville closure roundups do not name it."
+ },
+ "AVO": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. Toast and Pearl listings show regular hours but undated; no dated 2026 activity."
+ },
+ "Barcelona Wine Bar": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.exploretock.com/barcelona-wine-bar-nashville/",
+    "date": "2026-11-14",
+    "quote": "event on Saturday, Nov 14, 2026"
+   }
+  ],
+  "note": "No closure news. Tock page offers a Nov 14, 2026 event. MapQuest shows Closed with no date (hint only)."
+ },
+ "Barrel Proof": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/?p=206745",
+    "date": "2026-12-01",
+    "quote": "Holiday Staycation at Barrel Proof Dec 1 - Dec 24, 2026"
+   }
+  ],
+  "note": "No closure news; Nashville Guru lists a Dec 2026 holiday event at the bar."
+ },
+ "bartaco": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; Nashville Guru listing not marked closed but no dated 2026 activity found."
+ },
+ "Bastion": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. Pearl/OpenTable show it operating (Michelin 2025) but nothing dated 2026. MapQuest Closed tag looks like hours-based. The 2026 Bastion closure found was Houston's Tavola, a different business."
+ },
+ "Beyond The Edge": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. Reopened after tornado repairs (NewsChannel5, likely 2021); MapQuest shows Closed undated; Toast listing present. No dated 2026 activity."
+ },
+ "Black Rabbit": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; undated OpenTable/Nashville Go listings; MapQuest Closed tag looks hours-based. No dated 2026 activity."
+ },
+ "Bonefish Grill Cool Springs": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.ca/r/bonefish-grill-cool-springs-franklin",
+    "date": "2026-06-02",
+    "quote": "diner reporting a visit on June 2, 2026"
+   }
+  ],
+  "note": "OpenTable shows a promotion running Jan 19 to Dec 28, 2026 and a June 2026 visit. MapQuest Closed tag beside a Jan 2026 review is ambiguous; no closure news."
+ },
+ "Boqueria Fifth + Broadway": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; MapQuest shows Open with 2025 data; restaurant site still lists the location. No dated 2026 activity."
+ },
+ "Bottle Cap": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/bottle-cap",
+    "date": "2026-06-09",
+    "quote": "happy hours last confirmed on 06/09/26"
+   }
+  ],
+  "note": "Nashville Guru entry confirmed June 2026. MapQuest shows Closed undated (hint only). The 12 South closures found were Burger Up and 12 South Taproom, not Bottle Cap."
+ },
+ "Brown's Diner": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No 2026 closure source; sale news is from 2020. City listing undated. No dated 2026 activity."
+ },
+ "Burger Up Franklin": {
+  "status": "unclear",
+  "evidence": [
+   {
+    "url": "https://fox17.com/news/local/burger-up-closing-nashville-after-16-years-final-day-august-1",
+    "date": "2026-06-17",
+    "quote": "permanently cease operations after Saturday, Aug. 1"
+   }
+  ],
+  "note": "The 2026 closure (final day Aug 1, 2026) is for the original 12 South location, not Franklin (401 Cool Springs Blvd). No Franklin-specific closure or 2026 activity found; MapQuest copies conflict (Closed/Open). Needs a Franklin-specific check."
+ },
+ "Butchertown Hall": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. MapQuest Closed undated; reviews dated Jul and Sep 2025. No dated 2026 activity."
+ },
+ "Cafe Roze": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.com.au/r/cafe-roze-nashville",
+    "date": "2026-07-29",
+    "quote": "diner who ate there on 29 July 2026"
+   }
+  ],
+  "note": "OpenTable reviews Jul 2026 and a clean health inspection Mar 27, 2026 (Forkgrade). MapQuest Closed tag is hours-based."
+ },
+ "Carrabba's Italian Grill": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for Franklin; chain page lists hours/promotions undated. Parent Bloomin' Brands closing some units elsewhere, none named for Franklin."
+ },
+ "Char": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.com/r/char-nashville",
+    "date": "2026-11-10",
+    "quote": "restaurant reply dated November 10, 2026"
+   }
+  ],
+  "note": "OpenTable review and restaurant reply Nov 2026. MapQuest Closed tag undated (hint only); no closure news."
+ },
+ "Cherries": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/?p=206152",
+    "date": "2026-11-18",
+    "quote": "New Year's Eve at Cherries"
+   }
+  ],
+  "note": "Nashville Guru event posted Nov 18, 2026 for Dec 31, 2026. One MapQuest page shows Closed, another Open (undated)."
+ },
+ "Cilantro Mexican Grill": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for 2330 8th Ave S; MapQuest Closed undated; review Sep 2025. Brand expanding to the Gulch (undated article). No dated 2026 activity."
+ },
+ "COA Nashville": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Search returned only Gulch road-closure items; no closure source or dated 2026 activity for the venue."
+ },
+ "Coal Town Public House": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. MapQuest shows Closed undated; latest review Jan 2024. 2026 Franklin closures found (Tin Roof 2, Oct 9, 2026) are other venues."
+ },
+ "Commons Club": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. Amex lists it as a current venue (undated); MapQuest hotel listing Closed undated; Oct 2026 hotel review mentions the pool only."
+ },
+ "Condado Tacos": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for 418 11th Ave N; company page lists hours undated; MapQuest Closed undated. The 2026 Condado closure found was Mountain Brook, AL, a different location."
+ },
+ "Connors Steak & Seafood": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for Franklin; chain page lists address/hours undated; MapQuest Closed tag beside a Sep 2025 review (hint only)."
+ },
+ "Craig's": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.com/r/craigs-nashville",
+    "date": "2026-09-20",
+    "quote": "review dined on 20 September 2026"
+   }
+  ],
+  "note": "OpenTable review dated Sep 20, 2026; no closure news."
+ },
+ "Crazy Gnome Brewery": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "The brewery moved from its East Nashville site (948 Main St) to 1005 W Kirkland Ave in 2025, so this address is the current one. No 2026 closure source; latest dated item is a May 2025 review."
+ },
+ "Culinary Dropout": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.com.au/r/culinary-dropout-franklin",
+    "date": "2026-09-09",
+    "quote": "Game Day Headquarters 9 Sept 2026 to 10 Jan 2027"
+   }
+  ],
+  "note": "OpenTable shows a bookable experience running Sep 2026 to Jan 2027 and recent owner responses; no closure news."
+ },
+ "Del Frisco's Grille": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Brentwood (207 Franklin Rd): no closure source; MapQuest Closed undated, reviews to late 2025. Other Del Frisco's Grille closures found were other cities."
+ },
+ "Del Frisco’s Grille": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Nashville (1201 Demonbreun): no closure source; brand site lists hours undated; MapQuest Closed undated. No dated 2026 activity."
+ },
+ "Dos Santos": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for 475 Gray St; 2026 closure roundups do not name it. No dated 2026 activity for this location."
+ },
+ "Doughbird": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; MapQuest copies conflict (Closed/Open, undated); 2026 Nashville closure lists do not name it."
+ },
+ "Drake's Cool Springs": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://joinpearl.co/restaurants/franklin-united-states-tennessee/drake-s-cool-springs",
+    "date": "2026-07-01",
+    "quote": "Hours are Sun-Thu 11am-11pm ... as of July 2026"
+   }
+  ],
+  "note": "Pearl listing hours as of July 2026 (day approximate). The 2026 Drake's closure found was Indianapolis. MapQuest Closed is undated."
+ },
+ "Duke's": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.nashvillescene.com/news/citylimits/five-points-changes-margot-five-spot/article_f83a31fb-3e98-4b54-9f43-29d239fd0e1d.html",
+    "date": "2026-05-15",
+    "quote": "Duke's, which opened in 2015"
+   }
+  ],
+  "note": "Nashville Scene Five Points piece (about May 2026; exact date approximate) refers to Duke's as current. Milwaukee Duke's On Water closure is unrelated."
+ },
+ "Earls Kitchen + Bar": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/193756/a-look-inside-earls-nashville",
+    "date": "2026-04-27",
+    "quote": "officially opened to the public on Wednesday, April 16, 2026"
+   }
+  ],
+  "note": "Opened April 2026 at Nashville Yards; no closure news."
+ },
+ "Embers Ski Lodge": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; MapQuest Closed undated; guide pages undated. No dated 2026 activity."
+ },
+ "Emmy Squared Pizza": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for Green Hills; MapQuest Closed undated; OpenTable response early 2025. Fort Lauderdale closure is a different location."
+ },
+ "etc.": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for 3790 Bedford Ave; MapQuest Closed undated; no dated 2026 activity."
+ },
+ "Etch": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; newest dated item is a Nov 2025 review; 'closed' tags look hours-based. No dated 2026 activity."
+ },
+ "etch Franklin": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Search returned nothing on the Franklin location; no closure source and no dated 2026 activity."
+ },
+ "Fat Bottom Brewing": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; listings show Closed (615area, MapQuest, undated); newest dated items are 2025. Aggregator hints only."
+ },
+ "Firebirds Wood Fired Grill": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for Brentwood; brand page lists hours undated; OpenTable reply 2024; Trip.com 'closed' is hours-based. The Plano closure is a different location."
+ },
+ "Five Points Pizza (West Nashville)": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for 4100 Charlotte Ave; MapQuest review Dec 2025; 2026 Scene piece mentions it undated. Sir Pizza and East Nashville Five Points Pizza closures are different businesses."
+ },
+ "Fogg Street Lawn Club": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.songkick.com/venues/4579057-fogg-street-lawn-club",
+    "date": "2026-12-08",
+    "quote": "upcoming concerts scheduled in 2026-2027 at Fogg Street Lawn Club"
+   }
+  ],
+  "note": "Songkick lists upcoming 2026-2027 shows (date shown is the day checked, not a post date). No closure news."
+ },
+ "Folk": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.ca/r/folk?lang=fr-ca",
+    "date": "2026-07-27",
+    "quote": "management reply to a review dated 27 juillet 2026"
+   }
+  ],
+  "note": "OpenTable owner reply Jul 27, 2026. MapQuest Closed tag is undated (hint only)."
+ },
+ "Friends in Low Places Bar & Honky-Tonk": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source found; coverage of 2026 Broadway honky-tonk closures does not name it. No dated 2026 activity found."
+ },
+ "Game Terminal": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/game-terminal",
+    "date": "2026-06-08",
+    "quote": "happy hours last confirmed on 06/08/26"
+   }
+  ],
+  "note": "Guide entry confirmed Jun 2026 and Nashville Parent item Jun 13, 2026. MapQuest Closed is undated."
+ },
+ "Garage Sale Bar East Nashville": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/garage-sale-bar-east-nashville",
+    "date": "2026-06-25",
+    "quote": "Happy hours last confirmed on 06/25/26"
+   }
+  ],
+  "note": "Guide entry confirmed Jun 25, 2026; Songkick lists a 2026-2027 show. No closure news."
+ },
+ "Germantown Pub": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.wkrn.com/wp-content/uploads/sites/73/2026/12/download-1.pdf",
+    "date": "2026-11-30",
+    "quote": "Germantown Pub, 708 Monroe Street, inspection 11/30/2026"
+   }
+  ],
+  "note": "A health inspection dated Nov 30, 2026 lists it, so it was operating then. No closure news; MapQuest shows Open. Nearby Bearded Iris and 312 Pizza closures are other businesses."
+ },
+ "Giovanni Ristorante": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; OpenTable reviews 2025 only; MapQuest Closed undated."
+ },
+ "Gordo's Taqueria": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for 515B Merritt Ave; Nashville Guru listing not marked closed, undated. No dated 2026 activity."
+ },
+ "Halls Catch": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/halls-catch",
+    "date": "2026-05-20",
+    "quote": "happy-hour details last confirmed on 05/20/26"
+   }
+  ],
+  "note": "Guide entry confirmed May 2026; Pearl cites a 2026 Wine Spectator award. No closure news."
+ },
+ "Hard Rock Cafe Nashville": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.com/hard-rock-cafe-reservations-nashville",
+    "date": "2026-09-01",
+    "quote": "Hard Rock Rising 2026 Live Music Experience scheduled for September 2026"
+   }
+  ],
+  "note": "OpenTable shows Aug-Sep 2026 owner replies and a Sept 2026 event (day approximate). A 'closing three months for renovation' article is from 2009, not current. 2026 Hard Rock closures found were Pigeon Forge and Miami."
+ },
+ "Harper's Steakhouse": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for Nashville; MapQuest Closed undated; OpenTable pages undated. Parent Milkshake Concepts closed Layer Cake and Harper's Dallas (undated), not Nashville Harper's per sources."
+ },
+ "Hearts": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for 2701 12th Ave S; undated mentions only. 2026 12 South closures found were Burger Up and 12 South Taproom."
+ },
+ "Henley": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; MapQuest Closed tag with wrong address, OpenTable undated, MapQuest review Feb 2025. No dated 2026 activity."
+ },
+ "Henrietta Red": {
+  "status": "closing",
+  "evidence": [
+   {
+    "url": "https://whatnow.com/nashville/restaurants/nashville-seafood-restaurant-to-close-after-10-years-in-germantown/",
+    "date": "2026-11-04",
+    "quote": "will shut down permanently in April 2027"
+   }
+  ],
+  "note": "What Now Nashville (Nov 4, 2026) says the 1200 4th Ave N restaurant closes in April 2027 when its lease ends; exact day not given. Still open until then."
+ },
+ "Hop House Tennessee Taps": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. MapQuest Closed undated; an Atly Franklin guide updated May 2026 still lists it (guide entry, no specific venue date). Franklin 2026 closure found was Tin Roof 2, a different bar."
+ },
+ "Hopdoddy Burger Bar": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; brand pages describe it as operating, undated. 2026 Belcourt-area closures found were other businesses."
+ },
+ "Hops + Crafts": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; listings undated. No dated 2026 activity."
+ },
+ "Jasper’s": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; MapQuest Closed undated; OpenTable review Jan 2025. No dated 2026 activity."
+ },
+ "Jefferson's": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Search returned nothing relevant for the Brentwood Jefferson's (Ward Circle); no closure source and no dated 2026 activity."
+ },
+ "Jimmy Kelly's": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/jimmy-kellys",
+    "date": "2026-06-23",
+    "quote": "happy hours last confirmed on 06/23/26"
+   }
+  ],
+  "note": "Guide entry confirmed Jun 2026; no closure news (fire closure article is old)."
+ },
+ "JJs Wine Bar": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; listings undated; no dated 2026 activity. Franklin 2026 closure found was Tin Roof 2, a different bar."
+ },
+ "Jonathan's Grille": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source for Franklin; MapQuest Closed undated; review Aug 2025. An Oct 2026 article about a Chattanooga-area expansion concerns the chain, not this location."
+ },
+ "Junie's": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/junies",
+    "date": "2026-08-18",
+    "quote": "Happy hours last confirmed on 08/18/26"
+   }
+  ],
+  "note": "Guide entry Aug 2026; WSMV video Jun 24, 2026 about the restaurant; no closure news."
+ },
+ "JWB Grill": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.margaritavilleresorts.com/margaritaville-hotel-nashville/experiences/calendar-of-events/burger-week-at-jwb-grill",
+    "date": "2026-07-06",
+    "quote": "Burger Week at JWB Grill July 6 to July 12, 2026"
+   }
+  ],
+  "note": "Hotel events page lists a July 2026 event at the grill; no closure news."
+ },
+ "Lions Share Tavern": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.visitmusiccity.com/media/press-release/2026/lions-share-tavern-unveils-next-chapter-storied-sylvan-park-corner",
+    "date": "2026-09-13",
+    "quote": "Lions Share Tavern is now open under its new direction"
+   }
+  ],
+  "note": "2026 press release on the rebrand (Lion's Share to Lions Share Tavern) and an OpenTable reply dated Sep 13, 2026. Same address; not a move."
+ },
+ "Lockeland Table": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; Toast and NashvilleGo pages undated. The 2026 Woodland St closure found was Margot Cafe (1017 Woodland), a different business."
+ },
+ "Lola Spanish Restaurant and Bar": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; MapQuest Closed undated; OpenTable pages undated. No dated 2026 activity."
+ },
+ "Lona": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; MapQuest Closed tag with a different address (230 4th Ave N), Oct 2025 review. No dated 2026 activity."
+ }
+}

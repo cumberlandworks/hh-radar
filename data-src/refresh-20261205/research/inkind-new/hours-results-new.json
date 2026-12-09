@@ -1,0 +1,589 @@
+{
+ "615chuTNey": {
+  "hours": null,
+  "listing_status": "Permanently closed",
+  "listing_note": "Google Maps listing '615chuTNey - A Very Indian Affair' at 7075 Hwy 70 S shows Permanently closed (Google AI overview says closed Sept 2026). Official site 615chutney.com is a GoDaddy parked-domain page; Google's menu link points to nashvillechutney.com (not opened). No lunch special seen.",
+  "happy_hour": {
+   "found": null,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://www.615chutney.com/",
+   "quote": null
+  }
+ },
+ "The Coffee House Cool Springs": {
+  "hours": {
+   "MON": [
+    [
+     "07:15",
+     "15:30"
+    ]
+   ],
+   "TUE": [
+    [
+     "07:15",
+     "15:30"
+    ]
+   ],
+   "WED": [
+    [
+     "07:15",
+     "15:30"
+    ]
+   ],
+   "THU": [
+    [
+     "07:15",
+     "15:30"
+    ]
+   ],
+   "FRI": [
+    [
+     "07:15",
+     "13:30"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google Maps HAS a listing 'The Coffee House Cool Springs' at 6700 Tower Cir, Franklin TN 37067 (Two Franklin Park), 4.7 stars, 12 reviews, Restaurant. Sat and Sun closed. Its website link is thecoffeehousefranklin.com, which redirects to thecoffeehousefranklinshop.com (one multi-location site with downtown Franklin, Cool Springs and Lewisburg menus); the inKind link was not checked here. Site's Cool Springs menu page is image slides, shows 'All Day Lunch' (not lunch-only) and no happy hour or lunch special.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://www.thecoffeehousefranklinshop.com/franklin-park-menu",
+   "quote": null
+  }
+ },
+ "The Glade Diner": {
+  "hours": {
+   "MON": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "TUE": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "WED": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "THU": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ],
+   "FRI": [
+    [
+     "10:30",
+     "20:00"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Sat and Sun closed. Site's Menu page is behind a sign-in wall (not signed in); home page shows no happy hour or lunch special.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://thegladediner.com/",
+   "quote": null
+  }
+ },
+ "The Glade Scoops & Sweets": {
+  "hours": {
+   "TUE": [
+    [
+     "13:00",
+     "20:30"
+    ]
+   ],
+   "WED": [
+    [
+     "13:00",
+     "20:30"
+    ]
+   ],
+   "THU": [
+    [
+     "13:00",
+     "20:30"
+    ]
+   ],
+   "FRI": [
+    [
+     "13:00",
+     "20:30"
+    ]
+   ],
+   "SAT": [
+    [
+     "13:00",
+     "20:30"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google shows '1-8:30 PM' (read as 13:00-20:30). Sun and Mon closed. Menu page lists scoop prices, no happy hour or lunch special.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://gladescoops.com/menu",
+   "quote": null
+  }
+ },
+ "Ziggy's Pizza & Sandwich Shop": {
+  "hours": {
+   "MON": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "TUE": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "WED": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "THU": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "FRI": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ],
+   "SAT": [
+    [
+     "10:30",
+     "20:30"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Sun closed. Ziggy's own site home page shows the Gladeville store 'Open today 10:30 am - 09:00 pm' (differs from Google's 8:30 PM close; read as of today). Site banner 'Super Bowl Sunday ... pizza deals, wing specials' is seasonal, no details or times; menu page shows no happy hour or lunch special.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://ziggyspizza.com/menu-1",
+   "quote": null
+  }
+ },
+ "Grain and Berry - Nashville": {
+  "hours": {
+   "MON": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "TUE": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "WED": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "THU": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "FRI": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "SAT": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ],
+   "SUN": [
+    [
+     "07:00",
+     "20:00"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google shows 7 AM-8 PM all seven days. The brand site location page says 'Open til 8:00 PM' in its header but also 'open daily from 7:00 AM to 9:00 PM' in body copy. No happy hour or lunch special on the location or smoothies menu pages.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://grainandberry.com/menu/smoothies/",
+   "quote": null
+  }
+ },
+ "Steam Boys - Franklin": {
+  "hours": {
+   "MON": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "TUE": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "WED": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "THU": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "FRI": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "SAT": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "SUN": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google listing 'Steam Boys' at 4000 Longpoint Wy #400, Franklin TN 37064. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://www.steamboys.com/",
+   "quote": null
+  }
+ },
+ "Steam Boys - Nolensville": {
+  "hours": {
+   "MON": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "TUE": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "WED": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "THU": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "FRI": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "SAT": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "SUN": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google listing 'Steam Boys' at 3 Burkitt Commons Ave Ste 300, Nolensville TN 37135. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://www.steamboys.com/",
+   "quote": null
+  }
+ },
+ "Steam Boys - Hermitage": {
+  "hours": {
+   "MON": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "TUE": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "WED": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "THU": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "FRI": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "SAT": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "SUN": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google listing 'Steam Boys' at 3907 Lebanon Pike, Hermitage TN 37076. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://www.steamboys.com/",
+   "quote": null
+  }
+ },
+ "Steam Boys - Germantown": {
+  "hours": {
+   "MON": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "TUE": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "WED": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "THU": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "FRI": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "SAT": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "SUN": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google listing 'Steam Boys' at 1200 2nd Ave N, Nashville TN 37208. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://www.steamboys.com/",
+   "quote": null
+  }
+ },
+ "Steam Boys - Harding Place": {
+  "hours": {
+   "MON": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "TUE": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "WED": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "THU": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "FRI": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "SAT": [
+    [
+     "11:00",
+     "21:30"
+    ]
+   ],
+   "SUN": [
+    [
+     "11:00",
+     "21:00"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google listing 'Steam Boys' at 412 Harding Pl #105, Nashville TN 37211. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://www.steamboys.com/",
+   "quote": null
+  }
+ },
+ "Charmers": {
+  "hours": {
+   "WED": [
+    [
+     "17:00",
+     "00:00"
+    ]
+   ],
+   "THU": [
+    [
+     "17:00",
+     "00:00"
+    ]
+   ],
+   "FRI": [
+    [
+     "17:00",
+     "01:00"
+    ]
+   ],
+   "SAT": [
+    [
+     "17:00",
+     "01:00"
+    ]
+   ],
+   "SUN": [
+    [
+     "15:00",
+     "22:00"
+    ]
+   ]
+  },
+  "listing_status": "open",
+  "listing_note": "Google listing 'Charmers' at 1316 Adams St Ste. 25. Mon and Tue closed. Google shows no website; charmersnashville.com is a 'Launching Soon' placeholder with no menu or happy hour.",
+  "happy_hour": {
+   "found": false,
+   "days": [],
+   "start": null,
+   "end": null,
+   "deals": [],
+   "source": "https://charmersnashville.com/",
+   "quote": null
+  }
+ }
+}

@@ -444,7 +444,14 @@ const MAP_SEAM_EXCEPTIONS = {
   // the drawn South edge at Hillsboro Pike.
   'nv-etc-3790': 'etc.: South (Green Hills, 3790 Bedford Ave) by address, inside West',
   // fix32 (v2.5): AVO shares E+ROSE's building at oneC1TY (4 City Blvd); Nominatim's AVO point is West End by hood.
-  'nv-avo-4': 'AVO: Gulch & Midtown (West End, 4 City Blvd at oneC1TY) by address, inside West',
+  // fix37 (v2.9): AVO joined inKind, so its record is now ik-22072 (same point, carried over from nv-avo-4).
+  'ik-22072': 'AVO: Gulch & Midtown (West End, 4 City Blvd at oneC1TY) by address, inside West',
+  // fix37 (v2.9): four of the new inKind roster rows, placed by street address; inKind's own points sit past the
+  // drawn seams.
+  'ik-22892': 'Surefire Coffee Co. - Broadway: Downtown (Lower Broadway, 601 Broadway) by address, inside Gulch',
+  'ik-22895': 'Surefire Coffee Co. - East Bank: East (East Bank & Fesslers, 299 Cowan St) by address, inside North',
+  'ik-22450': 'Steam Boys - Harding Place: South (Berry Hill, 412 Harding Pl) by address, south of every drawn zone',
+  'ik-22896': 'Surefire Coffee Co. - Crieve Hall: South (Berry Hill, 4741 Trousdale Dr) by address, south of every drawn zone',
 };
 // v1.17 C4: the Downtown notch is gone, so koshō (ik-13852) and The Herban Perk & Pantry
 // (ik-18919) sit inside Downtown and are no longer exceptions; the two tests below hold them
@@ -517,7 +524,11 @@ test('MAP_EXEMPT_HOODS: exactly the two Bellevue venues sit outside the map exte
     v.lon < MAP_EXTENT.minLon || v.lon > MAP_EXTENT.maxLon));
   // v1.10: the 2026-10-23 refresh added Tiff's Treats - Nashville Bellevue (2 -> 3).
   // v1.12: 615chuTNey (Bellevue) dropped, permanently closed (3 -> 2).
-  assert.deepEqual(outside.map((v) => v.hood), ['Bellevue', 'Bellevue'],
+  // v2.9 (fix37 C1): three new inKind roster rows sit past the map's edges: Surefire Coffee Co. - Bellevue (Bellevue,
+  // exempt) and two placed in Berry Hill by street address, south of the drawn South zone (Steam Boys - Harding Place,
+  // 412 Harding Pl; Surefire Coffee Co. - Crieve Hall, 4741 Trousdale Dr). Neither has a happy hour, so neither ever
+  // draws a dot; fix38's town zones may give them a better home.
+  assert.deepEqual(outside.map((v) => v.hood), ['Bellevue', 'Bellevue', 'Berry Hill', 'Bellevue', 'Berry Hill'],
     'the exemption must not silently grow: ' + outside.map((v) => v.name + '/' + v.hood).join(', '));
 });
 
@@ -889,8 +900,10 @@ test('dayCoverageCounts: measured SUN and TUE against venues.json', () => {
   // v1.21 (2026-10-25n data): the 7 Blue Coast Burritos lost their only window (Tuesday family
   // night, a Little Rock post), so seven more move to none and off Tuesday.
   // v2.7 (fix35 data): JoJo's posted happy hour names no days, so it runs on its open days, Sunday too.
-  assert.deepEqual(pick(dayCoverageCounts(venues, 'SUN')), { onDay: 41, otherDays: 33, none: 85, unchecked: 0 });
-  assert.deepEqual(pick(dayCoverageCounts(venues, 'TUE')), { onDay: 59, otherDays: 15, none: 85, unchecked: 0 });
+  // v2.9 (fix37): 22 new inKind venues (20 checked with no happy hour; AVO and Up-Down joined from the non-inKind list),
+  // Connie's left inKind, Middleman and Momotaro gained happy hours, and the December re-check moved some days.
+  assert.deepEqual(pick(dayCoverageCounts(venues, 'SUN')), { onDay: 43, otherDays: 34, none: 103, unchecked: 0 });
+  assert.deepEqual(pick(dayCoverageCounts(venues, 'TUE')), { onDay: 61, otherDays: 16, none: 103, unchecked: 0 });
 });
 
 test('dayCoverageCounts: "none" is exactly the verified-no-HH empty roster, not a day artefact', () => {
@@ -1608,14 +1621,16 @@ test('dealPriceLabel: otherwise the price, with a leading minus read as "off"', 
 // v1.21 (2026-10-25n data): the 7 Blue Coast family nights take 12 priced deals, all shown (438 -> 426,
 // 361 -> 349); The Authentique's crepes now read "All crepes" + "50% off".
 // v1.24 data step: the Detroit Cowboy patio window (4 priced deals, all shown) is gone: 426/349 -> 422/345.
-test('dealPriceLabel: measured on venues.json — 416 priced deals (fix35: LinQ +3, JoJo\'s -1; v2.7.1 and v2.7.2: Brugada -4 each), 337 still show a price', () => {
+// v2.9 (fix37): the December re-check rewrote deal lists (Philippe Chow, Dog Haus, JINYA, Two Hands, V Modern, Blue Sushi...),
+// Connie's left and Middleman joined: 416/337 -> 410/327.
+test('dealPriceLabel: measured on venues.json — 410 priced deals (v2.9 data), 327 still show a price', () => {
   let priced = 0, shown = 0;
   REAL.forEach((v) => v.windows.forEach((w) => w.deals.forEach((d) => {
     if (d.price) priced++;
     if (dealPriceLabel(d) !== null) shown++;
   })));
-  assert.equal(priced, 416);
-  assert.equal(shown, 337);
+  assert.equal(priced, 410);
+  assert.equal(shown, 327);
   const auth = REAL.find((v) => v.name === 'The Authentique').windows.find((w) => w.kind === 'special');
   assert.deepEqual(auth.deals.map((d) => [d.desc, dealPriceLabel(d)]), [['All crepes', '50% off']]);
   const dog = REAL.find((v) => v.name === 'Dog Haus - East Nashville (Biergarten)');
@@ -1715,15 +1730,17 @@ test('outsideHoursDays: back-to-back ranges are one stretch, past-midnight close
 // (now inside posted hours); Present Tense moves SUN -> THU; Acme (low, Google and its
 // site disagree), LinQ, NoWhere Special and The Side Piece are new. 10 venues, 12 windows.
 // v1.24 data step (TJ ruling): Acme Monday hours, Detroit Cowboy patio window and ZuZu's times no longer warn.
-test('outside-hours lint: measured on venues.json — 6 venues, 8 windows (v1.14, v1.24, fix35 data)', () => {
+// v2.9 (fix37): NoWhere Special's Friday is now 5-9pm, inside its hours; Philippe Chow's happy hour moved to 4:30pm at
+// the bar, before the 5pm dinner hours on file (on the refresh watchlist); Present Tense's Cocktail Hour ends at 5.
+test('outside-hours lint: measured on venues.json — 6 venues, 8 windows (v1.14, v1.24, fix35, fix37 data)', () => {
   const lines = REAL.flatMap(lintOutsideHours);
   assert.deepEqual(lines, [
     '51 North Taproom: happy_hour window 11:00–23:00 outside posted hours on MON',
     '51 North Taproom: special window 11:00–23:00 outside posted hours on WED',
     '51 North Taproom: special window 11:00–23:00 outside posted hours on THU',
     'Brugada Kitchen & Bar: happy_hour window 16:00–18:00 outside posted hours on MON/TUE/WED/THU',
-    'NoWhere Special: happy_hour window 16:00–19:00 outside posted hours on FRI',
-    'Present Tense: happy_hour window 16:00–17:30 outside posted hours on THU',
+    'Philippe Chow - Nashville: happy_hour window 16:30–18:00 outside posted hours on MON/TUE/WED/THU/FRI/SAT/SUN',
+    'Present Tense: happy_hour window 16:00–17:00 outside posted hours on THU',
     'The Side Piece Nashville: happy_hour window 15:00–18:00 outside posted hours on WED',
     'Verna Café & Bar: happy_hour window 15:00–18:00 outside posted hours on MON/THU/FRI/SAT/SUN',
   ]);
@@ -1934,10 +1951,11 @@ test('venueScheduleParts (v1.18 C2): East on Saturday — the four "other days" 
   const cov = dayCoverageCounts(REAL.filter((v) => east.has(v.hood)), 'SAT');
   const got = {};
   cov.otherList.forEach((o) => { got[o.venue.name] = L18.venueScheduleParts(o.venue); });
-  assert.deepEqual(Object.keys(got).sort(), ['Pearl Diver', 'The Amsterdamian', 'The Authentique', 'Two Ten Jack']);
+  // v2.9 (fix37): Up-Down joined inKind (its record and windows carried over), so it is one of them now.
+  assert.deepEqual(Object.keys(got).sort(), ['Pearl Diver', 'The Amsterdamian', 'The Authentique', 'Two Ten Jack', 'Up-Down Arcade Bar - Nashville']);
   const hh = (n) => got[n].filter((p) => p.kind === 'happy_hour').map((p) => p.text);
   assert.deepEqual(hh('Pearl Diver'), ['Mon–Fri 4–6pm']);
-  assert.deepEqual(hh('The Amsterdamian'), ['Tue–Fri 5–7pm']);
+  assert.deepEqual(hh('The Amsterdamian'), ['Mon–Thu, Sun 5–7pm']); // v2.9: was Tue–Fri
   assert.deepEqual(hh('The Authentique'), ['Tue–Thu 5–6:30pm']);
   assert.deepEqual(hh('Two Ten Jack'), ['Mon–Thu 4–6pm']);
   // The count includes specials (hasIntervalOn reads every window), so they are listed, after.
@@ -1990,9 +2008,11 @@ test('zoneChipState (v1.19 C1): all / some / none over the visible hoods, with o
   assert.deepEqual(L18.zoneChipState(new Set(dt), dt), { state: 'all', on: 4, of: 4 });
   assert.deepEqual(L18.zoneChipState(new Set(['SoBro', 'Rutledge Hill & Rolling Mill Hill']), dt), { state: 'some', on: 2, of: 4 });
   assert.deepEqual(L18.zoneChipState(new Set(), dt), { state: 'none', on: 0, of: 4 });
-  // Hoods with no chip never decide the state: Gulch's West End has no happy hour.
-  assert.ok(!chips.gulch.includes('West End'));
-  assert.equal(L18.zoneChipState(new Set(['West End']), chips.gulch).state, 'none');
+  // Hoods with no chip never decide the state. v2.9 (fix37): Gulch's West End has one now (AVO joined inKind), so the
+  // example is East's East Bank & Fesslers, whose only inKind venue (Surefire Coffee) has no happy hour.
+  assert.ok(chips.gulch.includes('West End'));
+  assert.ok(!chips.east.includes('East Bank & Fesslers'));
+  assert.equal(L18.zoneChipState(new Set(['East Bank & Fesslers']), chips.east).state, 'none');
   assert.equal(L18.zoneChipState(new Set(chips.gulch), chips.gulch).state, 'all');
   // A zone with exactly one visible hood (Outer suburbs: Murfreesboro) is only all or none.
   assert.deepEqual(chips.outer, ['Murfreesboro']);
@@ -2183,7 +2203,7 @@ test('index.html (v1.20 C1/C7/C9/C11): subtitle, location controls, one verify b
   assert.ok(html.includes("var dayWord = function (d) { return d === state.now.dayOfWeek ? 'today' : DAY_FULL[d]; };"));
   assert.ok(html.includes('See the Day Grid'));
   // v1.22: no data change, so venues.json keeps ?v=1.21 (C7).
-  assert.ok(html.includes("var APP_VERSION = 'v2.8';") && html.includes("venues.json?v=2.7.2") && html.includes('logic.js?v=2.8'));
+  assert.ok(html.includes("var APP_VERSION = 'v2.9';") && html.includes("venues.json?v=2.9") && html.includes('logic.js?v=2.9'));
 });
 
 // ---- v1.21 C2 (fix20 review): the dead-hour line names the next HAPPY HOUR ----
@@ -2398,16 +2418,17 @@ test('NO_DEALS_TEXT (v1.22 C5): Present Tense\'s card and grid row say "Deals no
   assert.equal(L20.NO_DEALS_TEXT, 'Deals not posted, ask at the bar');
   const pt = REAL.find((v) => v.name === 'Present Tense');
   const tp = L20.gridRowTimes(pt, 'SUN', itemsOn(pt, 'SUN'));
-  assert.deepEqual([tp.times, tp.noDeals], ['4–5:30pm', 'Deals not posted, ask at the bar']);
+  assert.deepEqual([tp.times, tp.noDeals], ['4–5pm', 'Deals not posted, ask at the bar']); // v2.9: Cocktail Hour 4-5
   // Butterfly's Monday: a special with deals beside a happy hour without: the note names the times.
   const bf = REAL.find((v) => v.name === 'Butterfly - Nashville');
   const tb = L20.gridRowTimes(bf, 'MON', itemsOn(bf, 'MON'));
   assert.deepEqual([tb.times, tb.noDeals], ['4–6pm · Special 4–11pm', '4–6pm: deals not posted, ask at the bar']);
   assert.deepEqual(tb.parts, [{ tag: '', time: '4–6pm' }, { tag: 'Special', time: '4–11pm' }]);
-  // The no-deal happy hours (D5): five, four since LinQ's post listed its deals (fix35), seven with Brugada's three (v2.7.1, v2.7.2).
+  // The no-deal happy hours (D5): five, four since LinQ's post listed its deals (fix35), seven with Brugada's three (v2.7.1, v2.7.2),
+  // eight with AVO's (v2.9: it joined inKind; its venue posts times but no deals).
   const bare = [];
   REAL.forEach((v) => v.windows.forEach((w) => { if (w.kind === 'happy_hour' && !w.deals.length) bare.push(v.name); }));
-  assert.equal(bare.length, 7);
+  assert.equal(bare.length, 8);
   const fs = require('node:fs');
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
   assert.ok(!html.includes('No deal details published'));
@@ -2943,6 +2964,8 @@ test('venues.json (v2.7 C2): week-specific posts carry posted_week and went from
   assert.equal(count('nv-nobles-kitchen-and-beer-hall-east-974'), 8);
   assert.equal(count('nv-germantown-pub-708'), 2);
   assert.equal(count('nv-streetcar-taps-and-garden-germantown-1325'), 1);
+  // fix37 (v2.9): Pearl Diver's specials page is the same weekly-schedule kind of post, so it joins them.
+  assert.equal(count('ik-20004'), 2);
   for (const p of posted) assert.equal(p[1].confidence, 'med');
 });
 

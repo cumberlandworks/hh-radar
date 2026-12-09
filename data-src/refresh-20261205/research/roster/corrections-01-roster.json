@@ -1,0 +1,5 @@
+[
+ {"id": "ik-11237", "remove": true, "reason": "left inKind (not on inKind's map roster pulled 2026-12-08)",
+  "url": "https://app.inkind.com/api/v5/map",
+  "why": "fix37 C1 roster diff: the only one of the 159 inKind venues no longer on the roster; the block says gone = removed from the radar"}
+]

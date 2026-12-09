@@ -1,0 +1,1798 @@
+[
+ {
+  "key": "ik-8946#0",
+  "set": "changed",
+  "venue": "Two Hands - Franklin",
+  "address": "230 Franklin Road, Suite 1302, Building No, #13, Franklin",
+  "official_site": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "$10 Snacky Smash Burger",
+    "price": "$10"
+   },
+   {
+    "type": "drink",
+    "desc": "$10 signature cocktails",
+    "price": "$10"
+   },
+   {
+    "type": "drink",
+    "desc": "$5 select beer",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "$3 off glasses of wine",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://www.twohandshospitality.com/location/two-hands-franklin/"
+  ]
+ },
+ {
+  "key": "nv-tennessee-brew-works-809#0",
+  "set": "changed",
+  "venue": "Tennessee Brew Works",
+  "address": "809 Ewing Ave, Nashville",
+  "official_site": "https://www.tnbrew.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Headliner and seasonal draft beers (under 7% ABV)",
+    "price": 5
+   },
+   {
+    "type": "drink",
+    "desc": "House red or white wine",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$2 off well liquor drinks and mocktails",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Spinach Dip",
+    "price": 12
+   },
+   {
+    "type": "food",
+    "desc": "Roasted Cauliflower Hummus",
+    "price": 13
+   },
+   {
+    "type": "food",
+    "desc": "Habanero Passion Fruit Wings",
+    "price": 16
+   }
+  ],
+  "sources": [
+   "https://nashvilleguru.com/businesses/tennessee-brew-works"
+  ]
+ },
+ {
+  "key": "ik-19204#3",
+  "set": "changed",
+  "venue": "Bungalow 10 Dining",
+  "address": "1910 Belcourt Avenue, Nashville",
+  "official_site": "https://bungalow10dining.com/",
+  "days": [
+   "FRI"
+  ],
+  "start": "17:00",
+  "end": "20:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "Tender basket, spinach dip, rotel fries, fried rice or chicken sandwich and fries (until 6 PM)",
+    "price": "$10"
+   },
+   {
+    "type": "drink",
+    "desc": "Reposado until 6 PM",
+    "price": "$6"
+   },
+   {
+    "type": "drink",
+    "desc": "Reposado 6-8 PM",
+    "price": "$7"
+   }
+  ],
+  "sources": [
+   "https://www.thelocalround.com/venue/bungalow-10"
+  ]
+ },
+ {
+  "key": "ik-10968#0",
+  "set": "changed",
+  "venue": "The Amsterdamian",
+  "address": "925 Gallatin Avenue, Ste 102, Nashville",
+  "official_site": "https://theamsterdamian.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "SUN"
+  ],
+  "start": "17:00",
+  "end": "19:00",
+  "area": "bar",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Bartender's Weekly Special $7",
+    "price": "$7"
+   },
+   {
+    "type": "drink",
+    "desc": "Espresso Martini $8",
+    "price": "$8"
+   },
+   {
+    "type": "drink",
+    "desc": "Old Fashioned $8",
+    "price": "$8"
+   },
+   {
+    "type": "drink",
+    "desc": "Margarita $8",
+    "price": "$8"
+   },
+   {
+    "type": "drink",
+    "desc": "Cabernet Sauvignon $7",
+    "price": "$7"
+   },
+   {
+    "type": "drink",
+    "desc": "Sauvignon Blanc $7",
+    "price": "$7"
+   },
+   {
+    "type": "drink",
+    "desc": "Montucky Cold Snack + well whiskey or tequila $9",
+    "price": "$9"
+   },
+   {
+    "type": "drink",
+    "desc": "Montucky Cold Snack $3",
+    "price": "$3"
+   },
+   {
+    "type": "drink",
+    "desc": "Heineken $4",
+    "price": "$4"
+   },
+   {
+    "type": "food",
+    "desc": "Snack Mix $3",
+    "price": "$3"
+   }
+  ],
+  "sources": [
+   "https://theamsterdamian.com/menu"
+  ]
+ },
+ {
+  "key": "nv-the-gumbo-bros-505#0",
+  "set": "changed",
+  "venue": "The Gumbo Bros",
+  "address": "505 12th Avenue South, Nashville",
+  "official_site": "https://www.thegumbobros.com/",
+  "days": [
+   "MON",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$6 select drafts",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$6 well liquor",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$6 house wine",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$9 hurricanes and frozen drinks",
+    "price": 9
+   },
+   {
+    "type": "food",
+    "desc": "$5 bites: red beans and rice, chicken and sausage gumbo, fried pickles, fried okra",
+    "price": 5
+   },
+   {
+    "type": "food",
+    "desc": "$10 bites: debris fries, crawfish queso",
+    "price": 10
+   },
+   {
+    "type": "food",
+    "desc": "Mon only: $1 wings",
+    "price": 1
+   },
+   {
+    "type": "drink",
+    "desc": "Wed only: buy one get one wine glasses",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Fri only: $16 burger with a draft",
+    "price": 16
+   }
+  ],
+  "sources": [
+   "https://www.thegumbobros.com/menu-2-1-1",
+   "https://nashvilleguru.com/businesses/gumbo-bros"
+  ]
+ },
+ {
+  "key": "ik-14442#1",
+  "set": "changed",
+  "venue": "Playdate",
+  "address": "2405 12th Avenue South, Nashville",
+  "official_site": "https://www.playdatenash.com/",
+  "days": [
+   "THU"
+  ],
+  "start": "11:00",
+  "end": "close",
+  "area": "whole restaurant",
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Select $8 drinks, all day",
+    "price": "$8"
+   }
+  ],
+  "sources": [
+   "https://nashvilleguru.com/businesses/playdate",
+   "https://www.playdatenash.com/specialsandevents"
+  ]
+ },
+ {
+  "key": "nv-barrel-proof-1010#1",
+  "set": "changed",
+  "venue": "Barrel Proof",
+  "address": "1010 4th Ave N, Nashville",
+  "official_site": "https://www.barrelproofnash.com/",
+  "days": [
+   "MON"
+  ],
+  "start": "11:00",
+  "end": "close",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$7 mini frozen margaritas",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 daiquiris",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 old fashioneds",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 scotch highballs",
+    "price": 7
+   }
+  ],
+  "sources": [
+   "https://www.barrelproofnash.com/menu"
+  ]
+ },
+ {
+  "key": "nv-m-l-rose-3084#1",
+  "set": "changed",
+  "venue": "M.L.Rose",
+  "address": "3084 Columbia Ave, Franklin",
+  "official_site": "https://mlrose.com/franklin",
+  "days": [
+   "THU"
+  ],
+  "start": "11:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 on select drinks, all day",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://mlrose.com/franklin",
+   "https://mlrose.com/specials/"
+  ]
+ },
+ {
+  "key": "ik-16869#0",
+  "set": "changed",
+  "venue": "Mr. J's Original - Nashville",
+  "address": "45 Hermitage Avenue, Nashville",
+  "official_site": "https://www.mrjsoriginal.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Beer or Ranch Water (Dinner Drinks)",
+    "price": "$3.50"
+   },
+   {
+    "type": "food",
+    "desc": "Fried Pickles (with Ranch)",
+    "price": "$7"
+   },
+   {
+    "type": "food",
+    "desc": "Chicken Quesadilla",
+    "price": "$13"
+   },
+   {
+    "type": "food",
+    "desc": "Short Rib Quesadilla",
+    "price": "$14"
+   },
+   {
+    "type": "food",
+    "desc": "Cheeseburger Fries (Loaded Fries)",
+    "price": "$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "Fried Chicken Fries (Loaded Fries)",
+    "price": "$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "2 Chocolate Cookies and Vanilla Ice Cream",
+    "price": "$9"
+   }
+  ],
+  "sources": [
+   "https://www.mrjsoriginal.com/menu",
+   "https://mrjsoriginal.com/menus/dinner-specials?location=mr-js-original"
+  ]
+ },
+ {
+  "key": "ik-14442#2",
+  "set": "changed",
+  "venue": "Playdate",
+  "address": "2405 12th Avenue South, Nashville",
+  "official_site": "https://www.playdatenash.com/",
+  "days": [
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "09:00",
+  "end": "close",
+  "area": "whole restaurant",
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Select $8 drinks, all day",
+    "price": "$8"
+   }
+  ],
+  "sources": [
+   "https://nashvilleguru.com/businesses/playdate",
+   "https://www.playdatenash.com/specialsandevents"
+  ]
+ },
+ {
+  "key": "ik-19204#4",
+  "set": "changed",
+  "venue": "Bungalow 10 Dining",
+  "address": "1910 Belcourt Avenue, Nashville",
+  "official_site": "https://bungalow10dining.com/",
+  "days": [
+   "SAT",
+   "SUN"
+  ],
+  "start": "17:00",
+  "end": "20:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Reposado, Hennessy or margaritas",
+    "price": "$6"
+   },
+   {
+    "type": "drink",
+    "desc": "Bottomless lemon drops",
+    "price": "$35"
+   }
+  ],
+  "sources": [
+   "https://www.thelocalround.com/venue/bungalow-10"
+  ]
+ },
+ {
+  "key": "nv-north-italia-2159#0",
+  "set": "changed",
+  "venue": "North Italia",
+  "address": "2159 Green Hills Village Dr, Nashville",
+  "official_site": "https://www.northitalia.com/locations/nashville-tn/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": "bar",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "Zucca chips, cacio e pepe arancini, garlic knot sliders, Sicilian meatballs, grilled mortadella skewers, Margherita or double pepperoni flat",
+    "price": 10
+   },
+   {
+    "type": "food",
+    "desc": "White truffle garlic bread, smoked salmon avocado toast, fritto misto, prosciutto di Parma, baked burrata alla diavola",
+    "price": 12
+   },
+   {
+    "type": "food",
+    "desc": "Spritz & Snacks: a happy hour spritz with zucca chips, Campari glazed nuts and olives",
+    "price": 15
+   },
+   {
+    "type": "food",
+    "desc": "Sangria Social: Margherita or pepperoni flatbread and a pitcher of red sangria",
+    "price": 30
+   },
+   {
+    "type": "drink",
+    "desc": "Featured Italian wines (grillo, greco di tufo, barbera, negroamaro), glass $10 / bottle $35",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "Craft cocktails: Sicilian margarita, pomegranate mule, diavolo, espresso martini, Turino old fashioned",
+    "price": 12
+   },
+   {
+    "type": "drink",
+    "desc": "Spritz: New Italian, Meet Me in Capri, Hugo",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "Zero proof cocktails and NA wines",
+    "price": 8
+   },
+   {
+    "type": "drink",
+    "desc": "All beers",
+    "price": 5.5
+   }
+  ],
+  "sources": [
+   "https://www.northitalia.com/wp-content/uploads/2025/08/NOR-Fall-2026-HH-Menu-V1.pdf",
+   "https://www.northitalia.com/locations/nashville-tn/",
+   "https://www.northitalia.com/wp-content/uploads/2025/08/NOR_HH_SPRING-2026-NMRO_V3.pdf"
+  ]
+ },
+ {
+  "key": "nv-lions-share-tavern-4410#0",
+  "set": "changed",
+  "venue": "Lions Share Tavern",
+  "address": "4410 Murphy Road, Nashville",
+  "official_site": "https://www.lionssharetavern.com",
+  "days": [
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT"
+  ],
+  "start": "16:00",
+  "end": "18:00",
+  "area": "bar, lounge and patio",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "Oysters, each",
+    "price": 3
+   },
+   {
+    "type": "food",
+    "desc": "French fries, sea salt, LS aioli",
+    "price": 5
+   },
+   {
+    "type": "food",
+    "desc": "Smoked salmon, creme fraiche, lemon, everything lavash",
+    "price": 10
+   },
+   {
+    "type": "food",
+    "desc": "Shrimp cocktail (4 pcs)",
+    "price": 12
+   },
+   {
+    "type": "food",
+    "desc": "Fish & chips, haddock",
+    "price": 18
+   },
+   {
+    "type": "food",
+    "desc": "LS burger, american cheese, pickles, fancy sauce, fries",
+    "price": 18
+   },
+   {
+    "type": "drink",
+    "desc": "Cocktails: Classic or Dirty martini, Cosmopolitan, Spicy Margarita, Old Fashioned",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "Wine: Les Allies Brut, Les Allies Sauvignon Blanc, El Jefe Tempranillo",
+    "price": 8
+   },
+   {
+    "type": "drink",
+    "desc": "Tiny Bomb pilsner",
+    "price": 6
+   }
+  ],
+  "sources": [
+   "https://www.lionssharetavern.com/menus/happy-hour.pdf",
+   "https://www.lionssharetavern.com",
+   "https://www.lionssharetavern.com/menus"
+  ]
+ },
+ {
+  "key": "ik-17564#0",
+  "set": "changed",
+  "venue": "Middleman",
+  "address": "521 Houston Street, Nashville",
+  "official_site": "https://www.middlemannashville.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Martini: vodka, gin, vesper or manhattan",
+    "price": "$12"
+   },
+   {
+    "type": "drink",
+    "desc": "Wine: red, white or rose",
+    "price": "$9"
+   },
+   {
+    "type": "drink",
+    "desc": "Beer: rotating selection",
+    "price": "$6"
+   }
+  ],
+  "sources": [
+   "https://cdn.prod.website-files.com/6a186d169db7bb536356aec4/6b04c29c7e888412a136605e_MID-Middleman-Food-Menu-Website-HH-NOV-26.pdf"
+  ]
+ },
+ {
+  "key": "ik-16870#0",
+  "set": "changed",
+  "venue": "Mr. J's Original - Franklin",
+  "address": "330 Mayfield Drive, D4, Franklin",
+  "official_site": "https://mrjsoriginal.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Beer or Ranch Water",
+    "price": "$3.50"
+   },
+   {
+    "type": "food",
+    "desc": "Fried Pickles with ranch",
+    "price": "$7"
+   },
+   {
+    "type": "food",
+    "desc": "Chicken Quesadilla",
+    "price": "$13"
+   },
+   {
+    "type": "food",
+    "desc": "Short Rib Quesadilla",
+    "price": "$14"
+   },
+   {
+    "type": "food",
+    "desc": "Cheeseburger Fries",
+    "price": "$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "Fried Chicken Fries",
+    "price": "$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "2 Chocolate Cookies & Vanilla Ice Cream",
+    "price": "$9"
+   }
+  ],
+  "sources": [
+   "https://www.mrjsoriginal.com/menu#dinner",
+   "https://mrjsoriginal.com/menus/dinner-specials?location=mr-js-original"
+  ]
+ },
+ {
+  "key": "nv-folk-823#0",
+  "set": "changed",
+  "venue": "Folk",
+  "address": "823 Meridian St, Nashville",
+  "official_site": "https://www.goodasfolk.com",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "17:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "Pepperoni Pizza sticks $4",
+    "price": 4
+   },
+   {
+    "type": "food",
+    "desc": "New York slice $4",
+    "price": 4
+   },
+   {
+    "type": "food",
+    "desc": "Marinated olives $4",
+    "price": 4
+   },
+   {
+    "type": "food",
+    "desc": "Giardiniera $4",
+    "price": 4
+   },
+   {
+    "type": "food",
+    "desc": "Gildas $8",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "Broccoli, caesar, parmesan, sesame $8",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "Chicken wings, chili, dill, garlic $12",
+    "price": 12
+   },
+   {
+    "type": "drink",
+    "desc": "$4 draft beer: Wiseacre Tiny Bomb Pilsner, Living Waters Kolsch",
+    "price": 4
+   },
+   {
+    "type": "drink",
+    "desc": "$10 cocktails: Apertivo Spritz, Vermouth Spritz, Amaro Spritz, Cafe Apertivo, Martini (gin or vodka)",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "$10 wine by the glass: Domini del Leone Pinot Grigio, Corvina +",
+    "price": 10
+   }
+  ],
+  "sources": [
+   "https://www.goodasfolk.com/menu",
+   "https://www.goodasfolk.com/contact"
+  ]
+ },
+ {
+  "key": "ik-8588#1",
+  "set": "changed",
+  "venue": "Blue Sushi - 5th & Broadway",
+  "address": "5036 Broadway PL STE 220, Nashville",
+  "official_site": "https://www.bluesushisakegrill.com/locations/fifth-broadway",
+  "days": [
+   "SUN"
+  ],
+  "start": "12:00",
+  "end": "close",
+  "area": "whole restaurant",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "Select shared plates",
+    "price": "$5.25-$15.50"
+   },
+   {
+    "type": "food",
+    "desc": "Specialty nigiri",
+    "price": "$6.75-$8.75"
+   },
+   {
+    "type": "food",
+    "desc": "Specialty sashimi",
+    "price": "$10.25-$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "Maki and vegan maki",
+    "price": "$4.00-$11.00"
+   }
+  ],
+  "sources": [
+   "https://bluesushisakegrill.com/locations-home/nashville-fifth-and-broadway",
+   "https://www.bluesushisakegrill.com/locations/fifth-broadway",
+   "https://nashvilleguru.com/businesses/blue-sushi-sake-grill"
+  ]
+ },
+ {
+  "key": "nv-modern-love-401#0",
+  "set": "changed",
+  "venue": "Modern Love",
+  "address": "401 Union Street, Nashville",
+  "official_site": "https://fairlanehotel.com/happy-hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "19:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "House red or house white wine",
+    "price": 9
+   },
+   {
+    "type": "drink",
+    "desc": "Canned and bottled beer",
+    "price": 6
+   },
+   {
+    "type": "food",
+    "desc": "Deviled Eggs",
+    "price": 6
+   },
+   {
+    "type": "food",
+    "desc": "Truffle Fries",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "Loaded Potato Skins",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "Shnitzel Sliders",
+    "price": 12
+   }
+  ],
+  "sources": [
+   "https://fairlanehotel.com/happy-hour",
+   "https://nashvilleguru.com/businesses/modern-love"
+  ]
+ },
+ {
+  "key": "ik-17565#0",
+  "set": "changed",
+  "venue": "Momotaro - Nashville",
+  "address": "519 Houston Street, Nashville",
+  "official_site": "https://www.momotaronashville.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "SUN"
+  ],
+  "start": "16:30",
+  "end": "18:30",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "Curated selection of nigiri and sashimi",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "Crafted cocktails",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://www.momotaronashville.com/"
+  ]
+ },
+ {
+  "key": "nv-barrel-proof-1010#0",
+  "set": "changed",
+  "venue": "Barrel Proof",
+  "address": "1010 4th Ave N, Nashville",
+  "official_site": "https://www.barrelproofnash.com/",
+  "days": [
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$7 mini frozen margaritas",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 daiquiris",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 old fashioneds",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 scotch highballs",
+    "price": 7
+   }
+  ],
+  "sources": [
+   "https://www.barrelproofnash.com/menu"
+  ]
+ },
+ {
+  "key": "nv-burger-up-franklin-401#0",
+  "set": "unchanged",
+  "venue": "Burger Up Franklin",
+  "address": "401 Cool Springs Blvd Suite B, Franklin",
+  "official_site": "https://burgerupfranklin.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "17:00",
+  "area": "bar",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$6 well drinks: vodka, tequila or whiskey with a mixer",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$2 off all drafts",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$6.50 select wines (house red or house white)",
+    "price": 6.5
+   }
+  ],
+  "sources": [
+   "https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-drink-menu",
+   "https://burgerupfranklin.com/",
+   "https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-happy-hours-specials"
+  ]
+ },
+ {
+  "key": "ik-16483#1",
+  "set": "unchanged",
+  "venue": "Puttshack - Nashville",
+  "address": "138 12th Ave N, Nashville",
+  "official_site": "https://puttshack.com/locations/nashville/",
+  "days": [
+   "THU",
+   "FRI",
+   "SAT"
+  ],
+  "start": "21:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$9 mixed drinks (one spirit + one mixer, or one shot; excludes premium liquors and signature cocktails)",
+    "price": "$9"
+   },
+   {
+    "type": "food",
+    "desc": "$9 shareable appetizers",
+    "price": "$9"
+   },
+   {
+    "type": "food",
+    "desc": "9 holes of mini golf for $9 (code 9AFTER9)",
+    "price": "$9"
+   }
+  ],
+  "sources": [
+   "https://puttshack.com/promotions/"
+  ]
+ },
+ {
+  "key": "nv-bonefish-grill-cool-springs-3010#0",
+  "set": "unchanged",
+  "venue": "Bonefish Grill Cool Springs",
+  "address": "3010 A Mallory Ln, Franklin",
+  "official_site": "https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "15:00",
+  "end": "18:30",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "$9 ahi tuna wonton crisps",
+    "price": 9
+   },
+   {
+    "type": "food",
+    "desc": "$9 shrimp toast",
+    "price": 9
+   },
+   {
+    "type": "food",
+    "desc": "$7 pickle chips, Bang Bang chicken bites or crispy cauliflower",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 cocktails: mango bourbon sour, lemon drop, margarita and more",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$6 house wine, 6 oz",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$7 select spirits (single-liquor mixed drinks)",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$1 off draft beer",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://bonefishgrill-d8cba7f0a6b8gwd7.a02.azurefd.net/menu/BSH-1-TN_0626.pdf",
+   "https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane"
+  ]
+ },
+ {
+  "key": "nv-m-l-rose-neighborhood-pub-melrose-2535#0",
+  "set": "unchanged",
+  "venue": "M.L. Rose Neighborhood Pub - Melrose",
+  "address": "2535 8th Ave S, Nashville",
+  "official_site": "https://mlrose.com/locations/melrose",
+  "days": [
+   "MON",
+   "TUE",
+   "WED"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beer, wine, and wells",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Half-price classic cheeseburgers (no modifications)",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Half-price chicken tenders",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://mlrose.com/specials",
+   "https://mlrose.com/locations/melrose"
+  ]
+ },
+ {
+  "key": "nv-ottos-bar-4210#2",
+  "set": "unchanged",
+  "venue": "Otto's Bar",
+  "address": "4210 Charlotte Ave, Nashville",
+  "official_site": "https://ottosnashville.com",
+  "days": [
+   "MON"
+  ],
+  "start": "16:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Martini Monday: $7 teeny martinis, all day",
+    "price": 7
+   }
+  ],
+  "sources": [
+   "https://ottosnashville.com"
+  ]
+ },
+ {
+  "key": "nv-serratos-steakhouse-3046#0",
+  "set": "unchanged",
+  "venue": "Serrato's Steakhouse",
+  "address": "3046 Columbia Ave Suite 102, Franklin",
+  "official_site": "https://serratossteakhouse.com/serratos-steakhouse-franklin-tn/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:30",
+  "end": "17:30",
+  "area": "bar",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$2 off wines by the glass",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$2 off House Old Fashioned",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$2 off signature cocktails",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$8 off bottled wine",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$2 off draft beers",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Fish Tacos $12",
+    "price": 12
+   },
+   {
+    "type": "food",
+    "desc": "Filet Mignon Bruschetta Bites $13",
+    "price": 13
+   },
+   {
+    "type": "food",
+    "desc": "Sticky Ribs $13",
+    "price": 13
+   },
+   {
+    "type": "food",
+    "desc": "Truffle Parmesan Fries $9",
+    "price": 9
+   },
+   {
+    "type": "food",
+    "desc": "Loaded Fries $10",
+    "price": 10
+   },
+   {
+    "type": "food",
+    "desc": "Black Hawk Sliders $12",
+    "price": 12
+   },
+   {
+    "type": "food",
+    "desc": "Cajun Shrimp $11",
+    "price": 11
+   },
+   {
+    "type": "food",
+    "desc": "Crispy Calamari $14",
+    "price": 14
+   }
+  ],
+  "sources": [
+   "https://serratossteakhouse.com/serratos-steakhouse-franklin-tn/happy-hour-menu/"
+  ]
+ },
+ {
+  "key": "nv-ottos-bar-4210#5",
+  "set": "unchanged",
+  "venue": "Otto's Bar",
+  "address": "4210 Charlotte Ave, Nashville",
+  "official_site": "https://ottosnashville.com",
+  "days": [
+   "THU"
+  ],
+  "start": "16:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Thirsty Thursday: half-price alternators, all day",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://ottosnashville.com"
+  ]
+ },
+ {
+  "key": "ik-16087#1",
+  "set": "unchanged",
+  "venue": "Acme Feed & Seed",
+  "address": "101 Broadway, Nashville",
+  "official_site": "https://www.acmefeedandseed.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "11:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Busch Light",
+    "price": "$3"
+   },
+   {
+    "type": "drink",
+    "desc": "Montucky Lager",
+    "price": "$3"
+   },
+   {
+    "type": "drink",
+    "desc": "Acme Lager",
+    "price": "$4"
+   },
+   {
+    "type": "drink",
+    "desc": "Jello Shots",
+    "price": "$4"
+   },
+   {
+    "type": "drink",
+    "desc": "Frose",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "Signature Shots (Espresso Teeny, Disco Cowgirl, The Elvis)",
+    "price": "$6"
+   },
+   {
+    "type": "drink",
+    "desc": "Dickel & Pickle: Donna's Pickle Beer and a shot of George Dickel 12yr",
+    "price": "$10"
+   },
+   {
+    "type": "drink",
+    "desc": "Pancho & Lefty: Ranch Water and a shot of tequila",
+    "price": "$10"
+   }
+  ],
+  "sources": [
+   "https://www.acmefeedandseed.com/floor-2-happy-hour"
+  ]
+ },
+ {
+  "key": "nv-von-elrods-beer-hall-and-kitchen-1004#1",
+  "set": "unchanged",
+  "venue": "Von Elrod's Beer Hall & Kitchen",
+  "address": "1004 4th Ave N, Nashville",
+  "official_site": "https://vonelrods.com/",
+  "days": [
+   "THU"
+  ],
+  "start": "16:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$10 Big Stein",
+    "price": 10
+   }
+  ],
+  "sources": [
+   "https://vonelrods.com/"
+  ]
+ },
+ {
+  "key": "nv-halls-catch-1600#0",
+  "set": "unchanged",
+  "venue": "Halls Catch",
+  "address": "1600 West End Avenue, Nashville",
+  "official_site": "https://hallscatchnashville.com",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT"
+  ],
+  "start": "15:00",
+  "end": "17:00",
+  "area": "bar",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "$8 yellowfin tuna (raw, half off)",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 hamachi (raw, half off)",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$9 tuna roll (half off)",
+    "price": 9
+   },
+   {
+    "type": "food",
+    "desc": "$10 Sanchez roll (half off)",
+    "price": 10
+   },
+   {
+    "type": "food",
+    "desc": "$11 Catch Signature roll (half off)",
+    "price": 11
+   },
+   {
+    "type": "food",
+    "desc": "$11 Titan roll (half off)",
+    "price": 11
+   },
+   {
+    "type": "food",
+    "desc": "$2 oysters on the half shell, each",
+    "price": 2
+   },
+   {
+    "type": "drink",
+    "desc": "Half off wines by the glass",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "Half off signature cocktails",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://hallscatchnashville.com/nashville-west-end-halls-catch-nashville-food-menu",
+   "https://hallscatchnashville.com"
+  ]
+ },
+ {
+  "key": "nv-twenty-first-1602#1",
+  "set": "unchanged",
+  "venue": "Twenty First",
+  "address": "1602 21st Avenue South, Nashville",
+  "official_site": "https://twentyfirstnashville.com",
+  "days": [
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "19:00",
+  "end": "close",
+  "area": "bar",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Half-price bottles and glasses of wine",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$7 handcrafted martinis",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 old fashioneds",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$3 draft beers",
+    "price": 3
+   }
+  ],
+  "sources": [
+   "https://twentyfirstnashville.com/happy-hours"
+  ]
+ },
+ {
+  "key": "nv-reunion-105#0",
+  "set": "unchanged",
+  "venue": "Reunion",
+  "address": "105 South 11th Street, Nashville",
+  "official_site": "https://www.reunionnashville.com/bar",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "14:00",
+  "end": "19:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [],
+  "sources": [
+   "https://www.reunionnashville.com/bar"
+  ]
+ },
+ {
+  "key": "nv-beyond-the-edge-112#1",
+  "set": "unchanged",
+  "venue": "Beyond The Edge",
+  "address": "112 S 11th St, Nashville",
+  "official_site": "https://www.beyondtheedge.net/",
+  "days": [
+   "TUE"
+  ],
+  "start": "18:00",
+  "end": "23:00",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 Yazoos",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://www.beyondtheedge.net/"
+  ]
+ },
+ {
+  "key": "ik-7491#2",
+  "set": "unchanged",
+  "venue": "312 Pizza Company",
+  "address": "371 Monroe Street, Nashville",
+  "official_site": "https://312pizzaco.com/",
+  "days": [
+   "MON"
+  ],
+  "start": "16:00",
+  "end": "21:00",
+  "area": "whole restaurant",
+  "kind": "special",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "25% off pizza, dine in or carryout",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+  ]
+ },
+ {
+  "key": "ik-7491#1",
+  "set": "unchanged",
+  "venue": "312 Pizza Company",
+  "address": "371 Monroe Street, Nashville",
+  "official_site": "https://312pizzaco.com/",
+  "days": [
+   "WED"
+  ],
+  "start": "14:00",
+  "end": "close",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$3 off menu cocktails",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$2 off drafts",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$2 off wine by the glass",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+  ]
+ },
+ {
+  "key": "nv-up-down-nashville-927#1",
+  "set": "unchanged",
+  "venue": "Up-Down Nashville",
+  "address": "927 Woodland St, Nashville",
+  "official_site": "http://www.updownarcadebar.com/nashville/",
+  "days": [
+   "TUE"
+  ],
+  "start": "15:00",
+  "end": "close",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$1 off Tennessee beer on tap",
+    "price": null
+   }
+  ],
+  "sources": [
+   "https://updownarcadebar.com/nashville/",
+   "https://nashvilleguru.com/businesses/up-down-nashville"
+  ]
+ },
+ {
+  "key": "ik-12184#0",
+  "set": "unchanged",
+  "venue": "Black Tap Craft Burgers & Beer - Nashville",
+  "address": "140 3rd Avenue North, Nashville",
+  "official_site": "https://blacktap.com/location/nashville/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU"
+  ],
+  "start": "16:00",
+  "end": "19:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "All beer",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "Wine by the glass",
+    "price": "$6"
+   },
+   {
+    "type": "drink",
+    "desc": "Well cocktails / house spirits",
+    "price": "$8"
+   },
+   {
+    "type": "drink",
+    "desc": "Frozen Cosmo",
+    "price": "$8"
+   },
+   {
+    "type": "drink",
+    "desc": "Black Tap Bushwacker",
+    "price": "$12"
+   },
+   {
+    "type": "food",
+    "desc": "Nachos (chili con carne, queso, pico de gallo, avocado crema, lime)",
+    "price": "$8"
+   },
+   {
+    "type": "food",
+    "desc": "BT Hot Chicken Skins",
+    "price": "$8"
+   },
+   {
+    "type": "food",
+    "desc": "NYC Chopped Cheese",
+    "price": "$12"
+   }
+  ],
+  "sources": [
+   "https://www.fsrmagazine.com/industry-news/black-tap-craft-burgers-beer-launches-happy-hour/",
+   "https://www.nashvillescene.com/food_drink/bites/monday-menu-happy-hours-and-high-end-thai-edition/article_70572b30-9156-11ee-bf3a-c35758ba72af.html"
+  ]
+ },
+ {
+  "key": "nv-henley-2023#0",
+  "set": "unchanged",
+  "venue": "Henley",
+  "address": "2023 Broadway, Nashville",
+  "official_site": "https://henleynashville.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [],
+  "sources": [
+   "https://www.henleynashville.com/hours-location"
+  ]
+ },
+ {
+  "key": "ik-13929#4",
+  "set": "unchanged",
+  "venue": "51 North Taproom",
+  "address": "704 51st Avenue North, Nashville",
+  "official_site": "https://51northtaproom.com/",
+  "days": [
+   "THU"
+  ],
+  "start": "11:00",
+  "end": "23:00",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$2 off local beer",
+    "price": "-$2"
+   },
+   {
+    "type": "drink",
+    "desc": "$10 off bottles of wine",
+    "price": "-$10"
+   }
+  ],
+  "sources": [
+   "https://51northtaproom.com/specials"
+  ]
+ },
+ {
+  "key": "nv-mojos-tacos-230#0",
+  "set": "unchanged",
+  "venue": "Mojo's Tacos",
+  "address": "230 Franklin Rd, Franklin",
+  "official_site": "https://mojostacos.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$6 house lime margarita",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$7 blackberry or strawberry margarita",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$8 skinny margarita",
+    "price": 8
+   },
+   {
+    "type": "drink",
+    "desc": "$7 passionfruit sangria",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$8 house red or white wine",
+    "price": 8
+   },
+   {
+    "type": "drink",
+    "desc": "$5 draft beer",
+    "price": 5
+   },
+   {
+    "type": "drink",
+    "desc": "$10 pint and a shot",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "$25 margarita pitcher",
+    "price": 25
+   },
+   {
+    "type": "drink",
+    "desc": "$20 beer pitcher",
+    "price": 20
+   }
+  ],
+  "sources": [
+   "https://mojostacos.com/",
+   "https://mojostacos.com/drink-menu?menu_id=1166624"
+  ]
+ }
+]

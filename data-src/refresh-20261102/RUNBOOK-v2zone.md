@@ -3,6 +3,32 @@
 The block is md5-pinned, so lasting changes to how a zone run works live here and in the tooling it names.
 Each zone run reads this file next to the block. Newest first.
 
+## From fix37 (2026-12-08, the December re-check)
+- **A re-check of everything listed** has its own worked example: `data-src/refresh-20261205/` (briefs
+  `BRIEF-recheck.md`, `BRIEF-retry-chrome.md`, `BRIEF-banner-chrome.md`, `BRIEF-spotcheck.md`; the chain
+  `venues-20261208-01-roster-corr` → `-02-recheck-corr` → `-03-closure-corr` → `-04-inkind-new`). The executor's review of
+  every agent result sits in `research/recheck/overrides-1..6.json`, merged into `overrides.json`, which
+  `build_recheck_corr.py` turns into the `-corr` file. Later override files win for the same window.
+- **`apply_corrections.py`:** `verified_no_hh` is settable through `venue_set` (an inKind venue whose last happy hour
+  went, or one that gained one).
+- **inKind rows that are already non-inKind venues** (AVO, Up-Down in fix37): run the dedupe (`v2zone_helper.js dup`) on
+  every new roster row. The inKind record takes over the listed venue's windows, hours, site, hood and point
+  (`add_inkind_20261208.py --merge`), the non-inKind record goes, and a `MAP_SEAM_EXCEPTIONS` entry moves to the new id.
+- **A dropped venue can come back on the roster** (615chuTNey, dropped in October as closed, is still "Open" on inKind's
+  roster): the roster is not proof of operation. Re-check it; Google said "Permanently closed".
+- **Order:** add the new inKind venues last, after the re-check and closure steps, so a merged venue carries re-checked
+  windows.
+- **The fetch tools' WebSearch budget ran out** partway through three of six zone agents (and the new-venue agent).
+  Plan for it: fallbacks (socials, search) went to the Chrome retry instead. Keep each agent's list near 50 venues.
+- **The re-check agents erred both ways:** one dropped real drink prices from a PDF it read as food-only (Lyra), and one
+  called a window same from a 2023 press article. `build_recheck_corr.py` treats any non-guide domain as the venue's,
+  so list the `same` results settled by a third-party page and keep their dates (`skip_window`) unless it is the venue's
+  own file host.
+- **C5 spot check:** check `low` windows against their `verify_reason` (is the reason true, and does nothing on the
+  page contradict the card). A pool of about 45 changed windows can't give three disjoint draws of 20; fix37's round 3
+  was the 6 untested ones plus the 6 just fixed. Image-only menus are `unverifiable` to WebFetch; the browser reads them.
+- **Next refresh:** `refresh-watchlist.md` (rewritten in fix37) first, then the re-check.
+
 ## From fix36 (2026-11-05)
 - **Sitemap:** a data run sets `<lastmod>` in the repo's `sitemap.xml` to the new `generated` date of `venues.json`.
   `node --test` fails until it does.

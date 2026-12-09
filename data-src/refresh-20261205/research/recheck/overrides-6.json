@@ -1,0 +1,231 @@
+[
+ {
+  "id": "ik-12184",
+  "skip_window": 0,
+  "why": "its only re-check source is a 2023 press article; dates and badge stay as they were"
+ },
+ {
+  "id": "ik-18564",
+  "skip_window": 0,
+  "why": "its only re-check source is a media article; dates stay as they were"
+ },
+ {
+  "id": "ik-8946",
+  "index": 1,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+  "gone_evidence": "the venue page no longer lists Wine Down Wednesday (as at Two Hands Nashville); the only listing is a May 27, 2026 Factory at Franklin event"
+ },
+ {
+  "id": "ik-12245",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://liveoaknashville.com/menu",
+  "quote": "MONDAY- FRIDAY UNTIL 6PM",
+  "new": {
+   "days": [
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "11:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Tito's Vodka",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "Desnuda Tequila",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Domestic bottles",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Jell-O Shots",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "Busch Light cans",
+     "price": "$4"
+    },
+    {
+     "type": "drink",
+     "desc": "Fireball",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Rumple Minze",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Chica Chida",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "PBR cans",
+     "price": "$4"
+    },
+    {
+     "type": "drink",
+     "desc": "Espresso Tini Shots",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "32oz draft beer",
+     "price": "$5"
+    }
+   ]
+  },
+  "what_changed": "drink menu: \"Monday- Friday until 6PM\" (no start; from the 11am opening) and the site now says closed Mon-Tue, so Wed-Fri 11am-6pm; Tito's $5 -> $6; tea shots and $1 off drafts gone; new $4-$5 drinks",
+  "confidence": "med",
+  "verify_reason": null,
+  "set": {
+   "notes": "Drink menu (read in a browser, Dec 8): \"Monday- Friday until 6PM\", with no start time, so from the 11am opening; the site lists Mon-Tue as closed."
+  }
+ },
+ {
+  "id": "nv-cafe-roze-1115",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.caferoze.com/menus",
+  "venue_source": "https://www.caferoze.com/menus",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$9 martinis",
+     "price": "$9"
+    },
+    {
+     "type": "drink",
+     "desc": "$7 prosecco",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "$8 Lambrusco",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "$2 oysters",
+     "price": "$2"
+    },
+    {
+     "type": "food",
+     "desc": "$5 crudite",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$3 fries",
+     "price": "$3"
+    }
+   ]
+  },
+  "what_changed": "the venue's menus page now lists the Salt & Spirit Happy Hour, Mon-Fri 4-6pm, with prices (was Nashville Guru only)",
+  "confidence": "med",
+  "set": {
+   "notes": "Salt & Spirit Happy Hour."
+  }
+ },
+ {
+  "id": "nv-martha-my-dear-2503",
+  "index": 0,
+  "result": "same",
+  "source_opened": "http://www.marthasnashville.com/",
+  "set": {
+   "notes": "Deals from the venue's home page; the times are from Nashville Guru (confirmed 2026-10-27). Check the times with the venue."
+  },
+  "note": "the venue's home page: 'Happy Hour Daily! $10 Cocktails, $2 off Wine, $1 off Beer' (no times)"
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 1,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM (same six $8 deals)",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "22:00",
+   "end": "23:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Late window is daily, not Mon-Thu. Times and deals unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "flyer shows one deal list for both 2-6PM and 10-11PM, daily"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/",
+  "confidence": "low",
+  "verify_reason": "The venue's flyer says daily 10–11pm, but its posted hours end at 10pm most nights"
+ }
+]

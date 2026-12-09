@@ -1,0 +1,852 @@
+[
+ {
+  "key": "ik-8588#0",
+  "set": "changed",
+  "venue": "Blue Sushi - 5th & Broadway",
+  "address": "5036 Broadway PL STE 220, Nashville",
+  "official_site": "https://www.bluesushisakegrill.com/locations/fifth-broadway",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT"
+  ],
+  "start": "11:00",
+  "end": "18:30",
+  "area": "whole restaurant",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Select beers",
+    "price": "$4.25-$11.00"
+   },
+   {
+    "type": "drink",
+    "desc": "House wines",
+    "price": "$7"
+   },
+   {
+    "type": "drink",
+    "desc": "Select cocktails",
+    "price": "$8.25-$10.50"
+   },
+   {
+    "type": "drink",
+    "desc": "Sake",
+    "price": "$5.50-$8.00"
+   },
+   {
+    "type": "food",
+    "desc": "Select shared plates",
+    "price": "$5.25-$15.50"
+   },
+   {
+    "type": "food",
+    "desc": "Specialty nigiri",
+    "price": "$6.75-$8.75"
+   },
+   {
+    "type": "food",
+    "desc": "Specialty sashimi",
+    "price": "$10.25-$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "Maki and vegan maki",
+    "price": "$4.00-$11.00"
+   }
+  ],
+  "confidence": "high",
+  "verify_reason": null,
+  "venue_other_windows": [
+   "SUN 12:00-close happy_hour"
+  ],
+  "sources": [
+   "https://bluesushisakegrill.com/locations-home/nashville-fifth-and-broadway",
+   "https://www.bluesushisakegrill.com/locations/fifth-broadway",
+   "https://nashvilleguru.com/businesses/blue-sushi-sake-grill"
+  ]
+ },
+ {
+  "key": "ik-12498#1",
+  "set": "changed",
+  "venue": "Dog Haus - East Nashville (Biergarten)",
+  "address": "908 Main St., Nashville",
+  "official_site": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+  "days": [
+   "SUN"
+  ],
+  "start": "12:00",
+  "end": "19:00",
+  "area": "whole restaurant",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "50% off beer, wine and spirits",
+    "price": "$50% off"
+   },
+   {
+    "type": "food",
+    "desc": "50% off wings",
+    "price": "$50% off"
+   },
+   {
+    "type": "food",
+    "desc": "50% off onion strings",
+    "price": "$50% off"
+   },
+   {
+    "type": "food",
+    "desc": "50% off tenders",
+    "price": "$50% off"
+   },
+   {
+    "type": "food",
+    "desc": "50% off pickle chips",
+    "price": "$50% off"
+   }
+  ],
+  "confidence": "med",
+  "verify_reason": null,
+  "venue_other_windows": [
+   "MON,TUE,WED,THU,FRI,SAT 15:00-19:00 happy_hour"
+  ],
+  "sources": [
+   "https://locations.doghaus.com/locations/tn/nashville/908-main-st"
+  ]
+ },
+ {
+  "key": "ik-15614#0",
+  "set": "changed",
+  "venue": "JINYA Ramen Bar - Nashville",
+  "address": "415 11th Avenue N, Nashville",
+  "official_site": "https://www.jinyaramenbar.com/locations/nashville/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "15:00",
+  "end": "17:00",
+  "area": "whole restaurant",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "Edamame",
+    "price": "$3"
+   },
+   {
+    "type": "food",
+    "desc": "French Fries",
+    "price": "$3"
+   },
+   {
+    "type": "food",
+    "desc": "Nikuman (1 pc.)",
+    "price": "$3"
+   },
+   {
+    "type": "food",
+    "desc": "JINYA Bun (1 pc.)",
+    "price": "$3"
+   },
+   {
+    "type": "drink",
+    "desc": "Ramune soda",
+    "price": "$3"
+   },
+   {
+    "type": "food",
+    "desc": "Crispy Chicken (5 pcs.)",
+    "price": "$6"
+   },
+   {
+    "type": "food",
+    "desc": "Brussels Sprouts Tempura",
+    "price": "$6"
+   },
+   {
+    "type": "food",
+    "desc": "Salmon Poke Tacos (2 pcs.)",
+    "price": "$6"
+   },
+   {
+    "type": "drink",
+    "desc": "Sapporo Draft Beer",
+    "price": "$6"
+   },
+   {
+    "type": "drink",
+    "desc": "Daily Featured Wine (Red, White, Sparkling)",
+    "price": "$6"
+   },
+   {
+    "type": "food",
+    "desc": "Pork Gyoza (6 pcs.)",
+    "price": "$9"
+   },
+   {
+    "type": "food",
+    "desc": "Takoyaki (Octopus Balls)",
+    "price": "$9"
+   },
+   {
+    "type": "drink",
+    "desc": "Lycheetini cocktail",
+    "price": "$9"
+   }
+  ],
+  "confidence": "high",
+  "verify_reason": null,
+  "venue_other_windows": [],
+  "sources": [
+   "https://www.jinyaramenbar.com/menu/tn/nashville/happy_hour",
+   "https://www.jinyaramenbar.com/locations/nashville/",
+   "https://nashvilleguru.com/businesses/jinya-ramen-bar"
+  ]
+ },
+ {
+  "key": "ik-12245#0",
+  "set": "changed",
+  "venue": "Live Oak",
+  "address": "1522 Demonbreun Street, Nashville",
+  "official_site": "https://liveoaknashville.com/",
+  "days": [
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "11:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Tito's Vodka",
+    "price": "$6"
+   },
+   {
+    "type": "drink",
+    "desc": "Desnuda Tequila",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "Domestic bottles",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "Jell-O Shots",
+    "price": "$3"
+   },
+   {
+    "type": "drink",
+    "desc": "Busch Light cans",
+    "price": "$4"
+   },
+   {
+    "type": "drink",
+    "desc": "Fireball",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "Rumple Minze",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "Chica Chida",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "PBR cans",
+    "price": "$4"
+   },
+   {
+    "type": "drink",
+    "desc": "Espresso Tini Shots",
+    "price": "$5"
+   },
+   {
+    "type": "drink",
+    "desc": "32oz draft beer",
+    "price": "$5"
+   }
+  ],
+  "confidence": "med",
+  "verify_reason": null,
+  "venue_other_windows": [],
+  "sources": [
+   "https://liveoaknashville.com/menu",
+   "https://nashvilleguru.com/businesses/live-oak",
+   "https://www.instagram.com/thelocalnash/",
+   "https://www.instagram.com/liveoaknashville/"
+  ]
+ },
+ {
+  "key": "ik-9357#0",
+  "set": "changed",
+  "venue": "Philippe Chow - Nashville",
+  "address": "209 10th Avenue South, Nashville",
+  "official_site": "https://www.philippechow.com/nashville/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:30",
+  "end": "18:00",
+  "area": "bar",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Martini; Margarita",
+    "price": "$11"
+   },
+   {
+    "type": "drink",
+    "desc": "Espresso Martini",
+    "price": "$13"
+   },
+   {
+    "type": "drink",
+    "desc": "Old Fashioned; Featured Cocktail",
+    "price": "$14"
+   },
+   {
+    "type": "drink",
+    "desc": "Select sparkling, rose, white and red wine",
+    "price": "$10"
+   },
+   {
+    "type": "drink",
+    "desc": "Select beer",
+    "price": "$6"
+   },
+   {
+    "type": "food",
+    "desc": "Philippe's Chicken Satay",
+    "price": "$13"
+   },
+   {
+    "type": "food",
+    "desc": "Philippe's Beef Satay",
+    "price": "$11"
+   },
+   {
+    "type": "food",
+    "desc": "Salt & Pepper Calamari",
+    "price": "$12"
+   },
+   {
+    "type": "food",
+    "desc": "Lettuce Wraps (chicken $9, beef $13)",
+    "price": "$9"
+   },
+   {
+    "type": "food",
+    "desc": "Dumplings (vegetable $10, chicken $11, pork $11)",
+    "price": "$10"
+   },
+   {
+    "type": "food",
+    "desc": "Crispy Vegetable Spring Rolls",
+    "price": "$9"
+   }
+  ],
+  "confidence": "high",
+  "verify_reason": null,
+  "venue_other_windows": [],
+  "sources": [
+   "https://www.philippechow.com/nashville-menu/",
+   "https://nashvilleguru.com/businesses/philippe-chow",
+   "https://www.newschannel5.com/talk-of-the-town/philippe-chow-rolls-out-upscale-chinese-happy-hour-menu"
+  ]
+ },
+ {
+  "key": "nv-silo-920#1",
+  "set": "changed",
+  "venue": "Silo",
+  "address": "920 Division Street, Nashville",
+  "official_site": "https://www.silogulch.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "22:00",
+  "end": "23:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Draft beer + slice",
+    "price": 8
+   },
+   {
+    "type": "drink",
+    "desc": "Red wine feature + slice",
+    "price": 8
+   },
+   {
+    "type": "drink",
+    "desc": "White wine feature + slice",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "Whipped feta",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "Calamari",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "Brussels sprouts",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "verify_reason": null,
+  "venue_other_windows": [
+   "MON,TUE,WED,THU,FRI,SAT,SUN 14:00-18:00 happy_hour"
+  ],
+  "sources": [
+   "https://www.silogulch.com/",
+   "https://nashvilleguru.com/businesses/silo-gulch"
+  ]
+ },
+ {
+  "key": "ik-16869#0",
+  "set": "fixed",
+  "venue": "Mr. J's Original - Nashville",
+  "address": "45 Hermitage Avenue, Nashville",
+  "official_site": "https://www.mrjsoriginal.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Beer or Ranch Water (Dinner Drinks)",
+    "price": "$3.50"
+   },
+   {
+    "type": "food",
+    "desc": "Fried Pickles (with Ranch)",
+    "price": "$7"
+   },
+   {
+    "type": "food",
+    "desc": "Chicken Quesadilla",
+    "price": "$13"
+   },
+   {
+    "type": "food",
+    "desc": "Short Rib Quesadilla",
+    "price": "$14"
+   },
+   {
+    "type": "food",
+    "desc": "Cheeseburger Fries (Loaded Fries)",
+    "price": "$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "Fried Chicken Fries (Loaded Fries)",
+    "price": "$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "2 Chocolate Cookies and Vanilla Ice Cream",
+    "price": "$9"
+   }
+  ],
+  "confidence": "low",
+  "verify_reason": "The venue's specials page no longer gives days or times",
+  "venue_other_windows": [],
+  "sources": [
+   "https://www.mrjsoriginal.com/menu",
+   "https://mrjsoriginal.com/menus/dinner-specials?location=mr-js-original"
+  ]
+ },
+ {
+  "key": "ik-16870#0",
+  "set": "fixed",
+  "venue": "Mr. J's Original - Franklin",
+  "address": "330 Mayfield Drive, D4, Franklin",
+  "official_site": "https://mrjsoriginal.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "close",
+  "area": null,
+  "kind": "special",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Beer or Ranch Water",
+    "price": "$3.50"
+   },
+   {
+    "type": "food",
+    "desc": "Fried Pickles with ranch",
+    "price": "$7"
+   },
+   {
+    "type": "food",
+    "desc": "Chicken Quesadilla",
+    "price": "$13"
+   },
+   {
+    "type": "food",
+    "desc": "Short Rib Quesadilla",
+    "price": "$14"
+   },
+   {
+    "type": "food",
+    "desc": "Cheeseburger Fries",
+    "price": "$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "Fried Chicken Fries",
+    "price": "$12.50"
+   },
+   {
+    "type": "food",
+    "desc": "2 Chocolate Cookies & Vanilla Ice Cream",
+    "price": "$9"
+   }
+  ],
+  "confidence": "low",
+  "verify_reason": "The venue's specials page no longer gives days or times",
+  "venue_other_windows": [],
+  "sources": [
+   "https://www.mrjsoriginal.com/menu#dinner",
+   "https://mrjsoriginal.com/menus/dinner-specials?location=mr-js-original"
+  ]
+ },
+ {
+  "key": "nv-the-gumbo-bros-505#0",
+  "set": "fixed",
+  "venue": "The Gumbo Bros",
+  "address": "505 12th Avenue South, Nashville",
+  "official_site": "https://www.thegumbobros.com/",
+  "days": [
+   "MON",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$6 select drafts",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$6 well liquor",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$6 house wine",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "$9 hurricanes and frozen drinks",
+    "price": 9
+   },
+   {
+    "type": "food",
+    "desc": "$5 bites: red beans and rice, chicken and sausage gumbo, fried pickles, fried okra",
+    "price": 5
+   },
+   {
+    "type": "food",
+    "desc": "$10 bites: debris fries, crawfish queso",
+    "price": 10
+   },
+   {
+    "type": "food",
+    "desc": "Mon only: $1 wings",
+    "price": 1
+   },
+   {
+    "type": "drink",
+    "desc": "Wed only: buy one get one wine glasses",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Fri only: $16 burger with a draft",
+    "price": 16
+   }
+  ],
+  "confidence": "med",
+  "verify_reason": null,
+  "venue_other_windows": [
+   "TUE 11:00-close happy_hour"
+  ],
+  "sources": [
+   "https://www.thegumbobros.com/menu-2-1-1",
+   "https://nashvilleguru.com/businesses/gumbo-bros"
+  ]
+ },
+ {
+  "key": "nv-lola-spanish-restaurant-and-bar-4401#0",
+  "set": "fixed",
+  "venue": "Lola Spanish Restaurant and Bar",
+  "address": "4401 Murphy Rd, Nashville",
+  "official_site": "https://www.lolanashville.com",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "18:00",
+  "area": "bar",
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Ginger soda (non-alcoholic)",
+    "price": 6
+   },
+   {
+    "type": "drink",
+    "desc": "Surely non-alc sparkling white wine",
+    "price": 8
+   },
+   {
+    "type": "drink",
+    "desc": "Paloma Almave (non-alcoholic)",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "Sgt. Pink Peppercorn (non-alcoholic)",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "Ghia Spritz",
+    "price": 8
+   },
+   {
+    "type": "drink",
+    "desc": "Best Day Brewing non-alc beer",
+    "price": 5
+   },
+   {
+    "type": "drink",
+    "desc": "Old Fashioned",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "Margarita",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "Cosmo",
+    "price": 10
+   },
+   {
+    "type": "drink",
+    "desc": "Mini Lola Martini",
+    "price": 5
+   },
+   {
+    "type": "drink",
+    "desc": "Rotating lager",
+    "price": 5
+   },
+   {
+    "type": "drink",
+    "desc": "Wines: Glup Glup (Garnacha), Dona Flor Vinho Verde, Sol Real Rose, Chic Barcelona Cava Brut",
+    "price": 9
+   },
+   {
+    "type": "food",
+    "desc": "Deviled eggs",
+    "price": 6
+   },
+   {
+    "type": "food",
+    "desc": "Papas bravas",
+    "price": 7
+   },
+   {
+    "type": "food",
+    "desc": "Spanish antipasto",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "Golden beets",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "verify_reason": null,
+  "venue_other_windows": [],
+  "sources": [
+   "https://www.lolanashville.com/menu-",
+   "https://www.lolanashville.com"
+  ]
+ },
+ {
+  "key": "nv-lyra-935#0",
+  "set": "fixed",
+  "venue": "Lyra",
+  "address": "935 W Eastland Ave, Nashville",
+  "official_site": "https://lyranashville.com/",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT"
+  ],
+  "start": "17:00",
+  "end": "18:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "$8 hummus",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 baba ghanoush",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 fatayer",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 fatteh",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$6 za'atar french fries",
+    "price": 6
+   },
+   {
+    "type": "food",
+    "desc": "$4 man'oushe",
+    "price": 4
+   },
+   {
+    "type": "drink",
+    "desc": "$7 cocktails",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$7 draft beers",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$6 house wine by the glass",
+    "price": 6
+   }
+  ],
+  "confidence": "low",
+  "verify_reason": null,
+  "venue_other_windows": [],
+  "sources": [
+   "https://lyranashville.com/s/Happy-Hour-Spring-2025.pdf",
+   "https://lyranashville.com/"
+  ]
+ },
+ {
+  "key": "ik-10507#0",
+  "set": "fixed",
+  "venue": "Present Tense",
+  "address": "509 Houston St, Nashville",
+  "official_site": "https://www.liveinthepresenttense.com/eat",
+  "days": [
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "16:00",
+  "end": "17:00",
+  "area": null,
+  "kind": "happy_hour",
+  "deals": [],
+  "confidence": "low",
+  "verify_reason": "The venue's page gives the times but no days",
+  "venue_other_windows": [],
+  "sources": [
+   "https://www.liveinthepresenttense.com/eat"
+  ]
+ }
+]

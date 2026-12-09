@@ -50,8 +50,14 @@ its coverage line, Surprise me, the empty state, the feedback context line) read
 inKind cards keep their badge and inKind button; non-inKind cards have neither, and their grid row's K column is
 blank. The footer's venue and window counts are the whole file.
 
-**Status** (v2.6, 2026-11-04): **all 7 core zones are done**, so the Day Grid's "so far" line is gone. 154
-non-inKind venues with a happy hour sit next to the 159 inKind ones (313 venues, 377 windows in all).
+**Status** (v2.9, 2026-12-08): **all 7 core zones are done**, so the Day Grid's "so far" line is gone. 149
+non-inKind venues with a happy hour sit next to 180 inKind ones (329 venues, 368 windows in all). The December
+re-check (fix37) re-opened every window's source, ran the closure check on every non-inKind venue and pulled inKind's
+roster again; the zone table below is as of v2.6.
+
+**inKind as of v2.9** (roster pulled 2026-12-08): 180 partners in the metro (one left, 22 joined, two of them already
+listed as non-inKind venues). **139 windows** (101 happy hour, 34 special, 4 lunch). **70** have a happy hour, **103**
+were checked and have none, **7** have only a special or lunch window.
 
 | Zone run | Block run | Added in the run | Non-inKind in the zone now | Their happy-hour windows |
 |---|---|---|---|---|
@@ -128,7 +134,8 @@ and not-added file sit beside them. The hood rules they share live in `data-src/
 - `og-preview.png` — the 1200x627 link-preview image (Open Graph / LinkedIn), a real
   screenshot of the NOW view taken with `?now=2026-10-27T17:30` (re-taken in v1.20 for the new subtitle and card
   lines, and in v1.21 for the Blue Coast removal: light theme, storage cleared, referral bar dismissed, the v1.12 framing;
-  last re-taken from the live v2.6 site, all 7 zones: Live now 192).
+  re-taken from the live v2.6 site, all 7 zones: Live now 192; last re-taken in v2.9 from the local v2.9 preview: Live
+  now 188).
 - `inkind-referral-qr.svg` — the QR for the inKind referral link, shown on desktop only.
 - `data-src/` — provenance: per-batch research JSON and the generator scripts. The raw inKind
   pulls are not published (removed 2026-10-29), so the scripts that read them need a fresh pull to re-run. Read-only history, not used at runtime. `data-src/refresh-20261023/`
@@ -446,7 +453,11 @@ research batches, the merge script, the hood script and the merge report).
    named `MAP_SEAM_EXCEPTIONS` list in `tests/windows.test.js`, with a reason, rather than a
    redrawn polygon. A hood chip only appears once one of its venues has a happy hour
    (computed at load); there is no list of hidden hoods to maintain.
-5. Cadence: monthly. Next due around **2026-11-23**. Still by hand; automate nothing yet.
+5. Cadence: monthly. The December re-check (fix37, 2026-12-08) is the worked example of a re-check of everything
+   already listed: `data-src/refresh-20261205/` (`BRIEF-recheck.md` for the six zone agents, `BRIEF-retry-chrome.md`
+   for what the fetch tools couldn't read, `BRIEF-banner-chrome.md` for the closure check's Google banners,
+   `BRIEF-spotcheck.md` for the spot check, and the scripts that build the `-corr` chain). Next due around
+   **2027-01-08**. Still by hand; automate nothing yet.
 
 ## Development
 

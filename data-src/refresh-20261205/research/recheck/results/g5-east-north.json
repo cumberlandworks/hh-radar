@@ -1,0 +1,2924 @@
+{
+ "group": "g5-east-north",
+ "checked_at": "2026-12-08",
+ "venues": [
+  {
+   "id": "ik-7491",
+   "name": "312 Pizza Company",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials",
+     "quote": "Happy hour (2 PM to 6 PM): $3 off menu cocktails, $2 off drafts, $2 off wine by the glass (listed Mon Dec 14, Thu Dec 10, Fri Dec 11)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials",
+     "quote": "Wednesday, December 9: Happy hour (2 PM to close): $3 off menu cocktails, $2 off drafts, $2 off wine by the glass",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials",
+     "quote": "Every Monday (4 PM to 9 PM): 25% off pizza, dine-in or carryout",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 3,
+     "result": "same",
+     "source_opened": "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials",
+     "quote": "Every Thursday (11 AM to 9 PM): $10 12\" cheese pizzas and $19 deep dish cheese pizzas",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 4,
+     "result": "same",
+     "source_opened": "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials",
+     "quote": "Sunday Dec 13 (11 AM to 9 PM): $5 drafts, 20% off pizza, $2 off slices, Bucket of Beer special",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://312pizzaco.com/",
+    "new_hours": null,
+    "quote": "11 AM to 10 PM Fri and Sat; 11 AM to 9 PM Sun, Mon, Wed, Thu (Tuesday not listed)"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Sunday deal appears on the Dec 13 calendar entry only, not labeled every Sunday (same as October)."
+  },
+  {
+   "id": "ik-12961",
+   "name": "Bad Idea",
+   "windows": [],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://www.badideanashville.com/",
+    "quote": "Page mentions no happy hour or specials; links only Menu and Wine List pages"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Only the home page was opened."
+  },
+  {
+   "id": "ik-12500",
+   "name": "Bad-Ass Breakfast Burritos - East Nashville (Biergarten)",
+   "windows": [],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://www.badassbreakfastburritos.com/",
+    "quote": "East Nashville - Pickup at Dog Haus, 908 Main St; no happy hour or specials listed"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Site lists East Nashville only as pickup at Dog Haus."
+  },
+  {
+   "id": "ik-18202",
+   "name": "Bag Lady's Fry Joint",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.bagladys.com/our-menu",
+     "quote": "Daily: 3-6 PM and 9-10 PM; all day Wednesday and Sunday; buy one get the second half off",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://www.bagladys.com/our-menu",
+     "quote": "Daily: 3-6 PM and 9-10 PM",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://www.bagladys.com/visit",
+     "quote": "Wednesdays and Sundays: Happier Hour ALL DAY.",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 3,
+     "result": "same",
+     "source_opened": "https://www.bagladys.com/visit",
+     "quote": "Wednesdays and Sundays: Happier Hour ALL DAY.",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "changed",
+    "source": "https://www.bagladys.com/visit",
+    "new_hours": {
+     "MON": [
+      [
+       "11:00",
+       "20:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "11:00",
+       "20:00"
+      ]
+     ],
+     "WED": [
+      [
+       "11:00",
+       "20:00"
+      ]
+     ],
+     "THU": [
+      [
+       "11:00",
+       "20:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "11:00",
+       "20:00"
+      ]
+     ]
+    },
+    "quote": "Sunday - Thursday: 11 AM - 8 PM; Friday - Saturday: 11 AM - 10 AM [sic, read as 10 PM]"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Sunday close now 20:00 (radar had 16:00). Fri-Sat line on the page reads '11 AM - 10 AM', treated as a typo for 10 PM (unchanged)."
+  },
+  {
+   "id": "nv-barrel-proof-1010",
+   "name": "Barrel Proof",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://www.barrelproofnash.com/menu",
+     "quote": "HAPPY HOUR EVERY DAY 4-6PM ... MONDAY - ALL DAY HAPPY HOUR",
+     "new": {
+      "days": [
+       "TUE",
+       "WED",
+       "THU",
+       "FRI",
+       "SAT",
+       "SUN"
+      ],
+      "start": "16:00",
+      "end": "18:00",
+      "area": null,
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "$7 mini frozen margaritas",
+        "price": "$7"
+       },
+       {
+        "type": "drink",
+        "desc": "$7 daiquiris",
+        "price": "$7"
+       },
+       {
+        "type": "drink",
+        "desc": "$7 old fashioneds",
+        "price": "$7"
+       },
+       {
+        "type": "drink",
+        "desc": "$7 scotch highballs",
+        "price": "$7"
+       }
+      ]
+     },
+     "what_changed": "Menu now says Monday is ALL DAY happy hour (no deals or times itemized, likely the same $7 drinks); the 4-6PM daily window is otherwise unchanged. Window shown here is Tue-Sun 16:00-18:00; Monday needs a separate all-day window (open to close).",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "changed",
+    "source": "https://www.barrelproofnash.com/menu",
+    "new_hours": {
+     "MON": [
+      [
+       "11:00",
+       "01:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "11:00",
+       "01:00"
+      ]
+     ],
+     "WED": [
+      [
+       "11:00",
+       "01:00"
+      ]
+     ],
+     "THU": [
+      [
+       "11:00",
+       "01:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "11:00",
+       "02:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "11:00",
+       "02:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "11:00",
+       "01:00"
+      ]
+     ]
+    },
+    "quote": "Sun-thurs 11am - 1am. fri & sat 11am-2am; kitchen 'til 1am. Everyday."
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Radar hours had Mon-Thu opening 16:00 and Fri/Sat closing 01:00."
+  },
+  {
+   "id": "nv-beyond-the-edge-112",
+   "name": "Beyond The Edge",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.beyondtheedge.net/",
+     "quote": "Happy Hour 2:00pm - 6:00pm (Monday through Friday)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://www.beyondtheedge.net/",
+     "quote": "2 FOR 1 YAZOOS 6-11pm  TRIVIA TIME @ 7:00 (Tuesday)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://www.beyondtheedge.net/",
+     "quote": "2 FOR 1 DRAFTS 6:00-11:00pm (Thursday)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 3,
+     "result": "same",
+     "source_opened": "https://www.beyondtheedge.net/",
+     "quote": "2 FOR 1 BEER ALL DAY! (Sunday)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 4,
+     "result": "couldnt_load",
+     "source_opened": "https://docs.google.com/document/d/1Xefr42tOMcbAv1rjceFdZ1iUtPMZVXzB/edit?usp=sharing&ouid=113023358665780565588&rtpof=true&sd=true",
+     "quote": "",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://docs.google.com/document/d/1Xefr42tOMcbAv1rjceFdZ1iUtPMZVXzB/edit?usp=sharing&ouid=113023358665780565588&rtpof=true&sd=true",
+       "what": "loaded but showed only the title 'BTE BEER MENU' and Google Docs chrome, no body text"
+      },
+      {
+       "url": "https://www.beyondtheedge.net/",
+       "what": "home page loads; shows no late-night happy hour text"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.beyondtheedge.net/",
+    "new_hours": null,
+    "quote": "OPEN 7 DAYS A WEEK 11am-3am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Window 0: home page confirms days/time but gives no deal wording; the 2-for-1 beers and wells wording could not be re-read (beverage-menu doc would not load). Page also says open at 10AM Sat and Sun during football season."
+  },
+  {
+   "id": "ik-18503",
+   "name": "Butcher & Bee",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "https://butcherandbee.com/nashville",
+    "new_hours": null,
+    "quote": "Mon-Thu dinner 5pm-9:30pm; Fri 5-10pm; Sat brunch 10am-2pm, dinner 5-10pm; Sun brunch 10am-2pm, dinner 5-9:30pm"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://butcherandbee.com/nashville",
+    "quote": "No happy hour or specials mentioned in the page text read (first 100k of a very long page)"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Only one page fetched; page is huge and only the first part was read."
+  },
+  {
+   "id": "nv-butchertown-hall-1416",
+   "name": "Butchertown Hall",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.butchertownhall.com/s/NEWHappyWeb.pdf",
+     "quote": "HAPPY HOUR 4P-6P SUN-FRI; house salsas 5, queso sm 8 / lg 12, chips & guac 9, brisket nachos 14, fries 5, tacos two 10 / three 14, buns 12, Girl Dinner 21",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "changed",
+    "source": "https://www.butchertownhall.com/",
+    "new_hours": {
+     "MON": [
+      [
+       "16:00",
+       "21:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "16:00",
+       "21:00"
+      ]
+     ],
+     "WED": [
+      [
+       "16:00",
+       "21:00"
+      ]
+     ],
+     "THU": [
+      [
+       "16:00",
+       "21:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "11:00",
+       "15:00"
+      ],
+      [
+       "16:00",
+       "22:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "10:00",
+       "15:00"
+      ],
+      [
+       "16:00",
+       "22:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "10:00",
+       "15:00"
+      ],
+      [
+       "16:00",
+       "20:00"
+      ]
+     ]
+    },
+    "quote": "Dinner Mon-Thu 4-9, Fri-Sat 4-10, Sun 4-8; Brunch Fri 11-3, Sat-Sun 10-3"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Hours: radar has Fri/Sat/Sun as one continuous range; the site shows brunch and dinner separately with a 15:00-16:00 gap. Happy hour PDF read as an image; all items and prices match."
+  },
+  {
+   "id": "nv-cafe-roze-1115",
+   "name": "Cafe Roze",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.caferoze.com/menus",
+     "quote": "Salt & Spirit Happy Hour runs Monday through Friday, 4:00 PM to 6:00 PM; martinis $9, prosecco $7, Lambrusco $8, oysters $2, crudite $5, fries $3",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": "https://www.caferoze.com/menus",
+     "tried": [
+      {
+       "url": "https://www.caferoze.com",
+       "what": "home page loads, no happy hour text (hours only)"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/cafe-roze",
+       "what": "same days/times/prices as radar (last confirmed 10/27/26)"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.caferoze.com",
+    "new_hours": null,
+    "quote": "Monday through Sunday | 8am-10pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Venue's own menus page confirms the window, so confidence can move off guide-only."
+  },
+  {
+   "id": "nv-cherries-839",
+   "name": "Cherries",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://cherriesnashville.com/menu",
+     "quote": "Happy hour Daily until 8pm; $8 cocktails, $6 house wines, $4 cold snack, guac $8, wings $11, fajita tacos $10",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://cherriesnashville.com/menu",
+     "quote": "Happy hour Daily until 8pm; same deals and prices",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://cherriesnashville.com/menu",
+    "new_hours": null,
+    "quote": "Mon-Thu 4pm-11pm; Fri 4pm-12am; Sat 1pm-12am; Sun 1pm-11pm (page table garbled, matched by layout)"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Start times are the opening times; page posts only 'until 8pm'."
+  },
+  {
+   "id": "ik-11920",
+   "name": "Close Company - Nashville",
+   "windows": [],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://www.closecompanybar.com/",
+    "quote": "Page lists no happy hour or specials; Nashville menu PDF (cover page only readable) shows none"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Opened home page and the Nashville mobile menu PDF; PDF page read was a cover graphic."
+  },
+  {
+   "id": "nv-crazy-gnome-brewery-1005",
+   "name": "Crazy Gnome Brewery",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/crazy-gnome-brewery",
+     "quote": "Happy hour Wednesday through Friday, 4:00pm to 7:00pm, with $5 pints (last confirmed 10/28/26)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "http://www.cgbrewing.com/",
+       "what": "loads (hours Wed-Thu 4-10pm, Fri-Sun noon-10pm) but page text shows no happy hour; text was truncated"
+      },
+      {
+       "url": "search",
+       "what": "one search snippet lists a different 4-6pm 'Community Hour' ($8 cocktails, $4 select beers) on a Nashville Guru East Nashville page, likely another venue"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "http://www.cgbrewing.com/",
+    "new_hours": null,
+    "quote": "Wed-Thurs: 4-10pm; Fri-Sun: Noon-10pm; Monday - Tues: Closed"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Guide-only confirmation; the brewery's own site shows no happy hour text, so the window rests on Guru alone (confirmed 10/28/26)."
+  },
+  {
+   "id": "ik-12498",
+   "name": "Dog Haus - East Nashville (Biergarten)",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+     "quote": "50% OFF Beer, Wine and Spirits; Wings; Onion strings; Tenders; Pickle Chips. Monday - Saturday: 3PM - 7PM",
+     "new": {
+      "days": [
+       "MON",
+       "TUE",
+       "WED",
+       "THU",
+       "FRI",
+       "SAT"
+      ],
+      "start": "15:00",
+      "end": "19:00",
+      "area": "whole restaurant",
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "50% off beer, wine and spirits",
+        "price": "50% off"
+       },
+       {
+        "type": "food",
+        "desc": "50% off wings",
+        "price": "50% off"
+       },
+       {
+        "type": "food",
+        "desc": "50% off onion strings",
+        "price": "50% off"
+       },
+       {
+        "type": "food",
+        "desc": "50% off tenders",
+        "price": "50% off"
+       },
+       {
+        "type": "food",
+        "desc": "50% off pickle chips",
+        "price": "50% off"
+       }
+      ]
+     },
+     "what_changed": "deals changed from $1 off sliders/$2 off draft & wine/$2 off shareables/$3 off cocktails/$3 off wings to 50% off beer, wine and spirits, wings, onion strings, tenders and pickle chips; days and times same",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "changed",
+     "source_opened": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+     "quote": "50% OFF Beer, Wine and Spirits; Wings; Onion strings; Tenders; Pickle Chips. Sunday: 12PM - 7PM",
+     "new": {
+      "days": [
+       "SUN"
+      ],
+      "start": "12:00",
+      "end": "19:00",
+      "area": "whole restaurant",
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "50% off beer, wine and spirits",
+        "price": "50% off"
+       },
+       {
+        "type": "food",
+        "desc": "50% off wings",
+        "price": "50% off"
+       },
+       {
+        "type": "food",
+        "desc": "50% off onion strings",
+        "price": "50% off"
+       },
+       {
+        "type": "food",
+        "desc": "50% off tenders",
+        "price": "50% off"
+       },
+       {
+        "type": "food",
+        "desc": "50% off pickle chips",
+        "price": "50% off"
+       }
+      ]
+     },
+     "what_changed": "deals changed to 50% off beer, wine and spirits, wings, onion strings, tenders and pickle chips; days and times same",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "changed",
+    "source": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+    "new_hours": {
+     "MON": [
+      [
+       "11:00",
+       "23:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "11:00",
+       "23:00"
+      ]
+     ],
+     "WED": [
+      [
+       "11:00",
+       "23:00"
+      ]
+     ],
+     "THU": [
+      [
+       "11:00",
+       "23:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "11:00",
+       "02:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "08:00",
+       "02:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "08:00",
+       "23:00"
+      ]
+     ]
+    },
+    "quote": "Friday 11:00 AM - 2:00 AM; Saturday 8:00 AM - 2:00 AM; others unchanged"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Page links doghaus.com/menu/happy-hour/ (Learn More), not opened."
+  },
+  {
+   "id": "nv-dukes-1000",
+   "name": "Duke's",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.dukesbarnashville.com/",
+     "quote": "Monday thru Friday noon til 7pm: draft beer and well drinks $1 off",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://www.dukesbarnashville.com/",
+     "quote": "$7 beer and shot specials all day, everyday",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.dukesbarnashville.com/",
+    "new_hours": null,
+    "quote": "Open every day of the year, noon - 3am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "ik-15734",
+   "name": "E+ROSE - East Nashville",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "https://eandrose.com/locations.html",
+    "new_hours": null,
+    "quote": "East Nashville (4720 Gallatin Pike): Daily, 7:00 am to 5:00 pm"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://eandrose.com/locations.html",
+    "quote": "Locations page lists no happy hour or specials"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "eandrosewellness.com now 301-redirects to eandrose.com."
+  },
+  {
+   "id": "ik-15727",
+   "name": "E+ROSE - Germantown",
+   "windows": [],
+   "hours": {
+    "result": "changed",
+    "source": "https://eandrose.com/locations.html",
+    "new_hours": {
+     "MON": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "WED": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "THU": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "07:00",
+       "16:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "08:00",
+       "16:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "08:00",
+       "16:00"
+      ]
+     ]
+    },
+    "quote": "Germantown: Monday to Friday 7:00 am to 4:00 pm; Saturday and Sunday 8:00 am to 4:00 pm"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://eandrose.com/locations.html",
+    "quote": "Locations page lists no happy hour or specials"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Close moved 17:00 to 16:00 every day."
+  },
+  {
+   "id": "ik-16864",
+   "name": "ELEVEN11",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/eleven-eleven",
+     "quote": "Happy hour Wednesday, Thursday, Sunday 5:00 PM to 1:00 AM, $11.11 cocktail menu (Guru last confirmed 10/29/26)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://eleven11nashville.com/",
+       "what": "loads: bar open Wed-Sun 5pm-1am; no happy hour text"
+      },
+      {
+       "url": "https://eleven11nashville.com/menu.html",
+       "what": "loads; menus are images, no readable happy hour text"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://eleven11nashville.com/",
+    "new_hours": null,
+    "quote": "BAR OPEN - WED - SUN 5pm-1am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Guide-only window: venue site and menu images show no readable happy hour, so venue_source stays null. Single-source (Guru confirmed 10/29/26)."
+  },
+  {
+   "id": "ik-18504",
+   "name": "Fancypants",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "https://www.wearefancypants.com/",
+    "new_hours": null,
+    "quote": "Thursday to Sunday 5pm to 10pm"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://www.wearefancypants.com/",
+    "quote": "No happy hour or specials on the page"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "ik-20756",
+   "name": "Fishmonger - Neuhoff",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "https://fishmongergroup.com/",
+    "new_hours": null,
+    "quote": "Neuhoff: Monday 4-9; Tuesday-Thursday 12-9; Friday-Saturday 12-10; Sunday 12-9"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://fishmongergroup.com/",
+    "quote": "No happy hour or specials listed for Neuhoff"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "nv-folk-823",
+   "name": "Folk",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://www.goodasfolk.com/menu",
+     "quote": "Apero Hour: Available Every Day from 5:00 pm - 6:00 pm; Marinated olives 4; Chicken wings, chili, dill, garlic 12",
+     "new": {
+      "days": [
+       "MON",
+       "TUE",
+       "WED",
+       "THU",
+       "FRI",
+       "SAT",
+       "SUN"
+      ],
+      "start": "17:00",
+      "end": "18:00",
+      "area": null,
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "food",
+        "desc": "Pepperoni Pizza sticks $4",
+        "price": "$4"
+       },
+       {
+        "type": "food",
+        "desc": "New York slice $4",
+        "price": "$4"
+       },
+       {
+        "type": "food",
+        "desc": "Marinated olives $4",
+        "price": "$4"
+       },
+       {
+        "type": "food",
+        "desc": "Giardiniera $4",
+        "price": "$4"
+       },
+       {
+        "type": "food",
+        "desc": "Gildas $8",
+        "price": "$8"
+       },
+       {
+        "type": "food",
+        "desc": "Broccoli, caesar, parmesan, sesame $8",
+        "price": "$8"
+       },
+       {
+        "type": "food",
+        "desc": "Chicken wings, chili, dill, garlic $12",
+        "price": "$12"
+       },
+       {
+        "type": "drink",
+        "desc": "$4 draft beer: Wiseacre Tiny Bomb Pilsner, Living Waters Kolsch",
+        "price": "$4"
+       },
+       {
+        "type": "drink",
+        "desc": "$10 cocktails: Apertivo Spritz, Vermouth Spritz, Amaro Spritz, Cafe Apertivo, Martini (gin or vodka)",
+        "price": "$10"
+       },
+       {
+        "type": "drink",
+        "desc": "$10 wine by the glass: Domini del Leone Pinot Grigio, Corvina +",
+        "price": "$10"
+       }
+      ]
+     },
+     "what_changed": "added marinated olives $4; removed dates 'nduja lime $8; wings now 'chili, dill, garlic' $12 (was chili, hot honey); page says every day and contact page hours now read Sun-Wed, so Monday looks open",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://www.goodasfolk.com/contact",
+       "what": "Apero Hour (Happy Hour): Nightly 5:00pm - 6:00pm"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "changed",
+    "source": "https://www.goodasfolk.com/contact",
+    "new_hours": {
+     "MON": [
+      [
+       "17:00",
+       "21:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "17:00",
+       "21:00"
+      ]
+     ],
+     "WED": [
+      [
+       "17:00",
+       "21:00"
+      ]
+     ],
+     "THU": [
+      [
+       "17:00",
+       "22:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "17:00",
+       "22:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "17:00",
+       "22:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    "quote": "Sunday - Wednesday: 5:00pm - 9:00pm Thursday - Saturday: 5:00pm - 10:00pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Hours line literally says Sunday - Wednesday, which includes Monday (radar has Monday closed). Page does not mention Monday separately, so verify Monday."
+  },
+  {
+   "id": "nv-game-terminal-201",
+   "name": "Game Terminal",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/game-terminal",
+     "quote": "Game Terminal Happy Hours Mon-Fri 3:00pm-7:00pm; draft beer $4-$5, canned beer $8, cocktails $9-$11, jello shots $3 (confirmed 10/20/26)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://gameterminal.com/menus/",
+       "what": "loads, but the happy hour menu is an image (Holiday-Special-Menu-26.jpg), text unreadable"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://gameterminal.com/menus/",
+    "new_hours": null,
+    "quote": "Monday Closed; Tue-Thu 3:00 PM - 10:00 PM; Fri 3:00 PM - 12:00 AM; Sat 11:00 AM - 1:00 AM; Sun 11:00 AM - 10:00 PM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Guru lists Mon-Fri but the bar is closed Monday, so Tue-Fri stands. Venue image not readable; the window rests on Guru."
+  },
+  {
+   "id": "nv-garage-sale-bar-east-nashville-747",
+   "name": "Garage Sale Bar East Nashville",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "http://www.garagesalebar.com/happyhour",
+     "quote": "Monday-Friday | 3-6 PM; 1/2 off food; $8 beer + shot specials",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "http://www.garagesalebar.com/",
+    "new_hours": null,
+    "quote": "Mon-Thurs 11AM - 12AM; Fri 11 AM - 2AM; Sat 10 AM - 2AM; Sun 10 AM - 12AM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "ik-13246",
+   "name": "Germantown Cafe",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://germantowncafe.com/",
+     "quote": "Happy Hour: Mon-Fri 3:30-6:30pm in bar | Sat 7:30-9pm",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://nashvilleguru.com/businesses/germantown-cafe",
+       "what": "Tue-Fri 3:30-6:30 bar area; $7 cocktails, $7 wines, $4 beer, food $7-$25 (confirmed 10/23/26)"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://germantowncafe.com/",
+     "quote": "Happy Hour: Mon-Fri 3:30-6:30pm in bar",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://nashvilleguru.com/businesses/germantown-cafe",
+       "what": "Guru still says Monday 3:30-9:00 PM; official site says 6:30 end (kept)"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://germantowncafe.com/",
+     "quote": "Sat 7:30-9pm",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://nashvilleguru.com/businesses/germantown-cafe",
+       "what": "Guru says Saturday 7:30-9:30 PM; official site says 9pm end (kept)"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://germantowncafe.com/",
+    "new_hours": null,
+    "quote": "Mon-Fri 11am-9pm; Sat 9am-3pm and 5pm-9pm; Sun 9am-3pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Official site gives no deals; prices rest on Guru (10/23/26). Guru disagrees on Monday end (21:00) and Saturday end (21:30), as before."
+  },
+  {
+   "id": "nv-germantown-pub-708",
+   "name": "Germantown Pub",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
+     "quote": "Tuesday Dec 8 and Wednesday Dec 9, Happy Hour 3 to 6 PM: 1/2 off well liquors, 1/2 off select draft beers, BOGO well tequila margarita, BOGO vodka lemon drop, BOGO well whiskey green tea shot, $8.95 for 6 wings; same on Monday Dec 14",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://www.thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
+     "quote": "Friday Dec 11, 'Start Your Weekend Early' happy hour 2 to 6 PM: half off well liquors and half off select draft beers",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.thegermantownpub.com/",
+    "new_hours": null,
+    "quote": "Sunday through Thursday 11:00 AM - 10:00 PM; Friday and Saturday 11:00 AM - 12:00 AM"
+   },
+   "no_hh": null,
+   "watch_answer": "Current posted week is Tue Dec 8 to Mon Dec 14, 2026 (page: https://www.thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials). Happy hour 3-6 PM Mon (Dec 14), Tue, Wed with half off wells and select drafts, BOGO well tequila margarita / vodka lemon drop / well whiskey green tea shot, 6 wings $8.95; Friday 2-6 PM half off wells and select drafts only. No Thursday Dec 10 entry is posted. Both windows match the radar. Also posted (not on the radar): $8 beer and shot specials daily, Wednesday trivia 7-9 PM with half off drafts and cans, Fri/Sat 9 PM-12 AM late-night liquor specials, Sat/Sun boozy brunch 11-3 with $5 mimosas and Bloody Marys.",
+   "closure_sign": null,
+   "notes": "Radar Mon-Wed window now shows Monday as the week's Dec 14 entry; Thursday has no happy hour posted this week."
+  },
+  {
+   "id": "ik-11135",
+   "name": "Grandpa Bar",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.grandpabar.com/menus",
+     "quote": "Happy Hour 3-6PM; cocktails 9 each; red, white, rose or bubbles 8; Coors Banquet 'Stubbies' 4 (menu image)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://static.wixstatic.com/media/ccedb8_62821f0a05e6492f8d42de049b18faa1~mv2.jpg",
+       "what": "happy hour menu image fetched and read visually"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.grandpabar.com/",
+    "new_hours": null,
+    "quote": "Mon & Tues CLOSED | Wed & Thurs 3pm - 10pm | Fri & Sat 10am - Midnight | Sun 10am - 10pm"
+   },
+   "no_hh": null,
+   "watch_answer": "Read it: the happy hour image on https://www.grandpabar.com/menus (wixstatic 1_edited.jpg) says 'Happy Hour 3-6PM' with cocktails $9 each (Candy Dish espresso martini, Boozy Berry lemonade, Plastic Furniture Cover margarita, Socks & Sandals highball), red/white/rose/bubbles $8, Coors Banquet 'Stubbies' $4. Items and prices match the radar. The image gives no days, so Wed-Sun stays the open-day inference (home page hours: Mon and Tue closed).",
+   "closure_sign": null,
+   "notes": "Menus page text itself still has only the image (alt text is a filename)."
+  },
+  {
+   "id": "nv-henrietta-red-1200",
+   "name": "Henrietta Red",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://henriettared.com/s/HRBeverageBook1002.pdf",
+     "quote": "HAPPY HOUR | 5-6PM EVERY DAY; oyster $2 each; cocktails $10 each; Cava 7; White, Red, and Rose 7; Rotating Draft 7",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": "https://www.henriettared.com/contactus",
+     "tried": [
+      {
+       "url": "https://www.henriettared.com/contactus",
+       "what": "Happy Hour: Tuesday - Sunday: 5pm - 6pm; WE ARE CLOSED MONDAYS"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.henriettared.com/contactus",
+    "new_hours": null,
+    "quote": "Dinner Tuesday - Saturday 5 - 10pm; Sunday 5 - 9pm; Brunch Saturday & Sunday 10am - 2pm; closed Mondays"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "nv-lockeland-table-1520",
+   "name": "Lockeland Table",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "http://lockelandtable.com",
+     "quote": "Community Hour: Monday - Saturday, 4:00 p.m.-6:00 p.m.; snacks, drinks and kids menus available; no prices listed",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "http://lockelandtable.com",
+    "new_hours": null,
+    "quote": "Mon-Wed 4 pm - 9 pm; Thu-Sat 4 pm - 10 pm; Closed Sundays (footer says Mon-Sat 4-10)"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Site's footer says 4-10 Mon-Sat while the hours section says Mon-Wed to 9; kept the hours section."
+  },
+  {
+   "id": "ik-12246",
+   "name": "Love & Exile",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://do615.com/events/weekly/wed/happy-hour-at-love-and-exile-1753390204",
+     "quote": "tuesday - friday / 4-6pm: 1/2 off wine by the glass; 1/2 off draft beer (page header also says 'Every Wednesday | 4 pm - 6 pm')",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": "https://www.loveandexile.bar/menu",
+     "tried": [
+      {
+       "url": "https://www.loveandexile.bar/menu",
+       "what": "Venue banner: DAILY HAPPY HOUR | All Night Monday | 4pm - 6pm, Tuesday - Friday (no deals or prices listed)"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://do615.com/events/weekly/wed/happy-hour-at-love-and-exile-1753390204",
+     "quote": "Monday, all night: 2 for 1 mimosas",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": "https://www.loveandexile.bar/menu",
+     "tried": [
+      {
+       "url": "https://www.loveandexile.bar/menu",
+       "what": "Venue banner: All Night Monday (no deals listed)"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://do615.com/events/weekly/wed/happy-hour-at-love-and-exile-1753390204",
+     "quote": "ALL WEEKEND (saturday & sunday): campo bravo margarita or paloma blanco 7, reposado 8, select beers 3, wells 5, wines 5, vermouths 6, bruschetta 7, chips & queso 5, trio 14",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://www.loveandexile.bar/menu",
+       "what": "Venue banner says only '2 for 1 mimosas ALL DAY SATURDAY & SUNDAY'; no priced list"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.loveandexile.bar/menu",
+    "new_hours": null,
+    "quote": "Monday 4 pm - 10 pm; Tue-Thu 4 pm - 12 am; Friday 4 pm - 1 am; Saturday 12 pm - 1 am; Sunday 12 pm - 10 pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Venue banner confirms the Mon and Tue-Fri times but lists no deals. The weekend window's priced list is on the Do615 page only; the venue banner shows 2-for-1 mimosas for the weekend, so the weekend deals are worth a venue check. Do615 page is internally inconsistent (header says Wednesday only)."
+  },
+  {
+   "id": "nv-lyra-935",
+   "name": "Lyra",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://static1.squarespace.com/static/644b09713009f80c939c008c/t/678fe8458c3a0e0e74a07a78/1737484357715/Happy+Hour+Spring+2025.pdf",
+     "quote": "Happy Hour Monday - Saturday 5-6; Hummus 8, Baba Ghanoush 8, Fatayer 8, Fatteh 8, Za'atar French Fries 6, Man'oushe 4",
+     "new": {
+      "days": [
+       "MON",
+       "TUE",
+       "WED",
+       "THU",
+       "FRI",
+       "SAT"
+      ],
+      "start": "17:00",
+      "end": "18:00",
+      "area": null,
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "food",
+        "desc": "Hummus / Aleppo oil $8",
+        "price": "$8"
+       },
+       {
+        "type": "food",
+        "desc": "Baba ghanoush / labneh / roasted tomato $8",
+        "price": "$8"
+       },
+       {
+        "type": "food",
+        "desc": "Fatayer / chard / onion / feta $8",
+        "price": "$8"
+       },
+       {
+        "type": "food",
+        "desc": "Fatteh / spiced butter / chickpea / tahini labneh $8",
+        "price": "$8"
+       },
+       {
+        "type": "food",
+        "desc": "Za'atar French fries / ghee / garlic toum $6",
+        "price": "$6"
+       },
+       {
+        "type": "food",
+        "desc": "Man'oushe $4",
+        "price": "$4"
+       }
+      ]
+     },
+     "what_changed": "Only the Spring 2025 PDF exists; it shows food only. The $7 cocktails, $7 draft beers and $6 house wine on the radar are not on the PDF or the home page. Days and time unchanged.",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://lyranashville.com/",
+       "what": "home page: Happy Hour Monday through Saturday, 5pm-6pm; links the Spring 2025 PDF"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://lyranashville.com/",
+    "new_hours": null,
+    "quote": "Monday-Thursday 5pm-9pm; Friday-Saturday 5pm-10pm; Sunday Closed"
+   },
+   "no_hh": null,
+   "watch_answer": "Only the Spring 2025 happy hour PDF exists. The venue home page (https://lyranashville.com/) still links /s/Happy-Hour-Spring-2025.pdf (Monday-Saturday 5-6, food items only: hummus/baba/fatayer/fatteh $8, za'atar fries $6, man'oushe $4, no drink prices), and a web search found no 2026 happy hour menu.",
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "nv-martha-my-dear-2503",
+   "name": "Martha My Dear",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "http://www.marthasnashville.com/",
+     "quote": "Happy Hour Daily! $10 Cocktails, $2 off Wine, $1 off Beer",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "http://www.marthasnashville.com/",
+    "new_hours": null,
+    "quote": "DAILY 5PM-1AM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Venue site now confirms the deals and daily days itself but posts no happy hour times; the 17:00-19:00 window is still from Guru."
+  },
+  {
+   "id": "ik-15711",
+   "name": "Nashville Barrel Company - HQ",
+   "windows": [],
+   "hours": {
+    "result": "changed",
+    "source": "https://nashvillebarrelco.com/",
+    "new_hours": {
+     "MON": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "WED": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "THU": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "09:00",
+       "18:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "10:00",
+       "18:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "10:00",
+       "17:00"
+      ]
+     ]
+    },
+    "quote": "HQ / The Distillery: Mon-Thu 9am-6pm; Fri 9am-6pm; Sat 10am-6pm; Sun 10am-5pm"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://nashvillebarrelco.com/",
+    "quote": "Page mentions no happy hour or specials (only tasting experiences)"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Fri and Sat close moved 19:00 to 18:00 for HQ."
+  },
+  {
+   "id": "nv-neighbors-germantown-313",
+   "name": "Neighbors (Germantown)",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/neighbors-germantown",
+     "quote": "Happy hour Monday through Friday, 3:00 pm to 7:00 pm; half off bottled and draft beers, pilsners, well drinks, seltzers, and house wines (confirmed 10/23/26)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://neighborsnashville.com/german-town/",
+       "what": "loads but only the page title came through; no happy hour or hours text"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Guide-only; the venue's page returned no usable text, so venue_source stays null. Guru wording now says 'pilsners' where the radar says 'pitchers'."
+  },
+  {
+   "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+   "name": "Noble's Kitchen & Beer Hall (East)",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "quote": "Mon Dec 14, Tue Dec 8, Fri Dec 11: 11:00 AM - 6:00 PM Happy Hour 2-4-1 Wells, Wine, & Drafts",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "quote": "Wednesday, December 9, 11:00 AM - 3:00 AM: ALL DAY Happy Hour 2-4-1 Wells, Wine, & Drafts",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "quote": "Monday Dec 14, 6:00 PM - 3:00 AM: 2-4-1 Wells",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 3,
+     "result": "same",
+     "source_opened": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "quote": "Tuesday Dec 8, 6:00 PM - 3:00 AM: $5 Shots of Fernet & $3 Miller Lite Drafts",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 4,
+     "result": "same",
+     "source_opened": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "quote": "Thursday Dec 10, 6:00 PM - 2:00 AM: Milagro Silver Shot-$7 | Reposado- $9 | Anejo-$10",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 5,
+     "result": "same",
+     "source_opened": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "quote": "Saturday Dec 12, 11:00 AM - 2:00 AM: $19 Coors Light buckets | $7.50 Modelo steins | $22 domestic buckets",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 6,
+     "result": "same",
+     "source_opened": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "quote": "Sunday Dec 13, 11:00 AM - 6:00 PM: $22 domestic buckets",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 7,
+     "result": "same",
+     "source_opened": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "quote": "Sunday Dec 13, 11:00 AM - 2:00 AM: $7.50 milagro shots",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://east.noblesbeerhall.com/",
+    "new_hours": null,
+    "quote": "11:00 AM - 2:00 AM, Sun, Mon, Tue, Wed, Thur, Fri, Sat"
+   },
+   "no_hh": null,
+   "watch_answer": "Posted week now is Tue Dec 8 to Mon Dec 14, 2026 (https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour). Every one of the 8 windows matches the schedule posted now: Mon/Tue/Fri 11-6 2-4-1 wells, wine, drafts (Mon Dec 14, Tue Dec 8, Fri Dec 11); Wed Dec 9 all day 2-4-1; Mon 6pm-3am 2-4-1 wells; Tue 6pm-3am $5 Fernet shots and $3 Miller Lite; Thu 6pm-2am Milagro shots $7/$9/$10; Sat 11-2am $19 Coors Light buckets, $7.50 Modelo steins, $22 domestic buckets; Sun 11-6 $22 domestic buckets and 11-2am $7.50 Milagro shots. Only the evening end times differ slightly from 'close' (Mon/Tue to 3 AM, others 2 AM), while hours say 2 AM daily.",
+   "closure_sign": null,
+   "notes": "Wednesday Dec 9 listed to 3:00 AM; hours page says 2 AM nightly."
+  },
+  {
+   "id": "ik-19731",
+   "name": "Noir Kitchen & Cocktails",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.thelocalround.com/venue/noir-kitchen-cocktails",
+     "quote": "Happy hour at Noir Kitchen & Cocktails runs 2-6 PM every day; 2-for-1 lemon drops, Don Julio shots, Hennessy shots, margaritas; half off appetizers; Tuesday $3 tacos 2-6 PM",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://noironmain.com/",
+       "what": "loads; says only 'Noir's happy hour specials bring you refreshing cocktails, beer, and wine at great prices'; no days, times or happy hour menu link"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://noironmain.com/",
+    "new_hours": null,
+    "quote": "Sun 10 AM-11 PM; Mon-Thu 11 AM-11 PM; Fri 11 AM-12 AM; Sat 10 AM-12 AM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Guide-only; venue site confirms a happy hour exists but gives no times or deals."
+  },
+  {
+   "id": "ik-20004",
+   "name": "Pearl Diver",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://pearldivernashville.com/specials",
+     "quote": "Dec 8-14: Happy Hour 4-6pm Tue, Wed, Thu, Fri and Mon Dec 14: half-price menu cocktails, $3 draft beers, $20 beer pitchers, $6 chips & pico or shoestring fries, $8 Tijuana fries or nachos, $10 single MacDiver or mojo pork sandwich",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://pearldivernashville.com/specials",
+     "quote": "Wing Wednesday (Dec 9): 75 cent wings, six-wing minimum",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://pearldivernashville.com/",
+    "new_hours": null,
+    "quote": "Sunday 2 pm-midnight; Mon-Thu 4 pm-midnight; Friday 4 pm-1 am; Saturday 2 pm-1 am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Wing Wednesday now seen on two different weeks (Oct 21 and Dec 9), so it looks recurring. Homepage text also says happy hour 4-6pm with half-price cocktails, $3 drafts, $20 pitchers, food $6-$10."
+  },
+  {
+   "id": "nv-plane-jane-1315",
+   "name": "Plane Jane",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.planejanebar.com/",
+     "quote": "Happy Hour: All Day Tuesdays",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://www.planejanebar.com/",
+     "quote": "Wednesday to Saturday 5pm - 7pm",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://www.planejanebar.com/",
+     "quote": "Sunday 3pm - 7-pm [sic]",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.planejanebar.com/",
+    "new_hours": null,
+    "quote": "Tues.-Thurs: 5pm-12am; Friday: 5pm-2am; Saturday: 5pm-2am; Sunday: 3pm-10pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "No deals posted on the page."
+  },
+  {
+   "id": "nv-reunion-105",
+   "name": "Reunion",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.reunionnashville.com/bar",
+     "quote": "Happy Hour: Every Monday - Friday 2pm - 7pm",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.reunionnashville.com/bar",
+    "new_hours": null,
+    "quote": "MONDAY through THURSDAY 2 P.M. - 2 A.M.; FRIDAY 2 P.M. - 2 A.M.; SATURDAY & SUNDAY 11 A.M. - 2 A.M."
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "No deals posted (drink and food menus linked, not opened)."
+  },
+  {
+   "id": "ik-11987",
+   "name": "Riddim N Spice",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "https://riddimnspice.com",
+    "new_hours": null,
+    "quote": "Mon-Wed 11:00 AM-8:00 PM; Thu-Sat 11:00 AM-10:00 PM; Sun 11:00 AM-3:00 PM"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://riddimnspice.com",
+    "quote": "No happy hour or specials mentioned"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "nv-sedona-taphouse-1120",
+   "name": "Sedona Taphouse",
+   "windows": [
+    {
+     "index": 0,
+     "result": "couldnt_load",
+     "source_opened": "https://sedonataphouse.com/locations/nashville-tn/",
+     "quote": "",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://sedonataphouse.com/locations/nashville-tn/",
+       "what": "HTTP 520 Unknown Status (tried the location page twice)"
+      },
+      {
+       "url": "https://sedonataphouse.com/menu/nashville-tennessee",
+       "what": "HTTP 520 Unknown Status"
+      },
+      {
+       "url": "https://sedonataphouse.com/wp-content/uploads/2019/01/HappyHourMenu_Nashville_3.17.26.pdf",
+       "what": "HTTP 520 Unknown Status"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "couldnt_load",
+    "source": "https://sedonataphouse.com/locations/nashville-tn/",
+    "new_hours": null,
+    "quote": "HTTP 520 on two tries"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "All three Sedona URLs returned HTTP 520; send to a browser agent."
+  },
+  {
+   "id": "nv-sidecar-bar-1318",
+   "name": "Sidecar Bar",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://sidecarbarnash.com/drinks",
+     "quote": "Happy hour: Monday through Friday, 4PM to 7PM; $2 OFF WINES, WELLS & DRAFTS",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://sidecarbarnash.com",
+    "new_hours": null,
+    "quote": "MONDAY-WEDNESDAY 4PM-MIDNIGHT; THURSDAY 4PM-1AM; FRIDAY 4PM-2AM; SATURDAY 11AM-2AM; SUNDAY 11AM-MIDNIGHT"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "ik-7261",
+   "name": "Slim & Husky's - Nashville/Buchanan Arts District",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "https://slimandhuskys.com/location/911-buchanan-st/",
+    "new_hours": null,
+    "quote": "Mon-Thu 11am-9pm; Fri-Sat 11am-11pm (online orders only after 9 PM); Sun 11am-9pm"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://slimandhuskys.com/location/911-buchanan-st/",
+    "quote": "No happy hour listed. Only deal: 'Get a husky at slim prices on $12 Tuesday'"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Location page mentions a '$12 Tuesday' husky special with no times or item detail; home page did not mention it. Not entered as a window (no hours or price detail)."
+  },
+  {
+   "id": "nv-smokers-abbey-604",
+   "name": "Smokers Abbey",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://smokersabbey.com/",
+     "quote": "Weekdays Open-5pm: 2 for 1 draft beers & $1 off cans",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://smokersabbey.com/",
+     "quote": "Sunday: $1 off craft & domestic cans; Make it a double +$3 on all wells",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Sunday has no posted time (same as before)."
+  },
+  {
+   "id": "nv-sonnys-patio-pub-and-refuge-1322",
+   "name": "Sonny's Patio Pub & Refuge",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/sonnys",
+     "quote": "Weekday happy hour (Mon-Fri, 3:00-6:00pm): $6 Sonny's Selects, $5 draft beer, $4 wines by the glass, $5 good mood food (confirmed 10/27/26)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://www.sonnysnashville.com/",
+       "what": "loads; no happy hour text; links /dailyspecials and /brunch"
+      },
+      {
+       "url": "https://www.sonnysnashville.com/dailyspecials",
+       "what": "loads; specials are images (SPP daily specials fall 2026 web.png), text unreadable"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/sonnys",
+     "quote": "Weekend happy hour (Sat & Sun, 10:00am-2:00pm): $6 mimosas, $6 spritzes, $6 Bloody Marys",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://www.sonnysnashville.com/dailyspecials",
+       "what": "specials are images, text unreadable"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.sonnysnashville.com/",
+    "new_hours": null,
+    "quote": "Monday-Thursday 11am-11pm; Friday 11am-1am; Saturday 10am-1am; Sunday 10am-11pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Guide-only; venue specials page is an image I could not read, so no venue_source. Guru also lists Tuesday all-day Tequila Tuesday ($6 margaritas, $6 beer, half-off tacos), not on the radar."
+  },
+  {
+   "id": "nv-streetcar-taps-and-garden-germantown-1325",
+   "name": "Streetcar Taps and Garden (Germantown)",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "http://germantown.streetcartaps.com/specials",
+     "quote": "Tuesday Dec 8, Wednesday Dec 9, Thursday Dec 10, Friday Dec 11, Monday Dec 14: Happy Hour! 03:00 PM - 06:00 PM",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": {
+      "from": "2026-12-08",
+      "to": "2026-12-14"
+     },
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://nashvilleguru.com/businesses/streetcar-taps-and-garden-germantown",
+       "what": "Mon-Fri 3-6pm: half-priced drafts, $5 Garden Maggies, $5 espresso martinis, $10 wines, $10 wings (confirmed 10/26/26)"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "changed",
+    "source": "http://germantown.streetcartaps.com/",
+    "new_hours": {
+     "MON": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "WED": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "THU": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "11:00",
+       "23:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "11:00",
+       "23:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ]
+    },
+    "quote": "Mon-Thu 11:00 AM - 10:00 PM; Fri, Sat 11:00 AM - 11:00 PM; Sun 11:00 AM - 10:00 PM"
+   },
+   "no_hh": null,
+   "watch_answer": "Specials page (http://germantown.streetcartaps.com/specials) now shows 5 dated entries: Tue Dec 8, Wed Dec 9, Thu Dec 10, Fri Dec 11 and Mon Dec 14, each 'Happy Hour!' 03:00 PM - 06:00 PM, no deals listed. That is Mon-Fri 3-6, matching the radar window. Deals still rest on Nashville Guru (confirmed 10/26/26).",
+   "closure_sign": null,
+   "notes": "Hours: Fri/Sat close moved 00:00 to 23:00 on the home page."
+  },
+  {
+   "id": "nv-tailor-620",
+   "name": "Tailor",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/tailor-nashville",
+     "quote": "Happy hour Thursday through Sunday, starts 4:30 PM, in the Living Room; full bar with rotating seasonal bar snacks (confirmed 10/21/26)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "http://www.tailornashville.com",
+       "what": "loads; no happy hour text; says '4:30 PM: Living Room Open', dining 5:00-10:00 PM"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "http://www.tailornashville.com",
+    "new_hours": null,
+    "quote": "4:30 PM: Living Room Open; 5:00 PM - 10:00 PM; footer: Thu 6:00PM - 10:30PM through Sun"
+   },
+   "no_hh": null,
+   "watch_answer": "Tailor's own site (http://www.tailornashville.com) does not mention a happy hour. It says the Living Room opens 4:30 PM and dinner runs 5:00-10:00 PM (last reservation 8:30), but its footer lists Thu-Sun 6:00PM-10:30PM, so the site contradicts itself. Nashville Guru (confirmed 10/21/26) still lists happy hour Thu-Sun from 4:30 PM in the Living Room with no prices. No venue source for the happy hour found.",
+   "closure_sign": null,
+   "notes": "Hours kept as 16:30-22:00 (Living Room open 4:30, dining to 10 PM); footer reads 18:00-22:30, unresolved."
+  },
+  {
+   "id": "ik-10968",
+   "name": "The Amsterdamian",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://theamsterdamian.com/menu",
+     "quote": "Happy Hour Sun-Thu 5pm-7pm; Espresso Martini $8, Old Fashioned $8, Margarita $8, Cabernet $7, Sauvignon Blanc $7, Heineken $4, Snack Mix $3",
+     "new": {
+      "days": [
+       "SUN",
+       "MON",
+       "TUE",
+       "WED",
+       "THU"
+      ],
+      "start": "17:00",
+      "end": "19:00",
+      "area": "bar",
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "Bartender's Weekly Special $7",
+        "price": "$7"
+       },
+       {
+        "type": "drink",
+        "desc": "Espresso Martini $8",
+        "price": "$8"
+       },
+       {
+        "type": "drink",
+        "desc": "Old Fashioned $8",
+        "price": "$8"
+       },
+       {
+        "type": "drink",
+        "desc": "Margarita $8",
+        "price": "$8"
+       },
+       {
+        "type": "drink",
+        "desc": "Cabernet Sauvignon $7",
+        "price": "$7"
+       },
+       {
+        "type": "drink",
+        "desc": "Sauvignon Blanc $7",
+        "price": "$7"
+       },
+       {
+        "type": "drink",
+        "desc": "Montucky Cold Snack + well whiskey or tequila $9",
+        "price": "$9"
+       },
+       {
+        "type": "drink",
+        "desc": "Montucky Cold Snack $3",
+        "price": "$3"
+       },
+       {
+        "type": "drink",
+        "desc": "Heineken $4",
+        "price": "$4"
+       },
+       {
+        "type": "food",
+        "desc": "Snack Mix $3",
+        "price": "$3"
+       }
+      ]
+     },
+     "what_changed": "days TUE-FRI -> SUN-THU; Friday dropped, Sunday and Monday added; toasties $8 removed; added bartender's weekly special $7, Montucky Cold Snack $3, Montucky + well whiskey/tequila $9, snack mix $3",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Area 'bar' kept from the radar; menu page does not state an area. Sunday opens 16:00 so 17:00 start is reachable."
+  },
+  {
+   "id": "ik-11912",
+   "name": "The Authentique",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://the-authentique.com/",
+     "quote": "Happy hour (Tuesday to Thursday, 5:00 to 6:30 pm): House red, house white, house sparkling and house rose, $5 a glass",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://the-authentique.com/",
+     "quote": "Sweet or savory, half price every Wednesday",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://the-authentique.com/",
+    "new_hours": null,
+    "quote": "Tue-Thu 5-10 pm; Fri-Sat 5 pm-midnight; Sun-Mon closed"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "ik-14528",
+   "name": "The Fox Bar & Cocktail Club",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "https://www.thefoxnashville.com/",
+    "new_hours": null,
+    "quote": "Open daily, 5 PM to midnight"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://www.thefoxnashville.com/",
+    "quote": "No happy hour or specials mentioned; 'A Few Of Our Favorites' are not labeled specials"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "nv-the-goat-germantown-1220",
+   "name": "The Goat (Germantown)",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.lcgoat.com/locations/germantown/",
+     "quote": "Enjoy Happy Hour pricing 3PM - 6PM (every day); $6 house wines; $7 cocktails; all drafts $2 off. Menu PDF: EVERY DAY | 3PM-6PM; buffalo cauliflower 7.99, pizza rolls 8.99, fried green tomatoes 6.99, whipped feta 9.99, Brussels 8.99, Bianca/Dueling Pepperoni 11.99",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.lcgoat.com/locations/germantown/",
+    "new_hours": null,
+    "quote": "Every Day: 11:00am - 12:00am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "ik-19633",
+   "name": "The Grilled Cheeserie",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "http://www.grilledcheeserie.com/",
+    "new_hours": null,
+    "quote": "Open daily 11AM-9PM at 975 Main St, Suite 101"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "http://www.grilledcheeserie.com/",
+    "quote": "No happy hour or specials mentioned"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "ik-20285",
+   "name": "The Loading Dock",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://loadingdocknashville.com/",
+     "quote": "Grumpy Hour: WEEKDAYS 7-9 AM, free 8oz coffee with any breakfast order",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://loadingdocknashville.com/",
+    "new_hours": null,
+    "quote": "Monday through Friday 7 am to 4 pm; Weekends 8 am to 3 pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "nv-the-treehouse-1011",
+   "name": "The Treehouse",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/the-treehouse",
+     "quote": "The Treehouse Happy Hour Monday through Friday 4:00 to 6:00 p.m.; $8 cocktails, two-for-one beers, $8 house wine (confirmed 10/20/26)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://treehousenashville.com/",
+       "what": "403 Forbidden"
+      },
+      {
+       "url": "https://www.treehousenashville.com/",
+       "what": "403 Forbidden"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Guide-only; the venue's own site returned 403 twice so no venue_source."
+  },
+  {
+   "id": "nv-turkey-and-the-wolf-icehouse-800",
+   "name": "Turkey and The Wolf Icehouse",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://nashvilleguru.com/?p=175524",
+     "quote": "Happy hour Monday, Tuesday, Thursday, and Friday, 3:00 to 6:00 PM; Monday also an all-day industry happy hour (confirmed 11/18/26)",
+     "new": {
+      "days": [
+       "MON",
+       "TUE",
+       "THU",
+       "FRI"
+      ],
+      "start": "15:00",
+      "end": "18:00",
+      "area": null,
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "$10 frozen margaritas",
+        "price": "$10"
+       },
+       {
+        "type": "drink",
+        "desc": "$8 glasses of wine",
+        "price": "$8"
+       },
+       {
+        "type": "drink",
+        "desc": "Half-off wine bottles",
+        "price": "50% off"
+       },
+       {
+        "type": "drink",
+        "desc": "$6 Fernet and Montucky Cold Snacks combo",
+        "price": "$6"
+       }
+      ]
+     },
+     "what_changed": "Monday added to the 3-6 PM window (days TUE/THU/FRI -> MON/TUE/THU/FRI); Guru also mentions a Monday all-day industry happy hour (no details); deals unchanged",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "http://www.turkeyandthewolf.com/",
+       "what": "loads, but it is the New Orleans shop's site (hours Wed-Mon 11am-4pm, 504 phone); nothing on the Nashville Icehouse happy hour"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Guide-only; official_site on file is the New Orleans site, so it cannot confirm the Nashville window. Guru confirmed 11/18/26."
+  },
+  {
+   "id": "ik-17673",
+   "name": "Two Ten Jack",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.nashvillescene.com/food_drink/features/happiest-hours-a-roundup-of-swell-local-early-evening-deals/article_2682ea16-8ea7-11ec-a5c5-8774dee761ac.html",
+     "quote": "from 4 to 6 p.m. Monday through Thursday; edamame $3, tuna on crispy rice tots $5, shochu $5",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://www.twotenjack.com/",
+       "what": "loads but returns only the name (JS-only site)"
+      },
+      {
+       "url": "https://do615.com/events/weekly/wed/happy-hour-at-two-ten-jack-1572637049",
+       "what": "Happy Hour Monday - Thursday from 4:00pm - 6:00; header says 'Every Wednesday | 4 pm - 6 pm'; no prices"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Both sources are old (Scene Feb 2022, do615 2020); venue site unreadable. Window rests on those old listings only."
+  },
+  {
+   "id": "ik-16747",
+   "name": "T\u00edo Fun Taqueria!",
+   "windows": [],
+   "hours": {
+    "result": "same",
+    "source": "https://tiofun.com",
+    "new_hours": null,
+    "quote": "Monday Closed; Tue-Fri 11am-9pm; Sat-Sun 10:30am-9pm (Weekend Brunch 10:30a-3p)"
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "https://tiofun.com",
+    "quote": "No happy hour or specials mentioned"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  },
+  {
+   "id": "nv-up-down-nashville-927",
+   "name": "Up-Down Nashville",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "quote": "Monday: Select drink deals all day (confirmed 10/23/26)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "what": "venue page lists the specials but the day tabs came through empty, so days could not be matched there"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "quote": "Tuesday: $1 off Tennessee draft beer, all day",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "what": "venue page lists '$1 OFF Tennessee Beer on Tap'; days not matched"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "quote": "Wednesday: $3 domestic tall boys, all day",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "what": "venue page lists '$3 Domestic Tallboys'; days not matched"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 3,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "quote": "Friday: $2 pizza slices and 20 free tokens for the first 100 people, until 8:00 PM",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "what": "venue page lists '20 Free tokens $2 slices until 8pm'; days not matched"
+      }
+     ],
+     "gone_evidence": null
+    },
+    {
+     "index": 4,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "quote": "Sunday: $30 six-pack of domestic cans, all day",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "what": "venue page lists 'Six-Pack and A Pound: $30 For A Six-Pack Of Domestic Cans'; days not matched"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://updownarcadebar.com/nashville/",
+    "new_hours": null,
+    "quote": "Monday - Friday: 3:00pm - 3:00am; Saturday: 11:00am - 3:00am; Sunday: 11:00am - 3:00am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Venue page shows every special but not which day; Guru gives the days. Guru also lists Thu 10-cent tokens and Sat 2-for-1 tokens (token deals, not on the radar)."
+  },
+  {
+   "id": "ik-12588",
+   "name": "Van Leeuwen Ice Cream - Neuhoff",
+   "windows": [],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": {
+    "result": "still_none",
+    "window": null,
+    "source_opened": "http://vanleeuwenicecream.com/",
+    "quote": "Home page (www redirects to non-www) mentions no Neuhoff happy hour or specials"
+   },
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Brand site only; no location-specific page opened."
+  },
+  {
+   "id": "nv-von-elrods-beer-hall-and-kitchen-1004",
+   "name": "Von Elrod's Beer Hall & Kitchen",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://vonelrods.com/",
+     "quote": "Happy Hour (Wednesday to Friday, 3pm to 6pm): $5 1/2 Liter Steins, $5 Wines by the Glass, $5 Big Ass Cocktails, $5 Select Food",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://vonelrods.com/",
+     "quote": "$10 Big Stein Thursdays from 4pm-close",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "changed",
+    "source": "https://vonelrods.com/",
+    "new_hours": {
+     "WED": [
+      [
+       "15:00",
+       "22:00"
+      ]
+     ],
+     "THU": [
+      [
+       "15:00",
+       "22:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "11:00",
+       "22:00"
+      ]
+     ]
+    },
+    "quote": "Mon-Tue Closed; Wed-Thu 3PM-10PM; Fri-Sat 11AM-10PM; Sun 11AM-10PM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": "Hours: Thu close 00:00 -> 22:00; Fri and Sat now 11:00-22:00 (radar 10:00-00:00); Sun 11:00-22:00 (radar 10:00-21:00)."
+  },
+  {
+   "id": "nv-waldos-chicken-and-beer-germantown-1120",
+   "name": "Waldo's Chicken & Beer (Germantown)",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://waldoschicken.com/germantown",
+     "quote": "Happy Hour Daily, 3 pm to 6 pm: 2-4-1 Draft Beer + $5 Waldo-Ritas",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    },
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://waldoschicken.com/germantown",
+     "quote": "All day Tuesday and Sunday: happy hour pricing",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://waldoschicken.com/germantown",
+    "new_hours": null,
+    "quote": "Sunday through Thursday 11:00 AM to 9:00 PM; Friday and Saturday 11:00 AM to 10:00 PM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "notes": ""
+  }
+ ]
+}

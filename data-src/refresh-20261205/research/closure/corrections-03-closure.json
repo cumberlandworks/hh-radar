@@ -1,0 +1,50 @@
+[
+ {
+  "id": "nv-55-south-7031",
+  "remove": true,
+  "reason": "Google listing: \"Permanently closed\" (read 2026-12-08)",
+  "url": "https://www.google.com/search?q=55+South+7031+Executive+Center+Dr+Ste+101%2C+Brentwood%2C+TN+37027",
+  "why": "fix37 C3 closure check: Panel: Located in CityPark Brentwood."
+ },
+ {
+  "id": "ik-14442",
+  "temp_closed": {
+   "from": "2026-12-08",
+   "note": "Closed for the season (no reopening date posted)",
+   "source": "https://www.playdatenash.com/",
+   "seen": "2026-12-08"
+  },
+  "why": "the venue home page: \"CLOSED FOR THE SEASON\""
+ },
+ {
+  "id": "nv-weho-provisions-co-601",
+  "temp_closed": {
+   "from": "2026-12-07",
+   "note": "Temporarily closed to focus on TheMixRoom (no reopening date posted)",
+   "source": "https://wehoprovisionsco.com",
+   "seen": "2026-12-08"
+  },
+  "why": "the venue site: \"temporarily closed as of Monday, December 7th\""
+ },
+ {
+  "id": "nv-prime-proper-1000",
+  "venue_set": {
+   "hours_notes": "Bar opens at 4pm daily (venue site); the dining room opens at 5pm Sun-Thu and 4:30pm Fri-Sat. Google lists happy hours daily from 4pm."
+  },
+  "why": "C4: hours mismatch settled by the venue's own \"Bar opens at 4pm daily\""
+ },
+ {
+  "id": "nv-answer-132",
+  "venue_set": {
+   "hours_notes": "Opens at 4:15pm for the bar-top happy hour (Google listing, which also lists happy hours 4:15-6pm Mon-Sat); the venue's dinner starts at 4:30pm."
+  },
+  "why": "C4: hours mismatch settled by the Google listing (opens 4:15)"
+ },
+ {
+  "id": "nv-miel-restaurant-343",
+  "venue_set": {
+   "hours_notes": "The bar opens at 4:30pm Tue-Fri (Google listing, and the venue's bar page happy hour); the dining room opens at 5:30pm (venue site)."
+  },
+  "why": "C4: hours mismatch settled by the Google listing (opens 4:30 Tue-Fri)"
+ }
+]

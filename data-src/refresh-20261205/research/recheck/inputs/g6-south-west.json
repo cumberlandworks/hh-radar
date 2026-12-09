@@ -1,0 +1,6243 @@
+{
+ "group": "g6-south-west",
+ "venues": [
+  {
+   "id": "ik-13114",
+   "name": "360 Bistro",
+   "inkind": true,
+   "address": "6000 Tennessee 100, Suite 100",
+   "city": "Nashville",
+   "zip": "37205",
+   "official_site": "https://www.360bistro.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://www.360bistro.com/",
+   "recheck_hours_from": "https://www.360bistro.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:30",
+     "end": "17:30",
+     "area": "bar only",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Wines by the glass: Yves Duport Chardonnay, Arndorfer Zweigelt Rose, Palacio de Canedo Mencia",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Featured cocktails: \"Still\" Rich and Sexy, The Lumberjack",
+       "price": "$12"
+      },
+      {
+       "type": "drink",
+       "desc": "Well drinks: vodka, gin, bourbon, rum, tequila",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off all bottles or cans of beer",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "HH Smashburger: American cheese, caramelized onions, special sauce",
+       "price": "$19"
+      },
+      {
+       "type": "food",
+       "desc": "HH French Fries (add truffle $4)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Artisan Cheese Board: house jam, Marcona almonds, lavash",
+       "price": "$19"
+      },
+      {
+       "type": "food",
+       "desc": "Pimento Cheese Croquettes: fried pimento cheese, sweet chili sauce",
+       "price": "$10"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.360bistro.com/menus/happy-hour",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.360bistro.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.360bistro.com/menus/happy-hour",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "Official page today lists the full HH menu (previous pass only saw $8 wines): wines, $12 cocktails, $7 wells, $2 off beer, plus 4 food items. Page states \"Available 3:30-5:30 M-F at the bar and bar tables only.\" Homepage hours block also shows 3:30-5:30 Mon-Fri. Earlier checkle aggregator source not re-checked today."
+    }
+   ]
+  },
+  {
+   "id": "ik-13929",
+   "name": "51 North Taproom",
+   "inkind": true,
+   "address": "704 51st Avenue North",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://51northtaproom.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (med confidence): https://51northtaproom.com/",
+   "recheck_hours_from": "https://51northtaproom.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON"
+     ],
+     "start": "11:00",
+     "end": "23:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half price drafts, wine, and well drinks",
+       "price": "1/2 price"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://51northtaproom.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://51northtaproom.com/specials",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "Confirmed verbatim on official specials page via 3 independent fetches today (\"1/2 Price Drafts, Wine and Well Drinks\", 11:00 AM - 11:00 PM). Single-sourced only; no working secondary source found (Yelp/do615/Wheree/Sirved 403'd, Nashville Guru has no happy-hour content, Facebook unreachable content)."
+    },
+    {
+     "index": 1,
+     "kind": "special",
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 off all tacos",
+       "price": "-$2"
+      },
+      {
+       "type": "drink",
+       "desc": "Margaritas",
+       "price": "$5"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://51northtaproom.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://51northtaproom.com/specials",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "\"Taco Tuesday • $2 off ALL Tacos + Margs $5.00\", confirmed verbatim via 3 independent fetches. Downgraded corroborated from claimed true to false: no logged secondary source actually contains this content (Yelp 403, Nashville Guru confirmed to have zero specials/happy-hour info, others unreachable)."
+    },
+    {
+     "index": 2,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off draft beer, house wine & well liquor",
+       "price": "-$2"
+      },
+      {
+       "type": "drink",
+       "desc": "$3 domestic beers",
+       "price": "$3"
+      },
+      {
+       "type": "food",
+       "desc": "Smashburger",
+       "price": "$7"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://51northtaproom.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://51northtaproom.com/specials",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "Branded \"Happy Hour 3-6pm\" on Tue/Wed/Fri, confirmed verbatim via 3 independent fetches today. Corroborated downgraded to false: claimed secondary confirmation (Yelp/aggregator search synthesis) is not backed by any working, content-bearing source in checked_sources. CORRECTED SCOPE: original claim asserted this deal ran ALL DAY EVERYDAY on all 7 days; direct verification (3 fetches) shows it is stated only inside the Tue/Wed/Fri 3-6pm happy-hour box and the Sat/Sun all-day box. Monday's and Thursday's specials boxes contain no mention of domestics or smashburgers at all. Restricted here to the days/times actually verified. Merged from two separate windows (happy_hour discount + special domestics/smashburger) that shared this exact day/time span."
+    },
+    {
+     "index": 3,
+     "kind": "special",
+     "days": [
+      "WED"
+     ],
+     "start": "11:00",
+     "end": "23:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Mule of your choice",
+       "price": "$5"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://51northtaproom.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://51northtaproom.com/specials",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "\"Mule Wednesday • Mule of your choice $5.00\", confirmed verbatim via 3 independent fetches. Corroborated downgraded to false for same reason as Taco Tuesday above."
+    },
+    {
+     "index": 4,
+     "kind": "special",
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "23:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off local beer",
+       "price": "-$2"
+      },
+      {
+       "type": "drink",
+       "desc": "$10 off bottles of wine",
+       "price": "-$10"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://51northtaproom.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://51northtaproom.com/specials",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "\"Thirsty Thursday • -$2.00 OFF Local Beer | -$10.00 OFF Bottles of Wine\", confirmed verbatim via 3 independent fetches. Corroborated downgraded to false. Dropped the unverified 'Bushwhackers $8 ALL DAY' claim entirely (unconfirmed on official page, no accessible secondary source either)."
+    },
+    {
+     "index": 5,
+     "kind": "happy_hour",
+     "days": [
+      "SAT",
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off draft beer, house wine & well liquor",
+       "price": "-$2"
+      },
+      {
+       "type": "drink",
+       "desc": "$3 domestic beers",
+       "price": "$3"
+      },
+      {
+       "type": "food",
+       "desc": "Smashburger",
+       "price": "$7"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://51northtaproom.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://51northtaproom.com/specials",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "Weekend happy hour runs all day, confirmed verbatim (\"Happy Hour ALL DAY\") via 3 independent fetches. Corroborated downgraded to false. Removed the '$6 happy-hour snack menu' deal that was in the original claim: the specific item list (poutine, pimento-cheese crostini, cheesesteak slider, flatbread bites, nachos) does not appear anywhere on the official specials page, and the cited /menu/snacks URL returns HTTP 404 (not merely blocked) -- this detail looks fabricated and is dropped rather than shipped. Confirmed verbatim: Saturday and Sunday boxes both explicitly say \"$3 Domestics and $7 Smashburgers ALL DAY EVERYDAY\" (3 independent fetches, consistent). This is the only pairing where 'ALL DAY EVERYDAY' phrasing is actually present on the page. Merged from two separate windows (happy_hour discount + special domestics/smashburger) that shared this exact day/time span."
+    },
+    {
+     "index": 6,
+     "kind": "special",
+     "days": [
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Mimosas",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Bloody Marys",
+       "price": "$7"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://51northtaproom.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://51northtaproom.com/specials",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "\"$5 Mimosas & $7 Bloody Marys\" as part of Sunday Brunch & Happy Hour, confirmed verbatim via 3 independent fetches. Correctly marked single-sourced in the original claim; unchanged here."
+    }
+   ]
+  },
+  {
+   "id": "ik-17561",
+   "name": "Alla Vita - Nashville",
+   "inkind": true,
+   "address": "523 Houston Street",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://allavitanashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://allavitanashville.com/",
+   "recheck_hours_from": "https://allavitanashville.com/",
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "ik-20519",
+   "name": "Anatolia Turkish",
+   "inkind": true,
+   "address": "48 White Bridge Pike",
+   "city": "Nashville",
+   "zip": "37205",
+   "official_site": "http://www.anatolia-restaurant.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (med confidence): http://www.anatolia-restaurant.com/; https://www.opentable.com.mx/r/anatolia-turkish-restaurant-nashville",
+   "recheck_hours_from": "http://www.anatolia-restaurant.com/",
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "nv-answer-132",
+   "name": "answer.",
+   "inkind": false,
+   "address": "132 46th Avenue North",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.answerrestaurant.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.answerrestaurant.com/",
+   "recheck_hours_from": "https://www.answerrestaurant.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "16:15",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$6 bar snacks: hummus, potatoes, dip, pretzels, shishitos and more",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 draft beer",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 cocktail (changes weekly)",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 wine (red, white, rose or prosecco)",
+       "price": 6
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.answerrestaurant.com/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.answerrestaurant.com/s/HH-2020-n8bf.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.answerrestaurant.com/",
+     "guide_only": false,
+     "confidence": "low",
+     "last_verified": "2026-11-04",
+     "notes": "Bar top seating only, from 4:15, before the 4:30 dinner opening. Deals from the venue's 2020 happy-hour menu (file last updated March 2025), still linked from its site."
+    }
+   ],
+   "watch": "Pre-2026 menu (watchlist: \"HH Menu 2020 to Print\" PDF) AND hours mismatch (happy hour MON-SAT 16:15-18:00 vs posted opening 16:30). Look for a newer happy-hour menu, and re-read the posted opening hours and the happy-hour times together."
+  },
+  {
+   "id": "nv-bartaco-2526",
+   "name": "bartaco",
+   "inkind": false,
+   "address": "2526 12th Avenue South",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://bartaco.com/location/nashville-tn/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "Google listing 2026-11-04",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://bartaco.com/location/nashville-tn/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://bartaco.com/location/nashville-tn/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "High tide happy hour at the bar, weekdays 3-6pm. Deals not posted. The venue also says Mon-Thu it includes the last 1.5 hours before close, but no closing time is posted, so that part is not listed."
+    }
+   ]
+  },
+  {
+   "id": "nv-bastion-434",
+   "name": "Bastion",
+   "inkind": false,
+   "address": "434 Houston St",
+   "city": "Nashville",
+   "zip": "37203",
+   "official_site": "http://www.bastionnashville.com",
+   "hours": {
+    "MON": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.bastionnashville.com/bigbar",
+   "recheck_hours_from": "https://www.bastionnashville.com/bigbar",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "17:00",
+     "end": "19:00",
+     "area": "bar",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://www.bastionnashville.com/bigbar",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.bastionnashville.com/bigbar",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Big Bar. Deals not posted."
+    }
+   ]
+  },
+  {
+   "id": "ik-11583",
+   "name": "Blue Coast Burrito - Nashville West Shopping Center",
+   "inkind": true,
+   "address": "6800 Charlotte Pike, Suite 106",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://bluecoastburrito.com/",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (med confidence): https://bluecoastburrito.com/locations/nashville-west/",
+   "recheck_hours_from": "https://bluecoastburrito.com/locations/nashville-west/",
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "nv-bottle-cap-2403",
+   "name": "Bottle Cap",
+   "inkind": false,
+   "address": "2403 12th Avenue South",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://bottlecapnashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://bottlecapnashville.com/",
+   "recheck_hours_from": "https://bottlecapnashville.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$1 off all drafts",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$15 domestic buckets (5 beers)",
+       "price": 15
+      },
+      {
+       "type": "drink",
+       "desc": "$7 mules and fruit crushes",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://bottlecapnashville.com/food-drink/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://bottlecapnashville.com/special-events/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://bottlecapnashville.com/wp-content/uploads/2026/06/Menu-Food-Drink-June-2026.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://bottlecapnashville.com/food-drink/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": null
+    },
+    {
+     "index": 1,
+     "kind": "happy_hour",
+     "days": [
+      "WED"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$1 off all drafts",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$15 domestic buckets (5 beers)",
+       "price": 15
+      },
+      {
+       "type": "drink",
+       "desc": "$7 mules and fruit crushes",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://bottlecapnashville.com/special-events/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://bottlecapnashville.com/wp-content/uploads/2026/06/Menu-Food-Drink-June-2026.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://bottlecapnashville.com/special-events/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "All day: from the 11:00 opening."
+    }
+   ]
+  },
+  {
+   "id": "nv-char-3988",
+   "name": "Char",
+   "inkind": false,
+   "address": "3988 Hillsboro Pike",
+   "city": "Nashville",
+   "zip": "37215",
+   "official_site": "https://nashville.charrestaurant.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://nashville.charrestaurant.com/",
+   "recheck_hours_from": "https://nashville.charrestaurant.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "lounge",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$8 onion rings",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$10 tenderloin tip skewers",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$12 pil pil shrimp",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "$12 loaded potato skins",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "$12 fritto misto",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "$15 crab fritters",
+       "price": 15
+      },
+      {
+       "type": "food",
+       "desc": "$15 french dip sliders",
+       "price": 15
+      },
+      {
+       "type": "food",
+       "desc": "$16 char burger",
+       "price": 16
+      },
+      {
+       "type": "drink",
+       "desc": "Draft beer $5",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "Wine $7",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$9 cocktails",
+       "price": 9
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://nashville.charrestaurant.com/happy-hour/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashville.charrestaurant.com/nashville-happy-hour-pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://nashville.charrestaurant.com/happy-hour/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "Sunday through Thursday, in the lounge."
+    }
+   ]
+  },
+  {
+   "id": "nv-cilantro-mexican-grill-2330",
+   "name": "Cilantro Mexican Grill",
+   "inkind": false,
+   "address": "2330 8th Ave S",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://www.cilantronashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "Google listing 2026-11-04",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Specials on margaritas and draft beer",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cilantronashville.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.cilantronashville.com/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "8th Ave location. Prices not posted."
+    }
+   ]
+  },
+  {
+   "id": "ik-9590",
+   "name": "Common Ground - Berry Hill",
+   "inkind": true,
+   "address": "734 Thompson Lane",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://www.cgnashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "14:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://www.cgnashville.com/common-ground-berry-hill/",
+   "recheck_hours_from": "https://www.cgnashville.com/common-ground-berry-hill/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Select cocktails: Hugo Spritz, Margarita, Daiquiri, Paloma, Mule, Bee's Knees, French 75, Martini, Negroni, Old Fashioned, Cosmo, Mai Tai",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "This Side Up zero-proof mocktail",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Select wines by the glass (white, rose, red)",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Beer: Dales Light Lager, Montucky Cold Snack, Local IPA, Rotating Seasonal Tap",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Brooklyn Hoppy Amber (non-alcoholic)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Shrimp Taco",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Crudites (hummus, whipped boursin, seasoned veggies)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Crispy smashed fingerling potatoes",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Avocado toast",
+       "price": "$7"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cgnashville.com/menus/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.cgnashville.com/common-ground-berry-hill/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/common-ground-berry-hill",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://www.cgnashville.com/menus/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "\"Common Hour\". Times Mon-Fri 3pm-6pm are on the official Hours & Location page today; Guru confirmed 10/16/26 with $10 cocktails, $5 mocktails, $7 wine, $5 beer, $5-$7 bites. Menu page today adds Local IPA and a rotating seasonal tap at $5 to the beer list. A snippet claiming HH six days a week (Tue-Sun) remains unsupported."
+    }
+   ]
+  },
+  {
+   "id": "nv-dos-santos-475",
+   "name": "Dos Santos",
+   "inkind": false,
+   "address": "475 Gray Street",
+   "city": "Nashville",
+   "zip": "37203",
+   "official_site": "http://dossantostacos.com",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): http://dossantostacos.com",
+   "recheck_hours_from": "http://dossantostacos.com",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$7 house margaritas",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$7 house lager",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$7 basil limeade",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$7 poke bites",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$7 tinga chips",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "http://dossantostacos.com",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.dossantostacos.com/menu/happy-hour",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/dos-santos",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "http://dossantostacos.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "All day Monday: from the 11:00 opening. 7:00–10:30 is the walk-up window."
+    },
+    {
+     "index": 1,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$7 house margaritas",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$7 house lager",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$7 basil limeade",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$7 poke bites",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$7 tinga chips",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "http://dossantostacos.com",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.dossantostacos.com/menu/happy-hour",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "http://dossantostacos.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "3-6pm Tuesday through Sunday."
+    }
+   ]
+  },
+  {
+   "id": "nv-doughbird-4031",
+   "name": "Doughbird",
+   "inkind": false,
+   "address": "4031 Hillsboro Pike",
+   "city": "Nashville",
+   "zip": "37215",
+   "official_site": "https://www.eatdoughbird.com/locations/nashville-tn/",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.eatdoughbird.com/locations/nashville-tn/",
+   "recheck_hours_from": "https://www.eatdoughbird.com/locations/nashville-tn/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$8 select cocktails",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "$6 glasses of Sangria",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$18 pitchers of Sangria",
+       "price": 18
+      },
+      {
+       "type": "drink",
+       "desc": "$5 draft pints",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$5 zero-proof drinks",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "Half-off wine",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Select discounted bites",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.eatdoughbird.com/locations/nashville-tn/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/doughbird",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://www.eatdoughbird.com/locations/nashville-tn/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Deals as listed by Nashville Guru, confirmed 2026-10-23. Check with the venue."
+    }
+   ]
+  },
+  {
+   "id": "ik-15723",
+   "name": "E+ROSE - 12South",
+   "inkind": true,
+   "address": "2235 10th Avenue South",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://eandrosewellness.com/",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://eandrosewellness.com/locations.html",
+   "recheck_hours_from": "https://eandrosewellness.com/locations.html",
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "ik-15735",
+   "name": "E+ROSE - Wedgewood-Houston",
+   "inkind": true,
+   "address": "610 Merritt Avenue",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://eandrosewellness.com/",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "17:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://eandrosewellness.com/locations.html",
+   "recheck_hours_from": "https://eandrosewellness.com/locations.html",
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "nv-embers-ski-lodge-2410",
+   "name": "Embers Ski Lodge",
+   "inkind": false,
+   "address": "2410 12th Avenue South",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://www.instagram.com/embersskilodge/",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "15:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "Google listing 2026-11-04",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 drafts",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 bottles",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$6 select wines by the glass",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Large pours on all whiskeys",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://nashvilleguru.com/businesses/embers-ski-lodge",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://nashvilleguru.com/businesses/embers-ski-lodge",
+     "guide_only": true,
+     "confidence": "low",
+     "last_verified": "2026-11-04",
+     "notes": "Deals as listed by Nashville Guru, confirmed 2026-10-27. Check with the venue."
+    }
+   ]
+  },
+  {
+   "id": "nv-emmy-squared-pizza-3821",
+   "name": "Emmy Squared Pizza",
+   "inkind": false,
+   "address": "3821 Green Hills Village Dr",
+   "city": "Nashville",
+   "zip": "37215",
+   "official_site": "https://emmysquaredpizza.com/news-item/green-hills/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://emmysquaredpizza.com/news-item/green-hills/",
+   "recheck_hours_from": "https://emmysquaredpizza.com/news-item/green-hills/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Select Beer $5",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "House Wine $7",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "Well Cocktails $9",
+       "price": 9
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://emmysquaredpizza.com/green-hills-menus",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://emmysquaredpizza.com/green-hills-menus",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "id": "nv-etc-3790",
+   "name": "etc.",
+   "inkind": false,
+   "address": "3790 Bedford Ave",
+   "city": "Nashville",
+   "zip": "37215",
+   "official_site": "https://etc.restaurant/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://etc.restaurant/",
+   "recheck_hours_from": "https://etc.restaurant/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "16:00",
+     "end": "18:30",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$5 draft beers",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$7 select wines",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$9 select craft cocktails",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "$5 bites",
+       "price": 5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://etc.restaurant/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://etc.restaurant/menus/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://etc.restaurant/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "Bar only."
+    }
+   ]
+  },
+  {
+   "id": "nv-fat-bottom-brewing-800",
+   "name": "Fat Bottom Brewing",
+   "inkind": false,
+   "address": "800 44th Ave N",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://fatbottombrewing.com/",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "19:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://fatbottombrewing.com/",
+   "recheck_hours_from": "https://fatbottombrewing.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON"
+     ],
+     "start": "15:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$4 drafts",
+       "price": 4
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://fatbottombrewing.com/taproom",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/fat-bottom-brewing",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://fatbottombrewing.com/taproom",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Day-long Monday special with no time posted: from the 3:00pm opening to close."
+    },
+    {
+     "index": 1,
+     "kind": "happy_hour",
+     "days": [
+      "THU"
+     ],
+     "start": "19:00",
+     "end": "21:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$4 select beers during trivia",
+       "price": 4
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://fatbottombrewing.com/taproom",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/fat-bottom-brewing",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://fatbottombrewing.com/taproom",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Thursday trivia at 7pm; end time 9:00pm per Nashville Guru, not posted on the venue page."
+    },
+    {
+     "index": 2,
+     "kind": "happy_hour",
+     "days": [
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "21:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Select apps $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Music City Light pitchers $8",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://fatbottombrewing.com/taproom",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/fat-bottom-brewing",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://fatbottombrewing.com/taproom",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Fat Bottom Fridays, 4-9pm."
+    },
+    {
+     "index": 3,
+     "kind": "special",
+     "days": [
+      "TUE"
+     ],
+     "start": "18:30",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$15 light beer pitchers",
+       "price": 15
+      },
+      {
+       "type": "drink",
+       "desc": "$15 Bravazzi pitchers",
+       "price": 15
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://fatbottombrewing.com/taproom",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://fatbottombrewing.com/taproom",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Survey Slam at 6:30pm."
+    },
+    {
+     "index": 4,
+     "kind": "special",
+     "days": [
+      "SUN"
+     ],
+     "start": "10:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$5 frozen slushies",
+       "price": 5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://fatbottombrewing.com/taproom",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://fatbottombrewing.com/taproom",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "No time posted: from the 10:00am Sunday opening to close."
+    }
+   ]
+  },
+  {
+   "id": "ik-20757",
+   "name": "Fishmonger - Wedgewood-Houston",
+   "inkind": true,
+   "address": "475 Gray St Suite 104",
+   "city": "Nashville",
+   "zip": "37208",
+   "official_site": "https://fishmongergroup.com/",
+   "hours": {
+    "MON": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (med confidence): https://fishmongergroup.com/",
+   "recheck_hours_from": "https://fishmongergroup.com/",
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "nv-five-points-pizza-west-nashville-4100",
+   "name": "Five Points Pizza (West Nashville)",
+   "inkind": false,
+   "address": "4100 Charlotte Avenue",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "http://fivepointspizza.com/west-nashville",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): http://fivepointspizza.com/west-nashville",
+   "recheck_hours_from": "http://fivepointspizza.com/west-nashville",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Any slice + any draft $8",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "Cheese or pepperoni slice + High Life or PBR $5",
+       "price": 5
+      }
+     ],
+     "sources": [
+      {
+       "url": "http://fivepointspizza.com/west-nashville",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "http://fivepointspizza.com/west-nashville",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Weekdays 2-6pm."
+    }
+   ]
+  },
+  {
+   "id": "ik-18627",
+   "name": "Fortuna Italian Steakhouse",
+   "inkind": true,
+   "address": "8100 Tn-100",
+   "city": "Nashville",
+   "zip": "37221",
+   "official_site": "https://www.fortunanashville.com/happyhour",
+   "hours": {
+    "MON": [
+     [
+      "16:30",
+      "21:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:30",
+      "21:30"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "21:30"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "21:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:30",
+      "21:30"
+     ]
+    ]
+   },
+   "hours_source": "Official homepage \"Daily 4:30 PM-9:30 PM\", checked 2026-10-25",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:30",
+     "end": "18:30",
+     "area": "bar only",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Half price all oysters (All Raw, Fortuna, & Rockefeller)",
+       "price": "50% off"
+      },
+      {
+       "type": "food",
+       "desc": "Half price all pizzas (Margherita, Meatball, Veggie)",
+       "price": "50% off"
+      },
+      {
+       "type": "food",
+       "desc": "Fried Calamari",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Meatballs",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Knife & Fork Burger",
+       "price": "$15"
+      },
+      {
+       "type": "food",
+       "desc": "Spaghetti & Meatballs",
+       "price": "$15"
+      },
+      {
+       "type": "food",
+       "desc": "Steak Frites",
+       "price": "$25"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass",
+       "price": "2-for-1"
+      },
+      {
+       "type": "drink",
+       "desc": "Draft beer",
+       "price": "2-for-1"
+      },
+      {
+       "type": "drink",
+       "desc": "Well drinks",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "House martinis",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Specialty martinis",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "4 Roses Old Fashioned",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "House Margarita",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Aperol Spritz",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "House Sangria",
+       "price": "$6"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.fortunanashville.com/happyhour",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.fortunanashville.com/happyhour",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-10-23",
+     "notes": "Official page today: 'Every day, 4:30 to 6:30 pm', 'Only available at the bar and lounge. Dine-in only.' Fetch text showed two prices on some items (happy hour vs regular, not labeled); prices in the deals list are unchanged from the earlier read (calamari $8, meatballs $8, burger $15, spaghetti $15, steak frites $25). Monday may be closed, so MON in days is unconfirmed."
+    }
+   ]
+  },
+  {
+   "id": "nv-gordos-taqueria-515",
+   "name": "Gordo's Taqueria",
+   "inkind": false,
+   "address": "515B Merritt Ave",
+   "city": "Nashville",
+   "zip": "37203",
+   "official_site": "http://www.gordosnashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): http://www.gordosnashville.com/",
+   "recheck_hours_from": "http://www.gordosnashville.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$7-$8 select cocktails",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$10 beer and shot combo",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$3 can beers",
+       "price": 3
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://nashvilleguru.com/businesses/gordos-taqueria",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://nashvilleguru.com/businesses/gordos-taqueria",
+     "guide_only": true,
+     "confidence": "low",
+     "last_verified": "2026-11-04",
+     "notes": "Deals as listed by Nashville Guru, confirmed 2026-10-27. Check with the venue."
+    }
+   ]
+  },
+  {
+   "id": "nv-hearts-2701",
+   "name": "Hearts",
+   "inkind": false,
+   "address": "2701 12th Ave South",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://heartsnashville.com",
+   "hours": {
+    "MON": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "WED": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "THU": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://heartsnashville.com/locations",
+   "recheck_hours_from": "https://heartsnashville.com/locations",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "14:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$10 spritz or glass of wine",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$35 spritz pitcher or bottle of wine",
+       "price": 35
+      },
+      {
+       "type": "drink",
+       "desc": "$8 Narragansett and a shot of bourbon",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$7 Vegemite pimento cheese and toast",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$4 chicken salt fries",
+       "price": 4
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://heartsnashville.com/locations",
+       "kind": "venue"
+      },
+      {
+       "url": "https://heartsnashville.com/menu",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://heartsnashville.com/locations",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "id": "nv-lions-share-tavern-4410",
+   "name": "Lions Share Tavern",
+   "inkind": false,
+   "address": "4410 Murphy Road",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.lionssharetavern.com",
+   "hours": {
+    "TUE": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.lionssharetavern.com",
+   "recheck_hours_from": "https://www.lionssharetavern.com",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 oysters",
+       "price": 2
+      },
+      {
+       "type": "food",
+       "desc": "Half-price fish and chips",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$8 wine pours",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "$10 cocktails",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$4 French fries",
+       "price": 4
+      },
+      {
+       "type": "food",
+       "desc": "$8 smoked salmon",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$12 shrimp cocktail (4 pcs)",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "$16 dry-aged burger",
+       "price": 16
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Wiseacre Tiny Bomb",
+       "price": 6
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.lionssharetavern.com",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.lionssharetavern.com/menus",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.lionssharetavern.com/menus/happy-hour.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.lionssharetavern.com",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "In the bar, lounge and patio. Bar opens at 4 pm; dining room at 5 pm."
+    }
+   ]
+  },
+  {
+   "id": "nv-lola-spanish-restaurant-and-bar-4401",
+   "name": "Lola Spanish Restaurant and Bar",
+   "inkind": false,
+   "address": "4401 Murphy Rd",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.lolanashville.com",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.lolanashville.com",
+   "recheck_hours_from": "https://www.lolanashville.com",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$6 My Best Friend Ginger (non-alcoholic)",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Paloma (non-alcoholic)",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$5 NA beer (rotating)",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$8 Ghia (sparkling aperitif)",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Gin and Tonic (traditional or savory)",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Old Fashioned",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Margarita",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Cosmo",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Estrella Beer",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Wines",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$8 Papas Bravas",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$3 Veggie Gildas",
+       "price": 3
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.lolanashville.com",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.lolanashville.com/menu-",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.lolanashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Called Social Hour on the venue's menu: '4-6pm everyday that we're open.'"
+    }
+   ]
+  },
+  {
+   "id": "nv-m-l-rose-neighborhood-pub-melrose-2535",
+   "name": "M.L. Rose Neighborhood Pub - Melrose",
+   "inkind": false,
+   "address": "2535 8th Ave S",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://mlrose.com/locations/melrose",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-03 (high confidence): https://mlrose.com/locations/melrose",
+   "recheck_hours_from": "https://mlrose.com/locations/melrose",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beer, wine, and wells",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price classic cheeseburgers (no modifications)",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price chicken tenders",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/locations/melrose",
+       "kind": "venue"
+      },
+      {
+       "url": "https://mlrose.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mlrose.com/locations/melrose",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-03",
+     "notes": "Called Neighbor Hour. Burger and tenders also half price for kids."
+    },
+    {
+     "index": 1,
+     "kind": "happy_hour",
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 entire drink menu",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/locations/melrose",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mlrose.com/locations/melrose",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-03",
+     "notes": "All day: from the 11:00 opening."
+    },
+    {
+     "index": 2,
+     "kind": "special",
+     "days": [
+      "SAT",
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "14:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 mimosas and bloody marys",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mlrose.com/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-03",
+     "notes": "Weekend brunch, until 2pm."
+    }
+   ]
+  },
+  {
+   "id": "nv-maggies-place-905",
+   "name": "Maggie's Place",
+   "inkind": false,
+   "address": "905 51st Avenue North",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.maggiesplacenashville.com",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.maggiesplacenashville.com",
+   "recheck_hours_from": "https://www.maggiesplacenashville.com",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off all drafts",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Montucky 16oz",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$7 house white and red wine by the glass",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$20 32oz / $36 60oz margarita pitchers",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "5 mini tacos for $8",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.maggiesplacenashville.com/specials",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/maggies-place",
+       "kind": "guide"
+      },
+      {
+       "url": "https://www.maggiesplacenashville.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.maggiesplacenashville.com/specials",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": null
+    },
+    {
+     "index": 1,
+     "kind": "special",
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "2-for-1 tacos all day (Taco Tuesday)",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.maggiesplacenashville.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.maggiesplacenashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "All day Taco Tuesday: from the 11:00 opening."
+    }
+   ]
+  },
+  {
+   "id": "nv-melrose-billiard-parlor-2600",
+   "name": "Melrose Billiard Parlor",
+   "inkind": false,
+   "address": "2600 8th Ave S #109",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://www.dirtymelrose.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.dirtymelrose.com/",
+   "recheck_hours_from": "https://www.dirtymelrose.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "20:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$4 all beer",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$4 well liquor",
+       "price": 4
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.dirtymelrose.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.dirtymelrose.com/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "Daily happy hour 4-8pm."
+    },
+    {
+     "index": 1,
+     "kind": "happy_hour",
+     "days": [
+      "WED"
+     ],
+     "start": "16:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$4 all beer",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$4 well liquor",
+       "price": 4
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.dirtymelrose.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.dirtymelrose.com/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "Cheap Ass Wednesday: happy hour all day, from the 4:00 opening. Liquor specials end at 10pm."
+    },
+    {
+     "index": 2,
+     "kind": "special",
+     "days": [
+      "MON"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half off all local beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Green Briar Whiskey shots",
+       "price": 5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.dirtymelrose.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.dirtymelrose.com/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "Melrose Monday. Liquor specials end at 10pm."
+    }
+   ]
+  },
+  {
+   "id": "ik-17564",
+   "name": "Middleman",
+   "inkind": true,
+   "address": "521 Houston Street",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://www.middlemannashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:30",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:30",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://www.middlemannashville.com/",
+   "recheck_hours_from": "https://www.middlemannashville.com/",
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "nv-miel-restaurant-343",
+   "name": "Miel Restaurant",
+   "inkind": false,
+   "address": "343 53rd Avenue North",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.mielrestaurant.com/",
+   "hours": {
+    "TUE": [
+     [
+      "17:30",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:30",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:30",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:30",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.mielrestaurant.com/",
+   "recheck_hours_from": "https://www.mielrestaurant.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:30",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Red & White Wine Selection $8 (ask for current offering)",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Miel's Old Fashioned $9",
+       "price": 9
+      },
+      {
+       "type": "drink",
+       "desc": "Rocks cocktails $7: vodka, gin or bourbon with soda",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "Bell's 2 Hearted IPA $6",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "Small plates: rotating menu",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Miel Cheeseburger and oysters $2 each",
+       "price": 2
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.mielrestaurant.com/thebar",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.mielrestaurant.com/thebar",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Venue's page is undated. Its home page lists dinner opening at 5:30pm, which is after this 4:30pm start; check with the venue."
+    }
+   ],
+   "watch": "Hours mismatch (watchlist): happy hour TUE-FRI 16:30-18:00 vs posted hours TUE-THU 17:30-21:00, FRI-SAT 17:30-22:00. Re-read the opening hours and the happy-hour times together from the venue site."
+  },
+  {
+   "id": "ik-17565",
+   "name": "Momotaro - Nashville",
+   "inkind": true,
+   "address": "519 Houston Street",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://www.momotaronashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://www.momotaronashville.com/",
+   "recheck_hours_from": "https://www.momotaronashville.com/",
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "nv-never-never-413",
+   "name": "Never Never",
+   "inkind": false,
+   "address": "413 Houston Street",
+   "city": "Nashville",
+   "zip": "37203",
+   "official_site": "http://nevernevernashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "03:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "12:00",
+      "03:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "14:00",
+      "02:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): http://nevernevernashville.com/",
+   "recheck_hours_from": "http://nevernevernashville.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "20:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 domestic beers",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off well liquors",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Shot and beer special",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://nashvilleguru.com/businesses/never-never",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://nashvilleguru.com/businesses/never-never",
+     "guide_only": true,
+     "confidence": "low",
+     "last_verified": "2026-11-04",
+     "notes": "Deals as listed by Nashville Guru, confirmed 2026-10-16. Check with the venue."
+    }
+   ]
+  },
+  {
+   "id": "ik-5323",
+   "name": "Nicky's Coal Fired Pizza",
+   "inkind": true,
+   "address": "5026 Centennial Blvd",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://nickysnashville.com",
+   "hours": {
+    "MON": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://nickysnashville.com",
+   "recheck_hours_from": "https://nickysnashville.com",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "17:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Happy hour drinks (Peroni on tap, classic cocktails)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Select bites / pizza at happy hour price",
+       "price": "$5-$10"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://nickysnashville.com",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+       "kind": "guide"
+      },
+      {
+       "url": "https://www.yelp.com/biz/nickys-coal-fired-nashville",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://nickysnashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-08-07",
+     "notes": "Official site still promotes 'the best happy hour in the Nations' (Peroni on tap, classic cocktails) without times or prices. Nashville Guru (confirmed 06/22/26) lists a daily 5-6pm happy hour with $5 and $10 select bites and drinks, though its day breakdown shows no happy hour on Sat/Sun. last_verified left at the earlier date."
+    },
+    {
+     "index": 1,
+     "kind": "special",
+     "days": [
+      "TUE"
+     ],
+     "start": "17:00",
+     "end": "close",
+     "area": "dine-in only",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "All pizzas, including specialty pizzas, discounted (dine-in only)",
+       "price": "$10"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+       "kind": "guide"
+      },
+      {
+       "url": "https://nashvilleguru.com/20964/best-happy-hour-food-menus-nashville",
+       "kind": "guide"
+      },
+      {
+       "url": "https://www.yelp.com/biz/nickys-coal-fired-nashville",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+     "guide_only": true,
+     "confidence": "med",
+     "last_verified": "2026-08-25",
+     "notes": "Guru (confirmed 06/22/26) still lists $10 pizza Tuesday 5-8:30pm, dine-in only."
+    },
+    {
+     "index": 2,
+     "kind": "special",
+     "days": [
+      "MON"
+     ],
+     "start": "17:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Kids 12 and under eat free (family night)",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+       "kind": "guide"
+      },
+      {
+       "url": "https://nashvilleguru.com/20964/best-happy-hour-food-menus-nashville",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+     "guide_only": true,
+     "confidence": "low",
+     "last_verified": "2026-06-22",
+     "notes": "Guru (confirmed 06/22/26) still lists Nicky's Family Night Monday 5-8:30pm, kids 12 and under eat free."
+    },
+    {
+     "index": 3,
+     "kind": "special",
+     "days": [
+      "THU"
+     ],
+     "start": "17:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Date night dinner special",
+       "price": "$30/person"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+     "guide_only": true,
+     "confidence": "low",
+     "last_verified": "2026-06-22",
+     "notes": "Guru (confirmed 06/22/26) still lists date night dinner special Thursday 5-8:30pm, $30 per person."
+    }
+   ]
+  },
+  {
+   "id": "nv-north-italia-2159",
+   "name": "North Italia",
+   "inkind": false,
+   "address": "2159 Green Hills Village Dr",
+   "city": "Nashville",
+   "zip": "37215",
+   "official_site": "https://www.northitalia.com/locations/nashville-tn/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.northitalia.com/locations/nashville-tn/",
+   "recheck_hours_from": "https://www.northitalia.com/locations/nashville-tn/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$8 zucca chips",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$12 cacio e pepe arancini",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "$14 Italian meatballs",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "$10 garlic knot sliders",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$18 Margherita or cacio e pepe pizza",
+       "price": 18
+      },
+      {
+       "type": "food",
+       "desc": "$18 chef's board",
+       "price": 18
+      },
+      {
+       "type": "drink",
+       "desc": "Wine or red sangria $8 glass, $30 bottle",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$12 craft cocktails",
+       "price": 12
+      },
+      {
+       "type": "drink",
+       "desc": "$5.50 all beers",
+       "price": 5.5
+      },
+      {
+       "type": "drink",
+       "desc": "$44 bottle of featured wine and a pizza or board",
+       "price": 44
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.northitalia.com/locations/nashville-tn/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.northitalia.com/wp-content/uploads/2025/08/NOR_HH_SPRING-2026-NMRO_V3.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.northitalia.com/locations/nashville-tn/",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "In the bar. Half-off bottles of wine all day Monday (excludes reserve)."
+    }
+   ]
+  },
+  {
+   "id": "nv-ottos-bar-4210",
+   "name": "Otto's Bar",
+   "inkind": false,
+   "address": "4210 Charlotte Ave",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://ottosnashville.com",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "02:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "15:00",
+      "02:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://ottosnashville.com",
+   "recheck_hours_from": "https://ottosnashville.com",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$7 teeny martinis",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$5 house wines",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$1 off draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$1 off well spirits",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://ottosnashville.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://ottosnashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": null
+    },
+    {
+     "index": 1,
+     "kind": "happy_hour",
+     "days": [
+      "SUN"
+     ],
+     "start": "21:00",
+     "end": "23:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$7 teeny martinis",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$5 house wines",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$1 off draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$1 off well spirits",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://ottosnashville.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://ottosnashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": null
+    },
+    {
+     "index": 2,
+     "kind": "special",
+     "days": [
+      "MON"
+     ],
+     "start": "16:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Martini Monday: $7 teeny martinis, all day",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://ottosnashville.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://ottosnashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "All day: from the 4:00 opening."
+    },
+    {
+     "index": 3,
+     "kind": "special",
+     "days": [
+      "TUE"
+     ],
+     "start": "16:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Taco Tuesday: 2 tacos for $5, dine-in only",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "Half-price margaritas",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://ottosnashville.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://ottosnashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "All day: from the 4:00 opening."
+    },
+    {
+     "index": 4,
+     "kind": "special",
+     "days": [
+      "WED"
+     ],
+     "start": "16:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Wine Wednesday: $5 house wines, all day",
+       "price": 5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://ottosnashville.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://ottosnashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "All day: from the 4:00 opening."
+    },
+    {
+     "index": 5,
+     "kind": "special",
+     "days": [
+      "THU"
+     ],
+     "start": "16:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Thirsty Thursday: half-price alternators, all day",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://ottosnashville.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://ottosnashville.com",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "All day: from the 4:00 opening."
+    }
+   ]
+  },
+  {
+   "id": "ik-13245",
+   "name": "Park Cafe",
+   "inkind": true,
+   "address": "4403 Murphy Road",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://parkcafenashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://parkcafenashville.com/",
+   "recheck_hours_from": "https://parkcafenashville.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "bar area",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Elote Hush Puppies",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Loaded Potato Chips",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Chicken Lettuce Wraps",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Mortadella & Ricotta Toast",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Hummus",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Goat Cheese Pizza",
+       "price": "$12"
+      },
+      {
+       "type": "food",
+       "desc": "French Dip",
+       "price": "$12"
+      },
+      {
+       "type": "drink",
+       "desc": "Wildflower Martini, HH Hot & Dirty, HH Duke of Cuke, HH Manhattan, HH Sunset Margarita",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "HH Bubbles, Rose, White, Red wine",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Local Lager, HH Rotating Local Beer",
+       "price": "$5"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://parkcafenashville.com/nashville-park-cafe-park-cafe-happy-hour",
+       "kind": "venue"
+      },
+      {
+       "url": "https://parkcafenashville.com/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/park-cafe",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://parkcafenashville.com/nashville-park-cafe-park-cafe-happy-hour",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "Happy hour menu page: 'Monday - Friday | 4-6pm', 'Bar Area Seating'. Homepage says 'Mon - Sat: 4-6pm'. Guru (confirmed on 06/16/26) says Mon-Sat 4-6pm bar area."
+    },
+    {
+     "index": 1,
+     "kind": "happy_hour",
+     "days": [
+      "SAT"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "bar area",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Happy hour food menu (same items as weekday menu page)",
+       "price": "$8-$12"
+      },
+      {
+       "type": "drink",
+       "desc": "Happy hour cocktails, wine and local beer (same as weekday menu page)",
+       "price": "$5-$7"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://parkcafenashville.com/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/park-cafe",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://parkcafenashville.com/",
+     "guide_only": false,
+     "confidence": "low",
+     "last_verified": "2026-06-16",
+     "notes": "Saturday appears on the official homepage ('Happy Hour | Mon - Sat: 4-6pm') and on Guru (Mon-Sat, confirmed 06/16/26), but the official happy hour menu page says Monday - Friday only. Kept as a separate low-confidence window; see disagreements."
+    }
+   ]
+  },
+  {
+   "id": "nv-pennepazze-3826",
+   "name": "PennePazze",
+   "inkind": false,
+   "address": "3826 Charlotte Ave",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://pennepazze.net",
+   "hours": {
+    "TUE": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://pennepazze.net/contact-us/",
+   "recheck_hours_from": "https://pennepazze.net/contact-us/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "14:00",
+     "end": "17:30",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Buy one, get one free on glasses of beer and wine",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Buy one, get one 50% off on bottles of wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://pennepazze.net/weekly-happenings/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://pennepazze.net/weekly-happenings/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": null
+    },
+    {
+     "index": 1,
+     "kind": "lunch",
+     "days": [
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "15:30",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Free soda or coffee with the purchase of your meal",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://pennepazze.net/weekly-happenings/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://pennepazze.net/weekly-happenings/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": null
+    }
+   ]
+  },
+  {
+   "id": "ik-14442",
+   "name": "Playdate",
+   "inkind": true,
+   "address": "2405 12th Avenue South",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://www.playdatenash.com/",
+   "hours": {
+    "THU": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "09:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://www.playdatenash.com/",
+   "recheck_hours_from": "https://www.playdatenash.com/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "14:30",
+     "end": "19:00",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Buy-one-get-one beer and wine",
+       "price": "BOGO"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.playdatenash.com/specialsandevents",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/playdate",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://www.playdatenash.com/specialsandevents",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-10-23",
+     "notes": "Official page today: 'BOGO beer and wine 2:30-7 Thursday-Sunday'. Guru: 'Happy hour from 2:30pm to 7:00pm', last confirmed on 06/24/26."
+    },
+    {
+     "index": 1,
+     "kind": "special",
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "All drinks $8 all day",
+       "price": "$8"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.playdatenash.com/specialsandevents",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/playdate",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://www.playdatenash.com/specialsandevents",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "All-day special: all drinks $8 all day, as the venue posts it. Thursday opens at 11am."
+    },
+    {
+     "index": 2,
+     "kind": "special",
+     "days": [
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "09:00",
+     "end": "close",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "All drinks $8 all day",
+       "price": "$8"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.playdatenash.com/specialsandevents",
+       "kind": "venue"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/playdate",
+       "kind": "guide"
+      }
+     ],
+     "open_first": "https://www.playdatenash.com/specialsandevents",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "All-day special: all drinks $8 all day, as the venue posts it. Fri-Sun open at 9am; $8 cocktails also during Saturday's 4-8pm DJ party."
+    }
+   ]
+  },
+  {
+   "id": "nv-postino-12-south-2317",
+   "name": "Postino 12 South",
+   "inkind": false,
+   "address": "2317 12th Ave South",
+   "city": "Nashville",
+   "zip": "37204",
+   "official_site": "https://www.postino.com/locations/postino-12-south",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "Google listing 2026-11-04",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "17:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$6 glasses of wine",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 pitchers of beer",
+       "price": 6
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.postino.com/locations/postino-12-south",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.postino.com/locations/postino-12-south",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Daily until 5pm. Start set to the 11:00 opening shown on the location page; per-day hours are not posted."
+    },
+    {
+     "index": 1,
+     "kind": "special",
+     "days": [
+      "MON",
+      "TUE"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Bruschetta board and a bottle of wine for $25",
+       "price": 25
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.postino.com/locations/postino-12-south",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.postino.com/locations/postino-12-south",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "After 8pm Monday and Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "ik-10507",
+   "name": "Present Tense",
+   "inkind": true,
+   "address": "509 Houston St",
+   "city": "Nashville",
+   "zip": "37203",
+   "official_site": "https://www.liveinthepresenttense.com/eat",
+   "hours": {
+    "WED": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "23:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "23:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "Google business listing, checked 2026-10-25",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "17:30",
+     "area": null,
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://www.liveinthepresenttense.com/eat",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.liveinthepresenttense.com/eat",
+     "guide_only": false,
+     "confidence": "low",
+     "last_verified": null,
+     "notes": "Site says only \"Happy Hour 4-530\", no days given and no deals. Days Thu-Sun carried over from the earlier pass. Site copyright is 2023, before the March 2026 reopening. Sunday opens 17:00 per OpenTable and the site, so a 16:00 Sunday start is doubtful. Guru listing has no HH text. Ask on arrival."
+    }
+   ]
+  },
+  {
+   "id": "ik-12065",
+   "name": "Punk Wok",
+   "inkind": true,
+   "address": "4101 Charlotte Ave",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.punkwok.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "Google business listing, checked 2026-10-25",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "whole restaurant (dine-in only)",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Half-priced sushi",
+       "price": "50% off"
+      },
+      {
+       "type": "drink",
+       "desc": "Domestic beers",
+       "price": "$2.50"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.punkwok.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.punkwok.com/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-10-23",
+     "notes": "Site body: \"3-6pm every day. Half-priced sushi & $2.50 domestics. dine in only.\" Tuesday removed because the site says the restaurant is closed Tuesdays (day list is uncertain, see hours notes). Nashville Scene \"Best Happy Hour\" and Yelp sources from the earlier pass were not re-checked today."
+    },
+    {
+     "index": 1,
+     "kind": "lunch",
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "11:00",
+     "end": "14:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Bento box lunch: chef's choice entree, sushi roll, salad, edamame",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.punkwok.com/menus",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.punkwok.com/menus",
+     "guide_only": false,
+     "confidence": "low",
+     "last_verified": "2026-10-23",
+     "notes": "Changes daily. Price not posted."
+    }
+   ],
+   "temp_closed": [
+    {
+     "from": "2026-10-26",
+     "to": "2026-10-28",
+     "note": "Short break; reopens Thu Oct 29",
+     "source": "https://www.wsmv.com/2026/10/23/punk-wok-owner-says-restaurant-will-remain-open-following-permanent-closure-announcement/"
+    }
+   ],
+   "watch": "Had a short temporary closure Oct 26-28 after a \"permanent closure\" announcement was walked back (WSMV 2026-10-23). Note whether it is operating now (dated 2026 activity)."
+  },
+  {
+   "id": "nv-ramones-oyster-bar-and-citrus-club-625",
+   "name": "Ramone's Oyster Bar & Citrus Club",
+   "inkind": false,
+   "address": "625 Hamilton Ave",
+   "city": "Nashville",
+   "zip": "37203",
+   "official_site": "https://www.mercadobtown.com/ramones",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.mercadobtown.com/ramones",
+   "recheck_hours_from": "https://www.mercadobtown.com/ramones",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "House Salsas & Chips $5",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "Queso $8 small, $12 large",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Chips & Guac $9",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "Brisket Nachos $14",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "Pork Riblets $14",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "French Fries $5",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "Girl Dinner $21",
+       "price": 21
+      },
+      {
+       "type": "food",
+       "desc": "Tacos two for $10, or three for $14",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Smoked Brisket Sandwich with fries $12",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "Burger with fries $12",
+       "price": 12
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita de Casa $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Paloma de Casa $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Gin & Tonic $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Daiquiri $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Dirty Martini $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Old-Fashioned $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Select Cerveza $5",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Pitcher of Cerveza $20",
+       "price": 20
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita or Paloma Carafe $33",
+       "price": 33
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.mercadobtown.com/happy-hour",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.mercadobtown.com/happy-hour",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "4th-floor rooftop; the Mercado happy hour specials apply here too."
+    },
+    {
+     "index": 1,
+     "kind": "happy_hour",
+     "days": [
+      "SAT"
+     ],
+     "start": "13:00",
+     "end": "16:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "House Salsas & Chips $5",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "Queso $8 small, $12 large",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Chips & Guac $9",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "Brisket Nachos $14",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "Pork Riblets $14",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "French Fries $5",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "Girl Dinner $21",
+       "price": 21
+      },
+      {
+       "type": "food",
+       "desc": "Tacos two for $10, or three for $14",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Smoked Brisket Sandwich with fries $12",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "Burger with fries $12",
+       "price": 12
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita de Casa $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Paloma de Casa $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Gin & Tonic $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Daiquiri $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Dirty Martini $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Old-Fashioned $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Select Cerveza $5",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Pitcher of Cerveza $20",
+       "price": 20
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita or Paloma Carafe $33",
+       "price": 33
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.mercadobtown.com/happy-hour",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.mercadobtown.com/happy-hour",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "Saturday 1-4pm is the Mercado's happy hour (the specials also apply on Ramone's rooftop); Ramone's own posted hours start at 4pm, so check before you go."
+    }
+   ]
+  },
+  {
+   "id": "nv-santo-3998",
+   "name": "Santo",
+   "inkind": false,
+   "address": "3998 Hillsboro Pike",
+   "city": "Nashville",
+   "zip": "37215",
+   "official_site": "https://www.santonashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.santonashville.com/contact",
+   "recheck_hours_from": "https://www.santonashville.com/contact",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$9 wine (white, red, rosé, or bubbles)",
+       "price": 9
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Töst non-alcoholic rosé",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Highland Pilsner",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Berry Styles Mocktail",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$10 French 75",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Manhattan",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Martini",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 Spicy Margarita",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "Oysters with lemon pith mignonette",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Whipped Feta Dip",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Hummus",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Kalamata Dust Frites with aioli",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.santonashville.com/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.santonashville.com/menushappyhourcocktialwinebarnashville",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.santonashville.com/contact",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.santonashville.com/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Snack prices not posted."
+    }
+   ]
+  },
+  {
+   "id": "nv-sportsmans-grille-5405",
+   "name": "Sportsman's Grille",
+   "inkind": false,
+   "address": "5405 Harding Pike",
+   "city": "Nashville",
+   "zip": "37205",
+   "official_site": "https://sportsmansgrilletn.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "Google listing 2026-11-04",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half-off well and liquor drinks",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Half-off draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Half-off house wines",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://sportsmansgrilletn.com/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://sportsmansgrilletn.com/wp-content/uploads/2025/05/SG-MENU-5-25.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://sportsmansgrilletn.com/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-11-04",
+     "notes": "Daily 2-6pm at the Belle Meade location."
+    }
+   ]
+  },
+  {
+   "id": "ik-17961",
+   "name": "Tantisimo",
+   "inkind": true,
+   "address": "306 46th Avenue North",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.tantisimo.com/menus",
+   "hours": {
+    "TUE": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "Google business listing, checked 2026-10-25",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Chips y salsa (lard-fried tortilla chips, salsa mesa)",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Churrasco skewers (picanha, charred onion glaze)",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Empanadas de pollo",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Dos tacos (daily selection)",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "House white / red wine",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Barena or Quilmes lager",
+       "price": "$3"
+      },
+      {
+       "type": "drink",
+       "desc": "Margaret / Rested Pomelo / Much Fashioned cocktails",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "Pitchers: Margaret $30, Margarita del día $38",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Grilled piña colada (HH only; N/A $7)",
+       "price": "$8"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://static1.squarespace.com/static/6508ca797db40562b8b4ddee/t/6a97325f1c91876b08f08131/1788293727865/Bev9.26.pdf",
+       "kind": "venue?"
+      },
+      {
+       "url": "https://www.tantisimo.com/menus",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://static1.squarespace.com/static/6508ca797db40562b8b4ddee/t/6a97325f1c91876b08f08131/1788293727865/Bev9.26.pdf",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-09-05",
+     "notes": "Official beverage menu PDF (Bev9.26.pdf) fetched today says 'Daily, 4pm-6pm' and lists the Grilled Pina Colada $8 as 'ONLY AVAILABLE DURING HAPPY HOUR'; it shows no other happy hour prices. The food and other drink deals in this record come from the 2026-09-05 read of /menus, which could not be re-fetched. Restaurant appears closed Mondays, so MON not added. last_verified unchanged."
+    }
+   ]
+  },
+  {
+   "id": "ik-10736",
+   "name": "The Salty - 12 South",
+   "inkind": true,
+   "address": "2311 12th Ave S, #105",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://www.saltydonut.com/",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "Google business listing, checked 2026-10-25",
+   "recheck_hours_from": null,
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "ik-21369",
+   "name": "Tiff's Treats - Nashville Bellevue",
+   "inkind": true,
+   "address": "7657 Hwy 70 S Suite 119",
+   "city": "Nashville",
+   "zip": "37221",
+   "official_site": "https://www.cookiedelivery.com/",
+   "hours": {},
+   "hours_source": "none found 2026-10-23",
+   "recheck_hours_from": null,
+   "windows": [],
+   "no_hh": true
+  },
+  {
+   "id": "ik-6336",
+   "name": "True Food Kitchen - Nashville",
+   "inkind": true,
+   "address": "3996 Hillsboro Pike",
+   "city": "Nashville",
+   "zip": "",
+   "official_site": "https://www.truefoodkitchen.com/locations/nashville/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://www.truefoodkitchen.com/locations/nashville/",
+   "recheck_hours_from": "https://www.truefoodkitchen.com/locations/nashville/",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$5 beers and glasses of proprietary wine",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "$3 off all cocktails",
+       "price": "$3 off"
+      },
+      {
+       "type": "food",
+       "desc": "$3 off pizzas",
+       "price": "$3 off"
+      },
+      {
+       "type": "food",
+       "desc": "$2 off edamame dumplings and hummus",
+       "price": "$2 off"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.truefoodkitchen.com/menus/happy-hour/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-8-Summer.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.truefoodkitchen.com/menus/happy-hour/",
+     "guide_only": false,
+     "confidence": "med",
+     "last_verified": "2026-10-23",
+     "notes": "Brand happy hour page: 'Monday-Friday | 3-6PM' and says offers and times vary by location; it does not name Nashville. The summer 2026 menu PDF repeats the same terms but names no restaurant. The Nashville location page itself does not mention happy hour. Both sources are the brand's own, so not counted as independent."
+    }
+   ]
+  },
+  {
+   "id": "nv-weho-provisions-co-601",
+   "name": "WeHo Provisions Co",
+   "inkind": false,
+   "address": "601 Merritt Ave",
+   "city": "Nashville",
+   "zip": "37203",
+   "official_site": "https://wehoprovisionsco.com",
+   "hours": {
+    "MON": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "WED": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "THU": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://wehoprovisionsco.com",
+   "recheck_hours_from": "https://wehoprovisionsco.com",
+   "windows": [
+    {
+     "index": 0,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers and ciders",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://wehoprovisionsco.com",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://wehoprovisionsco.com",
+     "guide_only": false,
+     "confidence": "high",
+     "last_verified": "2026-11-04",
+     "notes": "Called Patio Prime Time on the venue's site. Onsite consumption only; show ID."
+    }
+   ]
+  }
+ ]
+}

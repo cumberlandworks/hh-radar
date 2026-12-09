@@ -1,0 +1,94 @@
+[
+ {
+  "id": "ik-20004",
+  "index": 1,
+  "result": "same",
+  "source_opened": "https://pearldivernashville.com/specials",
+  "quote": "Wing Wednesday (Dec 9): 75 cent wings, six-wing minimum",
+  "posted_week_now": {
+   "from": "2026-12-08",
+   "to": "2026-12-14"
+  },
+  "confidence": "med",
+  "note": "Wing Wednesday is on the specials page again for Dec 9, so it recurs; a week-specific post (posted_week), med per the fix35 rule"
+ },
+ {
+  "id": "ik-16870",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.mrjsoriginal.com/menu#dinner",
+  "quote": "BEER OR RANCH WATER $3.50",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "close",
+   "area": null,
+   "kind": "special",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Beer or Ranch Water",
+     "price": "$3.50"
+    },
+    {
+     "type": "food",
+     "desc": "Fried Pickles with ranch",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Chicken Quesadilla",
+     "price": "$13"
+    },
+    {
+     "type": "food",
+     "desc": "Short Rib Quesadilla",
+     "price": "$14"
+    },
+    {
+     "type": "food",
+     "desc": "Cheeseburger Fries",
+     "price": "$12.50"
+    },
+    {
+     "type": "food",
+     "desc": "Fried Chicken Fries",
+     "price": "$12.50"
+    },
+    {
+     "type": "food",
+     "desc": "2 Chocolate Cookies & Vanilla Ice Cream",
+     "price": "$9"
+    }
+   ]
+  },
+  "what_changed": "Dinner Specials tab exists with same item prices, but shows no days or hours and no Beer Bucket; days/times in new are carried from the radar, unconfirmed. Page notes prices may vary between Nashville and Franklin.",
+  "tried": [
+   {
+    "url": "https://mrjsoriginal.com/menu",
+    "what": "Dinner Specials tab opened"
+   },
+   {
+    "url": "https://mrjsoriginal.com/menus",
+    "what": "404"
+   }
+  ],
+  "confidence": "low",
+  "verify_reason": "The venue's specials page no longer gives days or times"
+ },
+ {
+  "id": "ik-16869",
+  "index": 0,
+  "result": "changed",
+  "confidence": "low",
+  "verify_reason": "The venue's specials page no longer gives days or times"
+ }
+]

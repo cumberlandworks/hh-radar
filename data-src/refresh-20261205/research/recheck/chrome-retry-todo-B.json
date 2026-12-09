@@ -1,0 +1,820 @@
+[
+ {
+  "id": "ik-6336",
+  "name": "True Food Kitchen - Nashville",
+  "address": "3996 Hillsboro Pike, Nashville",
+  "official_site": "https://www.truefoodkitchen.com/locations/nashville/",
+  "inkind": true,
+  "tasks": [
+   "COULDNT_LOAD: re-open the window sources in the browser and classify each window"
+  ],
+  "windows": [
+   {
+    "index": 0,
+    "kind": "happy_hour",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "$5 beers and glasses of proprietary wine",
+      "price": "$5"
+     },
+     {
+      "type": "drink",
+      "desc": "$3 off all cocktails",
+      "price": "$3 off"
+     },
+     {
+      "type": "food",
+      "desc": "$3 off pizzas",
+      "price": "$3 off"
+     },
+     {
+      "type": "food",
+      "desc": "$2 off edamame dumplings and hummus",
+      "price": "$2 off"
+     }
+    ],
+    "sources": [
+     "https://www.truefoodkitchen.com/menus/happy-hour/",
+     "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-8-Summer.pdf"
+    ],
+    "first_pass": "couldnt_load",
+    "tried": [
+     {
+      "url": "https://www.truefoodkitchen.com/menus/happy-hour/",
+      "what": "only the page title came through, no body text"
+     },
+     {
+      "url": "https://www.truefoodkitchen.com/locations/nashville/",
+      "what": "only the page title came through, no body text"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ik-14440",
+  "name": "JBJ's Nashville",
+  "address": "405 Broadway, Nashville",
+  "official_site": "https://www.jbjsnash.com/",
+  "inkind": true,
+  "tasks": [
+   "COULDNT_LOAD: re-open the window sources in the browser and classify each window"
+  ],
+  "windows": [
+   {
+    "index": 2,
+    "kind": "special",
+    "days": [
+     "SAT",
+     "SUN"
+    ],
+    "start": "11:00",
+    "end": "close",
+    "area": "4th floor",
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "$8 drinks during college football and NFL games",
+      "price": "$8"
+     },
+     {
+      "type": "food",
+      "desc": "$10 food menu during games",
+      "price": "$10"
+     }
+    ],
+    "sources": [
+     "https://www.opentable.com/r/jbjs-nashville"
+    ],
+    "first_pass": "couldnt_load",
+    "tried": [
+     {
+      "url": "https://www.opentable.com/r/jbjs-nashville",
+      "what": "timeout"
+     },
+     {
+      "url": "https://opentable.com/r/jbjs-nashville",
+      "what": "timeout"
+     },
+     {
+      "url": "https://opentable.co.uk/r/jbjs-nashville",
+      "what": "timeout"
+     },
+     {
+      "url": "https://www.jbjsnash.com/",
+      "what": "loads; no football specials text"
+     }
+    ]
+   },
+   {
+    "index": 3,
+    "kind": "special",
+    "days": [
+     "SAT",
+     "SUN"
+    ],
+    "start": "10:00",
+    "end": "14:00",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Bottoms Up Brunch: 90-minute experience with up to five drinks (mimosas, vodka cocktails, Bloody Marys)",
+      "price": "$55"
+     }
+    ],
+    "sources": [
+     "https://www.opentable.com/r/jbjs-nashville"
+    ],
+    "first_pass": "couldnt_load",
+    "tried": [
+     {
+      "url": "https://www.opentable.com/r/jbjs-nashville",
+      "what": "timeout"
+     },
+     {
+      "url": "https://www.jbjsnash.com/",
+      "what": "loads; brunch menu link only, no days, times or prices"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ik-2613",
+  "name": "The Hampton Social - Nashville",
+  "address": "201 1st. Ave S., Nashville",
+  "official_site": "https://thehamptonsocial.com/nashville",
+  "inkind": true,
+  "tasks": [
+   "COULDNT_LOAD: re-open the window sources in the browser and classify each window"
+  ],
+  "windows": [
+   {
+    "index": 0,
+    "kind": "happy_hour",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "area": "select areas of the restaurant",
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Specialty cocktails: Hampton Skinny Marg, Golden Hour, Pearl Diver, or a Martini",
+      "price": "$9"
+     },
+     {
+      "type": "drink",
+      "desc": "Select beers",
+      "price": "$6"
+     },
+     {
+      "type": "drink",
+      "desc": "Select wines",
+      "price": "$9"
+     },
+     {
+      "type": "food",
+      "desc": "Select bites: Wagyu Smashburger Tacos, Guacamole, Honey-Glazed Brussels Sprouts, Buffalo Cauliflower, Truffle Parmesan Fries",
+      "price": "$9"
+     },
+     {
+      "type": "food",
+      "desc": "Fresh oysters",
+      "price": "$1.50"
+     }
+    ],
+    "sources": [
+     "https://thehamptonsocial.com/nashville-happenings",
+     "https://thehamptonsocial.com/events/weekday-happy-hour",
+     "https://www.opentable.de/r/the-hampton-social-nashville",
+     "https://nashvilleguru.com/businesses/the-hampton-social"
+    ],
+    "first_pass": "couldnt_load",
+    "tried": [
+     {
+      "url": "https://thehamptonsocial.com/nashville-happenings",
+      "what": "403"
+     },
+     {
+      "url": "https://thehamptonsocial.com/events/weekday-happy-hour",
+      "what": "403"
+     },
+     {
+      "url": "https://thehamptonsocial.com/nashville",
+      "what": "403"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ik-17384",
+  "name": "The Side Piece Nashville",
+  "address": "200 Commerce St, Nashville",
+  "official_site": "https://www.thesidepiecenashville.com/",
+  "inkind": true,
+  "tasks": [
+   "COULDNT_LOAD: re-open the window sources in the browser and classify each window"
+  ],
+  "windows": [
+   {
+    "index": 0,
+    "kind": "happy_hour",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Draft beers",
+      "price": "$4"
+     },
+     {
+      "type": "drink",
+      "desc": "House wines",
+      "price": "$5"
+     },
+     {
+      "type": "drink",
+      "desc": "Well drinks",
+      "price": "$7"
+     },
+     {
+      "type": "food",
+      "desc": "Appetizers 50% off",
+      "price": "50% off"
+     }
+    ],
+    "sources": [
+     "https://www.thesidepiecenashville.com/events-2-1"
+    ],
+    "first_pass": "couldnt_load",
+    "tried": [
+     {
+      "url": "https://www.thesidepiecenashville.com/events-2-1",
+      "what": "loads; happy hour flyer is an image with no text"
+     },
+     {
+      "url": "https://www.thesidepiecenashville.com/",
+      "what": "loads; no happy hour text"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nv-silo-920",
+  "name": "Silo",
+  "address": "920 Division Street, Nashville",
+  "official_site": "https://www.silogulch.com/",
+  "inkind": false,
+  "tasks": [
+   "COULDNT_LOAD: re-open the window sources in the browser and classify each window",
+   "DEALS: the site text says \"HAPPY HOUR 2PM - 6PM DAILY\" (window 0 becomes daily). Read the happy-hour deals and prices from the menu images, for window 0 and for the 10-11pm window 1 if the images show one"
+  ],
+  "windows": [
+   {
+    "index": 0,
+    "kind": "happy_hour",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU"
+    ],
+    "start": "14:00",
+    "end": "18:00",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Draft beer & slice combo",
+      "price": 8
+     },
+     {
+      "type": "drink",
+      "desc": "Red or white wine feature & slice combo",
+      "price": 8
+     },
+     {
+      "type": "food",
+      "desc": "Whipped feta",
+      "price": 8
+     },
+     {
+      "type": "food",
+      "desc": "Calamari",
+      "price": 8
+     },
+     {
+      "type": "food",
+      "desc": "Crispy Brussels sprouts",
+      "price": 8
+     }
+    ],
+    "sources": [
+     "https://nashvilleguru.com/businesses/silo-gulch"
+    ],
+    "first_pass": "changed (days now daily per the venue: \"HAPPY HOUR 2PM - 6PM DAILY\"); deals not re-confirmed",
+    "tried": [
+     {
+      "url": "https://www.silogulch.com/menu-1",
+      "what": "image-only menu"
+     }
+    ]
+   },
+   {
+    "index": 1,
+    "kind": "happy_hour",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU"
+    ],
+    "start": "22:00",
+    "end": "23:00",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Draft beer & slice combo",
+      "price": 8
+     },
+     {
+      "type": "drink",
+      "desc": "Red or white wine feature & slice combo",
+      "price": 8
+     },
+     {
+      "type": "food",
+      "desc": "Whipped feta",
+      "price": 8
+     },
+     {
+      "type": "food",
+      "desc": "Calamari",
+      "price": 8
+     },
+     {
+      "type": "food",
+      "desc": "Crispy Brussels sprouts",
+      "price": 8
+     }
+    ],
+    "sources": [
+     "https://nashvilleguru.com/businesses/silo-gulch"
+    ],
+    "first_pass": "couldnt_load",
+    "tried": [
+     {
+      "url": "https://www.silogulch.com/",
+      "what": "loads; text mentions only 2PM-6PM daily; deal details are in images"
+     },
+     {
+      "url": "https://www.silogulch.com/menu-1",
+      "what": "loads; menu is images only, no readable happy hour"
+     },
+     {
+      "url": "https://nashvilleguru.com/businesses/silo-gulch",
+      "what": "loads; Happy Hours section empty ('We have some on file, but they may be out-of-date')"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ik-4949",
+  "name": "Two Hands - Nashville",
+  "address": "606 8th Ave. Store 400, Nashville",
+  "official_site": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+  "inkind": true,
+  "tasks": [
+   "GONE CHECK: the first pass found these windows gone on the venue site but could not check socials (or the site was 403). Open the venue site and its Instagram/Facebook once; say whether each still exists"
+  ],
+  "windows": [
+   {
+    "index": 1,
+    "kind": "special",
+    "days": [
+     "WED"
+    ],
+    "start": "08:00",
+    "end": "close",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Wine Down Wednesday: 50% off bottles of wine, all day and all night",
+      "price": "50% off"
+     }
+    ],
+    "sources": [
+     "https://www.twohandshospitality.com/location/two-hands-nashville/"
+    ],
+    "first_pass": "gone",
+    "tried": [
+     {
+      "url": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+      "what": "loads; no Wine Down Wednesday text"
+     },
+     {
+      "url": "search: Two Hands Nashville Wine Down Wednesday",
+      "what": "no Nashville listing found"
+     }
+    ]
+   },
+   {
+    "index": 2,
+    "kind": "special",
+    "days": [
+     "SAT",
+     "SUN"
+    ],
+    "start": "08:00",
+    "end": "17:00",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Weekend bottomless bloody mary",
+      "price": "$25"
+     }
+    ],
+    "sources": [
+     "https://www.twohandshospitality.com/location/two-hands-nashville/"
+    ],
+    "first_pass": "gone",
+    "tried": [
+     {
+      "url": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+      "what": "loads; no bottomless bloody mary text"
+     },
+     {
+      "url": "search: Two Hands bottomless bloody mary",
+      "what": "found only at the Franklin location, $25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ik-8946",
+  "name": "Two Hands - Franklin",
+  "address": "230 Franklin Road, Suite 1302, Building No, #13, Franklin",
+  "official_site": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+  "inkind": true,
+  "tasks": [
+   "GONE CHECK: the first pass found these windows gone on the venue site but could not check socials (or the site was 403). Open the venue site and its Instagram/Facebook once; say whether each still exists"
+  ],
+  "windows": [
+   {
+    "index": 2,
+    "kind": "special",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI",
+     "SAT",
+     "SUN"
+    ],
+    "start": "08:00",
+    "end": "close",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Mimosa carafe (1L), all day every day",
+      "price": "$39"
+     }
+    ],
+    "sources": [
+     "https://www.twohandshospitality.com/location/two-hands-franklin/"
+    ],
+    "first_pass": "gone",
+    "tried": [
+     {
+      "url": "https://factoryatfranklin.com/event/two-hands-wine-down-wednesday/2026-05-27/",
+      "what": "only the Wine Down Wednesday listing"
+     }
+    ]
+   },
+   {
+    "index": 3,
+    "kind": "special",
+    "days": [
+     "SAT",
+     "SUN"
+    ],
+    "start": "08:00",
+    "end": "close",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Bottomless bloody mary",
+      "price": "$25 pp"
+     }
+    ],
+    "sources": [
+     "https://www.twohandshospitality.com/location/two-hands-franklin/"
+    ],
+    "first_pass": "gone",
+    "tried": [
+     {
+      "url": "https://factoryatfranklin.com/event/two-hands-wine-down-wednesday/2026-05-27/",
+      "what": "only the Wine Down Wednesday listing"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ik-9318",
+  "name": "Virago",
+  "address": "1120 McGavock Street, Nashville",
+  "official_site": "https://www.viragonashville.com",
+  "inkind": true,
+  "tasks": [
+   "GONE CHECK: the first pass found these windows gone on the venue site but could not check socials (or the site was 403). Open the venue site and its Instagram/Facebook once; say whether each still exists"
+  ],
+  "windows": [
+   {
+    "index": 1,
+    "kind": "happy_hour",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI",
+     "SAT",
+     "SUN"
+    ],
+    "start": "17:00",
+    "end": "19:00",
+    "area": "bar and lounge",
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Select cocktails",
+      "price": "$6"
+     },
+     {
+      "type": "drink",
+      "desc": "Wines by the glass",
+      "price": "$6"
+     },
+     {
+      "type": "food",
+      "desc": "Raw bar and chef's favorite selections",
+      "price": null
+     }
+    ],
+    "sources": [
+     "https://do615.com/events/weekly/fri/virago-daily-happy-hour",
+     "https://www.totalhappyhour.com/happy-hour-for-virago-in-nashville-tn-37203/"
+    ],
+    "first_pass": "gone",
+    "tried": [
+     {
+      "url": "https://nashvilleguru.com/businesses/virago",
+      "what": "loads; lists only Monday deal, none on other days"
+     },
+     {
+      "url": "https://do615.com/events/weekly/fri/virago-daily-happy-hour",
+      "what": "loads; shows one past event dated Oct 28, 2016, no days/times"
+     },
+     {
+      "url": "https://www.viragonashville.com/menus/maki-sake-monday?location=virago",
+      "what": "403"
+     },
+     {
+      "url": "https://www.viragonashville.com",
+      "what": "not opened (same host 403s)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nv-coa-nashville-920",
+  "name": "COA Nashville",
+  "address": "920 Division Street, Nashville",
+  "official_site": "https://www.coagulch.com/",
+  "inkind": false,
+  "tasks": [
+   "WATCH: on 2026-11-04 the venue site showed \"Golden Hour\" Mon-Thu 4PM-6PM ($5 beer, $9 frozen, $10 signature cocktails, $8 house margarita, $12 soft serve margarita). The fetch tool now sees no Golden Hour. Read the rendered site; if it shows the Golden Hour, compare with window 0"
+  ],
+  "windows": [
+   {
+    "index": 0,
+    "kind": "happy_hour",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU"
+    ],
+    "start": "16:00",
+    "end": "18:00",
+    "area": null,
+    "deals": [
+     {
+      "type": "drink",
+      "desc": "Beers",
+      "price": 5
+     },
+     {
+      "type": "drink",
+      "desc": "Frozen cocktails",
+      "price": 9
+     },
+     {
+      "type": "drink",
+      "desc": "Signature cocktails",
+      "price": 10
+     },
+     {
+      "type": "drink",
+      "desc": "House margaritas",
+      "price": 8
+     },
+     {
+      "type": "drink",
+      "desc": "Soft serve margaritas",
+      "price": 12
+     }
+    ],
+    "sources": [
+     "https://nashvilleguru.com/businesses/coa"
+    ],
+    "first_pass": "same",
+    "tried": [
+     {
+      "url": "https://www.coagulch.com/",
+      "what": "loads; no happy hour or Golden Hour text, only weekend $45 bottomless tacos and margaritas"
+     },
+     {
+      "url": "https://www.coagulch.com/menus",
+      "what": "404"
+     },
+     {
+      "url": "https://www.coagulch.com/happy-hour",
+      "what": "404"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nv-commons-club-1",
+  "name": "Commons Club",
+  "address": "1 Music Square West, Nashville",
+  "official_site": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+  "inkind": false,
+  "tasks": [
+   "CONFLICT: the window is from Nashville Guru (3-6). A search snippet suggests Virgin Hotels Nashville lists a weekday 5-7pm \"Local Love Happy Hour\" for Commons Club. Open the venue/hotel page and settle the days, times and deals"
+  ],
+  "windows": [
+   {
+    "index": 0,
+    "kind": "happy_hour",
+    "days": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI",
+     "SAT",
+     "SUN"
+    ],
+    "start": "15:00",
+    "end": "18:00",
+    "area": null,
+    "deals": [
+     {
+      "type": "food",
+      "desc": "$2 oysters",
+      "price": 2
+     },
+     {
+      "type": "drink",
+      "desc": "$8 wines",
+      "price": 8
+     },
+     {
+      "type": "drink",
+      "desc": "$5 drafts",
+      "price": 5
+     },
+     {
+      "type": "drink",
+      "desc": "$10 classic cocktails",
+      "price": 10
+     },
+     {
+      "type": "food",
+      "desc": "$9 bites",
+      "price": 9
+     }
+    ],
+    "sources": [
+     "https://nashvilleguru.com/businesses/commons-club"
+    ],
+    "first_pass": "same",
+    "tried": [
+     {
+      "url": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+      "what": "403"
+     },
+     {
+      "url": "https://virginhotels.com/nashville/eat-drink/commons-club",
+      "what": "403"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ik-10736",
+  "name": "The Salty - 12 South",
+  "address": "2311 12th Ave S, #105, Nashville",
+  "official_site": "https://www.saltydonut.com/",
+  "inkind": true,
+  "tasks": [
+   "CLOSURE SIGN: the brand locations page (saltydonut.com/locations) lists The Salty Nashville - 12 South as \"coming soon!\". Read the Google listing at its address: open now, or not yet open / closed?"
+  ],
+  "windows": []
+ },
+ {
+  "id": "ik-14096",
+  "name": "Flour Your Dreams Bakery & Cafe",
+  "address": "3968 Dodson Chapel Road, Nashville",
+  "official_site": "https://www.flouryourdreamsbakery.com/",
+  "inkind": true,
+  "tasks": [
+   "NO_HH: the radar says no happy hour; the first pass could not load the site. Open the official site (and a happy-hour/specials/menu page it links, 2 pages at most): still_none or found"
+  ],
+  "windows": []
+ },
+ {
+  "id": "ik-19233",
+  "name": "The Coffee House Lewisburg",
+  "address": "764 West Commerce St, Lewisburg",
+  "official_site": "https://thecoffeehousefranklinshop.com",
+  "inkind": true,
+  "tasks": [
+   "NO_HH: the radar says no happy hour; the first pass could not load the site. Open the official site (and a happy-hour/specials/menu page it links, 2 pages at most): still_none or found"
+  ],
+  "windows": []
+ },
+ {
+  "id": "ik-19232",
+  "name": "The Coffee House at Second and Bridge",
+  "address": "144 2nd Ave N, Franklin",
+  "official_site": "https://thecoffeehousefranklinshop.com",
+  "inkind": true,
+  "tasks": [
+   "NO_HH: the radar says no happy hour; the first pass could not load the site. Open the official site (and a happy-hour/specials/menu page it links, 2 pages at most): still_none or found"
+  ],
+  "windows": []
+ },
+ {
+  "id": "ik-17388",
+  "name": "Taste of NY - Downtown",
+  "address": "530 Church Street, Nashville",
+  "official_site": "https://tastenypizza.com",
+  "inkind": true,
+  "tasks": [
+   "NO_HH: the radar says no happy hour; the first pass could not load the site. Open the official site (and a happy-hour/specials/menu page it links, 2 pages at most): still_none or found"
+  ],
+  "windows": []
+ }
+]

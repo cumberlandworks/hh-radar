@@ -1,0 +1,389 @@
+[
+ {
+  "id": "ik-6336",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-8-Summer.pdf",
+  "quote": "HAPPY HOUR MONDAY-FRIDAY 3PM-6PM $5 beers & glasses of proprietary wine, $3 off all cocktails & pizzas, $2 off edamame dumplings & hummus",
+  "tried": [
+   {
+    "url": "https://www.truefoodkitchen.com/menus/happy-hour/",
+    "what": "loads; generic chain page says M-F 3-6PM, $5 beers & wine, $3 off cocktails, $3 off pizzas, $3 off dumplings & hummus, 'offers & times vary by location'"
+   },
+   {
+    "url": "https://www.truefoodkitchen.com/locations/nashville/",
+    "what": "loads; no happy hour text"
+   },
+   {
+    "url": "PDF Combo-8-Summer.pdf page 2",
+    "what": "read in screenshot; matches radar deal for deal ($2 off dumplings/hummus)"
+   }
+  ],
+  "note": "chain happy-hour PDF (summer 2026) matches; the chain page says $3 off dumplings and hummus, the PDF $2 off"
+ },
+ {
+  "id": "ik-2613",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://thehamptonsocial.com/events/weekday-happy-hour",
+  "quote": "Monday - Friday from 3-6 PM. $9 Specialty Cocktails, $6 select beers, $9 select wines. $9 bites... $1.50 Fresh Oysters",
+  "tried": [
+   {
+    "url": "https://thehamptonsocial.com/events/weekday-happy-hour",
+    "what": "loads in Chrome; Nashville, TN is among listed locations; '*available at select areas of the restaurant'"
+   }
+  ]
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 0,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM: $8 Draft Beer + Slice, $8 Red Wine Feature + Slice, $8 White Wine Feature + Slice, $8 Whipped Feta, $8 Calamari, $8 Brussels Sprouts",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Days are daily, not Mon-Thu. Times and all deal prices unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "Daily Specials + Happy Hour flyer image on homepage, read in screenshot"
+   },
+   {
+    "url": "https://www.silogulch.com/menu-1",
+    "what": "only dinner and brunch menus, no happy hour menu"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/"
+ },
+ {
+  "id": "nv-silo-920",
+  "index": 1,
+  "result": "changed",
+  "source_opened": "https://www.silogulch.com/",
+  "quote": "HAPPY HOUR Daily | 2PM-6PM | 10PM-11PM (same six $8 deals)",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "22:00",
+   "end": "23:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Draft beer + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Red wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "White wine feature + slice",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped feta",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Calamari",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Brussels sprouts",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "Late window is daily, not Mon-Thu. Times and deals unchanged.",
+  "tried": [
+   {
+    "url": "https://www.silogulch.com/",
+    "what": "flyer shows one deal list for both 2-6PM and 10-11PM, daily"
+   }
+  ],
+  "venue_source": "https://www.silogulch.com/"
+ },
+ {
+  "id": "nv-commons-club-1",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+  "quote": "Daily at Commons Club 3 pm - 6 pm. $2 oysters, $8 glasses of wine, $5 drafts, and $10 classic cocktails",
+  "tried": [
+   {
+    "url": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+    "what": "loads in Chrome; 'Happy Hour Daily | 3pm - 6pm'"
+   },
+   {
+    "url": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+    "what": "Local Love Happy Hour page, daily 3-6pm; deals match except $9 bites not mentioned"
+   }
+  ],
+  "venue_source": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+  "note": "Virgin Hotels page: daily 3-6pm, $2 oysters, $8 wine, $5 drafts, $10 classic cocktails; the $9 bites are not in its text (Nashville Guru)"
+ },
+ {
+  "id": "ik-4949",
+  "index": 1,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+  "quote": "Snacky Hour 4 - 6 pm, every day",
+  "tried": [
+   {
+    "url": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+    "what": "all menu tabs read; no Wine Down Wednesday"
+   },
+   {
+    "url": "https://www.instagram.com/twohandsnashville/",
+    "what": "profile shows 17 followers, no posts visible; likely not the official account"
+   }
+  ],
+  "gone_evidence": "the venue page lists no Wine Down Wednesday (browser, Dec 8)"
+ },
+ {
+  "id": "ik-4949",
+  "index": 2,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+  "quote": "Brunch 8am - 5pm (no bottomless bloody mary listed)",
+  "tried": [
+   {
+    "url": "https://www.twohandshospitality.com/location/two-hands-nashville/",
+    "what": "brunch menu and drinks tabs have no bottomless bloody mary; Mimosa Carafe is a classic cocktail item with no price shown"
+   }
+  ],
+  "gone_evidence": "the venue page lists brunch 8am-5pm with no bottomless bloody mary (browser, Dec 8)"
+ },
+ {
+  "id": "ik-8946",
+  "index": 2,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+  "quote": "Mimosa Carafe (listed only as a classics item; no price or all-day special)",
+  "tried": [
+   {
+    "url": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+    "what": "no $39 mimosa carafe special text; Mimosa Carafe appears only as a cocktail menu item with no price"
+   }
+  ],
+  "gone_evidence": "the mimosa carafe is a regular menu item; no all-day $39 offer (venue page, browser, Dec 8)"
+ },
+ {
+  "id": "ik-8946",
+  "index": 3,
+  "result": "gone",
+  "source_opened": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+  "quote": "(no bottomless bloody mary text found on page)",
+  "tried": [
+   {
+    "url": "https://www.twohandshospitality.com/location/two-hands-franklin/",
+    "what": "search for bottomless/special text returned nothing; socials not checked"
+   }
+  ],
+  "gone_evidence": "no bottomless bloody mary on the venue page (browser, Dec 8)"
+ },
+ {
+  "id": "ik-9318",
+  "index": 1,
+  "result": "gone",
+  "source_opened": "https://www.viragonashville.com/menu",
+  "quote": "MENU: Dinner, Maki-Sake Monday, Spirits, Wine, Cocktails",
+  "tried": [
+   {
+    "url": "https://www.viragonashville.com/",
+    "what": "loads in Chrome; no happy hour text"
+   },
+   {
+    "url": "https://www.viragonashville.com/menus/maki-sake-monday?location=virago",
+    "what": "loads; only 'Maki-Sake Monday - Half price shefu'"
+   },
+   {
+    "url": "https://www.instagram.com/viragonashville/",
+    "what": "loads; highlights Cocktails/Info/Maki-Sake/Makimono/Hours; no post captions readable, no happy hour mention"
+   }
+  ],
+  "gone_evidence": "the venue's menu tabs (Dinner, Maki-Sake Monday, Spirits, Wine, Cocktails) show no daily 5-7pm happy hour; Nashville Guru (Oct 27) lists only Maki-Sake Monday"
+ },
+ {
+  "id": "nv-coa-nashville-920",
+  "index": 0,
+  "result": "gone",
+  "source_opened": "https://www.coagulch.com/menu",
+  "quote": "Home: Tuesday-Thursday 4PM-11PM; menu cocktails $15-17, no Golden Hour",
+  "tried": [
+   {
+    "url": "https://www.coagulch.com/",
+    "what": "rendered homepage; hours and events only (bottomless tacos & margs $45 weekends), no Golden Hour"
+   },
+   {
+    "url": "https://www.coagulch.com/menu",
+    "what": "image menus (cocktails, margaritas, brunch, antojitos, dessert) at regular prices; no happy hour panel seen"
+   }
+  ],
+  "gone_evidence": "the venue site and menu (browser, Dec 8) show no Golden Hour; on Nov 4 the same site listed Mon-Thu 4-6pm. Nashville Guru still has it (confirmed Sep 17, older than the venue page)"
+ },
+ {
+  "id": "nv-coa-nashville-920",
+  "remove_venue": true,
+  "reason": "no happy hour any more (the Golden Hour is gone from the venue site, Dec 2026 re-check)",
+  "url": "https://www.coagulch.com/menu",
+  "why": "fix37 C2: gone on the venue site and menu in a browser; Instagram not checked"
+ },
+ {
+  "id": "ik-14440",
+  "index": 2,
+  "result": "couldnt_load",
+  "source_opened": "https://www.opentable.com/r/jbjs-nashville",
+  "quote": "JBJ's Nashville is as much an entertainment destination as a restaurant, offering live multi-level music, a rooftop scene",
+  "tried": [
+   {
+    "url": "https://www.opentable.com/r/jbjs-nashville",
+    "what": "loads now; menu and FAQ only, no game-day $8 drinks / $10 food text; specials FAQ answer lists no deals"
+   },
+   {
+    "url": "https://www.jbjsnash.com/full-menu/brunch-menu",
+    "what": "loads; no football specials"
+   },
+   {
+    "url": "https://www.jbjsnash.com/faq",
+    "what": "404"
+   }
+  ],
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's site doesn't list its game-day specials"
+ },
+ {
+  "id": "ik-14440",
+  "index": 3,
+  "result": "couldnt_load",
+  "source_opened": "https://www.jbjsnash.com/full-menu/brunch-menu",
+  "quote": "BRUNCH AT JBJ'S ... AVOCADO TOAST 16 ... CHICKEN WAFFLES 19",
+  "tried": [
+   {
+    "url": "https://www.jbjsnash.com/full-menu/brunch-menu",
+    "what": "brunch menu with food prices only; no Bottoms Up Brunch, no $55 package, no days/times"
+   },
+   {
+    "url": "https://www.opentable.com/r/jbjs-nashville",
+    "what": "no Bottoms Up Brunch text; JBJ MIMOSA listed on drinks menu only"
+   }
+  ],
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's brunch page doesn't list this package"
+ },
+ {
+  "id": "ik-17384",
+  "index": 0,
+  "result": "couldnt_load",
+  "source_opened": "https://www.thesidepiecenashville.com/events-2-1",
+  "quote": "Includes Late Night Happy Hour",
+  "tried": [
+   {
+    "url": "https://www.thesidepiecenashville.com/events-2-1",
+    "what": "events page has no happy hour flyer or text; only a Feb 2026 event note 'Includes Late Night Happy Hour'"
+   },
+   {
+    "url": "https://www.thesidepiecenashville.com/menus",
+    "what": "image-based; no readable happy hour"
+   },
+   {
+    "url": "http://facebook.com/TheSidePieceNashville",
+    "what": "login wall"
+   }
+  ],
+  "verify_reason": "Couldn't re-check in Dec 2026: the venue's happy-hour flyer is no longer on its site"
+ },
+ {
+  "id": "ik-14096",
+  "no_hh": {
+   "result": "still_none",
+   "source_opened": "https://www.flouryourdreamsbakery.com/menu",
+   "quote": "Bakery and cafe ordering site; no happy hour or specials text found",
+   "window": null
+  }
+ },
+ {
+  "id": "ik-19233",
+  "no_hh": {
+   "result": "still_none",
+   "source_opened": "https://www.thecoffeehousefranklinshop.com/lewisburg-menu",
+   "quote": "Home nav: Welcome Home, Locations, Menus, Gift Cards, Rent Our Spaces; no happy hour link",
+   "window": null
+  }
+ },
+ {
+  "id": "ik-19232",
+  "no_hh": {
+   "result": "still_none",
+   "source_opened": "https://www.thecoffeehousefranklinshop.com/downtown-franklin-menu",
+   "quote": "Home nav: Welcome Home, Locations, Menus, Gift Cards, Rent Our Spaces; no happy hour link",
+   "window": null
+  }
+ },
+ {
+  "id": "ik-17388",
+  "no_hh": {
+   "result": "still_none",
+   "source_opened": "https://tastenypizza.com",
+   "quote": "Site lists pizza, pasta, catering, hours; no happy hour or specials text",
+   "window": null
+  }
+ }
+]

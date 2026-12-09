@@ -1,0 +1,420 @@
+{
+ "615chuTNey": {
+  "id": "ik-14555",
+  "listing_status": "Permanently closed",
+  "panel_title": "615chuTNey - A Very Indian Affair",
+  "panel_address": "7075 Hwy 70 S, Nashville, TN 37221",
+  "banner": "Permanently closed",
+  "hours": null,
+  "happy_hours": null,
+  "query": "615chuTNey 7075 Highway 70 South Nashville TN",
+  "note": "Results: Yelp title says CLOSED; Nextdoor says permanently closed; Facebook Foodies of Nashville thread (2 months ago) says closed for good, another Indian spot expected; no reopening or new address seen."
+ },
+ "Kokomo Trading Company": {
+  "id": null,
+  "listing_status": "Temporarily closed",
+  "panel_title": "Kokomo Trading Company",
+  "panel_address": "158 Front St #100, Franklin, TN 37064",
+  "banner": "Temporarily closed",
+  "hours": null,
+  "happy_hours": null,
+  "query": "Kokomo Trading Company 158 Front St #100 Franklin TN",
+  "note": "Google AI overview map also shows Temporarily closed. Own website and Yelp still show normal hours; no reopening date seen."
+ },
+ "Granite City Food & Brewery": {
+  "id": null,
+  "listing_status": "Temporarily closed",
+  "panel_title": "Granite City Food & Brewery",
+  "panel_address": "1864 W McEwen Dr, Franklin, TN 37067",
+  "banner": "Temporarily closed",
+  "hours": null,
+  "happy_hours": null,
+  "query": "Granite City Food & Brewery 1864 W McEwen Dr Franklin TN",
+  "note": "Yelp result: temporarily closed, scheduled to reopen January 31, 2027. Franklin city page dated Jul 15, 2025 on the fire (adjoins Drury Inn)."
+ },
+ "Curio Brewing Company": {
+  "id": null,
+  "listing_status": "Temporarily closed",
+  "panel_title": "Curio Brewing Company",
+  "panel_address": "216 Noah Dr #140, Franklin, TN 37064",
+  "banner": "Temporarily closed",
+  "hours": null,
+  "happy_hours": null,
+  "query": "Curio Brewing Company 216 Noah Dr #140 Franklin TN",
+  "note": "Panel says Temporarily closed, but results say Noah Dr taproom closed Jul 29, 2026 (Williamson Source Jul 29, 2026; Franklin Frontline). FranklinIs: new location expected, not announced. No new address found."
+ },
+ "Henrietta Red": {
+  "id": "nv-henrietta-red-1200",
+  "listing_status": "open",
+  "panel_title": "Henrietta Red",
+  "panel_address": "1200 4th Ave N, Nashville, TN 37208",
+  "banner": null,
+  "hours": {
+   "MON": "Closed",
+   "TUE": "5-9PM",
+   "WED": "5-9PM",
+   "THU": "5-9PM",
+   "FRI": "5-10PM",
+   "SAT": "10AM-2PM, 5-10PM",
+   "SUN": "10AM-2PM, 5-9PM"
+  },
+  "happy_hours": {
+   "MON": "Closed",
+   "TUE": "5-6PM",
+   "WED": "5-6PM",
+   "THU": "5-6PM",
+   "FRI": "5-6PM",
+   "SAT": "5-6PM",
+   "SUN": "5-6PM"
+  },
+  "query": "Henrietta Red 1200 4th Ave N Nashville TN",
+  "note": "No banner. Results confirm closing at lease end April 2027: Nashville Post Nov 4 2026, Nashville Scene Nov 3 2026, Tennessean Nov 3 2026, WKRN Nov 3 2026."
+ },
+ "Prime + Proper": {
+  "id": "nv-prime-proper-1000",
+  "listing_status": "open",
+  "panel_title": "Prime + Proper",
+  "panel_address": "1000 Broadway Ste 101, Nashville, TN 37203",
+  "banner": null,
+  "hours": {
+   "MON": "5-10PM",
+   "TUE": "5-10PM",
+   "WED": "5-10PM",
+   "THU": "5-10PM",
+   "FRI": "4:30-11PM",
+   "SAT": "4:30-11PM",
+   "SUN": "5-10PM"
+  },
+  "happy_hours": {
+   "MON": "4-10PM",
+   "TUE": "4-10PM",
+   "WED": "4-10PM",
+   "THU": "4-10PM",
+   "FRI": "4-11PM",
+   "SAT": "4-11PM",
+   "SUN": "4-10PM"
+  },
+  "query": "Prime + Proper 1000 Broadway Nashville TN",
+  "note": "Panel also lists a Dinner sub-hours table identical to main hours."
+ },
+ "Tailor": {
+  "id": "nv-tailor-620",
+  "listing_status": "open",
+  "panel_title": "Tailor Nashville",
+  "panel_address": "620 Taylor St, Nashville, TN 37208",
+  "banner": null,
+  "hours": {
+   "MON": "Closed",
+   "TUE": "Closed",
+   "WED": "Closed",
+   "THU": "4:30-10PM",
+   "FRI": "4:30-10PM",
+   "SAT": "4:30-10PM",
+   "SUN": "4:30-9PM"
+  },
+  "happy_hours": null,
+  "query": "Tailor 620 Taylor Street Nashville TN",
+  "note": "Panel shows 'Closed \u00b7 Opens 4:30 PM Thu' (normal weekly schedule, not a banner). No happy-hours sub-table."
+ },
+ "answer.": {
+  "id": "nv-answer-132",
+  "listing_status": "open",
+  "panel_title": "answer. restaurant",
+  "panel_address": "132 46th Ave N, Nashville, TN 37209",
+  "banner": null,
+  "hours": {
+   "MON": "4:15-9PM",
+   "TUE": "4:15-9PM",
+   "WED": "4:15-9PM",
+   "THU": "4:15-10PM",
+   "FRI": "4:15-10PM",
+   "SAT": "4:15-10PM",
+   "SUN": "Closed"
+  },
+  "happy_hours": {
+   "MON": "4:15-6PM",
+   "TUE": "4:15-6PM",
+   "WED": "4:15-6PM",
+   "THU": "4:15-6PM",
+   "FRI": "4:15-6PM",
+   "SAT": "4:15-6PM",
+   "SUN": "Closed"
+  },
+  "query": "answer. 132 46th Avenue North Nashville TN",
+  "note": ""
+ },
+ "Miel Restaurant": {
+  "id": "nv-miel-restaurant-343",
+  "listing_status": "open",
+  "panel_title": "Miel Restaurant",
+  "panel_address": "343 53rd Ave N, Nashville, TN 37209",
+  "banner": null,
+  "hours": {
+   "MON": "Closed",
+   "TUE": "4:30-10PM",
+   "WED": "4:30-10PM",
+   "THU": "4:30-10PM",
+   "FRI": "4:30-10PM",
+   "SAT": "5-10PM",
+   "SUN": "Closed"
+  },
+  "happy_hours": {
+   "MON": "Closed",
+   "TUE": "4:30-6PM",
+   "WED": "4:30-6PM",
+   "THU": "4:30-6PM",
+   "FRI": "4:30-6PM",
+   "SAT": "Closed",
+   "SUN": "Closed"
+  },
+  "query": "Miel Restaurant 343 53rd Avenue North Nashville TN",
+  "note": "Panel also has Takeout 5-9PM Tue-Sat and Access 5-10PM Tue-Sat sub-hours."
+ },
+ "Brugada Kitchen & Bar": {
+  "id": "ik-9475",
+  "listing_status": "open",
+  "panel_title": "Brugada Kitchen & Bar",
+  "panel_address": "204 Commerce St, Nashville, T[N 37201 not fully read]",
+  "banner": null,
+  "hours": {
+   "MON": "4-10PM",
+   "TUE": "4-10PM",
+   "WED": "4-10PM",
+   "THU": "4-10PM",
+   "FRI": "10AM-2AM",
+   "SAT": "10AM-2AM",
+   "SUN": "10AM-10PM"
+  },
+  "happy_hours": {
+   "MON": "4-6PM",
+   "TUE": "4-6PM",
+   "WED": "4-6PM",
+   "THU": "4-6PM",
+   "FRI": "3-5PM",
+   "SAT": "3-5PM",
+   "SUN": "4-6PM"
+  },
+  "query": "Brugada Kitchen & Bar 204 Commerce St Nashville TN",
+  "note": "Title taken from the hours dialog; a sponsored ad sat at the panel top. Dinner 4-9:30PM Mon-Thu, 4-10PM Fri, 4PM-2:30AM Sat, 4-10PM Sun; Brunch Fri 10AM-2:30PM, Sat/Sun 9AM-2:30PM."
+ },
+ "1799 Kitchen & Bar Room": {
+  "id": "nv-1799-kitchen-and-bar-room-130",
+  "listing_status": "open",
+  "panel_title": "1799 Kitchen & Bar Room",
+  "panel_address": "130 2nd Ave N, Franklin, TN 37064",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "1799 Kitchen & Bar Room 130 2nd Ave N, Franklin, TN 37064",
+  "note": ""
+ },
+ "55 South": {
+  "id": "nv-55-south-7031",
+  "listing_status": "Permanently closed",
+  "panel_title": "55 South",
+  "panel_address": "7031 Executive Center Dr Ste 101, Brentwood, TN 37027",
+  "banner": "Permanently closed",
+  "hours": null,
+  "happy_hours": null,
+  "query": "55 South 7031 Executive Center Dr Ste 101, Brentwood, TN 37027",
+  "note": "Panel: Located in CityPark Brentwood."
+ },
+ "888": {
+  "id": "nv-888-800",
+  "listing_status": "open",
+  "panel_title": "888",
+  "panel_address": "800 Clark Pl, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "888 800 Clark Pl, Nashville, TN 37203",
+  "note": "Japanese restaurant, located in JW Marriott Nashville; Open, closes 11 PM."
+ },
+ "Aladdin's Hookah Lounge & Bar": {
+  "id": "nv-aladdins-hookah-lounge-and-bar-2206",
+  "listing_status": "open",
+  "panel_title": "Aladdin's Hookah Lounge and Bar",
+  "panel_address": "2206 Elliston Pl, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Aladdin's Hookah Lounge & Bar 2206 Elliston Pl, Nashville, TN 37203",
+  "note": ""
+ },
+ "Amerigo": {
+  "id": "nv-amerigo-1920",
+  "listing_status": "open",
+  "panel_title": "Amerigo (title not captured in text read)",
+  "panel_address": "1920 West End Ave, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Amerigo 1920 West End Ave, Nashville, TN 37203",
+  "note": ""
+ },
+ "Antler Bar at Gathre": {
+  "id": "nv-antler-bar-at-gathre-1810",
+  "listing_status": "other venue",
+  "panel_title": "Cafe Antler",
+  "panel_address": "1810 Broadway, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Antler Bar at Gathre 1810 Broadway, Nashville, TN 37203",
+  "note": "Panel at this address is 'Cafe Antler' (cafe, located in Gathre), hours 'Closed - Opens 6 AM Wed'; no panel for a bar named Antler Bar at Gathre. No closure banner."
+ },
+ "AVO": {
+  "id": "nv-avo-4",
+  "listing_status": "open",
+  "panel_title": "AVO",
+  "panel_address": "4 City Blvd #104, Nashville, TN 37209",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "AVO 4 City Blvd #104, Nashville, TN 37209",
+  "note": ""
+ },
+ "bartaco": {
+  "id": "nv-bartaco-2526",
+  "listing_status": "open",
+  "panel_title": "bartaco (title not captured in text read)",
+  "panel_address": "2526 12th Ave S, Nashville, TN 37204",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "bartaco 2526 12th Ave S, Nashville, TN 37204",
+  "note": ""
+ },
+ "Bastion": {
+  "id": "nv-bastion-434",
+  "listing_status": "open",
+  "panel_title": "Bastion",
+  "panel_address": "434 Houston St Ste 110, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Bastion 434 Houston St Ste 110, Nashville, TN 37203",
+  "note": ""
+ },
+ "Beyond The Edge": {
+  "id": "nv-beyond-the-edge-112",
+  "listing_status": "open",
+  "panel_title": "Beyond The Edge",
+  "panel_address": "112 S 11th St, Nashville, TN 37206",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Beyond The Edge 112 S 11th St, Nashville, TN 37206",
+  "note": ""
+ },
+ "Black Rabbit": {
+  "id": "nv-black-rabbit-218",
+  "listing_status": "open",
+  "panel_title": "Black Rabbit",
+  "panel_address": "218 3rd Ave N Ste 100, Nashville, TN 37201",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Black Rabbit 218 3rd Ave N Ste 100, Nashville, TN 37201",
+  "note": ""
+ },
+ "Boqueria Fifth + Broadway": {
+  "id": "nv-boqueria-fifth-broadway-5005",
+  "listing_status": "open",
+  "panel_title": "Boqueria Fifth + Broadway",
+  "panel_address": "5005 Broadway, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Boqueria Fifth + Broadway 5005 Broadway, Nashville, TN 37203",
+  "note": ""
+ },
+ "Brown's Diner": {
+  "id": "nv-browns-diner-2102",
+  "listing_status": "open",
+  "panel_title": "Brown's Diner",
+  "panel_address": "2102 Blair Blvd, Nashville, TN 37212",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Brown's Diner 2102 Blair Blvd, Nashville, TN 37212",
+  "note": ""
+ },
+ "Burger Up Franklin": {
+  "id": "nv-burger-up-franklin-401",
+  "listing_status": "open",
+  "panel_title": "Burger Up Franklin",
+  "panel_address": "401 Cool Springs Blvd # B, Franklin, TN 37067",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Burger Up Franklin 401 Cool Springs Blvd # B, Franklin, TN 37067",
+  "note": ""
+ },
+ "Butchertown Hall": {
+  "id": "nv-butchertown-hall-1416",
+  "listing_status": "open",
+  "panel_title": "Butchertown Hall",
+  "panel_address": "1416 4th Ave N, Nashville, TN 37208",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Butchertown Hall 1416 4th Ave N, Nashville, TN 37208",
+  "note": ""
+ },
+ "Carrabba's Italian Grill": {
+  "id": "nv-carrabbas-italian-grill-533",
+  "listing_status": "open",
+  "panel_title": "Carrabba's Italian Grill",
+  "panel_address": "553 Cool Springs Blvd, Franklin, TN 37067",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Carrabba's Italian Grill 553 Cool Springs Blvd, Franklin, TN 37067",
+  "note": "Panel shows 553, list says 533 Cool Springs Blvd (likely list typo or panel digit swap)."
+ },
+ "Cilantro Mexican Grill": {
+  "id": "nv-cilantro-mexican-grill-2330",
+  "listing_status": "open",
+  "panel_title": "Cilantro Mexican Grill",
+  "panel_address": "2330 8th Ave S, Nashville, TN 37204",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Cilantro Mexican Grill 2330 8th Ave S, Nashville, TN 37204",
+  "note": ""
+ },
+ "COA Nashville": {
+  "id": "nv-coa-nashville-920",
+  "listing_status": "open",
+  "panel_title": "COA Rooftop Bar",
+  "panel_address": "920 Division St, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "COA Nashville TN",
+  "note": "Panel title is COA Rooftop Bar at the same address; found with query 'COA Nashville TN' (address query gave only an AI overview)."
+ },
+ "Coal Town Public House": {
+  "id": "nv-coal-town-public-house-187",
+  "listing_status": "open",
+  "panel_title": "Coal Town Public House",
+  "panel_address": "187 Front St Ste 103B, Franklin, TN 37064",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Coal Town Public House 187 Front St Ste 103B, Franklin, TN 37064",
+  "note": ""
+ },
+ "Commons Club": {
+  "id": "nv-commons-club-1",
+  "listing_status": "open",
+  "panel_title": "Commons Club",
+  "panel_address": "1 Music Square W, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "query": "Commons Club 1 Music Square W, Nashville, TN 37203",
+  "note": ""
+ }
+}

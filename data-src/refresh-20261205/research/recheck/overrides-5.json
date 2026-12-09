@@ -1,0 +1,119 @@
+[
+ {
+  "id": "nv-lola-spanish-restaurant-and-bar-4401",
+  "index": 0,
+  "result": "changed",
+  "new": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Ginger soda (non-alcoholic)",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "Surely non-alc sparkling white wine",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Paloma Almave (non-alcoholic)",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Sgt. Pink Peppercorn (non-alcoholic)",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Ghia Spritz",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "Best Day Brewing non-alc beer",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Old Fashioned",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Margarita",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Cosmo",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Mini Lola Martini",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Rotating lager",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Wines: Glup Glup (Garnacha), Dona Flor Vinho Verde, Sol Real Rose, Chic Barcelona Cava Brut",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "Deviled eggs",
+     "price": "$6"
+    },
+    {
+     "type": "food",
+     "desc": "Papas bravas",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Spanish antipasto",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Golden beets",
+     "price": "$8"
+    }
+   ]
+  },
+  "what_changed": "menu replaced: wines $10 -> $9; Estrella $5 now rotating lager $5; G&T gone; NA drinks re-priced (Ghia $8, Paloma $10, new Surely sparkling $8, Sgt Pink Peppercorn $10, NA beer $5); added Mini Lola Martini $5; papas bravas $8 -> $7; veggie gildas gone; added deviled eggs $6, antipasto $8, golden beets $8; wine list per the menu (Glup Glup Garnacha, not Rio Madre); $6 ginger soda (C5 round 2)"
+ },
+ {
+  "id": "nv-lyra-935",
+  "index": 0,
+  "result": "same",
+  "source_opened": "https://lyranashville.com/s/Happy-Hour-Spring-2025.pdf",
+  "note": "the venue still links only the Spring 2025 happy-hour PDF, which lists these food and drink prices (C5 round 2 read it in full)"
+ },
+ {
+  "id": "ik-10507",
+  "index": 0,
+  "result": "changed",
+  "confidence": "low",
+  "verify_reason": "The venue's page gives the times but no days"
+ }
+]

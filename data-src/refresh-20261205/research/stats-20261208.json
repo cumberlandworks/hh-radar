@@ -1,0 +1,209 @@
+{
+ "before": {
+  "venues": 313,
+  "inkind": 159,
+  "non_inkind": 154,
+  "windows": 378,
+  "windows_inkind": 140,
+  "windows_non_inkind": 238
+ },
+ "after": {
+  "venues": 329,
+  "inkind": 180,
+  "non_inkind": 149,
+  "windows": 368,
+  "windows_inkind": 139,
+  "windows_non_inkind": 229
+ },
+ "by_zone": {
+  "downtown": {
+   "venues_before": 52,
+   "venues_after": 53,
+   "windows_before": 51,
+   "windows_after": 51,
+   "added": [
+    "Surefire Coffee Co. - Broadway"
+   ],
+   "removed": [],
+   "c2": {
+    "same": 39,
+    "changed": 8,
+    "gone": 0,
+    "couldnt_load": 3
+   }
+  },
+  "east": {
+   "venues_before": 28,
+   "venues_after": 30,
+   "windows_before": 43,
+   "windows_after": 43,
+   "added": [
+    "Up-Down Arcade Bar - Nashville",
+    "Surefire Coffee Co. - East Nashville",
+    "Surefire Coffee Co. - East Bank"
+   ],
+   "removed": [
+    "Up-Down Nashville"
+   ],
+   "c2": {
+    "same": 39,
+    "changed": 4,
+    "gone": 0,
+    "couldnt_load": 0
+   }
+  },
+  "franklin": {
+   "venues_before": 53,
+   "venues_after": 57,
+   "windows_before": 68,
+   "windows_after": 63,
+   "added": [
+    "The Coffee House Cool Springs",
+    "Noodles & Company - Cool Springs",
+    "Steam Boys - Franklin",
+    "Steam Boys - Nolensville",
+    "Surefire Coffee Co. - Brentwood"
+   ],
+   "removed": [
+    "55 South"
+   ],
+   "c2": {
+    "same": 56,
+    "changed": 6,
+    "gone": 3,
+    "couldnt_load": 3
+   }
+  },
+  "gulch": {
+   "venues_before": 73,
+   "venues_after": 71,
+   "windows_before": 102,
+   "windows_after": 94,
+   "added": [
+    "AVO",
+    "Grain and Berry - Nashville"
+   ],
+   "removed": [
+    "AVO",
+    "COA Nashville",
+    "Connie's Upscale Dive",
+    "Sunda New Asian"
+   ],
+   "c2": {
+    "same": 78,
+    "changed": 14,
+    "gone": 6,
+    "couldnt_load": 1
+   }
+  },
+  "north": {
+   "venues_before": 31,
+   "venues_after": 34,
+   "windows_before": 39,
+   "windows_after": 40,
+   "added": [
+    "Steam Boys - Germantown",
+    "Surefire Coffee Co. - Germantown",
+    "Charmers"
+   ],
+   "removed": [],
+   "c2": {
+    "same": 35,
+    "changed": 4,
+    "gone": 0,
+    "couldnt_load": 0
+   }
+  },
+  "outer": {
+   "venues_before": 25,
+   "venues_after": 30,
+   "windows_before": 2,
+   "windows_after": 2,
+   "added": [
+    "The Glade Diner",
+    "The Glade Scoops & Sweets",
+    "Ziggy's Pizza & Sandwich Shop",
+    "Steam Boys - Hermitage",
+    "Surefire Coffee Co. - Old Hickory"
+   ],
+   "removed": [],
+   "c2": {
+    "same": 0,
+    "changed": 0,
+    "gone": 0,
+    "couldnt_load": 2
+   }
+  },
+  "south": {
+   "venues_before": 31,
+   "venues_after": 33,
+   "windows_before": 34,
+   "windows_after": 36,
+   "added": [
+    "Steam Boys - Harding Place",
+    "Surefire Coffee Co. - Crieve Hall"
+   ],
+   "removed": [],
+   "c2": {
+    "same": 26,
+    "changed": 5,
+    "gone": 0,
+    "couldnt_load": 3
+   }
+  },
+  "west": {
+   "venues_before": 20,
+   "venues_after": 21,
+   "windows_before": 39,
+   "windows_after": 39,
+   "added": [
+    "Surefire Coffee Co. - Bellevue"
+   ],
+   "removed": [],
+   "c2": {
+    "same": 37,
+    "changed": 2,
+    "gone": 0,
+    "couldnt_load": 0
+   }
+  }
+ },
+ "c2_first_pass": {
+  "same": 303,
+  "changed": 41,
+  "couldnt_load": 28,
+  "gone": 6
+ },
+ "c2_final": {
+  "same": 310,
+  "changed": 43,
+  "gone": 9,
+  "couldnt_load": 12,
+  "skipped": 2,
+  "guide_switch": 20,
+  "guide_same_kept_dates": 38
+ },
+ "c2_hours": {
+  "same": 178,
+  "couldnt_load": 18,
+  "skipped": 83,
+  "changed": 33
+ },
+ "c2_no_hh": {
+  "still_none": 80,
+  "couldnt_load": 3,
+  "found": 2
+ },
+ "c3_web": {
+  "open": 45,
+  "unclear": 108,
+  "closing": 1
+ },
+ "c3_banner_on_unclear": {
+  "open": 96,
+  "no panel": 10,
+  "other venue": 1,
+  "Permanently closed": 1
+ },
+ "c3_unclear_not_bannered": []
+}

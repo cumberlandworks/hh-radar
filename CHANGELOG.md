@@ -1,5 +1,63 @@
 # Changelog
 
+## 2026-12-08 — BLOCK-hh-radar-fix37: v2.9, the December re-check of all 313 venues
+
+**TJ, verbatim (2026-12-05):** "I want to double check and update the Happy Hour and Inkind in Nashville.  - and pull in
+sourounteding towns including Murfuressburo etc." His pick for this block: "Re-open every source". The towns are fix38.
+
+**Before → after:** 313 venues (159 inKind, 154 non-inKind), 378 windows → **329 venues (180 inKind, 149 non-inKind),
+368 windows**. Data chain in `data-src/refresh-20261205/`: `venues-20261208-01-roster-corr` → `-02-recheck-corr` →
+`-03-closure-corr` → `-04-inkind-new` (installed as `venues.json`, `generated` 2026-12-08).
+
+| Zone | Venues | Windows | Added | Removed | Windows changed / gone |
+|---|---|---|---|---|---|
+| Downtown | 52 → 53 | 51 → 51 | 1 | 0 | 8 / 0 |
+| Gulch & Midtown | 73 → 71 | 102 → 94 | 2 | 4 | 14 / 6 |
+| East | 28 → 30 | 43 → 43 | 3 | 1 | 4 / 0 |
+| Germantown & North | 31 → 34 | 39 → 40 | 3 | 0 | 4 / 0 |
+| South | 31 → 33 | 34 → 36 | 2 | 0 | 5 / 0 |
+| West | 20 → 21 | 39 → 39 | 1 | 0 | 2 / 0 |
+| Franklin & Brentwood | 53 → 57 | 68 → 63 | 5 | 1 | 6 / 3 |
+| Outer suburbs | 25 → 30 | 2 → 2 | 5 | 0 | 0 / 0 |
+
+- **C1, inKind roster** (pulled 2026-12-08; 223 Tennessee rows, 181 in the metro; the raw pull stays in the thread):
+  - **Gone:** Connie's Upscale Dive (`ik-11237`) left inKind's roster, so it left the radar (2026-12-08).
+  - **New:** 22 venues. 20 have no happy hour (Steam Boys ×5, Surefire Coffee ×8, The Glade Diner, Glade Scoops & Sweets,
+    Ziggy's, The Coffee House Cool Springs, Noodles & Company Cool Springs, Grain and Berry, Charmers); the five outer-town
+    ones are in `outer` until fix38. AVO and Up-Down were already listed as non-inKind venues: the inKind record took over
+    their re-checked windows, hours and point.
+  - **Not re-added:** 615chuTNey is still on inKind's roster as Open, but Google says "Permanently closed".
+  - **No status changes;** no address or link changes either. (For 97 venues the roster now gives a zip the radar has
+    empty; left as is. Ocean Prime's roster point moved 3 miles north of its address; ours kept.) The five app-only links still land on inKind's download page.
+- **C2, every source re-opened** (six zone agents, then a browser for what they couldn't read): of 378 windows, **312
+  same, 45 changed, 9 gone, 12 couldn't load** (first pass before the browser: 303 / 41 / 6 / 28). Changed and gone
+  windows carry "Dec 2026 re-check: …" in their notes. 20 guide-only windows now cite the venue's own page (44 guide-only
+  left). Hours: 33 venues' own-site hours changed, 178 the same, 18 couldn't load. Two inKind venues gained a happy hour
+  (Middleman, Momotaro). Gone: Sunda New Asian closed (last service Nov 14) and COA's Golden Hour is no longer on its
+  site, so both left; Two Hands' all-day specials, Virago's daily happy hour and Live Oak's Friday window (now one Wed–Fri
+  window) went.
+- **C3, closure check** on all 154 non-inKind venues (`BRIEF-closure-check.md`): 45 open, 108 unclear, 1 closing (Henrietta
+  Red, April 2027). Google's banner on the 108: 96 open, 10 no panel, 1 another business (Antler Bar: Cafe Antler), 1
+  "Permanently closed" (55 South, Brentwood: removed). Playdate ("closed for the season") and WeHo Provisions (closed
+  Dec 7) get open-ended `temp_closed`.
+- **C4, watchlist:** the weekly posts moved to Dec 8–14 (Pearl Diver joins them); Lyra's 2025 PDF is still the only menu
+  (it lists the drinks too); the Prime + Proper, answer. and Miel mismatches are settled by the venue's or Google's opening
+  times (Brugada stays as TJ ruled; Tailor stays open); Kokomo and Granite City are still temporarily closed (Granite City
+  reopens Jan 31, 2027 per Yelp); Silo is on its own site (both windows daily, $8 deals) and COA left. `refresh-watchlist.md`
+  rewritten.
+- **C5, spot check:** unchanged 20/20; changed 17/20, then 17/20 on 20 new windows, then 10/12 on the last 6 untested plus
+  the 6 fixed. The misses were fixed (Mr. J's timing, Lola's wine, Lyra's drinks, Present Tense's days, Silo's late window).
+  Round 3 is below the runbook's 90%, so by its rule the executor stopped before committing. **TJ, verbatim
+  (2026-12-09): "Ship v2.9".**
+- **C6:** `sitemap.xml` lastmod 2026-12-08. The og framing's Live now went 192 → 188, so `og-preview.png` and the four
+  LinkedIn shots were re-taken (fix33's script, from the local v2.9 preview; before copies in the thread's
+  `shots-fix37-20261205/promo/`). One IndexNow ping after the push.
+- **C7, feedback path:** one test note sent from the live page at 17:10; the Sheet got it (row 5, 23:10:33 UTC). Send
+  works; the empty inbox means nobody has written.
+- **C8:** `APP_VERSION`, `logic.js?v=`, `version.txt` and `venues.json?v=` (with its preload) are v2.9. Tests: 267, data
+  counts updated with reasons (coverage, priced deals, outside-hours lint, East Saturday, zone chips, map extent, posted
+  weeks, Present Tense); `MAP_SEAM_EXCEPTIONS` gains four new venues and moves AVO to its inKind id.
+
 ## 2026-11-05 — BLOCK-hh-radar-fix36: v2.8, getting found on Google and Bing
 
 **TJ, verbatim:** "also how do i get this found on seaarches" and "create a code block to help with the Google/bing searches".

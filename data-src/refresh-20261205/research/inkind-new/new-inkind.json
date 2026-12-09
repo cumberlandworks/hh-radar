@@ -1,0 +1,284 @@
+{
+ "batch": "inkind-new-20261208",
+ "researched_at": "2026-12-08",
+ "venues": [
+  {
+   "id": 14555, "name": "615chuTNey", "mode": "new", "still_operating": "unknown",
+   "official_site": "https://www.615chutney.com/",
+   "hours": {"TUE":[["11:00","14:30"],["17:00","21:30"]],"WED":[["11:00","14:30"],["17:00","21:30"]],"THU":[["11:00","14:30"],["17:00","21:30"]],"FRI":[["11:00","14:30"],["17:00","21:30"]],"SAT":[["11:00","14:30"],["17:00","21:30"]],"SUN":[["11:00","14:30"],["17:00","20:30"]]},
+   "hours_sources": [{"url":"https://joinpearl.co/restaurants/nashville/615chutney","quote":"Tuesday through Saturday, 11 AM-2:30 PM and 5 PM-9:30 PM. Sunday 11 AM-2:30 PM and 5 PM-8:30 PM. Closed Mondays (page details dated December 2026)","date":null}],
+   "hours_confidence": "low",
+   "hours_notes": "Aggregator only (Pearl, matching OpenTable snippet). Frankiapp snippet gave Sunday dinner 4:30-7:30pm. Official site would not load.",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false,
+   "tj_question_answer": "NOT SETTLED. Evidence it is operating: a search snippet of OpenTable showing a diner review dated 29 Aug 2026; Pearl listing (details dated December 2026) shows normal hours and no closure notice; Uber Eats store page exists (403 on fetch, so ordering status unverified). Evidence against: none found in this pass; I could not open OpenTable (timeouts), the venue's own site (no content returned), or inKind's page (generic promo page). No dated 2026 source says closed or open as of December. Needs a phone call to (615) 248-8639 or a look at the venue's Google listing.",
+   "checked_sources": [
+    {"url":"https://joinpearl.co/restaurants/nashville/615chutney","ok":true,"quote":"No closed notice; regular Monday closure only","confirmed_on":null},
+    {"url":"https://www.opentable.com/r/615chutney-nashville","ok":false,"quote":"fetch timed out (30s); also opentable.co.uk timed out","confirmed_on":null},
+    {"url":"https://www.615chutney.com/","ok":false,"quote":"page returned no usable content","confirmed_on":null},
+    {"url":"https://ubereats.com/store/615chutney-a-very-indian-affair/NVqo8TH7T-SwWCZ8jn0l9g","ok":false,"quote":"HTTP 403","confirmed_on":null},
+    {"url":"https://615chutneyapiae.inkind.com/","ok":true,"quote":"generic inKind Cash promo page; no venue status","confirmed_on":null}
+   ],
+   "disagreements": ["Sunday dinner: OpenTable/Pearl 17:00-20:30 vs Frankiapp 16:30-19:30."],
+   "notes": "Lunch buffet is mentioned by reviewers in search results but no price or hours found; not recorded as a lunch special. No happy hour found in any source reached, but the official site was unreachable so windows is null."
+  },
+  {
+   "id": 19234, "name": "The Coffee House Cool Springs", "mode": "new", "still_operating": "unknown",
+   "official_site": null, "hours": null, "hours_sources": [], "hours_confidence": "low",
+   "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://www.thecoffeehouse.com/","ok":false,"quote":"DNS failure (ENOTFOUND)","confirmed_on":null},
+    {"url":"https://visitfranklin.com/food-and-drink/the-coffee-house-at-second-bridge/","ok":false,"quote":"HTTP 403","confirmed_on":null}
+   ],
+   "disagreements": [],
+   "notes": "inKind slug is 'the-coffee-house-at-second-and-bridge' (downtown Franklin, 144 2nd Ave N, serves Bongo Java per search snippet). No source found for a Tower Cir (6700) location; the inKind address may be a second shop or a data error. Web search returned nothing for that address. Needs a human look."
+  },
+  {
+   "id": 20892, "name": "Noodles & Company - Cool Springs", "mode": "new", "still_operating": true,
+   "official_site": "https://locations.noodles.com/tn/franklin/995-meridian-blvd",
+   "hours": {"MON":[["10:30","21:00"]],"TUE":[["10:30","21:00"]],"WED":[["10:30","21:00"]],"THU":[["10:30","21:00"]],"FRI":[["10:30","22:00"]],"SAT":[["10:30","22:00"]],"SUN":[["10:30","21:00"]]},
+   "hours_sources": [{"url":"https://locations.noodles.com/tn/franklin/995-meridian-blvd","quote":"Mon-Thu and Sun 10:30 AM-9:00 PM, Fri-Sat 10:30 AM-10:00 PM (as reported from the chain page via search; the page body I fetched showed headings without times)","date":null}],
+   "hours_confidence": "med", "hours_notes": "Fri/Sat 10:00pm may be the delivery-hours figure.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://locations.noodles.com/tn/franklin/995-meridian-blvd","ok":true,"quote":"No happy hour or lunch special; lists Delicious Duos entree+side from $9.95 (not tied to lunch)","confirmed_on":"2026-12-08"}
+   ],
+   "disagreements": [],
+   "notes": "Delicious Duos from $9.95 is an all-day chain offer, not a lunch special, so not recorded."
+  },
+  {
+   "id": 21257, "name": "The Glade Diner", "mode": "new", "still_operating": "unknown",
+   "official_site": "https://thegladediner.com/", "hours": null, "hours_sources": [], "hours_confidence": "low",
+   "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://thegladediner.com/","ok":true,"quote":"mentions 'famous daily specials' without listing them; no hours, no happy hour","confirmed_on":"2026-12-08"},
+    {"url":"https://thegladediner.com/menu","ok":true,"quote":"no hours, happy hour, or specials in returned content","confirmed_on":null},
+    {"url":"https://nashvilleguru.com/businesses/the-glade-diner","ok":false,"quote":"HTTP 404","confirmed_on":null}
+   ],
+   "disagreements": [],
+   "notes": "Site is live, so likely operating; phone (615) 547-0414. Daily specials exist but unlisted. Hours not found. Yelp and Facebook not reachable via my tools."
+  },
+  {
+   "id": 21258, "name": "The Glade Scoops & Sweets", "mode": "new", "still_operating": "unknown",
+   "official_site": null, "hours": null, "hours_sources": [], "hours_confidence": "low", "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://thegladediner.com/","ok":true,"quote":"no mention of Scoops & Sweets","confirmed_on":null}
+   ],
+   "disagreements": [],
+   "notes": "Nothing found. A dessert shop; happy hour unlikely but not checked beyond the diner site."
+  },
+  {
+   "id": 21259, "name": "Ziggy's Pizza & Sandwich Shop", "mode": "new", "still_operating": "unknown",
+   "official_site": null, "hours": null, "hours_sources": [], "hours_confidence": "low", "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://startpage.mapquest.com/us/tennessee/ziggys-pizzaria-5052848","ok":true,"quote":"Ziggy's Pizzaria at 8995 Stewarts Ferry Pike with a 'Closed' status tag, no hours (search snippet only; snapshot status, not a closure statement)","confirmed_on":null}
+   ],
+   "disagreements": [],
+   "notes": "Found only a MapQuest listing at the same address. Not checked further."
+  },
+  {
+   "id": 22072, "name": "AVO", "mode": "new", "still_operating": true,
+   "official_site": "https://www.eatavo.com/",
+   "hours": {"TUE":[["11:30","20:30"]],"WED":[["11:30","20:30"]],"THU":[["11:30","20:30"]],"FRI":[["11:30","20:30"]],"SAT":[["11:30","20:30"]],"SUN":[["11:30","20:00"]]},
+   "hours_sources": [{"url":"https://www.eatavo.com/","quote":"Tuesday-Saturday 11:30am-8:30pm, last seating 8pm; Sunday 11:30am-8pm; Monday closed (Fall/Winter)","date":"2026-12-08"}],
+   "hours_confidence": "med",
+   "hours_notes": "Site footer says 11am-9pm Tue-Sat and 11am-8pm Sun; Pearl also says 11-9. Brunch Sat/Sun 11am-3pm. A Toast snippet showed a Tuesday split service (11-2, 4:30-9), unconfirmed.",
+   "windows": [
+    {"kind":"happy_hour","days":["TUE","WED","THU","FRI"],"start":"15:00","end":"18:00","area":null,"deals":[],
+     "sources":["https://www.eatavo.com/","https://joinpearl.co/restaurants/nashville/avo"],"last_verified":"2026-12-08","corroborated":true,"confidence":"med","change":"new",
+     "notes":"Days and times confirmed by the venue's own homepage and Pearl. No deals or prices listed on the site, menu page, or Pearl; the AVO menu page has no happy hour section. Nashville Guru page had no HH info."}
+   ],
+   "retired_windows": [], "verified_no_hh": false, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://www.eatavo.com/","ok":true,"quote":"Happy Hour Tuesday-Friday, 3-6pm","confirmed_on":"2026-12-08"},
+    {"url":"https://www.eatavo.com/menu","ok":true,"quote":"no happy hour or lunch special listed; brunch Sat & Sun 11am-3pm","confirmed_on":null},
+    {"url":"https://joinpearl.co/restaurants/nashville/avo","ok":true,"quote":"Happy hour Tue-Fri 3-6pm; no deals listed","confirmed_on":null},
+    {"url":"https://nashvilleguru.com/businesses/avo","ok":true,"quote":"no happy hour details","confirmed_on":null}
+   ],
+   "disagreements": ["Hours: homepage hours block 11:30-20:30 vs footer/Pearl 11:00-21:00."],
+   "notes": "Happy hour deals unknown; call (615) 329-2377 or annie@eatavo.com."
+  },
+  {
+   "id": 22248, "name": "Grain and Berry - Nashville", "mode": "new", "still_operating": "unknown",
+   "official_site": "https://grainandberry.com/",
+   "hours": {"MON":[["07:00","21:00"]],"TUE":[["07:00","21:00"]],"WED":[["07:00","21:00"]],"THU":[["07:00","21:00"]],"FRI":[["07:00","21:00"]],"SAT":[["07:00","21:00"]],"SUN":[["07:00","21:00"]]},
+   "hours_sources": [{"url":"https://spinach.guide/venues/grain-and-berry-nashville-150655/","quote":"7:00-21:00 every day (search snippet)","date":null}],
+   "hours_confidence": "low", "hours_notes": "order.online showed online ordering 7:00-8:15 PM. Official locations page fetched without hours.",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://grainandberry.com/","ok":true,"quote":"no happy hour or daily specials; app signup promo only","confirmed_on":"2026-12-08"},
+    {"url":"https://grainandberry.com/locations/","ok":true,"quote":"no hours returned","confirmed_on":null},
+    {"url":"https://nashvilleguru.com/businesses/grain-and-berry","ok":true,"quote":"no hours or specials without upgraded listing","confirmed_on":null}
+   ],
+   "disagreements": [], "notes": "Acai/bowl shop; no happy hour surfaced but not conclusively checked, so windows is null. Last search quota exhausted before a second pass."
+  },
+  {
+   "id": 22400, "name": "Up-Down Arcade Bar - Nashville", "mode": "new", "still_operating": true,
+   "official_site": "https://updownarcadebar.com/nashville/",
+   "hours": {"MON":[["15:00","03:00"]],"TUE":[["15:00","03:00"]],"WED":[["15:00","03:00"]],"THU":[["15:00","03:00"]],"FRI":[["15:00","03:00"]],"SAT":[["11:00","03:00"]],"SUN":[["11:00","03:00"]]},
+   "hours_sources": [{"url":"https://updownarcadebar.com/nashville/","quote":"Monday-Friday 3:00pm-3:00am; Saturday 11:00am-3:00am; Sunday 11:00am-3:00am (21+)","date":"2026-12-08"}],
+   "hours_confidence": "high", "hours_notes": "21+ to enter.",
+   "windows": [
+    {"kind":"special","days":["MON"],"start":"15:00","end":"close","area":null,"deals":[{"type":"drink","desc":"Select drink deals all day","price":null}],"sources":["https://nashvilleguru.com/businesses/up-down-nashville"],"last_verified":"2026-10-23","corroborated":false,"confidence":"low","change":"new","notes":"Guru only, no specifics; an older third-party offer mentioned 7 cocktails for $7 until 7pm on other days (unconfirmed)."},
+    {"kind":"special","days":["TUE"],"start":"15:00","end":"close","area":null,"deals":[{"type":"drink","desc":"$1 off Tennessee draft beer","price":"$1 off"}],"sources":["https://nashvilleguru.com/businesses/up-down-nashville","https://updownarcadebar.com/nashville/"],"last_verified":"2026-10-23","corroborated":true,"confidence":"med","change":"new","notes":"Site lists '$1 off Tennessee beer on tap' as a happy hour special but its day tabs did not load, so the day comes from Guru."},
+    {"kind":"special","days":["WED"],"start":"15:00","end":"close","area":null,"deals":[{"type":"drink","desc":"$3 domestic tallboys","price":"$3"}],"sources":["https://nashvilleguru.com/businesses/up-down-nashville","https://updownarcadebar.com/nashville/"],"last_verified":"2026-10-23","corroborated":true,"confidence":"med","change":"new","notes":"Day from Guru; item on the site."},
+    {"kind":"special","days":["THU"],"start":"15:00","end":"close","area":null,"deals":[{"type":"drink","desc":"10-cent game tokens all night","price":"$0.10"}],"sources":["https://nashvilleguru.com/businesses/up-down-nashville","https://updownarcadebar.com/nashville/"],"last_verified":"2026-10-23","corroborated":true,"confidence":"med","change":"new","notes":"Not food or drink (game tokens); typed drink only because the schema allows food or drink."},
+    {"kind":"special","days":["FRI"],"start":"15:00","end":"20:00","area":null,"deals":[{"type":"food","desc":"$2 pizza slices until 8pm","price":"$2"},{"type":"drink","desc":"20 free tokens for the first 100 people","price":null}],"sources":["https://nashvilleguru.com/businesses/up-down-nashville","https://updownarcadebar.com/nashville/"],"last_verified":"2026-10-23","corroborated":true,"confidence":"med","change":"new","notes":"Tokens item is not a drink; schema workaround."},
+    {"kind":"special","days":["SAT"],"start":"11:00","end":"21:00","area":null,"deals":[{"type":"drink","desc":"2-for-1 game tokens until 9pm","price":null}],"sources":["https://nashvilleguru.com/businesses/up-down-nashville","https://updownarcadebar.com/nashville/"],"last_verified":"2026-10-23","corroborated":true,"confidence":"med","change":"new","notes":"Not food or drink; schema workaround. Site lists 2-for-1 tokens until 9pm without a day."},
+    {"kind":"special","days":["SUN"],"start":"11:00","end":"close","area":null,"deals":[{"type":"drink","desc":"Six-pack and a pound: $30 six-pack of domestic cans","price":"$30"}],"sources":["https://nashvilleguru.com/businesses/up-down-nashville","https://updownarcadebar.com/nashville/"],"last_verified":"2026-10-23","corroborated":true,"confidence":"med","change":"new","notes":"Site says Nashville location only."}
+   ],
+   "retired_windows": [], "verified_no_hh": false, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://updownarcadebar.com/nashville/","ok":true,"quote":"Happy Hour Specials All Night: $1 off Tennessee beer on tap, $3 domestic tallboys, 10 cent tokens all night","confirmed_on":"2026-12-08"},
+    {"url":"https://nashvilleguru.com/businesses/up-down-nashville","ok":true,"quote":"Happy hours were last confirmed on 10/23/26 (Mon select drinks; Tue $1 off TN draft; Wed $3 tallboys; Thu 10c tokens; Fri $2 slices until 8; Sat 2-for-1 tokens until 9; Sun $30 six-pack)","confirmed_on":"2026-10-23"}
+   ],
+   "disagreements": ["Site words the beer/tallboy/token deals as 'happy hour specials all night' with no day split; Guru assigns one deal per weekday."],
+   "notes": "Weekday window start times use opening time (15:00 Mon-Fri, 11:00 Sat/Sun)."
+  },
+  {
+   "id": 22446, "name": "Steam Boys - Franklin", "mode": "new", "still_operating": "unknown",
+   "official_site": null, "hours": null, "hours_sources": [], "hours_confidence": "low", "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://steamboys.com/","ok":false,"quote":"HTTP 403","confirmed_on":null},
+    {"url":"https://steamboys.com/locations","ok":false,"quote":"HTTP 403","confirmed_on":null},
+    {"url":"https://www.steamboys.com/","ok":false,"quote":"HTTP 403","confirmed_on":null},
+    {"url":"https://www.steamboyscoffee.com/","ok":false,"quote":"DNS failure","confirmed_on":null},
+    {"url":"https://nashvilleguru.com/businesses/steam-boys","ok":false,"quote":"HTTP 404","confirmed_on":null}
+   ],
+   "disagreements": [], "notes": "Steam Boys site blocks my fetch tool (403). Web search quota ran out before I could find per-location hours. Not researched beyond this. Same status for the other four Steam Boys locations."
+  },
+  {
+   "id": 22447, "name": "Steam Boys - Nolensville", "mode": "new", "still_operating": "unknown",
+   "official_site": null, "hours": null, "hours_sources": [], "hours_confidence": "low", "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://steamboys.com/","ok":false,"quote":"HTTP 403","confirmed_on":null},
+    {"url":"https://www.atly.com/united-states/tennessee/nolensville","ok":true,"quote":"search snippet describes Steam Boys Nolensville as a cozy spot; no hours","confirmed_on":null}
+   ],
+   "disagreements": [], "notes": "Site returned 403; no hours found. A guide snippet suggests the Nolensville shop exists."
+  },
+  {
+   "id": 22448, "name": "Steam Boys - Hermitage", "mode": "new", "still_operating": "unknown",
+   "official_site": null, "hours": null, "hours_sources": [], "hours_confidence": "low", "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://steamboys.com/","ok":false,"quote":"HTTP 403","confirmed_on":null}],
+   "disagreements": [], "notes": "Nothing found; site blocked."
+  },
+  {
+   "id": 22449, "name": "Steam Boys - Germantown", "mode": "new", "still_operating": "unknown",
+   "official_site": null, "hours": null, "hours_sources": [], "hours_confidence": "low", "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://steamboys.com/","ok":false,"quote":"HTTP 403","confirmed_on":null}],
+   "disagreements": [], "notes": "Nothing found; site blocked."
+  },
+  {
+   "id": 22450, "name": "Steam Boys - Harding Place", "mode": "new", "still_operating": "unknown",
+   "official_site": null, "hours": null, "hours_sources": [], "hours_confidence": "low", "hours_notes": "",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://www.ubereats.com/store/steam-boys-harding-place","ok":false,"quote":"HTTP 403 (a search snippet showed a Steam Boys (Harding Place) Uber Eats listing, no hours)","confirmed_on":null}
+   ],
+   "disagreements": [], "notes": "Nothing found beyond an Uber Eats listing existing."
+  },
+  {
+   "id": 22889, "name": "Surefire Coffee Co. - Brentwood", "mode": "new", "still_operating": true,
+   "official_site": "https://surefirecoffee.co/",
+   "hours": {"MON":[["07:00","16:00"]],"TUE":[["07:00","16:00"]],"WED":[["07:00","16:00"]],"THU":[["07:00","16:00"]],"FRI":[["07:00","16:00"]],"SAT":[["07:00","16:00"]],"SUN":[["07:00","16:00"]]},
+   "hours_sources": [{"url":"https://surefirecoffee.co/locations","quote":"Brentwood: 7777 Concord Rd ... OPEN DAILY 7:00 AM - 4:00 PM","date":"2026-12-08"}],
+   "hours_confidence": "high", "hours_notes": "",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://surefirecoffee.co/locations","ok":true,"quote":"locations and hours only; no happy hour or specials","confirmed_on":"2026-12-08"},{"url":"https://surefirecoffee.com/","ok":true,"quote":"under construction placeholder","confirmed_on":null}],
+   "disagreements": [], "notes": "Only the locations page was read; the menu page was not opened."
+  },
+  {
+   "id": 22890, "name": "Surefire Coffee Co. - Germantown", "mode": "new", "still_operating": true,
+   "official_site": "https://surefirecoffee.co/",
+   "hours": {"MON":[["06:30","16:00"]],"TUE":[["06:30","16:00"]],"WED":[["06:30","16:00"]],"THU":[["06:30","16:00"]],"FRI":[["06:30","16:00"]],"SAT":[["06:30","16:00"]],"SUN":[["06:30","16:00"]]},
+   "hours_sources": [{"url":"https://surefirecoffee.co/locations","quote":"Germantown: 1421b 2nd Ave N ... OPEN DAILY 6:30 AM - 4:00 PM","date":"2026-12-08"}],
+   "hours_confidence": "high", "hours_notes": "An older listing said Mon-Sat 7-4.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://surefirecoffee.co/locations","ok":true,"quote":"no happy hour or specials","confirmed_on":"2026-12-08"}],
+   "disagreements": [], "notes": "Only the locations page was read."
+  },
+  {
+   "id": 22891, "name": "Surefire Coffee Co. - Bellevue", "mode": "new", "still_operating": true,
+   "official_site": "https://surefirecoffee.co/",
+   "hours": {"MON":[["06:30","17:00"]],"TUE":[["06:30","17:00"]],"WED":[["06:30","17:00"]],"THU":[["06:30","17:00"]],"FRI":[["06:30","17:00"]],"SAT":[["06:30","17:00"]],"SUN":[["06:30","17:00"]]},
+   "hours_sources": [{"url":"https://surefirecoffee.co/locations","quote":"Bellevue: 8063 SR-100 ... OPEN DAILY 6:30 AM - 5:00 PM","date":"2026-12-08"}],
+   "hours_confidence": "high", "hours_notes": "",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://surefirecoffee.co/locations","ok":true,"quote":"no happy hour or specials","confirmed_on":"2026-12-08"}],
+   "disagreements": [], "notes": "Only the locations page was read."
+  },
+  {
+   "id": 22892, "name": "Surefire Coffee Co. - Broadway", "mode": "new", "still_operating": true,
+   "official_site": "https://surefirecoffee.co/",
+   "hours": {"MON":[["06:30","18:30"]],"TUE":[["06:30","18:30"]],"WED":[["06:30","18:30"]],"THU":[["06:30","18:30"]],"FRI":[["06:30","18:30"]],"SAT":[["06:30","18:30"]],"SUN":[["06:30","18:30"]]},
+   "hours_sources": [{"url":"https://surefirecoffee.co/locations","quote":"Broadway: 601 Broadway A ... OPEN DAILY 6:30 AM - 6:30 PM","date":"2026-12-08"}],
+   "hours_confidence": "high", "hours_notes": "",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://surefirecoffee.co/locations","ok":true,"quote":"no happy hour or specials","confirmed_on":"2026-12-08"}],
+   "disagreements": [], "notes": "Only the locations page was read."
+  },
+  {
+   "id": 22893, "name": "Surefire Coffee Co. - Old Hickory", "mode": "new", "still_operating": true,
+   "official_site": "https://surefirecoffee.co/",
+   "hours": {"MON":[["06:30","17:00"]],"TUE":[["06:30","17:00"]],"WED":[["06:30","17:00"]],"THU":[["06:30","17:00"]],"FRI":[["06:30","17:00"]],"SAT":[["06:30","17:00"]],"SUN":[["06:30","17:00"]]},
+   "hours_sources": [{"url":"https://surefirecoffee.co/locations","quote":"Old Hickory: 1241 Robinson Rd ... OPEN DAILY 6:30 AM - 5 PM","date":"2026-12-08"}],
+   "hours_confidence": "high", "hours_notes": "Site says 1241 Robinson Rd; inKind says 1243.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://surefirecoffee.co/locations","ok":true,"quote":"no happy hour or specials","confirmed_on":"2026-12-08"}],
+   "disagreements": ["Address 1241 (site) vs 1243 (inKind) Robinson Rd."], "notes": "Only the locations page was read."
+  },
+  {
+   "id": 22894, "name": "Surefire Coffee Co. - East Nashville", "mode": "new", "still_operating": true,
+   "official_site": "https://surefirecoffee.co/",
+   "hours": {"MON":[["07:00","16:00"]],"TUE":[["07:00","16:00"]],"WED":[["07:00","16:00"]],"THU":[["07:00","16:00"]],"FRI":[["07:00","16:00"]],"SAT":[["07:00","16:00"]],"SUN":[["07:00","16:00"]]},
+   "hours_sources": [{"url":"https://surefirecoffee.co/locations","quote":"East Nashville: 1217 Gallatin Ave ... OPEN DAILY 7:00 AM - 4:00 PM","date":"2026-12-08"}],
+   "hours_confidence": "med", "hours_notes": "Site lists 1217 Gallatin Ave, but inKind has 1102 McKennie Ave; a search snippet also lists 1102 McKennie. Hours may belong to a different East Nashville shop.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://surefirecoffee.co/locations","ok":true,"quote":"no happy hour or specials","confirmed_on":"2026-12-08"}],
+   "disagreements": ["Address 1217 Gallatin Ave (site) vs 1102 McKennie Ave (inKind)."], "notes": "Only the locations page was read."
+  },
+  {
+   "id": 22895, "name": "Surefire Coffee Co. - East Bank", "mode": "new", "still_operating": true,
+   "official_site": "https://surefirecoffee.co/",
+   "hours": {"MON":[["06:30","16:00"]],"TUE":[["06:30","16:00"]],"WED":[["06:30","16:00"]],"THU":[["06:30","16:00"]],"FRI":[["06:30","16:00"]],"SAT":[["06:30","16:00"]],"SUN":[["06:30","16:00"]]},
+   "hours_sources": [{"url":"https://surefirecoffee.co/locations","quote":"East Bank: 299 Cowan St ... OPEN DAILY 6:30 AM - 4:00PM","date":"2026-12-08"}],
+   "hours_confidence": "high", "hours_notes": "",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://surefirecoffee.co/locations","ok":true,"quote":"no happy hour or specials","confirmed_on":"2026-12-08"}],
+   "disagreements": [], "notes": "Only the locations page was read."
+  },
+  {
+   "id": 22896, "name": "Surefire Coffee Co. - Crieve Hall", "mode": "new", "still_operating": true,
+   "official_site": "https://surefirecoffee.co/",
+   "hours": {"MON":[["06:30","16:00"]],"TUE":[["06:30","16:00"]],"WED":[["06:30","16:00"]],"THU":[["06:30","16:00"]],"FRI":[["06:30","16:00"]],"SAT":[["06:30","16:00"]],"SUN":[["06:30","16:00"]]},
+   "hours_sources": [{"url":"https://surefirecoffee.co/locations","quote":"Crieve Hall: 4741 Trousdale Dr. ... OPEN DAILY 6:30 AM - 4 PM","date":"2026-12-08"}],
+   "hours_confidence": "high", "hours_notes": "",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true, "tj_question_answer": null,
+   "checked_sources": [{"url":"https://surefirecoffee.co/locations","ok":true,"quote":"no happy hour or specials","confirmed_on":"2026-12-08"}],
+   "disagreements": [], "notes": "Only the locations page was read."
+  },
+  {
+   "id": 23266, "name": "Charmers", "mode": "new", "still_operating": true,
+   "official_site": "https://charmersnashville.com/",
+   "hours": {"WED":[["17:00","00:00"]],"THU":[["17:00","00:00"]],"FRI":[["17:00","01:00"]],"SAT":[["17:00","01:00"]],"SUN":[["17:00","00:00"]]},
+   "hours_sources": [{"url":"https://nashvilleguru.com/businesses/charmers","quote":"Wed/Thu 5:00 PM-12:00 AM, Fri/Sat 5:00 PM-1:00 AM, Sun 5:00 PM-12:00 AM, Mon/Tue closed","date":null},{"url":"https://joinpearl.co/bars/nashville/charmers","quote":"Wed-Thu 5pm-12am, Fri-Sat 5pm-1am, Sun 1-9pm; Mon/Tue closed (as of November 2026)","date":"2026-11-01"}],
+   "hours_confidence": "med", "hours_notes": "Search snippet said it opened Dec 26, 2025. Sunday hours disagree between Guru and Pearl.",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false, "tj_question_answer": null,
+   "checked_sources": [
+    {"url":"https://nashvilleguru.com/businesses/charmers","ok":true,"quote":"no happy hour listed","confirmed_on":null},
+    {"url":"https://joinpearl.co/bars/nashville/charmers","ok":true,"quote":"no happy hour listed; $35 per person price note","confirmed_on":null},
+    {"url":"https://charmersnashville.com/","ok":true,"quote":"'Launching Soon' placeholder page","confirmed_on":null},
+    {"url":"https://www.charmersnashville.com/","ok":true,"quote":"'Launching Soon' placeholder page","confirmed_on":null}
+   ],
+   "disagreements": ["Sunday: Guru 17:00-00:00 vs Pearl 13:00-21:00."],
+   "notes": "Bar with no happy hour on either aggregator, but the venue's own site is a placeholder, so I left windows null rather than call it verified none. Operating status is inferred from a November 2026 Pearl page, not a venue source."
+  }
+ ]
+}
