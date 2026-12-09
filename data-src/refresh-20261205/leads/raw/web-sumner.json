@@ -1,0 +1,35 @@
+{"agent":"web-sumner","fetched_at":"2026-12-09",
+"pages":[
+{"source":"guru","url":"https://nashvilleguru.com/best-nashville-happy-hours-and-specials/all-happy-hours-today","title":"Nashville Guru All Happy Hours Today","date":null,"read_how":"webfetch","ok":true,"venues_on_page":0,"leads_taken":0,"note":"Nashville neighborhoods only; no Hendersonville/Gallatin."},
+{"source":"guru","url":"https://nashvilleguru.com/best-nashville-happy-hours-and-specials","title":"Nashville Guru happy hours index","date":null,"read_how":"webfetch","ok":true,"venues_on_page":0,"leads_taken":0,"note":"Greater Nashville group has only Bavarian Bierhaus and Game Terminal; no Sumner towns."},
+{"source":"guru","url":"https://nashvilleguru.com/neighborhoods","title":"Nashville Guru neighborhoods","date":null,"read_how":"webfetch","ok":true,"venues_on_page":0,"leads_taken":0,"note":"No Hendersonville, Gallatin or Sumner area."},
+{"source":"other","url":"https://opentable.com.au/features/best-happy-hour-restaurants-hendersonville-tn","title":"OpenTable Hendersonville happy hour (browser agent covers OT)","date":null,"read_how":"webfetch","ok":false,"venues_on_page":0,"leads_taken":0,"note":"Fetch timed out twice (.com.au and .com). Skipped per brief."},
+{"source":"cvb","url":"https://www.visitsumnertn.com","title":"Visit Sumner home","date":null,"read_how":"webfetch","ok":true,"venues_on_page":3,"leads_taken":0,"note":"No happy hour mentioned; links to /sips-brews/ and /entertainment/."},
+{"source":"cvb","url":"https://visitsumnertn.com/sips-brews/","title":"Visit Sumner Sips & Brews","date":null,"read_how":"webfetch","ok":true,"venues_on_page":1,"leads_taken":0,"note":"Names Half Batch Brewing only; no happy hour stated."},
+{"source":"other","url":"https://www.puckettsrestaurant.com/hendersonville","title":"Puckett's Hendersonville","date":null,"read_how":"webfetch","ok":true,"venues_on_page":1,"leads_taken":0,"note":"Page says the Hendersonville location has closed; excluded."},
+{"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","title":"Yelp happy hour Hendersonville","date":null,"read_how":"webfetch","ok":false,"venues_on_page":0,"leads_taken":0,"note":"HTTP 403. Yelp names taken only from WebSearch result summaries (Yelp 2026 roundups), not read directly."},
+{"source":"other","url":"https://www.atly.com/united-states/tennessee/gallatin/best-bar","title":"Atly Gallatin","date":null,"read_how":"webfetch","ok":false,"venues_on_page":0,"leads_taken":0,"note":"Not fetched; search summary names no venues. Unreliable."},
+{"source":"local","url":"web search (Hendersonville Standard, Sumner County Source, Main Street Media, Gallatin News)","title":"Local outlet happy-hour guides","date":null,"read_how":"webfetch","ok":false,"venues_on_page":0,"leads_taken":0,"note":"Searches returned no happy-hour guide from any named local outlet."}
+],
+"leads":[
+{"name":"Sam's Sports Grill","town":"Hendersonville","address":"300 Indian Lake Blvd, Hendersonville, TN","site":null,"source":"other","url":"https://opentable.com.au/features/best-happy-hour-restaurants-hendersonville-tn","confirmed":null},
+{"name":"The Local Hendersonville","town":"Hendersonville","address":"300 Indian Lake Blvd Building B100, Hendersonville, TN","site":null,"source":"other","url":"https://www.facebook.com/thelocalhendersonville/","confirmed":null},
+{"name":"Chili's Hendersonville","town":"Hendersonville","address":null,"site":"https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville","source":"other","url":"https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville","confirmed":null},
+{"name":"Moby Dicky's","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"Safari's Brick Oven & Grille","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"Tavern 76","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"White Squirrel Brewery","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"The Clubhouse Sports Bar and Grill","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"Brixx Wood Fired Pizza + Craft Bar","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"Half Batch Brewing","town":"Hendersonville","address":null,"site":"https://halfbatchbrewing.com/","source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"Lyncoya Cafe","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"Tailgate Brewery","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN","confirmed":null},
+{"name":"Birdie Bros Bar & Restaurant","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=All+Day+Sunday+Happy+Hour&find_loc=Hendersonville,+TN+37075","confirmed":null},
+{"name":"Cheeky Pete's Tavern","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=All+Day+Sunday+Happy+Hour&find_loc=Hendersonville,+TN+37075","confirmed":null},
+{"name":"Main Street Pub & Eatery","town":"Hendersonville","address":null,"site":null,"source":"other","url":"https://www.yelp.com/search?find_desc=All+Day+Sunday+Happy+Hour&find_loc=Hendersonville,+TN+37075","confirmed":null},
+{"name":"Jonathan's Grille","town":"Gallatin","address":"224 Maharris Dr, Gallatin, TN","site":null,"source":"other","url":"https://www.mapquest.com/us/tennessee/jonathans-grille-645553632","confirmed":null}
+],
+"other_town":[
+{"name":"Jasper's","town":"Nashville (Midtown)","url":"https://opentable.com.au/features/best-happy-hour-restaurants-hendersonville-tn"},
+{"name":"Saltgrass Steak House","town":"Donelson/Opry Mills (southeast zone)","url":"https://opentable.com.au/features/best-happy-hour-restaurants-hendersonville-tn"}
+]}

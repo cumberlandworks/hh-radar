@@ -263,7 +263,9 @@
   // address when it is added (data-src/refresh-20261023/post_20261025l.py); the
   // nearest centroid is only a fallback for a venue nobody has placed yet (it had
   // misfiled 7 venues). The 25 core entries are hoods-v2.json's centroids (the mean
-  // of each hood's own venues); the suburb entries are unchanged since v1.3.
+  // of each hood's own venues); the suburb entries are unchanged since v1.3, except v2.10's
+  // (fix38): La Vergne, Lebanon, Antioch and Hermitage are their town centers, and
+  // Antioch/Hermitage (split in two) is gone.
   var NEIGHBORHOOD_CENTROIDS = [
     { name: 'Lower Broadway', lat: 36.1611, lon: -86.7772 },
     { name: 'Downtown & Printers Alley', lat: 36.1633, lon: -86.7782 },
@@ -297,8 +299,11 @@
     { name: 'Mt. Juliet', lat: 36.2001, lon: -86.5186 },
     { name: 'Smyrna', lat: 35.9828, lon: -86.5186 },
     { name: 'Gallatin', lat: 36.3883, lon: -86.4472 },
-    { name: 'Antioch/Hermitage', lat: 36.1000, lon: -86.6300 },
     { name: 'Donelson & Opry Mills', lat: 36.2034, lon: -86.6947 },
+    { name: 'La Vergne', lat: 36.0156, lon: -86.5819 },
+    { name: 'Lebanon', lat: 36.2081, lon: -86.2911 },
+    { name: 'Antioch', lat: 36.0601, lon: -86.6722 },
+    { name: 'Hermitage', lat: 36.1962, lon: -86.6225 },
   ];
 
   function haversineMiles(lat1, lon1, lat2, lon2) {
@@ -320,7 +325,7 @@
     return best;
   }
 
-  // ---- ZONE model (v1.3; v1.16 hoods): 8 zones grouping the 36 canonical hood keys ----
+  // ---- ZONE model (v1.3; v1.16 hoods; v2.10 town zones): 12 zones grouping the 39 canonical hood keys ----
   // Two tiers per TJ's ruling: ZONE is the default filter/map-color granularity,
   // HOOD is the finer chip revealed on demand. Every venue's `hood` is one of the
   // keys below; `zone` is derived from it via zoneOf so the data file and this table
@@ -335,10 +340,20 @@
     { key: 'south', label: 'South', hue: 95, hoods: ['12 South', 'Wedgewood-Houston', 'Berry Hill', 'Green Hills'] },
     { key: 'west', label: 'West', hue: 190, hoods: ['Sylvan Park', 'The Nations', 'West Nashville & White Bridge', 'Belle Meade', 'Bellevue'] },
     { key: 'franklin', label: 'Franklin & Brentwood', hue: 235, hoods: ['Brentwood', 'Franklin/Cool Springs'] },
-    { key: 'outer', label: 'Outer suburbs', hue: 35, hoods: ['Antioch/Hermitage', 'Smyrna', 'Murfreesboro', 'Mt. Juliet', 'Hendersonville', 'Gallatin', 'Dickson', 'Lewisburg', 'Donelson & Opry Mills'] },
+    // v2.10 (fix38, TJ 2026-12-05: "The ring around Nashville", "Split into town zones"): four town zones replace
+    // most of `outer`. Hues 11 / 170 / 315 / 220 pass the chips' contrast bar in both themes (>= 4.72:1 ink on the
+    // light fill, >= 4.33:1 fill on the page, >= 4.85:1 ink on the dark fill, the existing hues' minimums) and sit
+    // at least as far from every other hue as the closest existing pair (CIELAB). Antioch/Hermitage is split by
+    // street address; Donelson & Opry Mills moves with them.
+    { key: 'rutherford', label: 'Murfreesboro & Smyrna', hue: 11, hoods: ['Murfreesboro', 'Smyrna', 'La Vergne'] },
+    { key: 'wilson', label: 'Mt. Juliet & Lebanon', hue: 170, hoods: ['Mt. Juliet', 'Lebanon'] },
+    { key: 'sumner', label: 'Hendersonville & Gallatin', hue: 315, hoods: ['Hendersonville', 'Gallatin'] },
+    { key: 'southeast', label: 'Antioch, Hermitage & Donelson', hue: 220, hoods: ['Antioch', 'Hermitage', 'Donelson & Opry Mills'] },
+    // What is left: inKind outliers beyond the ring, no non-inKind research.
+    { key: 'outer', label: 'Outer suburbs', hue: 35, hoods: ['Dickson', 'Lewisburg'] },
   ];
-  // The 6 "core" zones get a Voronoi cell on the map; "franklin" and "outer" render
-  // as suburb tiles instead (C4). This is a zone-membership choice, not a raw
+  // The 6 "core" zones get a Voronoi cell on the map; "franklin", the four v2.10 town
+  // zones and "outer" render as label rows under it instead (C4). This is a zone-membership choice, not a raw
   // bbox-containment test -- see CHANGELOG for why (Brentwood's centroid falls
   // just inside the stated bbox despite being a suburb by design).
   var CORE_ZONE_KEYS = ['downtown', 'gulch', 'north', 'east', 'south', 'west'];
@@ -2017,7 +2032,8 @@
 
   // ---- B4: honest coverage while the zone runs roll out ----
   // coverage is {text, v2_zones_done: [zone keys]} since v2.0 (a plain string before).
-  var V2_ZONE_KEYS = ['downtown', 'gulch', 'north', 'east', 'south', 'west', 'franklin'];
+  // v2.10 (fix38): the 11 research zones, the 7 core plus the four town zones. `outer` stays inKind only.
+  var V2_ZONE_KEYS = ['downtown', 'gulch', 'north', 'east', 'south', 'west', 'franklin', 'rutherford', 'wilson', 'sumner', 'southeast'];
   function v2ZonesDone(coverage) {
     var done = coverage && typeof coverage === 'object' && Array.isArray(coverage.v2_zones_done) ? coverage.v2_zones_done : [];
     return V2_ZONE_KEYS.filter(function (k) { return done.indexOf(k) !== -1; });
@@ -2056,7 +2072,7 @@
         if (typeof cov.text !== 'string') fail('coverage.text must be a string');
         if (!Array.isArray(cov.v2_zones_done)) fail('coverage.v2_zones_done must be an array');
         else cov.v2_zones_done.forEach(function (k, ki) {
-          if (V2_ZONE_KEYS.indexOf(k) === -1) fail('coverage.v2_zones_done[' + ki + ']: not a core zone key: ' + k);
+          if (V2_ZONE_KEYS.indexOf(k) === -1) fail('coverage.v2_zones_done[' + ki + ']: not a research zone key: ' + k);
           if (cov.v2_zones_done.indexOf(k) !== ki) fail('coverage.v2_zones_done: duplicate ' + k);
         });
       }

@@ -1,5 +1,53 @@
 # Changelog
 
+## 2026-12-09 — BLOCK-hh-radar-fix38: v2.10, town zones around Nashville, and their leads
+
+**TJ, verbatim (2026-12-05):** "...and pull in sourounteding towns including Murfuressburo etc." His picks: "The ring
+around Nashville (Recommended)" and "Split into town zones (Recommended)".
+
+- **C1, four town zones** replace most of `outer` (12 zones, 39 hoods):
+
+  | key | label | hoods | hue |
+  |---|---|---|---|
+  | `rutherford` | Murfreesboro & Smyrna | Murfreesboro, Smyrna, La Vergne (new) | 11 |
+  | `wilson` | Mt. Juliet & Lebanon | Mt. Juliet, Lebanon (new) | 170 |
+  | `sumner` | Hendersonville & Gallatin | Hendersonville, Gallatin | 315 |
+  | `southeast` | Antioch, Hermitage & Donelson | Antioch, Hermitage, Donelson & Opry Mills | 220 |
+  | `outer` | Outer suburbs | Dickson, Lewisburg | 35 |
+
+  - **Antioch/Hermitage is split** by street address. Antioch: Slim & Husky's (Hickory Hollow Pkwy) and Prince's Hot
+    Chicken (Tanger Outlets, Cane Ridge Pkwy). Hermitage: Salvo's and Flour Your Dreams (Dodson Chapel Rd), Steam Boys
+    (37076) and Surefire Coffee (Old Hickory, 37138; filed under Hermitage, its nearest town center). Sindoore (457
+    Donelson Pike, 37214) moves to Donelson & Opry Mills.
+  - **New centroids** at the town centers of La Vergne, Lebanon, Antioch and Hermitage.
+  - **The hues** pass the chips' contrast bar in both themes (the existing hues' minimums: 4.72:1 ink on the light
+    fill, 4.33:1 fill on the page, 4.85:1 ink on the dark fill). Each is at least as far from every other hue as the
+    closest existing pair (CIELAB). A test measures both.
+  - **Every venue re-zoned by address** with `data-src/hood_zone.js` `rezoneHood`: the town its address names, then the
+    Antioch, Hermitage and Donelson ZIPs, then a valid hand-set hood. Only hood, zone and the neighborhood labels moved
+    (28 venues); no data changed, and `generated` stays 2026-12-08. Step: `data-src/refresh-20261205/
+    venues-20261209-05-town-zones.json`.
+  - **Venues per zone, before → after:** downtown 53, gulch 71, north 34, east 30, south 33, west 21, franklin 57
+    (all unchanged); outer 30 → 2; rutherford 10, wilson 6, sumner 4, southeast 8.
+  - **They show like Franklin & Brentwood.** The Where sheet and the desktop chips list all four. Under the map, a label
+    row appears once one of a zone's hoods has a happy hour (v1.16): today that is Murfreesboro & Smyrna (Murfreesboro).
+  - **The coverage "so far" note is back.** `V2_ZONE_KEYS` holds the 11 research zones, and the note lists the 7 that are
+    done. The Live now = sheet = chip sum test passes in both scopes.
+- **C2, leads** for the four zones (`data-src/refresh-20261205/leads/leads-<key>.json`, built by `build_town_leads.js`;
+  method and failures in `leads/fetch-log-towns.md`):
+  - **rutherford 32** (Murfreesboro 26, Smyrna 5, La Vergne 1). **wilson 4** (Mt. Juliet 4, Lebanon 0; under 10).
+    **sumner 18** (Hendersonville 16, Gallatin 2). **southeast 8** (Donelson & Opry Mills 7, Hermitage 1, Antioch 0;
+    under 10).
+  - **By source:** Happy Hopper 19, Nashville Guru 1, OpenTable 3 (the ones fix33 set aside), local outlets 2, and
+    others 41 (mostly Atly and search summaries: weak until a zone run confirms them).
+  - None is already listed. OpenTable's city pages all 404, Happy Hopper has no La Vergne or Mt. Juliet directory, and
+    no local outlet or visitor bureau publishes a happy-hour guide for these towns.
+- **C3:** `APP_VERSION`, `logic.js?v=`, `venues.json?v=` (with its preload) and `version.txt` are v2.10. README: the zone
+  list and coverage note. Tests: 271 (4 new: the town zones, their hues, the address re-zone, the 11-zone note).
+  - **og/LinkedIn re-taken:** the desktop zone chips now wrap onto a second row, and the row under the map names
+    Murfreesboro & Smyrna (Live now unchanged, 188). Before copies are in the thread's `shots-fix38-20261205/promo/`.
+  - `sitemap.xml` is unchanged (`generated` didn't move).
+
 ## 2026-12-08 — BLOCK-hh-radar-fix37: v2.9, the December re-check of all 313 venues
 
 **TJ, verbatim (2026-12-05):** "I want to double check and update the Happy Hour and Inkind in Nashville.  - and pull in

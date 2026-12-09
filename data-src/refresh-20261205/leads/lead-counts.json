@@ -1,0 +1,381 @@
+{
+ "raw_rows": 67,
+ "merged_locations": 63,
+ "per_zone": {
+  "rutherford": 32,
+  "wilson": 4,
+  "sumner": 18,
+  "southeast": 8
+ },
+ "per_hood": {
+  "La Vergne": 1,
+  "Murfreesboro": 26,
+  "Smyrna": 5,
+  "Mt. Juliet": 4,
+  "Gallatin": 2,
+  "Hendersonville": 16,
+  "Donelson & Opry Mills": 7,
+  "Hermitage": 1
+ },
+ "per_source": {
+  "rutherford": {
+   "other": 14,
+   "local": 2,
+   "hh": 17,
+   "ot": 2
+  },
+  "wilson": {
+   "other": 3,
+   "ot": 1
+  },
+  "sumner": {
+   "hh": 2,
+   "other": 16
+  },
+  "southeast": {
+   "other": 8,
+   "guru": 1
+  }
+ },
+ "listed_overlap": 0,
+ "other_town": 2,
+ "unzoned": 1,
+ "pages": [
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "ok": true,
+   "leads_taken": 16,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/smyrna",
+   "ok": true,
+   "leads_taken": 1,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/la-vergne",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/mt-juliet",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/lebanon",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/hendersonville",
+   "ok": true,
+   "leads_taken": 1,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/gallatin",
+   "ok": true,
+   "leads_taken": 1,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/antioch",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/hermitage",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "ot",
+   "url": "https://www.opentable.com/features/best-happy-hour-restaurants-murfreesboro-tennessee-tn",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "chrome-hh-ot.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://www.nashvilleguru.com/happy-hours",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "local",
+   "url": "https://boropulse.com/?p=58843",
+   "ok": true,
+   "leads_taken": 1,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "local",
+   "url": "https://boropulse.com/?p=68746",
+   "ok": false,
+   "leads_taken": 1,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "cvb",
+   "url": "https://www.visitrutherfordtn.com/",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "cvb",
+   "url": "https://visitrutherfordtn.com/eat-and-drink/",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "ok": true,
+   "leads_taken": 7,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/smyrna/best-bar-food",
+   "ok": true,
+   "leads_taken": 3,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/smyrna/best-bar-lunch-spot",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.opentable.com/features/best-happy-hour-restaurants-murfreesboro-tn",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-rutherford.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials",
+   "ok": true,
+   "leads_taken": 1,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/neighborhoods",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/neighborhoods/donelson/happy-hours",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/neighborhoods/music-valley/happy-hours",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/happy-hour",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "other",
+   "url": "https://nashvillego.com/happy-hours",
+   "ok": true,
+   "leads_taken": 1,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "cvb",
+   "url": "https://www.visitmusiccity.com/explore-nashville/neighborhoods/opryland-music-valley",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714",
+   "ok": false,
+   "leads_taken": 6,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar",
+   "ok": true,
+   "leads_taken": 1,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "other",
+   "url": "websearch: happy hour Donelson / Antioch / Hermitage / Old Hickory",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-southeast.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials/all-happy-hours-today",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/neighborhoods",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "other",
+   "url": "https://opentable.com.au/features/best-happy-hour-restaurants-hendersonville-tn",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "cvb",
+   "url": "https://www.visitsumnertn.com",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "cvb",
+   "url": "https://visitsumnertn.com/sips-brews/",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.puckettsrestaurant.com/hendersonville",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.yelp.com/search?find_desc=Happy+Hour&find_loc=Hendersonville%2C+TN",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "local",
+   "url": "web search (Hendersonville Standard, Sumner County Source, Main Street Media, Gallatin News)",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-sumner.json"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-wilson.json"
+  },
+  {
+   "source": "cvb",
+   "url": "https://www.visitlebanonwilsontn.com",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-wilson.json"
+  },
+  {
+   "source": "local",
+   "url": "https://mtjulietbuzz.beehiiv.com/p/4-15-8323",
+   "ok": true,
+   "leads_taken": 0,
+   "file": "web-wilson.json"
+  },
+  {
+   "source": "other",
+   "url": "https://startpage.mapquest.com/us/tennessee/barrel-house-restaurant-and-bar-519881811",
+   "ok": true,
+   "leads_taken": 1,
+   "file": "web-wilson.json"
+  },
+  {
+   "source": "other",
+   "url": "https://locations.redrobin.com/tn/mtjuliet/703",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-wilson.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.mapquest.com/us/tennessee/jonathans-grille-527231297",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-wilson.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.toasttab.com/local/lebanon-tn-restaurants/best-bars-lounges-beer-wine-and-cocktails",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-wilson.json"
+  },
+  {
+   "source": "other",
+   "url": "https://www.opentable.com/features/best-happy-hour-restaurants-mount-juliet-tn",
+   "ok": false,
+   "leads_taken": 0,
+   "file": "web-wilson.json"
+  }
+ ]
+}

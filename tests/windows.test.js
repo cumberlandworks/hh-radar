@@ -268,9 +268,12 @@ test('nearestNeighborhood pins known coordinates to their neighborhoods', () => 
 
 // ---- ZONE model (v1.3): hoodKeys / zoneOf / isCoreHood ----
 // v1.16: 21 -> 36 keys. The core hoods are hoods-v2.json's, in its order (fix16 C1).
-test('hoodKeys returns exactly 36 keys in the fix16-specified chip order', () => {
+// v2.10 (fix38): 36 -> 39. Antioch/Hermitage splits into Antioch and Hermitage; La Vergne and Lebanon are new; the
+// town hoods move into their four zones (Murfreesboro & Smyrna, Mt. Juliet & Lebanon, Hendersonville & Gallatin,
+// Antioch, Hermitage & Donelson), and Outer suburbs keeps Dickson and Lewisburg.
+test('hoodKeys returns exactly 39 keys in zone order (fix16 core order, v2.10 town zones)', () => {
   const keys = hoodKeys();
-  assert.equal(keys.length, 36);
+  assert.equal(keys.length, 39);
   assert.deepEqual(keys, [
     'Lower Broadway', 'Downtown & Printers Alley', 'SoBro', 'Rutledge Hill & Rolling Mill Hill',
     'The Gulch', 'Nashville Yards & North Gulch', 'Midtown & Music Row', 'Hillsboro Village & Belmont', 'West End',
@@ -278,9 +281,12 @@ test('hoodKeys returns exactly 36 keys in the fix16-specified chip order', () =>
     'Five Points & Main Street', 'Gallatin Avenue & Eastwood', 'Inglewood & Riverside', 'East Bank & Fesslers',
     '12 South', 'Wedgewood-Houston', 'Berry Hill', 'Green Hills',
     'Sylvan Park', 'The Nations', 'West Nashville & White Bridge', 'Belle Meade', 'Bellevue',
-    'Brentwood', 'Franklin/Cool Springs', 'Antioch/Hermitage', 'Smyrna',
-    'Murfreesboro', 'Mt. Juliet', 'Hendersonville', 'Gallatin', 'Dickson', 'Lewisburg',
-    'Donelson & Opry Mills',
+    'Brentwood', 'Franklin/Cool Springs',
+    'Murfreesboro', 'Smyrna', 'La Vergne',
+    'Mt. Juliet', 'Lebanon',
+    'Hendersonville', 'Gallatin',
+    'Antioch', 'Hermitage', 'Donelson & Opry Mills',
+    'Dickson', 'Lewisburg',
   ]);
 });
 
@@ -289,8 +295,11 @@ test('ZONES core hoods match data-src hoods-v2.json exactly, in order', () => {
   CORE_ZONE_KEYS.forEach((z) => {
     assert.deepEqual(ZONES.find((x) => x.key === z).hoods, hv2[z].map((h) => h.hood), z);
   });
-  const outer = ZONES.find((x) => x.key === 'outer').hoods;
-  assert.equal(outer[outer.length - 1], 'Donelson & Opry Mills');
+  // v2.10 (fix38): hoods-v2.json is unchanged (it holds the 6 core zones only). Donelson & Opry Mills, which used to
+  // close the Outer suburbs list, now closes the southeast town zone; Outer suburbs is what is left.
+  const se = ZONES.find((x) => x.key === 'southeast').hoods;
+  assert.equal(se[se.length - 1], 'Donelson & Opry Mills');
+  assert.deepEqual(ZONES.find((x) => x.key === 'outer').hoods, ['Dickson', 'Lewisburg']);
 });
 
 test('every hood key has exactly one NEIGHBORHOOD_CENTROIDS entry except Dickson and Lewisburg', () => {
@@ -300,21 +309,27 @@ test('every hood key has exactly one NEIGHBORHOOD_CENTROIDS entry except Dickson
   assert.deepEqual(names.filter((n) => zoneOf(n) === null), [], 'centroid with no zone');
 });
 
-test('ZONES has 8 zones and every hood belongs to exactly one', () => {
-  assert.equal(ZONES.length, 8);
+test('ZONES has 12 zones (v2.10: four town zones) and every hood belongs to exactly one', () => {
+  assert.equal(ZONES.length, 12);
+  assert.deepEqual(ZONES.map((z) => z.key), ['downtown', 'gulch', 'north', 'east', 'south', 'west', 'franklin',
+    'rutherford', 'wilson', 'sumner', 'southeast', 'outer']);
   const seen = new Set();
   ZONES.forEach((z) => z.hoods.forEach((h) => {
     assert.equal(seen.has(h), false, h + ' appears in more than one zone');
     seen.add(h);
   }));
-  assert.equal(seen.size, 36);
+  assert.equal(seen.size, 39);
 });
 
 test('zoneOf maps every hood to its zone and returns null for an unknown key', () => {
   assert.equal(zoneOf('The Gulch'), 'gulch');
   assert.equal(zoneOf('Dickson'), 'outer');
   assert.equal(zoneOf('Belle Meade'), 'west');
-  assert.equal(zoneOf('Donelson & Opry Mills'), 'outer');
+  assert.equal(zoneOf('Donelson & Opry Mills'), 'southeast'); // v2.10: was outer
+  assert.equal(zoneOf('Murfreesboro'), 'rutherford');
+  assert.equal(zoneOf('Lebanon'), 'wilson');
+  assert.equal(zoneOf('Gallatin'), 'sumner');
+  assert.equal(zoneOf('Antioch/Hermitage'), null, 'v2.10: split into Antioch and Hermitage');
   assert.equal(zoneOf('not-a-real-hood'), null);
 });
 
@@ -1903,7 +1918,10 @@ test('hoodPanelGroups (v1.18 C1): one group per selected zone, in zone order, ch
   }
   assert.deepEqual(L18.hoodPanelGroups(new Set(), chips), [], 'nothing selected: no groups');
   const all = L18.hoodPanelGroups(new Set(hoodKeys()), chips);
-  assert.deepEqual(all.map((g) => g.key), ZONES.map((z) => z.key));
+  // v2.10: a zone with no happy hour yet has no chip hoods, so no group: the Mt. Juliet & Lebanon, Hendersonville &
+  // Gallatin and Antioch, Hermitage & Donelson zones (their inKind venues have none) and Outer suburbs.
+  assert.deepEqual(all.map((g) => g.key), ZONES.map((z) => z.key).filter((k) => chips[k].length));
+  assert.deepEqual(all.map((g) => g.key), ['downtown', 'gulch', 'north', 'east', 'south', 'west', 'franklin', 'rutherford']);
 });
 
 test('hoodPanelGroups (v1.18 C1): a pure function of (selection, data)', () => {
@@ -2014,12 +2032,14 @@ test('zoneChipState (v1.19 C1): all / some / none over the visible hoods, with o
   assert.ok(!chips.east.includes('East Bank & Fesslers'));
   assert.equal(L18.zoneChipState(new Set(['East Bank & Fesslers']), chips.east).state, 'none');
   assert.equal(L18.zoneChipState(new Set(chips.gulch), chips.gulch).state, 'all');
-  // A zone with exactly one visible hood (Outer suburbs: Murfreesboro) is only all or none.
-  assert.deepEqual(chips.outer, ['Murfreesboro']);
-  assert.equal(L18.zoneChipState(new Set(['Murfreesboro']), chips.outer).state, 'all');
-  assert.equal(L18.zoneChipState(new Set(['Smyrna']), chips.outer).state, 'none');
+  // A zone with exactly one visible hood (v2.10: Murfreesboro & Smyrna's Murfreesboro; it was Outer suburbs') is only
+  // all or none.
+  assert.deepEqual(chips.rutherford, ['Murfreesboro']);
+  assert.deepEqual(chips.outer, []);
+  assert.equal(L18.zoneChipState(new Set(['Murfreesboro']), chips.rutherford).state, 'all');
+  assert.equal(L18.zoneChipState(new Set(['Smyrna']), chips.rutherford).state, 'none');
   for (let n = 0; n < 2; n++) {
-    const s = L18.zoneChipState(new Set(chips.outer.slice(0, n)), chips.outer).state;
+    const s = L18.zoneChipState(new Set(chips.rutherford.slice(0, n)), chips.rutherford).state;
     assert.ok(s === 'all' || s === 'none', s);
   }
   assert.equal(L18.zoneChipState(new Set(['x']), []).state, 'none', 'no visible hoods: none');
@@ -2062,7 +2082,7 @@ test('hoodGroupControlLabel (v1.19 C2): the group heading reads "Select all" whi
   // Groups show for zones in state all or some, in zone order, suburbs included.
   const mixed = new Set(['SoBro', 'Brentwood', 'Murfreesboro'].concat(zoneHoods('west')));
   const groups = L18.hoodPanelGroups(mixed, chips);
-  assert.deepEqual(groups.map((g) => g.key), ['downtown', 'west', 'franklin', 'outer']);
+  assert.deepEqual(groups.map((g) => g.key), ['downtown', 'west', 'franklin', 'rutherford']); // v2.10: Murfreesboro's zone
   assert.deepEqual(groups.map((g) => L18.zoneChipState(mixed, g.hoods).state), ['some', 'all', 'some', 'all']);
 });
 
@@ -2203,7 +2223,7 @@ test('index.html (v1.20 C1/C7/C9/C11): subtitle, location controls, one verify b
   assert.ok(html.includes("var dayWord = function (d) { return d === state.now.dayOfWeek ? 'today' : DAY_FULL[d]; };"));
   assert.ok(html.includes('See the Day Grid'));
   // v1.22: no data change, so venues.json keeps ?v=1.21 (C7).
-  assert.ok(html.includes("var APP_VERSION = 'v2.9';") && html.includes("venues.json?v=2.9") && html.includes('logic.js?v=2.9'));
+  assert.ok(html.includes("var APP_VERSION = 'v2.10';") && html.includes("venues.json?v=2.10") && html.includes('logic.js?v=2.10'));
 });
 
 // ---- v1.21 C2 (fix20 review): the dead-hour line names the next HAPPY HOUR ----
@@ -2281,7 +2301,7 @@ test('whereSummary (v1.22 C1): all, none, one zone, partial, 3+ zones', () => {
   assert.equal(L20.whereSummary(four, WHERE_ZONES), 'Downtown, Gulch & Midtown (part) +2');
   // Every zone but one hood: not "All of Nashville".
   const allButOne = new Set(hoodKeys()); allButOne.delete('SoBro');
-  assert.equal(L20.whereSummary(allButOne, WHERE_ZONES), 'Downtown (part), Gulch & Midtown +6');
+  assert.equal(L20.whereSummary(allButOne, WHERE_ZONES), 'Downtown (part), Gulch & Midtown +10'); // v2.10: 12 zones
   // Zone order, not tap order.
   assert.equal(L20.whereSummary(new Set(hoodsOfZone('west').concat(hoodsOfZone('north'))), WHERE_ZONES), 'Germantown & North, West');
 });
@@ -2750,7 +2770,79 @@ test('v2.0 B4: coverage is a string or {text, v2_zones_done}; the note lists don
     'Every happy hour so far: Downtown. Other areas show inKind restaurants for now.');
   assert.equal(L27.v2CoverageNote({ v2_zones_done: ['east', 'downtown', 'gulch'] }),
     'Every happy hour so far: Downtown, Gulch & Midtown, East. Other areas show inKind restaurants for now.');
-  assert.equal(L27.v2CoverageNote({ v2_zones_done: L27.V2_ZONE_KEYS.slice() }), '', 'gone once all 7 are done');
+  assert.equal(L27.v2CoverageNote({ v2_zones_done: L27.V2_ZONE_KEYS.slice() }), '', 'gone once all 11 are done');
+});
+
+// ==================== v2.10 (fix38): town zones around Nashville ====================
+// TJ, 2026-12-05: "...and pull in sourounteding towns including Murfuressburo etc." Picks: "The ring around Nashville"
+// and "Split into town zones".
+test('v2.10: four town zones, labels, hoods, and they render like Franklin & Brentwood (not on the map)', () => {
+  const z = (k) => ZONES.find((x) => x.key === k);
+  assert.deepEqual([z('rutherford').label, z('wilson').label, z('sumner').label, z('southeast').label],
+    ['Murfreesboro & Smyrna', 'Mt. Juliet & Lebanon', 'Hendersonville & Gallatin', 'Antioch, Hermitage & Donelson']);
+  assert.deepEqual(z('rutherford').hoods, ['Murfreesboro', 'Smyrna', 'La Vergne']);
+  assert.deepEqual(z('wilson').hoods, ['Mt. Juliet', 'Lebanon']);
+  assert.deepEqual(z('sumner').hoods, ['Hendersonville', 'Gallatin']);
+  assert.deepEqual(z('southeast').hoods, ['Antioch', 'Hermitage', 'Donelson & Opry Mills']);
+  assert.equal(z('outer').label, 'Outer suburbs');
+  ['rutherford', 'wilson', 'sumner', 'southeast', 'outer', 'franklin'].forEach((k) => {
+    assert.equal(CORE_ZONE_KEYS.includes(k), false, k + ' is a label row, not a map region');
+  });
+  const hues = ZONES.map((x) => x.hue);
+  assert.equal(new Set(hues).size, hues.length, 'every zone has its own hue');
+});
+
+test('v2.10: the town hues pass the chips\' contrast bar in both themes and stay apart from the others', () => {
+  // The bar is the existing hues' minimum (index.html: white ink on hsl(h,58%,32%) over #f6f5f2; #0f1420 ink on
+  // hsl(h,58%,65%) over #0f1420).
+  const hsl = (h, s, l) => {
+    const k = (n) => (n + h / 30) % 12, a = s * Math.min(l, 1 - l);
+    const f = (n) => l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1));
+    return [f(0), f(8), f(4)];
+  };
+  const lin = (v) => (v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4));
+  const lum = (c) => 0.2126 * lin(c[0]) + 0.7152 * lin(c[1]) + 0.0722 * lin(c[2]);
+  const cr = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  const PAGE_L = [0xf6 / 255, 0xf5 / 255, 0xf2 / 255], DARK = [0x0f / 255, 0x14 / 255, 0x20 / 255];
+  const town = ['rutherford', 'wilson', 'sumner', 'southeast'].map((k) => ZONES.find((x) => x.key === k).hue);
+  assert.deepEqual(town, [11, 170, 315, 220]);
+  town.forEach((h) => {
+    assert.ok(cr(hsl(h, 0.58, 0.32), [1, 1, 1]) >= 4.72, h + ' light ink');
+    assert.ok(cr(hsl(h, 0.58, 0.32), PAGE_L) >= 4.33, h + ' light fill vs page');
+    assert.ok(cr(hsl(h, 0.58, 0.65), DARK) >= 4.85, h + ' dark ink');
+    ZONES.forEach((z) => { if (z.hue !== h) assert.ok(Math.min(Math.abs(z.hue - h), 360 - Math.abs(z.hue - h)) >= 15, h + ' vs ' + z.key); });
+  });
+});
+
+test('v2.10: every venue sits in the hood its address gives (hood_zone.js rezoneHood); the split is by address', () => {
+  const H = require(path.join(__dirname, '..', 'data-src', 'hood_zone.js'));
+  const venues = require(path.join(__dirname, '..', 'venues.json')).venues;
+  venues.forEach((v) => assert.equal(H.rezoneHood(v), v.hood, v.id + ' ' + v.name));
+  assert.equal(H.townHoodFor({ city: 'Murfreesboro 37130' }), 'Murfreesboro');
+  assert.equal(H.townHoodFor({ city: 'Mount Juliet' }), 'Mt. Juliet');
+  assert.equal(H.townHoodFor({ city: 'LaVergne' }), 'La Vergne');
+  assert.equal(H.townHoodFor({ city: 'Nashville', zip: '37013' }), 'Antioch');
+  assert.equal(H.townHoodFor({ city: 'Nashville', zip: '37076' }), 'Hermitage');
+  assert.equal(H.townHoodFor({ city: 'Nashville', zip: '37214' }), 'Donelson & Opry Mills');
+  assert.equal(H.townHoodFor({ city: 'Nashville', zip: '37203' }), null, 'a core ZIP is not a town');
+  assert.equal(H.hoodFromText('Lebanon'), 'Lebanon', 'the guides name the town the same way');
+  const by = (id) => venues.find((v) => v.id === id).hood;
+  assert.equal(by('ik-7263'), 'Antioch');          // Slim & Husky's, Hickory Hollow Pkwy, Antioch
+  assert.equal(by('ik-12723'), 'Antioch');         // Prince's Hot Chicken, Tanger Outlets, Cane Ridge Pkwy
+  assert.equal(by('ik-17390'), 'Hermitage');       // Salvo's, Dodson Chapel Rd
+  assert.equal(by('ik-22893'), 'Hermitage');       // Surefire Coffee, Old Hickory 37138
+  assert.equal(by('ik-20960'), 'Donelson & Opry Mills'); // Sindoore, 457 Donelson Pike 37214
+  const n = (k) => venues.filter((v) => v.zone === k).length;
+  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [10, 6, 4, 8, 2]);
+});
+
+test('v2.10: the "so far" note is back while the town zones have no non-inKind research, listing all 11 in order', () => {
+  assert.equal(L27.V2_ZONE_KEYS.length, 11);
+  const cov = require(path.join(__dirname, '..', 'venues.json')).coverage;
+  assert.equal(L27.v2CoverageNote(cov), 'Every happy hour so far: Downtown, Gulch & Midtown, Germantown & North, East, ' +
+    'South, West, Franklin & Brentwood. Other areas show inKind restaurants for now.');
+  assert.equal(L27.v2CoverageNote({ v2_zones_done: L27.V2_ZONE_KEYS.slice(0, 10) }).includes('Antioch'), false);
+  assert.ok(L27.validateVenues(data27([], { text: 't', v2_zones_done: ['rutherford'] })).length === 0, 'a town zone is a research zone');
 });
 test('v2.0 B1: scopeVenues — All is every venue, inKind only is inkind true', () => {
   const all = VENUES27.concat([nv27()]);

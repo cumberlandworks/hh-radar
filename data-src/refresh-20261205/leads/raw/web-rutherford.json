@@ -1,0 +1,263 @@
+{
+ "agent": "web-rutherford",
+ "fetched_at": "2026-12-09",
+ "pages": [
+  {
+   "source": "guru",
+   "url": "https://www.nashvilleguru.com/happy-hours",
+   "title": "Nashville Guru happy hours",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": true,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "Only 12 South Nashville venues; no Rutherford towns"
+  },
+  {
+   "source": "guru",
+   "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials",
+   "title": "Nashville Guru best happy hours",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": true,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "Nashville neighborhoods only"
+  },
+  {
+   "source": "local",
+   "url": "https://boropulse.com/?p=58843",
+   "title": "Murfreesboro Pulse happy hour article",
+   "date": "2017-12-14",
+   "read_how": "webfetch",
+   "ok": true,
+   "venues_on_page": 1,
+   "leads_taken": 1,
+   "note": "Dated 2017-12-14; old"
+  },
+  {
+   "source": "local",
+   "url": "https://boropulse.com/?p=68746",
+   "title": "Murfreesboro Pulse happy hour list",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": false,
+   "venues_on_page": 1,
+   "leads_taken": 1,
+   "note": "WebFetch 404; Bar Louie taken from search snippet"
+  },
+  {
+   "source": "cvb",
+   "url": "https://www.visitrutherfordtn.com/",
+   "title": "Visit Rutherford home",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": true,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "No happy hour listing"
+  },
+  {
+   "source": "cvb",
+   "url": "https://visitrutherfordtn.com/eat-and-drink/",
+   "title": "Visit Rutherford Eat & Drink",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": true,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "No happy hour mentions on page 1 (8 more pages not read)"
+  },
+  {
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "title": "Atly Murfreesboro best bar food",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": true,
+   "venues_on_page": 7,
+   "leads_taken": 7,
+   "note": "Atly listing aggregator"
+  },
+  {
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/smyrna/best-bar-food",
+   "title": "Atly Smyrna best bar food",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": true,
+   "venues_on_page": 3,
+   "leads_taken": 3,
+   "note": ""
+  },
+  {
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/smyrna/best-bar-lunch-spot",
+   "title": "Atly Smyrna bar lunch spot",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": true,
+   "venues_on_page": 2,
+   "leads_taken": 0,
+   "note": "Duplicates of Smyrna page"
+  },
+  {
+   "source": "other",
+   "url": "https://www.opentable.com/features/best-happy-hour-restaurants-murfreesboro-tn",
+   "title": "OpenTable Murfreesboro",
+   "date": null,
+   "read_how": "webfetch",
+   "ok": false,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "Timeout; OpenTable is browser agent's job"
+  }
+ ],
+ "leads": [
+  {
+   "name": "The Boulevard Bar and Grill",
+   "town": "Murfreesboro",
+   "address": "2154 Middle Tennessee Blvd, Murfreesboro, TN",
+   "site": "https://boulevardmurfreesboro.com",
+   "source": "local",
+   "url": "https://boropulse.com/?p=58843",
+   "confirmed": null
+  },
+  {
+   "name": "Bar Louie",
+   "town": "Murfreesboro",
+   "address": "2615 Medical Center Pkwy, Murfreesboro, TN",
+   "site": null,
+   "source": "local",
+   "url": "https://boropulse.com/?p=68746",
+   "confirmed": null
+  },
+  {
+   "name": "Hank's Honky Tonk",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Happy's Sports Lounge",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Champy's Murfreesboro",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Campus Pub of Murfreesboro",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Boro Bourbon & Brews",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Cedar Glade Brews",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "M.L. Rose Neighborhood Pub",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/murfreesboro/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Red Robin",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": "https://locations.redrobin.com/tn/murfreesboro/702/",
+   "source": "other",
+   "url": "https://locations.redrobin.com/tn/murfreesboro/702/",
+   "confirmed": null
+  },
+  {
+   "name": "Miller's Ale House",
+   "town": "Murfreesboro",
+   "address": null,
+   "site": "https://millersalehouse.com",
+   "source": "other",
+   "url": "https://millersalehouse.com/?p=420436",
+   "confirmed": null
+  },
+  {
+   "name": "Champy's Smyrna",
+   "town": "Smyrna",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/smyrna/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Cinco De Mayo Mexican Restaurant - Smyrna",
+   "town": "Smyrna",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/smyrna/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Sullivan's Sports Bar",
+   "town": "Smyrna",
+   "address": null,
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/united-states/tennessee/smyrna/best-bar-food",
+   "confirmed": null
+  },
+  {
+   "name": "Hickory Falls Wood-Fired Grille & Bar",
+   "town": "Smyrna",
+   "address": "999 Industrial Blvd, Smyrna, TN",
+   "site": null,
+   "source": "other",
+   "url": "https://startpage.mapquest.com/us/tennessee/hickory-falls-wood-fired-grille-bar-22445584",
+   "confirmed": null
+  },
+  {
+   "name": "Memories Bar & Grill",
+   "town": "La Vergne",
+   "address": "574 Waldron Rd, La Vergne, TN 37086",
+   "site": null,
+   "source": "other",
+   "url": "https://www.atly.com/location/MemoriesBarAndGrill",
+   "confirmed": null
+  }
+ ],
+ "other_town": []
+}

@@ -1,0 +1,22 @@
+{
+  "agent": "web-wilson",
+  "fetched_at": "2026-12-09",
+  "pages": [
+    {"source": "guru", "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials", "title": "Nashville Guru happy hour index", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 0, "leads_taken": 0, "note": "No Mt. Juliet or Lebanon listings; all Nashville neighborhoods. Search also found none."},
+    {"source": "cvb", "url": "https://www.visitlebanonwilsontn.com", "title": "Visit Lebanon Wilson County (guessed domain)", "date": null, "read_how": "webfetch", "ok": false, "venues_on_page": 0, "leads_taken": 0, "note": "Domain does not resolve. Searches found no CVB happy-hour page."},
+    {"source": "local", "url": "https://mtjulietbuzz.beehiiv.com/p/4-15-8323", "title": "Mt. Juliet Buzz newsletter (4/15)", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 1, "leads_taken": 0, "note": "Pooky Janes Kitchen & Pub, on Lebanon Rd in Old Hickory (not a Wilson town); listed under other_town."},
+    {"source": "other", "url": "https://startpage.mapquest.com/us/tennessee/barrel-house-restaurant-and-bar-519881811", "title": "MapQuest listing, Barrel House Restaurant and Bar", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 1, "leads_taken": 1, "note": "Features list includes happy hour specials."},
+    {"source": "other", "url": "https://locations.redrobin.com/tn/mtjuliet/703", "title": "Red Robin Mt. Juliet location page", "date": null, "read_how": "webfetch", "ok": false, "venues_on_page": 0, "leads_taken": 0, "note": "HTTP 403. Lead taken from a web search snippet that described a weekday happy hour."},
+    {"source": "other", "url": "https://www.mapquest.com/us/tennessee/jonathans-grille-527231297", "title": "MapQuest listing, Jonathan's Grille", "date": null, "read_how": "webfetch", "ok": false, "venues_on_page": 0, "leads_taken": 0, "note": "Page empty. Lead taken from search snippets that mention daily happy hour deals."},
+    {"source": "other", "url": "https://www.toasttab.com/local/lebanon-tn-restaurants/best-bars-lounges-beer-wine-and-cocktails", "title": "Toast Lebanon TN bars list", "date": null, "read_how": "webfetch", "ok": false, "venues_on_page": 0, "leads_taken": 0, "note": "HTTP 403. Snippets did not mention happy hour."},
+    {"source": "other", "url": "https://www.opentable.com/features/best-happy-hour-restaurants-mount-juliet-tn", "title": "OpenTable Mt. Juliet happy hour feature", "date": null, "read_how": "webfetch", "ok": false, "venues_on_page": 0, "leads_taken": 0, "note": "Timed out. OpenTable is the browser agent's source anyway."}
+  ],
+  "leads": [
+    {"name": "Barrel House Restaurant and Bar", "town": "Mt. Juliet", "address": "3950 N Mt Juliet Rd, Mt. Juliet, TN 37122", "site": "https://www.barrelhousemj.com/", "source": "other", "url": "https://startpage.mapquest.com/us/tennessee/barrel-house-restaurant-and-bar-519881811", "confirmed": null},
+    {"name": "Red Robin Gourmet Burgers (Mt. Juliet)", "town": "Mt. Juliet", "address": null, "site": "https://locations.redrobin.com/tn/mtjuliet/703", "source": "other", "url": "https://locations.redrobin.com/tn/mtjuliet/703", "confirmed": null},
+    {"name": "Jonathan's Grille (Mt. Juliet)", "town": "Mt. Juliet", "address": null, "site": null, "source": "other", "url": "https://www.mapquest.com/us/tennessee/jonathans-grille-527231297", "confirmed": null}
+  ],
+  "other_town": [
+    {"name": "Pooky Janes Kitchen & Pub", "town": "Old Hickory", "url": "https://mtjulietbuzz.beehiiv.com/p/4-15-8323"}
+  ]
+}

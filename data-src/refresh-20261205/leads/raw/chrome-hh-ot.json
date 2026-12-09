@@ -1,0 +1,290 @@
+{
+ "agent": "chrome-hh-ot",
+ "fetched_at": "2026-12-09",
+ "pages": [
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "title": "Murfreesboro Restaurants - Happy Hour Deals & Specials | happyhopper",
+   "date": null,
+   "read_how": "chrome",
+   "ok": true,
+   "venues_on_page": 16,
+   "leads_taken": 16,
+   "note": "Lists ~170 venues; only the 16 with 'View N Deals' taken; others are 'Suggest Deal' (no deals listed). Cloudflare check auto-passed."
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/smyrna",
+   "title": "Smyrna Restaurants - Happy Hour Deals & Specials | happyhopper",
+   "date": null,
+   "read_how": "chrome",
+   "ok": true,
+   "venues_on_page": 1,
+   "leads_taken": 1,
+   "note": "1 venue with deals"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/la-vergne",
+   "title": "Page Not Found",
+   "date": null,
+   "read_how": "chrome",
+   "ok": false,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "404; /lavergne also 404"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/mt-juliet",
+   "title": "Page Not Found",
+   "date": null,
+   "read_how": "chrome",
+   "ok": false,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "404; /mount-juliet also 404"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/lebanon",
+   "title": "Lebanon Restaurants - Happy Hour Deals & Specials | happyhopper",
+   "date": null,
+   "read_how": "chrome",
+   "ok": true,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "page loads, no venue with deals"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/hendersonville",
+   "title": "Hendersonville Restaurants - Happy Hour Deals & Specials | happyhopper",
+   "date": null,
+   "read_how": "chrome",
+   "ok": true,
+   "venues_on_page": 1,
+   "leads_taken": 1,
+   "note": ""
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/gallatin",
+   "title": "Gallatin Restaurants - Happy Hour Deals & Specials | happyhopper",
+   "date": null,
+   "read_how": "chrome",
+   "ok": true,
+   "venues_on_page": 1,
+   "leads_taken": 1,
+   "note": ""
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/antioch",
+   "title": "Antioch Restaurants - Happy Hour Deals & Specials | happyhopper",
+   "date": null,
+   "read_how": "chrome",
+   "ok": true,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "page loads, no venue with deals"
+  },
+  {
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/hermitage",
+   "title": "Hermitage Restaurants - Happy Hour Deals & Specials | happyhopper",
+   "date": null,
+   "read_how": "chrome",
+   "ok": true,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "page loads, no venue with deals"
+  },
+  {
+   "source": "ot",
+   "url": "https://www.opentable.com/features/best-happy-hour-restaurants-murfreesboro-tennessee-tn",
+   "title": "OpenTable",
+   "date": null,
+   "read_how": "chrome",
+   "ok": false,
+   "venues_on_page": 0,
+   "leads_taken": 0,
+   "note": "404. Same URL pattern 404 for smyrna, mount-juliet, mt-juliet, lebanon, hendersonville, gallatin, antioch, hermitage, la-vergne (and nashville). One search 'murfreesboro happy hour' gave a generic search results page (121 results, not a happy hour features page), so no leads taken."
+  }
+ ],
+ "leads": [
+  {
+   "name": "Toot's South",
+   "town": "Murfreesboro",
+   "address": "2992 S Church St, Murfreesboro, TN 37127",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Toots West",
+   "town": "Murfreesboro",
+   "address": "4213 Franklin Rd, Murfreesboro, TN 37128",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Toot's Broad Street",
+   "town": "Murfreesboro",
+   "address": "860 NW Broad St, Murfreesboro, TN 37129",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Sir Pizza-Veterans Parkway",
+   "town": "Murfreesboro",
+   "address": "110 Veterans Pkwy, Murfreesboro, TN 37128",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Sir Pizza-Main Street",
+   "town": "Murfreesboro",
+   "address": "1902 E Main St, Murfreesboro, TN 37130",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Party Fowl Murfreesboro",
+   "town": "Murfreesboro",
+   "address": "127 SE Broad St, Murfreesboro, TN 37130",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Burger Bar",
+   "town": "Murfreesboro",
+   "address": "1850 Old Fort Pkwy, Murfreesboro, TN 37129",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Boro Bourbon & Brews",
+   "town": "Murfreesboro",
+   "address": "124 N Maple St, Murfreesboro, TN 37130",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "BJ's Restaurant & Brewhouse",
+   "town": "Murfreesboro",
+   "address": "2455 Medical Center Pkwy, Murfreesboro, TN 37129",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Puckett's Restaurant",
+   "town": "Murfreesboro",
+   "address": "114 N Church St, Murfreesboro, TN 37130",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Demos' Restaurant",
+   "town": "Murfreesboro",
+   "address": "1115 NW Broad St, Murfreesboro, TN 37129",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Firebirds Wood Fired Grill",
+   "town": "Murfreesboro",
+   "address": "2532 Medical Center Pkwy, Murfreesboro, TN 37129",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Buffalo Wild Wings",
+   "town": "Murfreesboro",
+   "address": "2535 Medical Center Pkwy, Murfreesboro, TN 37129",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Slick Pig BBQ",
+   "town": "Murfreesboro",
+   "address": "1920 E Main St, Murfreesboro, TN 37130",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Parthenon Grille",
+   "town": "Murfreesboro",
+   "address": "1962 S Church St, Murfreesboro, TN 37130",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "TN Axe and Smash",
+   "town": "Murfreesboro",
+   "address": "123 SE Broad St, Murfreesboro, TN 37130",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/murfreesboro",
+   "confirmed": null
+  },
+  {
+   "name": "Buffalo Wild Wings",
+   "town": "Smyrna",
+   "address": "430 Sam Ridley Pkwy W, Smyrna, TN 37167",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/smyrna",
+   "confirmed": null
+  },
+  {
+   "name": "Buffalo Wild Wings",
+   "town": "Hendersonville",
+   "address": "310 Indian Lake Blvd, Hendersonville, TN 37075",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/hendersonville",
+   "confirmed": null
+  },
+  {
+   "name": "Buffalo Wild Wings",
+   "town": "Gallatin",
+   "address": "1109 Nashville Pike, Gallatin, TN 37066",
+   "site": null,
+   "source": "hh",
+   "url": "https://happyhopper.app/restaurant-directory/tennessee/gallatin",
+   "confirmed": null
+  }
+ ],
+ "other_town": []
+}

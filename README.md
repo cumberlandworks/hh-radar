@@ -50,7 +50,8 @@ its coverage line, Surprise me, the empty state, the feedback context line) read
 inKind cards keep their badge and inKind button; non-inKind cards have neither, and their grid row's K column is
 blank. The footer's venue and window counts are the whole file.
 
-**Status** (v2.9, 2026-12-08): **all 7 core zones are done**, so the Day Grid's "so far" line is gone. 149
+**Status** (v2.9, 2026-12-08; v2.10 adds the four town zones, whose runs are still to come, so the Day Grid's "so far"
+line is back): **all 7 core zones are done**. 149
 non-inKind venues with a happy hour sit next to 180 inKind ones (329 venues, 368 windows in all). The December
 re-check (fix37) re-opened every window's source, ran the closure check on every non-inKind venue and pulled inKind's
 roster again; the zone table below is as of v2.6.
@@ -75,8 +76,21 @@ Folk, Plane Jane and others, East → North) counts there. The one later removal
 fix32: all-day menu, no happy hour). Franklin's leads came from Franklin & Brentwood guides, not the five
 Nashville ones (`leads/raw/franklin/fetch-log-franklin.md`).
 
-**Scope.** The 7 core zones (Downtown, Gulch & Midtown, Germantown & North, East, South, West, Franklin &
-Brentwood). Outer suburbs stay inKind only.
+**Scope.** 11 research zones (v2.10): the 7 core zones (Downtown, Gulch & Midtown, Germantown & North, East, South,
+West, Franklin & Brentwood) and the four town zones around Nashville (fix38, TJ's "The ring around Nashville"):
+
+| Zone key | Label | Hoods | Hue |
+|---|---|---|---|
+| `rutherford` | Murfreesboro & Smyrna | Murfreesboro, Smyrna, La Vergne | 11 |
+| `wilson` | Mt. Juliet & Lebanon | Mt. Juliet, Lebanon | 170 |
+| `sumner` | Hendersonville & Gallatin | Hendersonville, Gallatin | 315 |
+| `southeast` | Antioch, Hermitage & Donelson | Antioch, Hermitage, Donelson & Opry Mills | 220 |
+
+They show like Franklin & Brentwood: label rows under the map (the map stays the core schematic), rows in the Where
+sheet, chips on desktop. Every venue is placed by its own address (`data-src/hood_zone.js` `rezoneHood`: the town the
+address names, then the Antioch/Hermitage/Donelson ZIPs; Old Hickory files under Hermitage). Until a zone run
+researches them, the four hold inKind venues only, and their leads wait in `data-src/refresh-20261205/leads/`.
+Outer suburbs (Dickson, Lewisburg) stays inKind only.
 
 **Schema additions** (`schema_version` stays 2; the file is a superset):
 - A non-inKind venue has `"inkind": false`, an id `nv-<slug>` (the lowercased name plus the street number, e.g.
@@ -86,9 +100,9 @@ Brentwood). Outer suburbs stay inKind only.
 - Its windows' sources are typed: `{ "url", "kind": "venue" | "social" | "guide", "seen": "YYYY-MM-DD",
   "confirmed": "YYYY-MM-DD" | null }` (`confirmed` is a guide's own "confirmed" date). inKind venues keep plain
   URL strings; `L.sourceUrl` reads both.
-- `coverage` is `{ "text", "v2_zones_done": [zone keys] }` (a string before v2.0). While some core zones are not
-  done, the Day Grid's coverage line says "Every happy hour so far: <zones>. Other areas show inKind restaurants
-  for now." (All only); it disappears once all 7 are listed.
+- `coverage` is `{ "text", "v2_zones_done": [zone keys] }` (a string before v2.0). While some research zones are
+  not done, the Day Grid's coverage line says "Every happy hour so far: <zones>. Other areas show inKind restaurants
+  for now." (All only); it disappears once all 11 are listed (v2.10; it was 7, so the line is back).
 - `hours_source` may be `Google listing YYYY-MM-DD` (hours read off the Google listing, confidence med).
 
 **The trust bar** (`validate.js` enforces it on every `inkind: false` happy_hour window). A venue is listed only

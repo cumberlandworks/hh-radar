@@ -1,0 +1,26 @@
+{
+  "agent": "web-southeast",
+  "fetched_at": "2026-12-09",
+  "pages": [
+    {"source": "guru", "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials", "title": "Nashville Guru citywide happy hours", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 1, "leads_taken": 1, "note": "Only Bavarian Bierhaus (Opry Mills) in the zone; confirmed Oct 27, 2026; no address given."},
+    {"source": "guru", "url": "https://nashvilleguru.com/neighborhoods", "title": "Nashville Guru neighborhoods index", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 0, "leads_taken": 0, "note": "21 neighborhoods, none in the southeast zone."},
+    {"source": "guru", "url": "https://nashvilleguru.com/neighborhoods/donelson/happy-hours", "title": "Nashville Guru Donelson happy hours (guessed URL)", "date": null, "read_how": "webfetch", "ok": false, "venues_on_page": 0, "leads_taken": 0, "note": "No Donelson page exists; the fetch returned 12 South content."},
+    {"source": "guru", "url": "https://nashvilleguru.com/neighborhoods/music-valley/happy-hours", "title": "Nashville Guru Music Valley happy hours (guessed URL)", "date": null, "read_how": "webfetch", "ok": false, "venues_on_page": 0, "leads_taken": 0, "note": "No such page; returned 12 South content."},
+    {"source": "guru", "url": "https://nashvilleguru.com/happy-hour", "title": "Nashville Guru happy hour page", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 7, "leads_taken": 0, "note": "12 South only."},
+    {"source": "other", "url": "https://nashvillego.com/happy-hours", "title": "Nashville Go: Happy Hours in Nashville (by neighborhood)", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 1, "leads_taken": 1, "note": "Music Valley: Bavarian Bierhaus only. No Donelson, Antioch, Hermitage, Old Hickory listings."},
+    {"source": "cvb", "url": "https://www.visitmusiccity.com/explore-nashville/neighborhoods/opryland-music-valley", "title": "Visit Music City: Opryland & Music Valley", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 0, "leads_taken": 0, "note": "No happy-hour venues named."},
+    {"source": "other", "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714", "title": "Simon: Discover Happy Hour at Opry Mills", "date": null, "read_how": "webfetch", "ok": false, "venues_on_page": 6, "leads_taken": 6, "note": "Direct fetch got HTTP 307 redirect with no body. Venue names come from a WebSearch summary of this page, not read directly. Undated."},
+    {"source": "other", "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar", "title": "Atly Donelson best bars", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 2, "leads_taken": 1, "note": "Cheba Hut and Chili's mention happy hour; Chili's already counted from Opry Mills page. No addresses."},
+    {"source": "other", "url": "websearch: happy hour Donelson / Antioch / Hermitage / Old Hickory", "title": "Web searches (4 queries)", "date": null, "read_how": "webfetch", "ok": true, "venues_on_page": 0, "leads_taken": 0, "note": "No local-outlet guide found for these towns. Unused: unnamed Italian restaurant at 4613 Lebanon Pike, Hermitage (Foursquare tip, name not shown); The Second Fiddle, Music Valley (user-submitted travel listing)."}
+  ],
+  "leads": [
+    {"name": "Bavarian Bierhaus", "town": "Donelson", "address": null, "site": "https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials", "source": "guru", "url": "https://nashvilleguru.com/best-nashville-happy-hours-and-specials", "confirmed": "2026-10-27"},
+    {"name": "Chili's Grill & Bar (Opry Mills)", "town": "Donelson", "address": null, "site": null, "source": "other", "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714", "confirmed": null},
+    {"name": "P.F. Chang's (Opry Mills)", "town": "Donelson", "address": null, "site": null, "source": "other", "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714", "confirmed": null},
+    {"name": "Saltgrass Steak House (Opry Mills)", "town": "Donelson", "address": null, "site": null, "source": "other", "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714", "confirmed": null},
+    {"name": "The Cheesecake Factory (Opry Mills)", "town": "Donelson", "address": null, "site": null, "source": "other", "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714", "confirmed": null},
+    {"name": "AJ's Restaurant (Opry Mills)", "town": "Donelson", "address": null, "site": null, "source": "other", "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714", "confirmed": null},
+    {"name": "Cheba Hut Toasted Subs", "town": "Donelson", "address": null, "site": null, "source": "other", "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar", "confirmed": null}
+  ],
+  "other_town": []
+}
