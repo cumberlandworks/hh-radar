@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-09 — v2.10.1: no sideways scroll from 600px up
+
+TJ, on fix38's report ("Should I fix the sideways scroll now?"): "Yes, fix it".
+
+- **The bug:** the toolbar wrapped only under 600px, so the inKind note's full-width box (`flex: 1 0 100%`, from v2.7)
+  could not leave the pill row and ran past the right edge. From 600px up the page scrolled sideways: 1939px wide at
+  1280, 1442 at 768, 1731 on an 844x390 landscape phone. Portrait phones were fine. It was there since v2.7.
+- **The fix (CSS only):** the toolbar wraps at every width. The note sits after the pills when it fits (about 1030px
+  and up: the same place as before) and drops to its own line under them when it does not (600 to about 1030px, and
+  landscape phones). Portrait phones keep it on its own line as before. On landscape phones the toolbar may now shrink
+  to the screen.
+- **Checked** in headless Chrome at 1440, 1280, 1024, 900, 768, 600, 599, 375, 844x390 and 667x375, on Now, Now with
+  the map and the Day Grid: the page is never wider than the screen. At 1280 and 1440 and on portrait phones every
+  toolbar item is where it was. A test checks the four CSS rules. No data change; `generated` stays 2026-12-08. og-preview.png (1440 wide)
+  doesn't change.
+
 ## 2026-12-09 — BLOCK-hh-radar-fix38: v2.10, town zones around Nashville, and their leads
 
 **TJ, verbatim (2026-12-05):** "...and pull in sourounteding towns including Murfuressburo etc." His picks: "The ring

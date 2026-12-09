@@ -2223,7 +2223,7 @@ test('index.html (v1.20 C1/C7/C9/C11): subtitle, location controls, one verify b
   assert.ok(html.includes("var dayWord = function (d) { return d === state.now.dayOfWeek ? 'today' : DAY_FULL[d]; };"));
   assert.ok(html.includes('See the Day Grid'));
   // v1.22: no data change, so venues.json keeps ?v=1.21 (C7).
-  assert.ok(html.includes("var APP_VERSION = 'v2.10';") && html.includes("venues.json?v=2.10") && html.includes('logic.js?v=2.10'));
+  assert.ok(html.includes("var APP_VERSION = 'v2.10.1';") && html.includes("venues.json?v=2.10.1") && html.includes('logic.js?v=2.10.1'));
 });
 
 // ---- v1.21 C2 (fix20 review): the dead-hour line names the next HAPPY HOUR ----
@@ -3275,4 +3275,22 @@ test('search (v2.8): the IndexNow key file holds its own name', () => {
   const keys = fs.readdirSync(root).filter((f) => /^[0-9a-f]{32}\.txt$/.test(f));
   assert.equal(keys.length, 1);
   assert.equal(fs.readFileSync(path.join(root, keys[0]), 'utf8').trim(), keys[0].replace('.txt', ''));
+});
+
+// ==================== v2.10.1: no sideways scroll from 600px up ====================
+// fix38's report: at 1280px the page scrolled sideways (scrollWidth 1939). The toolbar wrapped only under 600px, so
+// the inKind note's full-width box (flex: 1 0 100%) could not leave the pill row and ran past the right edge. It did
+// at every width from 600px, and on landscape phones, where .controls .toolbar could not shrink.
+test('v2.10.1: the toolbar wraps at every width and the inKind note never forces a full-width box onto the pill row', () => {
+  const fs = require('fs'); const path = require('path');
+  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  const css = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
+  const base = css.match(/\n  \.toolbar \{[^}]*\}/);
+  assert.ok(base && /flex-wrap: wrap/.test(base[0]), 'the base .toolbar rule wraps');
+  assert.ok(/\n  \.scope-note \{ flex: 1 1 auto;/.test(css), 'the note sits after the pills when it fits');
+  const phone = css.slice(css.indexOf('@media (max-width: 599px) {\n')); // the phone block, not the one-line grid rule
+  const phoneBlock = phone.slice(0, phone.indexOf('\n  }\n'));
+  assert.ok(phoneBlock.includes('.scope-note { flex: 1 0 100%; }'), 'phones keep the note on its own line');
+  assert.equal((css.match(/\.scope-note \{ flex: 1 0 100%/g) || []).length, 1, 'only phones give the note a full-width box');
+  assert.ok(/\.controls \.toolbar \{ flex: 0 1 auto; min-width: 0;/.test(css), 'landscape phones: the toolbar may shrink to the screen');
 });
