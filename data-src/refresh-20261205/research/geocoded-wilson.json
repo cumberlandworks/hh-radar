@@ -1,0 +1,704 @@
+{
+ "added": [
+  {
+   "lead": "Barrel House Restaurant and Bar",
+   "name": "Barrel House Restaurant and Bar",
+   "city": "Mt. Juliet",
+   "neighborhood": "Mt. Juliet",
+   "address": "3950 N Mt Juliet Rd",
+   "zip": "37122",
+   "official_site": "https://www.barrelhousemj.com/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "09:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.barrelhousemj.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$5 well drinks",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$5 6 oz house wines",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "Two-for-one drafts: Coors Light, Michelob Ultra, Bitburger, Guinness, All Day IPA",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.barrelhousemj.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "posted_week": {
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     },
+     "notes": "Posted for the week of Dec 10-16: Thu Dec 10, Fri Dec 11, Sat Dec 12, Mon Dec 14, Wed Dec 16, 2:00-6:00 PM. Closed Tuesdays.",
+     "research_notes": "The venue's Specials page lists those five dated days with 2:00 PM to 6:00 PM and the deals above; it does not say which area. The home page only mentions happy hours and specials with no times; the drink menu page has no happy hour. Days are from the dated list, so they may change week to week."
+    }
+   ],
+   "lat": 36.226006,
+   "lon": -86.514355,
+   "geocode": {
+    "query": "3950 N Mt Juliet Rd",
+    "display_name": "3950, North Mount Juliet Road, Creekmont, Mount Juliet, Wilson County, Middle Tennessee, Tennessee, 37122, United States",
+    "osm_hood": null,
+    "point_hood": "Mt. Juliet",
+    "addr_hood": "Mt. Juliet",
+    "match": "ok"
+   },
+   "hood": "Mt. Juliet"
+  },
+  {
+   "name": "Jonathan's Grille Mt. Juliet",
+   "city": "Mt. Juliet",
+   "neighborhood": "Mt. Juliet",
+   "address": "613 S Mt. Juliet Rd",
+   "zip": "37122",
+   "official_site": "https://www.jonathansgrille.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ]
+   },
+   "hours_confidence": "med",
+   "hours_source": "researched 2026-12-10 (med confidence): https://www.jonathansgrille.com/locations",
+   "hours_notes": "The site posts one set of hours for every location.",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide Tennessee pricing. Beers of the month are also 2-for-1 all day (not Tuesday).",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Mt. Juliet at 613 S Mt. Juliet Rd (no ZIP; 37122 is the town's). Undated pages, so med."
+    },
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$8 select appetizers",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide pricing, all locations.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Mt. Juliet at 613 S Mt. Juliet Rd (no ZIP; 37122 is the town's). Undated pages, so med."
+    },
+    {
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks until 10pm",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Buy 1 medium pizza, get 1 free",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Happy hour all day: from the 11:00 opening to 10pm as posted. Chain-wide Tennessee pricing.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Mt. Juliet at 613 S Mt. Juliet Rd (no ZIP; 37122 is the town's). Undated pages, so med."
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "16:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$8 select wine and martinis",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$8 chicken tacos, margherita flatbread, fried pickles or chicken quesadillas",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Ladies Night.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Mt. Juliet at 613 S Mt. Juliet Rd (no ZIP; 37122 is the town's). Undated pages, so med."
+    },
+    {
+     "days": [
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half-price select bottles of wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Until 10pm, from the 11:00 opening.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Mt. Juliet at 613 S Mt. Juliet Rd (no ZIP; 37122 is the town's). Undated pages, so med."
+    },
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "22:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, all drafts and bottles",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls or margherita flatbread",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$8 12\" one-topping pizza",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Late Night Happy Hour, 10pm to close every day. Chain-wide Tennessee pricing for the beer.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Mt. Juliet at 613 S Mt. Juliet Rd (no ZIP; 37122 is the town's). Undated pages, so med."
+    }
+   ],
+   "lead": "Jonathan's Grille (Mt. Juliet)",
+   "lat": 36.1712403,
+   "lon": -86.5129624,
+   "geocode": {
+    "query": "613 S Mt. Juliet Rd",
+    "display_name": "South Mount Juliet Road, Mount Juliet, Wilson County, Middle Tennessee, Tennessee, 37076, United States",
+    "osm_hood": null,
+    "point_hood": "Mt. Juliet",
+    "addr_hood": "Mt. Juliet",
+    "match": "ok"
+   },
+   "hood": "Mt. Juliet"
+  },
+  {
+   "name": "M.L. Rose Mt. Juliet",
+   "city": "Mt. Juliet",
+   "neighborhood": "Mt. Juliet",
+   "address": "401 S Mt. Juliet Road, Ste 130",
+   "zip": "37122",
+   "official_site": "https://mlrose.com/mt-juliet/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://mlrose.com/mt-juliet/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beer, wine, and wells",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price classic cheeseburgers (no modifications)",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price chicken tenders",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/mt-juliet/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://mlrose.com/specials/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": true,
+     "confidence": "med",
+     "notes": "Called Neighbor Hour.",
+     "research_notes": "fix40 executor: read https://mlrose.com/mt-juliet/ and mlrose.com/specials with curl (2026-12-10): 'Neighbor Hour Mon, Tue, Wed 3pm - 6pm' (2-for-1 beer, wine and wells; half-price classic cheeseburgers and chicken tenders), '2-for-1 on Select Drinks Thursdays ALL DAY', 'Weekend Brunch Saturday & Sunday Until 2pm' (2-for-1 mimosas and Bloody Marys). The specials page is one page for every location and lists Mt. Juliet. Undated pages, so med."
+    },
+    {
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 select drinks: draft beer, margaritas, zero-proof drinks, cocktails, wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/mt-juliet/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://mlrose.com/specials/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": true,
+     "confidence": "med",
+     "notes": "All day: from the 11:00 opening.",
+     "research_notes": "fix40 executor: read https://mlrose.com/mt-juliet/ and mlrose.com/specials with curl (2026-12-10): 'Neighbor Hour Mon, Tue, Wed 3pm - 6pm' (2-for-1 beer, wine and wells; half-price classic cheeseburgers and chicken tenders), '2-for-1 on Select Drinks Thursdays ALL DAY', 'Weekend Brunch Saturday & Sunday Until 2pm' (2-for-1 mimosas and Bloody Marys). The specials page is one page for every location and lists Mt. Juliet. Undated pages, so med."
+    },
+    {
+     "days": [
+      "SAT",
+      "SUN"
+     ],
+     "start": "10:00",
+     "end": "14:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 mimosas and Bloody Marys",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/mt-juliet/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://mlrose.com/specials/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": true,
+     "confidence": "med",
+     "notes": "Weekend brunch, from the 10:00 opening until 2pm.",
+     "research_notes": "fix40 executor: read https://mlrose.com/mt-juliet/ and mlrose.com/specials with curl (2026-12-10): 'Neighbor Hour Mon, Tue, Wed 3pm - 6pm' (2-for-1 beer, wine and wells; half-price classic cheeseburgers and chicken tenders), '2-for-1 on Select Drinks Thursdays ALL DAY', 'Weekend Brunch Saturday & Sunday Until 2pm' (2-for-1 mimosas and Bloody Marys). The specials page is one page for every location and lists Mt. Juliet. Undated pages, so med."
+    }
+   ],
+   "lead": "M.L. Rose Craft Beer & Burgers",
+   "lat": 36.1674648,
+   "lon": -86.5074573,
+   "geocode": {
+    "query": "401 S Mt. Juliet Road",
+    "display_name": "Dick's Sporting Goods, 401, South Mount Juliet Road, Mount Juliet, Wilson County, Middle Tennessee, Tennessee, 37122, United States",
+    "osm_hood": null,
+    "point_hood": "Mt. Juliet",
+    "addr_hood": "Mt. Juliet",
+    "match": "ok"
+   },
+   "hood": "Mt. Juliet"
+  }
+ ],
+ "not_added": [
+  {
+   "lead": "AJ's Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://startpage.mapquest.com/us/tennessee/ajs-bar-grill-276340104"
+  },
+  {
+   "lead": "Basic.Eatery",
+   "reason": "no happy hour found",
+   "url": "https://www.joinlolo.com/merchants/basic-eatery-lebanon-tn-37087"
+  },
+  {
+   "lead": "Cedar City Brewing",
+   "reason": "no happy hour found",
+   "url": "https://www.cedarcitybrewing.com/"
+  },
+  {
+   "lead": "Coach's Eastgate Grille",
+   "reason": "no happy hour found",
+   "url": "https://roadtrippers.com/us/lebanon-tn/food-drink/coachs-eastgate-grille"
+  },
+  {
+   "lead": "East Nashville Beer Works Wilson County Taproom",
+   "reason": "no happy hour found",
+   "url": "https://eastnashbeerworks.com/taproom"
+  },
+  {
+   "lead": "Jimmys Sports Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.yellowpages.com/37087/bars"
+  },
+  {
+   "lead": "Lebanon Public House",
+   "reason": "no happy hour found",
+   "url": "https://startpage.mapquest.com/us/tennessee/lebanon-public-house-754268321"
+  },
+  {
+   "lead": "Legends Sports Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.toasttab.com/local/lebanon-tn-restaurants/best-bars-lounges-beer-wine-and-cocktails"
+  },
+  {
+   "lead": "Olivia Cocktail & Oyster Bar",
+   "reason": "no happy hour found",
+   "url": "https://startpage.mapquest.com/us/tennessee/olivia-cocktail-oyster-bar-778295562"
+  },
+  {
+   "lead": "Town Square Social",
+   "reason": "no happy hour found",
+   "url": "https://www.sociallebanon.com/Specials",
+   "detail": "fix40 executor: sociallebanon.com's Menu, Specials and Drinks pages (curl) show no happy hour."
+  },
+  {
+   "lead": "Whiskey River Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.yellowpages.com/37087/bars"
+  },
+  {
+   "lead": "Buffalo Wild Wings (Mt. Juliet)",
+   "reason": "no happy hour found",
+   "url": "https://directory.yext.com/en/buffalo-wild-wings-1629824779"
+  },
+  {
+   "lead": "Calabria Italian Kitchen",
+   "reason": "no happy hour found",
+   "url": "https://www.opentable.com/r/calabria-brickoven-pizzeria-mount-juliet",
+   "detail": "Calabria Brickoven Pizzeria, 1209 N Mt. Juliet Rd: no own site; OpenTable lists \"happy hour\" as a feature with no times."
+  },
+  {
+   "lead": "Kat's Bar & Grille",
+   "reason": "no happy hour found",
+   "url": "https://www.joinlolo.com/merchants/kats-bar-grille-mt-juliet-tn-37122"
+  },
+  {
+   "lead": "Kavanaugh's Irish Pub",
+   "reason": "no happy hour found",
+   "url": "https://www.yellowpages.com/mount-juliet-tn/bars"
+  },
+  {
+   "lead": "Red Robin Gourmet Burgers (Mt. Juliet)",
+   "reason": "no happy hour found",
+   "url": "https://locations.redrobin.com/tn/mtjuliet/703",
+   "detail": "fix40: the location page is Forbidden (403); the chain page names neither Tennessee nor all locations; search extracts not used (the runbook's Red Robin rule)."
+  },
+  {
+   "lead": "USA Sports Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.city-data.com/restaurants/TN/USA-SPORTS-GRILL-BAR.html"
+  }
+ ]
+}

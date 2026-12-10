@@ -1,0 +1,639 @@
+{
+ "agent": "discovery-southeast",
+ "fetched_at": "2026-12-10",
+ "searches": [
+  {
+   "query": "happy hour Antioch TN",
+   "useful_results": 3,
+   "note": "Foursquare/Yellow Pages Antioch bars; no deals"
+  },
+  {
+   "query": "reverse happy hour Antioch TN",
+   "useful_results": 1,
+   "note": "nothing Antioch-specific"
+  },
+  {
+   "query": "late night happy hour Antioch TN",
+   "useful_results": 0,
+   "note": "nothing new"
+  },
+  {
+   "query": "happy hour Hermitage TN",
+   "useful_results": 3,
+   "note": "Hooters, JB's; Hermitage Hotel is downtown"
+  },
+  {
+   "query": "reverse happy hour Hermitage TN",
+   "useful_results": 0,
+   "note": "only downtown Hermitage Hotel"
+  },
+  {
+   "query": "late night happy hour Hermitage TN",
+   "useful_results": 0,
+   "note": "nothing new"
+  },
+  {
+   "query": "happy hour Donelson",
+   "useful_results": 2,
+   "note": "Atly Donelson bar list"
+  },
+  {
+   "query": "reverse happy hour Donelson Nashville",
+   "useful_results": 1,
+   "note": "Fleetwood Patio Bar"
+  },
+  {
+   "query": "late night happy hour Donelson Nashville",
+   "useful_results": 2,
+   "note": "Duke's, Donelson Pub"
+  },
+  {
+   "query": "Opry Mills restaurants bar happy hour",
+   "useful_results": 3,
+   "note": "Opry Mills restaurant list"
+  },
+  {
+   "query": "Gaylord Opryland / Music Valley restaurants",
+   "useful_results": 4,
+   "note": "resort dining, Music Valley bars"
+  },
+  {
+   "query": "extra: Antioch bar and grill; Old Hickory Lebanon Pike",
+   "useful_results": 2,
+   "note": "Antioch addresses; Pooky Jane's known"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "title": "Gaylord Opryland dining",
+   "date": null,
+   "ok": true,
+   "leads_taken": 5,
+   "note": "ok"
+  },
+  {
+   "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar",
+   "title": "Atly Donelson bars",
+   "date": null,
+   "ok": true,
+   "leads_taken": 3,
+   "note": "no addresses"
+  },
+  {
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "title": "Atly Hermitage bars",
+   "date": null,
+   "ok": true,
+   "leads_taken": 4,
+   "note": "no addresses"
+  },
+  {
+   "url": "https://www.simon.com/mall/opry-mills/about/restaurants",
+   "title": "Simon Opry Mills",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "307 redirect"
+  },
+  {
+   "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714",
+   "title": "Simon happy hour",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "307 redirect"
+  },
+  {
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "title": "Foursquare Antioch list",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "login wall"
+  },
+  {
+   "url": "https://www.opentable.co.uk/cuisine/best-dining-bar-restaurants-nashville-old-hickory-hermitage",
+   "title": "OpenTable Hermitage",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "timeout"
+  },
+  {
+   "url": "https://www.opentable.com/landmark/restaurants-near-opry-mills-mall",
+   "title": "OpenTable near Opry Mills",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "timeout"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Dave & Buster's (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.opentable.com/landmark/restaurants-near-opry-mills-mall",
+   "evidence": "search snippet only: listed with weekday happy hour and late-night amenity at Opry Mills"
+  },
+  {
+   "name": "TGI Fridays (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": "449 Opry Mills Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://locations.tgifridays.com/tn/nashville/449-opry-mills-dr.html",
+   "evidence": "search snippet only: location page, cocktail happy hour mentioned"
+  },
+  {
+   "name": "Foundry Fieldhouse Sports Bar & Taproom",
+   "town": "Donelson & Opry Mills",
+   "address": "2800 Opryland Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "evidence": "restaurant with a bar, no happy-hour mention seen (Gaylord Opryland dining page)"
+  },
+  {
+   "name": "The Falls Bar & Lounge",
+   "town": "Donelson & Opry Mills",
+   "address": "2800 Opryland Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "evidence": "restaurant with a bar, no happy-hour mention seen (Gaylord Opryland dining page, also on Atly Donelson list)"
+  },
+  {
+   "name": "Old Hickory Steakhouse",
+   "town": "Donelson & Opry Mills",
+   "address": "2800 Opryland Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "evidence": "restaurant with a bar, no happy-hour mention seen"
+  },
+  {
+   "name": "Solario Cantina",
+   "town": "Donelson & Opry Mills",
+   "address": "2800 Opryland Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "evidence": "restaurant with a bar, no happy-hour mention seen"
+  },
+  {
+   "name": "Rainforest Cafe (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.opentable.fr/r/rainforest-cafe-opry-mills-nashville?lang=en",
+   "evidence": "restaurant with a bar, no happy-hour mention seen (Opry Mills listing)"
+  },
+  {
+   "name": "The Thirsty Turtle Sports Grill",
+   "town": "Antioch",
+   "address": "1307 Bell Rd, Antioch, TN",
+   "site": "https://www.toasttab.com/local/order/the-thirsty-turtle-sports-grill",
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "evidence": "search snippet only: listed as Antioch after-work drink spot (Foursquare list, Yellow Pages)"
+  },
+  {
+   "name": "Bailey's Bar and Grill",
+   "town": "Antioch",
+   "address": "5316 Mt. View Rd, Antioch, TN",
+   "site": null,
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "evidence": "search snippet only: Antioch after-work drink spot list"
+  },
+  {
+   "name": "Casa Fiesta",
+   "town": "Antioch",
+   "address": "1111 Bell Rd, Antioch, TN",
+   "site": null,
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "evidence": "search snippet only: Antioch after-work drink spot list"
+  },
+  {
+   "name": "Flip Flop Bar & Grill",
+   "town": "Antioch",
+   "address": "4027 Lavergne Couchville Pike, Antioch, TN",
+   "site": null,
+   "url": "https://www.yellowpages.com/antioch-tn/bars",
+   "evidence": "search snippet only: directory listing of bars in Antioch"
+  },
+  {
+   "name": "Logan's Roadhouse (Antioch)",
+   "town": "Antioch",
+   "address": "5300 Hickory Hollow Ln, Antioch, TN",
+   "site": null,
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "evidence": "search snippet only: Antioch steakhouse with bar, near Bell Rd"
+  },
+  {
+   "name": "Texas Roadhouse (Antioch)",
+   "town": "Antioch",
+   "address": null,
+   "site": null,
+   "url": "https://www.texasroadhouse.com/locations/antioch",
+   "evidence": "search snippet only: Antioch location page surfaced for happy hour query"
+  },
+  {
+   "name": "Hooters (Hermitage)",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://hooters.com/locations/3556-hermitage",
+   "evidence": "search snippet only: location page; listed as temporarily closed, verify"
+  },
+  {
+   "name": "JB's Pour House",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://lv.foursquare.com/jbspourhouse",
+   "evidence": "search snippet only: Hermitage sports bar (old Foursquare page)"
+  },
+  {
+   "name": "O'Charley's Restaurant & Bar (Hermitage)",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "evidence": "listing: Atly Hermitage bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Outback Steakhouse (Hermitage)",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "evidence": "listing: Atly Hermitage bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Lucky's Bar & Grill",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "evidence": "listing: Atly Hermitage bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Dominic's Bar & Grill",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "evidence": "listing: Atly Hermitage bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Duke's (Donelson)",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://nashtoday.6amcity.com/late-night-food-nashville-tn",
+   "evidence": "search snippet only: Donelson bar and grill open late, no happy-hour mention"
+  },
+  {
+   "name": "The Donelson Pub",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar",
+   "evidence": "listing: Atly Donelson bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Music City Bar & Grill",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar",
+   "evidence": "listing: Atly Donelson bar list; late-night spot near Opryland"
+  },
+  {
+   "name": "Nashville Palace",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.fodors.com/world/north-america/usa/tennessee/nashville/neighborhoods/opryland-and-music-valley/things-to-do/nightlife",
+   "evidence": "search snippet only: Music Valley honky-tonk with pub grub"
+  },
+  {
+   "name": "Scoreboard Bar & Grill",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnaco-courtyard-nashville-at-opryland/dining",
+   "evidence": "search snippet only: Music Valley sports bar near Courtyard Opryland"
+  },
+  {
+   "name": "Opry Backstage Grill",
+   "town": "Donelson & Opry Mills",
+   "address": "2401 Music Valley Dr, Nashville, TN",
+   "site": null,
+   "url": "https://www.mapquest.com/us/tennessee/opry-backstage-grill-305877503",
+   "evidence": "search snippet only: Music Valley restaurant, bar not confirmed"
+  }
+ ],
+ "skipped": [
+  {
+   "name": "AJ's Restaurant",
+   "why": "already known"
+  },
+  {
+   "name": "Bavarian Bierhaus",
+   "why": "already known"
+  },
+  {
+   "name": "Cheba Hut",
+   "why": "already known"
+  },
+  {
+   "name": "Chili's (Opry Mills)",
+   "why": "already known"
+  },
+  {
+   "name": "P.F. Chang's",
+   "why": "already known"
+  },
+  {
+   "name": "Saltgrass",
+   "why": "already known"
+  },
+  {
+   "name": "Cheesecake Factory",
+   "why": "already known"
+  },
+  {
+   "name": "Pooky Janes",
+   "why": "already known"
+  },
+  {
+   "name": "Fleetwood Patio Bar",
+   "why": "over the limit"
+  },
+  {
+   "name": "RBG Bar and Grill",
+   "why": "over the limit"
+  },
+  {
+   "name": "Rock N Roll Sushi",
+   "why": "over the limit"
+  },
+  {
+   "name": "Tooth 'N Nail Cigars & Ale",
+   "why": "over the limit"
+  },
+  {
+   "name": "Sky Cafe Hookah Lounge",
+   "why": "over the limit"
+  },
+  {
+   "name": "Shooters Sports Bar",
+   "why": "over the limit"
+  },
+  {
+   "name": "The Rusty Nail Bar",
+   "why": "over the limit"
+  },
+  {
+   "name": "Jack Daniel's (Gaylord)",
+   "why": "over the limit"
+  },
+  {
+   "name": "Cascades American Cafe",
+   "why": "over the limit"
+  },
+  {
+   "name": "Ravello",
+   "why": "over the limit"
+  },
+  {
+   "name": "Decibels",
+   "why": "over the limit"
+  },
+  {
+   "name": "Caney Fork River Valley Grille",
+   "why": "over the limit"
+  },
+  {
+   "name": "Once Upon a Time in France",
+   "why": "over the limit"
+  },
+  {
+   "name": "Lizzi's Grille (Murfreesboro Pike)",
+   "why": "other town"
+  },
+  {
+   "name": "Larry's Restaurant & Lounge",
+   "why": "other town"
+  },
+  {
+   "name": "Oak Bar at Hermitage Hotel",
+   "why": "other town"
+  },
+  {
+   "name": "Pecker's Bar and Grill",
+   "why": "other town"
+  }
+ ],
+ "accepted": [
+  {
+   "name": "Dave & Buster's (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.opentable.com/landmark/restaurants-near-opry-mills-mall",
+   "evidence": "search snippet only: listed with weekday happy hour and late-night amenity at Opry Mills"
+  },
+  {
+   "name": "TGI Fridays (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": "449 Opry Mills Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://locations.tgifridays.com/tn/nashville/449-opry-mills-dr.html",
+   "evidence": "search snippet only: location page, cocktail happy hour mentioned"
+  },
+  {
+   "name": "Foundry Fieldhouse Sports Bar & Taproom",
+   "town": "Donelson & Opry Mills",
+   "address": "2800 Opryland Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "evidence": "restaurant with a bar, no happy-hour mention seen (Gaylord Opryland dining page)"
+  },
+  {
+   "name": "The Falls Bar & Lounge",
+   "town": "Donelson & Opry Mills",
+   "address": "2800 Opryland Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "evidence": "restaurant with a bar, no happy-hour mention seen (Gaylord Opryland dining page, also on Atly Donelson list)"
+  },
+  {
+   "name": "Old Hickory Steakhouse",
+   "town": "Donelson & Opry Mills",
+   "address": "2800 Opryland Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "evidence": "restaurant with a bar, no happy-hour mention seen"
+  },
+  {
+   "name": "Solario Cantina",
+   "town": "Donelson & Opry Mills",
+   "address": "2800 Opryland Dr, Nashville, TN 37214",
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/",
+   "evidence": "restaurant with a bar, no happy-hour mention seen"
+  },
+  {
+   "name": "Rainforest Cafe (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.opentable.fr/r/rainforest-cafe-opry-mills-nashville?lang=en",
+   "evidence": "restaurant with a bar, no happy-hour mention seen (Opry Mills listing)"
+  },
+  {
+   "name": "The Thirsty Turtle Sports Grill",
+   "town": "Antioch",
+   "address": "1307 Bell Rd, Antioch, TN",
+   "site": "https://www.toasttab.com/local/order/the-thirsty-turtle-sports-grill",
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "evidence": "search snippet only: listed as Antioch after-work drink spot (Foursquare list, Yellow Pages)"
+  },
+  {
+   "name": "Bailey's Bar and Grill",
+   "town": "Antioch",
+   "address": "5316 Mt. View Rd, Antioch, TN",
+   "site": null,
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "evidence": "search snippet only: Antioch after-work drink spot list"
+  },
+  {
+   "name": "Casa Fiesta",
+   "town": "Antioch",
+   "address": "1111 Bell Rd, Antioch, TN",
+   "site": null,
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "evidence": "search snippet only: Antioch after-work drink spot list"
+  },
+  {
+   "name": "Flip Flop Bar & Grill",
+   "town": "Antioch",
+   "address": "4027 Lavergne Couchville Pike, Antioch, TN",
+   "site": null,
+   "url": "https://www.yellowpages.com/antioch-tn/bars",
+   "evidence": "search snippet only: directory listing of bars in Antioch"
+  },
+  {
+   "name": "Logan's Roadhouse (Antioch)",
+   "town": "Antioch",
+   "address": "5300 Hickory Hollow Ln, Antioch, TN",
+   "site": null,
+   "url": "https://redirect.foursquare.com/kat_moussa/list/the-best-afterwork-drink-spots-in-antioch",
+   "evidence": "search snippet only: Antioch steakhouse with bar, near Bell Rd"
+  },
+  {
+   "name": "Texas Roadhouse (Antioch)",
+   "town": "Antioch",
+   "address": null,
+   "site": null,
+   "url": "https://www.texasroadhouse.com/locations/antioch",
+   "evidence": "search snippet only: Antioch location page surfaced for happy hour query"
+  },
+  {
+   "name": "Hooters (Hermitage)",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://hooters.com/locations/3556-hermitage",
+   "evidence": "search snippet only: location page; listed as temporarily closed, verify"
+  },
+  {
+   "name": "JB's Pour House",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://lv.foursquare.com/jbspourhouse",
+   "evidence": "search snippet only: Hermitage sports bar (old Foursquare page)"
+  },
+  {
+   "name": "O'Charley's Restaurant & Bar (Hermitage)",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "evidence": "listing: Atly Hermitage bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Outback Steakhouse (Hermitage)",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "evidence": "listing: Atly Hermitage bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Lucky's Bar & Grill",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "evidence": "listing: Atly Hermitage bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Dominic's Bar & Grill",
+   "town": "Hermitage",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar",
+   "evidence": "listing: Atly Hermitage bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Duke's (Donelson)",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://nashtoday.6amcity.com/late-night-food-nashville-tn",
+   "evidence": "search snippet only: Donelson bar and grill open late, no happy-hour mention"
+  },
+  {
+   "name": "The Donelson Pub",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar",
+   "evidence": "listing: Atly Donelson bar list, no happy-hour mention seen"
+  },
+  {
+   "name": "Music City Bar & Grill",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar",
+   "evidence": "listing: Atly Donelson bar list; late-night spot near Opryland"
+  },
+  {
+   "name": "Nashville Palace",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.fodors.com/world/north-america/usa/tennessee/nashville/neighborhoods/opryland-and-music-valley/things-to-do/nightlife",
+   "evidence": "search snippet only: Music Valley honky-tonk with pub grub"
+  },
+  {
+   "name": "Scoreboard Bar & Grill",
+   "town": "Donelson & Opry Mills",
+   "address": null,
+   "site": null,
+   "url": "https://www.marriott.com/en-us/hotels/bnaco-courtyard-nashville-at-opryland/dining",
+   "evidence": "search snippet only: Music Valley sports bar near Courtyard Opryland"
+  },
+  {
+   "name": "Opry Backstage Grill",
+   "town": "Donelson & Opry Mills",
+   "address": "2401 Music Valley Dr, Nashville, TN",
+   "site": null,
+   "url": "https://www.mapquest.com/us/tennessee/opry-backstage-grill-305877503",
+   "evidence": "search snippet only: Music Valley restaurant, bar not confirmed"
+  }
+ ],
+ "executor_dedupe": "fix40 executor (dedupe_discovery.py): 25 leads checked against the four town lead files and every venue in venues.json; 25 accepted. "
+}

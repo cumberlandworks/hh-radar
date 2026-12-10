@@ -1,0 +1,43 @@
+{
+ "Barrel House Restaurant and Bar": {"hours": null, "listing_status": "open", "listing_note": "Listing at 3950 N Mt Juliet Rd, Mt. Juliet, TN 37122 matches; status 'Open'; hours not read (need_hours false)."},
+ "Jonathan's Grille Mt. Juliet": {"hours": null, "listing_status": "open", "listing_note": "Listing at 613 S Mt Juliet Rd, Mt. Juliet, TN 37122 matches; status 'Open'; hours not read (need_hours false)."},
+ "M.L. Rose Mt. Juliet": {"hours": null, "listing_status": "open", "listing_note": "Listing 'M.L.Rose Neighborhood Pub - Providence', 401 S Mt Juliet Rd #130, Mt. Juliet, TN 37122 matches; status 'Open'; hours not read (need_hours false)."},
+ "Chili's Hendersonville": {"hours": null, "listing_status": "open", "listing_note": "Listing 'Chili's Grill & Bar', 218 Indian Lake Blvd, Hendersonville, TN 37075 matches; status 'Open'; hours not read (need_hours false)."},
+ "Rock'n Dough Pizza & Brewery": {"hours": null, "listing_status": "open", "listing_note": "Listing status 'Open'; Google's AI overview gives the address as 2145 Nashville Pike Ste 104, Gallatin TN 37066 (todo has no suite); hours not read (need_hours false)."},
+ "Jonathan's Grille Gallatin": {"hours": null, "listing_status": "open", "listing_note": "Listing at 224 Maharris Dr, Gallatin, TN 37066 per search overview; status 'Open'; hours not read (need_hours false)."},
+ "Jonathan's Grille Hendersonville": {"hours": null, "listing_status": "open", "listing_note": "Listing 'Jonathan's Grille' at 307 Indian Lake Blvd, Hendersonville, TN 37075 (Tripadvisor/Yelp lines); status 'Open'; hours not read (need_hours false)."},
+ "M.L. Rose Gallatin": {"hours": null, "listing_status": "open", "listing_note": "M.L.Rose Neighborhood Pub - Gallatin, 2145 Nashville Pike Ste 100, Gallatin TN 37066 per search overview; status 'Open'; hours not read (need_hours false)."},
+ "Birdie Bros Bar & Restaurant": {"hours": null, "listing_status": "Permanently closed", "listing_note": "Google listing (red 'Permanently closed' banner), address 300 Indian Lake Blvd Ste E160, Hendersonville, TN 37075; Yelp also shows CLOSED, updated Nov 2026."},
+ "Bavarian Bierhaus": {"hours": null, "listing_status": "open", "listing_note": "Listing at 121 Opry Mills Dr, Nashville TN 37214 matches; status 'Open'; hours not read (need_hours false)."},
+ "Chili's Opry Mills": {"hours": null, "listing_status": "open", "listing_note": "Listing 'Chili's Grill & Bar', 451 Opry Mills Dr #R2, Nashville TN 37214 per search overview; status 'Open'; hours not read (need_hours false)."},
+ "The Cheesecake Factory Opry Mills": {"hours": null, "listing_status": "open", "listing_note": "Listing at 253 Opry Mills Dr, Nashville TN 37214 matches; status 'Open'; hours not read (need_hours false)."},
+ "Saltgrass Steak House": {"hours": null, "listing_status": "open", "listing_note": "Listing at 514 Opry Mills Dr, Nashville TN 37214 matches; status 'Open'; hours not read (need_hours false)."},
+ "Dave & Buster's": {
+  "hours": {
+   "MON": [["11:00", "00:00"]],
+   "TUE": [["11:00", "00:00"]],
+   "WED": [["11:00", "00:00"]],
+   "THU": [["11:00", "00:00"]],
+   "FRI": [["11:00", "01:00"]],
+   "SAT": [["10:00", "01:00"]],
+   "SUN": [["10:00", "00:00"]]
+  },
+  "listing_status": "open",
+  "listing_note": "Listing 'Dave & Buster's Nashville', 540 Opry Mills Dr, Nashville TN 37214 matches. All seven days read from the expanded table with the mouse moved off it. Separate 'Happy hours' row also shown: Thu 4-7 PM and 10 PM-12 AM, Fri 4-7 PM, Sat Closed, Sun 10 PM-12 AM, Mon 4-7 PM and 10 PM-12 AM; Tue-Wed rows not read (cut off by the panel)."
+ },
+ "Cheba Hut Toasted Subs": {
+  "hours": {
+   "MON": [["11:00", "21:00"]],
+   "TUE": [["11:00", "21:00"]],
+   "WED": [["11:00", "21:00"]],
+   "THU": [["11:00", "21:00"]],
+   "FRI": [["11:00", "22:00"]],
+   "SAT": [["11:00", "23:00"]],
+   "SUN": [["11:00", "21:00"]]
+  },
+  "listing_status": "open",
+  "listing_note": "Listing 'Cheba Hut \"Toasted\" Subs', 329 Donelson Pike #103, Nashville TN 37214 matches; no closure banner; 'Updated by phone call 4 weeks ago'. All seven days read from the expanded table with the mouse moved off it. The listing shows no 'Happy hours' row. site hours: Thu 11AM-10PM, Fri 11AM-11PM, Sat 11AM-11PM, Sun 11AM-9PM, Mon 11AM-10PM, Tue 11AM-10PM, Wed 11AM-10PM (the hut's own page, chebahut.com/locations/nashville-donelson); these differ from Google on Thu, Fri, Mon, Tue, Wed (Google is 1 hour earlier close on those days, Fri 10PM vs 11PM)."
+ },
+ "Nashville Palace": {"hours": null, "listing_status": "open", "listing_note": "Listing 2611 McGavock Pk, Nashville TN 37214 (Music Valley), no closure banner; panel line read 'Closed - Opens 4 PM' (closed for the moment, normal daily hours, not a closure banner). Researcher's 'closed / moved' is not supported by the Google listing. Hours not read (need_hours false)."},
+ "O'Charley's Restaurant & Bar (Hermitage)": {"hours": null, "listing_status": "Permanently closed", "listing_note": "Google listing 'O'Charley's Restaurant & Bar' shows a 'Permanently closed' banner; address 5500 Old Hickory Blvd, Hermitage TN 37076 (per search overview and result lines); results say all O'Charley's closed after an Assignment for the Benefit of Creditors in Sept 2026."}
+}

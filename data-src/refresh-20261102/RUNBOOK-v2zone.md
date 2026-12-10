@@ -3,6 +3,56 @@
 The block is md5-pinned, so lasting changes to how a zone run works live here and in the tooling it names.
 Each zone run reads this file next to the block. Newest first.
 
+## From the fix40 paste, made lasting in fix40 (2026-12-10, the last three town zones in one run)
+- **All 11 research zones are done** (v2.12): `coverage.v2_zones_done` holds every key, so the coverage "so far" note is
+  gone in All (tested). A later zone run would be an addendum (`merge_v2zone.py --addendum --suffix`), since the merge
+  refuses a zone that is already done.
+- **Several zones in one run:** research them together (up to 4 Sonnet researchers in all, each batch one zone, so its
+  task line names one zone), then merge one zone at a time in run order, each from the previous zone's file
+  (`venues-<date>-<NN>-<zone>.json` and `not-added-<zone>.md` per zone). One version, one CHANGELOG entry, one push.
+  - Worked example: `refresh-20261205/research/fix40/`. `make_batches_fix40.py` gives the zone with the most leads two
+    batches and the others one; `combine_fix40.py` writes `research-<zone>.json` per zone (executor fixes in
+    `fixes_common.py` + `fixes_<zone>.py`, Chrome page reads in `apply_chrome_pages.py`); `finish_fix40.py <zone>`;
+    `run_chain_fix40.sh` replays the whole chain (combine, geocode, finish, Google hours, the three merges) from the
+    batch outputs, so the files reproduce.
+  - The S2 Chrome pass and the S3b closure check run once for all three zones (16 venues + 1 later: under the 30 cap).
+  - Spot check across zones: 10 random new windows with at least 2 from each zone (`make_spotcheck_fix40.py`, seeded).
+- **Discovery comes first when the lead lists are thin** (paste; replaces fix39's "light discovery, up to 15"): one
+  Sonnet agent per zone runs the town searches ("happy hour <town> TN", "reverse happy hour <town> TN", "late night happy
+  hour <town> TN") plus the named places (a mall, a downtown square, a resort), where a restaurant with a bar is a lead
+  even with no happy-hour mention; up to 25 new leads per zone, leads only (name, address if shown, URL). Task line:
+  `research/task-line-discovery-fix40.md`; the known list per zone: `research/<zone>/discovery-known.json`; the
+  executor's dedupe against all four town lead files and venues.json: `research/fix40/dedupe_discovery.py` (writes
+  `accepted`). fix40 added 16 + 16 + 25; most were search snippets or listings, and 3 of the 57 ended as adds (M.L. Rose Mt. Juliet, Rock'n Dough, Dave & Buster's).
+  - Check the evidence's state: one wilson lead was on visitlebanonvalley.com (Lebanon, Pennsylvania).
+- **The hood comes from the address for every add** (`finish_fix40.py`, generic): `hood_zone.js townHoodFor` (the city
+  line, else a town ZIP such as 37214), else the researched neighborhood text. No per-venue hood fixes needed.
+- **Metro Nashville's town zone (southeast):** its venues' city line is often "Nashville"; the ZIP places them (37013
+  Antioch, 37076/37138 Hermitage, 37214 Donelson & Opry Mills). The S1 task line says so (`task-line-s1-fix40.md`).
+- **A chain's one page for every location finds locations that were not leads (fix39's Toot's rule, again):** Jonathan's
+  Grille's locations page added Hendersonville; M.L. Rose's specials page lists Mt. Juliet and Gallatin (the Mt. Juliet
+  researcher had seen only its Toast page). Read the chain's own locations list for every town in the run. Shared
+  builders keep a chain's locations identical (`fixes_common.py`).
+  - Out of scope but found: Jonathan's Grille also lists Smyrna (160 W Sam Ridley Pkwy) and Murfreesboro (2911 Medical
+    Center Pkwy), both in the rutherford zone fix39 ran; on the watchlist for an addendum or the next refresh.
+- **Same chain, same window kinds:** the new Jonathan's follow fix33's Franklin record (Tuesday "happy hour all day" stays
+  a happy hour to the posted 10pm; Ladies Night and Sunday wine are specials).
+- **A researcher's "closed" call can rest on a dead domain** (Nashville Palace: a for-sale page). The closure check found
+  it open (Google, 2026 shows), so the lead was settled again on its happy hour (none found).
+- **A guide's location can be wrong** (Cheba Hut "Opry Mills": the chain's shop finder has only Donelson, 329 Donelson
+  Pike, 37214). Research the location the chain lists in the zone, under the lead's name.
+- **A mall's street-level geocode stacks every store on one point** (five Opry Mills venues on Opry Mills Drive). Search
+  Nominatim by name on the street for a POI hit, else the mall's own point for a store inside it; `PTS` in the zone's
+  `closure_calls_<zone>.py` replaces the street hit. Never guessed.
+- **Names keep locations apart in the Day Grid:** a chain's new locations take the Google listing style (Chili's
+  Hendersonville, Jonathan's Grille Gallatin, M.L. Rose Mt. Juliet), short enough that the town survives truncation.
+- **Researchers add keys the brief doesn't have** (`research_notes_batch`, a not_added `note`): the combine drops the
+  first and moves the second to `detail`.
+- **Tests a multi-zone run moved:** the per-zone counts, the "so far" note (now ''), and new label-row pins for the zones
+  whose towns gained happy hours. `coverage.v2_zones_done` is compared sorted: the merge's ORDER files east before north,
+  `logic.js` V2_ZONE_KEYS north before east.
+- **og and LinkedIn after the last research zone:** re-taken from live with before copies (paste); see the fix40 report.
+
 ## From fix38, made lasting in fix39 (2026-12-10, the first town zone)
 - **Town zones (rutherford 8, wilson 9, sumner 10, southeast 11):** `merge_v2zone.py` has them in `ORDER` and
   `ZONE_LABEL` (Murfreesboro & Smyrna; Mt. Juliet & Lebanon; Hendersonville & Gallatin; Antioch, Hermitage & Donelson).

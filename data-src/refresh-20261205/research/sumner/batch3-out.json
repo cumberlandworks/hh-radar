@@ -1,0 +1,101 @@
+{
+  "added": [
+    {
+      "lead": "Rock'n Dough Pizza & Brewery",
+      "name": "Rock'n Dough Pizza & Brewery",
+      "city": "Gallatin",
+      "neighborhood": "Gallatin",
+      "address": "2145 Nashville Pike",
+      "zip": "37066",
+      "official_site": "https://www.rockndough.com/locations/gallatin/",
+      "status": "open",
+      "hours": {
+        "MON": [["11:00", "21:00"]],
+        "TUE": [["11:00", "21:00"]],
+        "WED": [["11:00", "21:00"]],
+        "THU": [["11:00", "21:00"]],
+        "FRI": [["11:00", "22:00"]],
+        "SAT": [["11:00", "22:00"]],
+        "SUN": [["11:00", "21:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://www.rockndough.com/locations/gallatin/",
+      "windows": [
+        {
+          "days": ["MON", "TUE", "WED", "THU", "FRI"],
+          "start": "14:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "$2 off draft beer", "price": null},
+            {"type": "drink", "desc": "$1 off wine", "price": null},
+            {"type": "drink", "desc": "$1 off well drinks", "price": null}
+          ],
+          "sources": [
+            {"url": "https://www.rockndough.com/locations/gallatin/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "high",
+          "notes": "",
+          "research_notes": "Gallatin location page (2145 Nashville Pike) posts Happy Hour Monday-Friday, 2-6 PM: $2 off draft beer, $1 off wine, $1 off well drinks. The page has no date; fetched 2026-12-10."
+        },
+        {
+          "days": ["WED"],
+          "start": "11:00",
+          "end": "close",
+          "area": null,
+          "kind": "special",
+          "deals": [
+            {"type": "drink", "desc": "Whiskey Wednesday: half off select whiskeys", "price": null}
+          ],
+          "sources": [
+            {"url": "https://www.rockndough.com/locations/gallatin/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "high",
+          "notes": "Whiskey Wednesday. Hours not posted for the special: from the 11:00 opening to close.",
+          "research_notes": "Listed on the same Gallatin location page. The linked whiskey list PDF (https://www.rockndough.com/images/content/Gallatin-Whiskey-List-6.14.25.pdf) was fetched but its text is not readable: PDF not readable: https://www.rockndough.com/images/content/Gallatin-Whiskey-List-6.14.25.pdf"
+        },
+        {
+          "days": ["THU"],
+          "start": "11:00",
+          "end": "close",
+          "area": null,
+          "kind": "special",
+          "deals": [
+            {"type": "drink", "desc": "Thirsty Thursday: $3 off all pours", "price": null}
+          ],
+          "sources": [
+            {"url": "https://www.rockndough.com/locations/gallatin/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "high",
+          "notes": "Thirsty Thursday, all day: from the 11:00 opening.",
+          "research_notes": "Page says $3 off all pours, all day."
+        }
+      ]
+    }
+  ],
+  "not_added": [
+    {"lead": "Buffalo Wild Wings (Gallatin)", "reason": "no happy hour found", "url": "https://www.buffalowildwings.com/locations/us/tn/gallatin/1109-nashville-pike/sports-bar-196/"},
+    {"lead": "Chubbs", "reason": "no happy hour found", "url": "https://www.allmenus.com/tn/gallatin/746975-chubbs-sports-bar-bbq/menu/"},
+    {"lead": "Garcia's Taqueria Sports Grill", "reason": "no happy hour found", "url": "https://www.atly.com/location/Garcia's-Taqueria-Sports-Grill"},
+    {"lead": "Laci's Halftime Sports Bar and Grill", "reason": "no happy hour found", "url": "https://www.atly.com/location/Laci’s-Halftime-Sports-Bar-and-Grill"},
+    {"lead": "Our Spot", "reason": "no happy hour found", "url": "https://www.mapquest.com/us/tennessee/our-spot-429165281"},
+    {"lead": "Swaney Swift's on the Square", "reason": "no happy hour found", "url": "https://wanderlog.com/place/details/1503400/swaney-swifts-on-the-square"},
+    {"lead": "Birdie Bros Bar & Restaurant", "reason": "closed / moved", "url": "https://www.restaurantji.com/tn/hendersonville/birdie-bros-bar-and-restaurant-"},
+    {"lead": "Buffalo Wild Wings (Hendersonville)", "reason": "no happy hour found", "url": "https://www.buffalowildwings.com/locations/us/tn/hendersonville/310-indian-lake-blvd/sports-bar-213/"},
+    {"lead": "Cheeky Pete's Tavern", "reason": "no happy hour found", "url": "https://cheekypetestavern.com/specials"},
+    {"lead": "Half Batch Brewing", "reason": "no happy hour found", "url": "https://halfbatchbrewing.com/"},
+    {"lead": "Main Street Pub & Eatery", "reason": "no happy hour found", "url": "https://www.atly.com/location/Main-Street-Pub-Eatery"},
+    {"lead": "Moby Dicky's", "reason": "no happy hour found", "url": "https://wanderlog.com/place/details/2492194/moby-dickys"},
+    {"lead": "Sam's Sports Grill", "reason": "no happy hour found", "url": "https://atmosfy.io/location/hendersonville/sama-s-sports-grill-hendersonville"},
+    {"lead": "Tavern 76", "reason": "outside Nashville core zones", "url": "https://startpage.mapquest.com/us/tennessee/tavern-76-387830619"},
+    {"lead": "The Clubhouse Sports Bar and Grill", "reason": "no happy hour found", "url": null},
+    {"lead": "White Squirrel Brewery", "reason": "outside Nashville core zones", "url": "https://beermapping.com/location/19747"}
+  ]
+}

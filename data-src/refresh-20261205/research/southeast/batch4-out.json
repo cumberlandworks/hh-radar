@@ -1,0 +1,611 @@
+{
+ "added": [
+  {
+   "lead": "Bavarian Bierhaus",
+   "name": "Bavarian Bierhaus",
+   "city": "Nashville",
+   "neighborhood": "Donelson & Opry Mills",
+   "address": "121 Opry Mills Drive",
+   "zip": "37214",
+   "official_site": "https://bavarianbierhaus.com/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://bavarianbierhaus.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "17:00",
+     "area": "bar",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off bier, wine and cocktails",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://bavarianbierhaus.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Bar only.",
+     "research_notes": "Venue Specials page (listing Dec 10-16 dates) reads 'HAPPY HOUR $2 OFF Bier, Wine, & Cocktails in the Bar Monday-Friday 2-5pm'. Address/hours from the home page. Guide Nashville Guru (confirmed 2026-10-27) not needed."
+    }
+   ]
+  },
+  {
+   "lead": "Chili's Grill & Bar (Opry Mills)",
+   "name": "Chili's Grill & Bar",
+   "city": "Nashville",
+   "neighborhood": "Donelson & Opry Mills",
+   "address": "451 Opry Mills Drive, #R2",
+   "zip": "37214",
+   "official_site": "https://www.chilis.com/locations/us/tennessee/nashville/opry-mills",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ],
+    "MON": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_confidence": "med",
+   "hours_source": "researched 2026-12-10 (med confidence): https://www.chilis.com/locations/us/tennessee/nashville/opry-mills",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$3 Bud Light, Miller Lite or Coors Light (16 oz)",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 Bud Light, Miller Lite, Coors Light (22 oz); Modelo, Michelob Ultra (16 oz)",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Modelo (22 oz), Michelob Ultra (22 oz), house red or white wine",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Margarita of the Month",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$7 Tequila Classic Margarita",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.chilis.com/locations/us/tennessee/nashville/opry-mills",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "",
+     "research_notes": "Chili's own Opry Mills location page lists 'Happy Hour MONDAY - FRIDAY 3PM - 6PM' with the prices shown. Page does not say bar-only (the Simon mall page says bar only, not used), so area null. Hours as posted on that page (short mall-style hours)."
+    }
+   ]
+  },
+  {
+   "lead": "The Cheesecake Factory (Opry Mills)",
+   "name": "The Cheesecake Factory",
+   "city": "Nashville",
+   "neighborhood": "Donelson & Opry Mills",
+   "address": "253 Opry Mills Dr.",
+   "zip": "37214",
+   "official_site": "https://locations.thecheesecakefactory.com/tn/nashville-220.html",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://locations.thecheesecakefactory.com/tn/nashville-220.html",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "bar",
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://locations.thecheesecakefactory.com/tn/nashville-220.html",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Deals not posted.",
+     "research_notes": "Location page: Happy Hour Mon-Fri 4:00-6:00 PM in the bar area, 'select food and drink specials'. Its Happy Hour Menu link (https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour) was opened but loads with no menu content for me, so no item prices; executor may render it in a browser."
+    }
+   ]
+  },
+  {
+   "lead": "Saltgrass Steak House (Opry Mills)",
+   "name": "Saltgrass Steak House",
+   "city": "Nashville",
+   "neighborhood": "Donelson & Opry Mills",
+   "address": "514 Opry Mills Dr",
+   "zip": "37214",
+   "official_site": "https://www.saltgrass.com/location/saltgrass-nashville",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "19:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.saltgrass.com/location/saltgrass-nashville",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": "bar",
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://www.saltgrass.com/location/saltgrass-nashville",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.saltgrass.com/bar/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Deals not posted for this location.",
+     "research_notes": "Location page: Happy Hour Monday-Friday 3:00-7:00 PM, no deals listed. Chain page saltgrass.com/bar says bar area only but 'times and prices vary by location', so its prices ($3 domestic beers etc.) were NOT applied."
+    }
+   ]
+  },
+  {
+   "lead": "Dave & Buster's (Opry Mills)",
+   "name": "Dave & Buster's",
+   "city": "Nashville",
+   "neighborhood": "Donelson & Opry Mills",
+   "address": "540 Opry Mills Drive",
+   "zip": "37214",
+   "official_site": "https://www.daveandbusters.com/us/en/about/locations/nashville",
+   "status": "open",
+   "hours": {},
+   "hours_confidence": "low",
+   "hours_source": "none found 2026-12-10",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$5 22 oz. select domestic draft beer",
+       "price": 5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.daveandbusters.com/us/en/about/locations/nashville",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Page notes times and offers vary by location.",
+     "research_notes": "Nashville location page: 'Available Mon-Fri from 4-7PM & Sun-Thu from 10PM-close.' Two conflicting fine-print footnotes (one: $7 wine, $6 Watermelon Rita, $7 Moonshine LIT, $7 Dangerous Waters Island Punch, $8 Henny Strawberry Nirvana; other: $5 beverages incl. wine, Backwoods Blueberry Lemonade, Tres Tequila Rita, D&B Long Island Tea); only the $5 22 oz domestic draft is in both, so only it is listed. Hours not on page (OpenTable not a source)."
+    },
+    {
+     "days": [
+      "SUN",
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "22:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$5 22 oz. select domestic draft beer",
+       "price": 5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.daveandbusters.com/us/en/about/locations/nashville",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Late-night happy hour.",
+     "research_notes": "Same page and footnote caveat as above."
+    }
+   ]
+  }
+ ],
+ "not_added": [
+  {
+   "lead": "Bailey's Bar and Grill",
+   "reason": "no happy hour found",
+   "url": "https://nashvilleguru.com/businesses/baileys"
+  },
+  {
+   "lead": "Casa Fiesta",
+   "reason": "no happy hour found",
+   "url": "http://www.casafiestabellrd.com/location/casa-fiesta/"
+  },
+  {
+   "lead": "Flip Flop Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.yellowpages.com/antioch-tn/bars"
+  },
+  {
+   "lead": "Logan's Roadhouse (Antioch)",
+   "reason": "no happy hour found",
+   "url": "https://startpage.mapquest.com/us/tennessee/logans-roadhouse-42772956"
+  },
+  {
+   "lead": "Texas Roadhouse (Antioch)",
+   "reason": "no happy hour found",
+   "url": "https://www.texasroadhouse.com/locations/antioch"
+  },
+  {
+   "lead": "The Thirsty Turtle Sports Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.thirstyturtleonline.com/"
+  },
+  {
+   "lead": "AJ's Restaurant (Opry Mills)",
+   "reason": "no happy hour found",
+   "url": "https://www.toasttab.com/local/order/ajs-new-449-opry-mills-drive"
+  },
+  {
+   "lead": "Cheba Hut Toasted Subs",
+   "reason": "no happy hour found",
+   "url": "https://www.atly.com/location/Cheba-Hut-\"Toasted\"-Subs13"
+  },
+  {
+   "lead": "Duke's (Donelson)",
+   "reason": "no happy hour found",
+   "url": "https://nashvilleguru.com/businesses/dukes"
+  },
+  {
+   "lead": "Foundry Fieldhouse Sports Bar & Taproom",
+   "reason": "no happy hour found",
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/"
+  },
+  {
+   "lead": "Music City Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://redirect.foursquare.com/musiccitybar"
+  },
+  {
+   "lead": "Nashville Palace",
+   "reason": "closed / moved",
+   "url": "https://www.nashvillepalace.com/"
+  },
+  {
+   "lead": "Old Hickory Steakhouse",
+   "reason": "no happy hour found",
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/"
+  },
+  {
+   "lead": "Opry Backstage Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.marriott.com/en-us/hotels/bnagi-the-inn-at-opryland-a-gaylord-hotel/dining"
+  },
+  {
+   "lead": "P.F. Chang's (Opry Mills)",
+   "reason": "no happy hour found",
+   "url": "https://locations.pfchangs.com/us/tn/nashville/259-opry-mills-dr/9702-.html"
+  },
+  {
+   "lead": "Rainforest Cafe (Opry Mills)",
+   "reason": "no happy hour found",
+   "url": "https://www.opentable.fr/r/rainforest-cafe-opry-mills-nashville?lang=en"
+  },
+  {
+   "lead": "Scoreboard Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.marriott.com/en-us/hotels/bnaco-courtyard-nashville-at-opryland/dining"
+  },
+  {
+   "lead": "Solario Cantina",
+   "reason": "no happy hour found",
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/"
+  },
+  {
+   "lead": "TGI Fridays (Opry Mills)",
+   "reason": "no happy hour found",
+   "url": "https://locations.tgifridays.com/tn/nashville/449-opry-mills-dr.html"
+  },
+  {
+   "lead": "The Donelson Pub",
+   "reason": "no happy hour found",
+   "url": "https://www.atly.com/united-states/tennessee/nashville/donelson/best-bar"
+  },
+  {
+   "lead": "The Falls Bar & Lounge",
+   "reason": "no happy hour found",
+   "url": "https://www.marriott.com/en-us/hotels/bnago-gaylord-opryland-resort-and-convention-center/dining/"
+  },
+  {
+   "lead": "Dominic's Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.atly.com/location/Dominic's-Bar-Grill"
+  },
+  {
+   "lead": "Hooters (Hermitage)",
+   "reason": "no happy hour found",
+   "url": "https://hooters.com/locations/3556-hermitage"
+  },
+  {
+   "lead": "JB's Pour House",
+   "reason": "no happy hour found",
+   "url": "https://lv.foursquare.com/jbspourhouse"
+  },
+  {
+   "lead": "Lucky's Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.atly.com/united-states/tennessee/nashville/hermitage/best-bar"
+  },
+  {
+   "lead": "O'Charley's Restaurant & Bar (Hermitage)",
+   "reason": "closed / moved",
+   "url": "https://www.wsmv.com/2026/09/09/ocharleys-locations-across-middle-tennessee-are-closing-heres-what-we-know/"
+  },
+  {
+   "lead": "Outback Steakhouse (Hermitage)",
+   "reason": "no happy hour found",
+   "url": "https://locations.outback.com/tennessee/hermitage/5582-old-hickory-boulevard"
+  },
+  {
+   "lead": "Pooky Janes Kitchen & Pub",
+   "reason": "guide not confirmed in 2026",
+   "url": "https://www.visitmusiccity.com/media/press-release/2025/locally-owned-pooky-janes-kitchen-pub-opens-old-hickory-tn"
+  }
+ ]
+}

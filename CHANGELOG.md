@@ -1,5 +1,48 @@
 # Changelog
 
+## 2026-12-10 — BLOCK-hh-radar-fix40: wilson, sumner and southeast happy hours
+
+v2.12. The last three town zones in one run, under the v2zone block and its runbook, with the fix40 notes: Mt. Juliet &
+Lebanon (09), Hendersonville & Gallatin (10), Antioch, Hermitage & Donelson (11). **All 11 research zones are done**, so
+the coverage "so far" note is gone in All.
+
+- **Leads: 87.** fix38's 4 + 18 + 8, plus a discovery pass first (one Sonnet agent per zone: happy hour, reverse and
+  late-night happy hour in each town, and Providence Marketplace / downtown Lebanon, the Streets of Indian Lake /
+  downtown Gallatin, Opry Mills / Gaylord Opryland): **16, 16 and 25 new leads** after the executor's dedupe (one wilson
+  lead was in Lebanon, Pennsylvania). Two more venues came from chains' own location lists: Jonathan's Grille
+  Hendersonville and M.L. Rose Gallatin.
+- **Added: 14 non-inKind venues, 36 windows** (24 happy hour, 12 special; 35 med, 1 high):
+  - Mt. Juliet & Lebanon (3): Barrel House (week post, Dec 10–16), Jonathan's Grille Mt. Juliet, M.L. Rose Mt. Juliet.
+  - Hendersonville & Gallatin (5): Chili's Hendersonville, Jonathan's Grille Gallatin and Hendersonville, M.L. Rose
+    Gallatin, Rock'n Dough Pizza & Brewery.
+  - Antioch, Hermitage & Donelson (6), all Donelson & Opry Mills: Bavarian Bierhaus, Chili's Opry Mills, The Cheesecake
+    Factory Opry Mills, Saltgrass Steak House, Dave & Buster's, Cheba Hut Donelson.
+  - Lebanon, Antioch and Hermitage still have none.
+- **Not added: 75.** No happy hour found 70 (most discovery leads were bar listings; Brixx's menu PDF and The Local's menu
+  images, read on the Mac, are food only; Red Robin Mt. Juliet's location page is Forbidden); closed / moved 2 (Birdie Bros,
+  Google "Permanently closed"; O'Charley's Hermitage, WSMV 2026-09-09 and Google); outside the zone 2 (Tavern 76 is in
+  White House, White Squirrel in Bowling Green); guide not confirmed in 2026 1 (Pooky Janes: a 2025 press release only).
+- **Executor reads:** Jonathan's Grille's one specials page and locations list (the three locations share builders, and
+  follow fix33's Franklin record); M.L. Rose's specials and location pages (the Mt. Juliet researcher saw only Toast);
+  Rock'n Dough's whiskey list PDF (Whiskey Wednesday, all day); Dave & Buster's fine print (offers vary by location: only
+  the $5 draft in both lists). Chrome: The Cheesecake Factory Opry Mills' script-built happy-hour menu (deals filled),
+  Cheba Hut (no Opry Mills hut; the Donelson one posts Mon–Fri 3–6, no prices), Sam's (now Sam's Place) and The Chop
+  House (no happy hour).
+- **Closure check:** 2 open on dated 2026 activity, the rest unclear on the web; every add shows an open Google listing
+  with no banner (pass). The researchers' "closed" calls: Birdie Bros and O'Charley's confirmed; Nashville Palace is open
+  (its domain is a for-sale page), and has no happy hour found.
+- **Geocode:** every point in its own town; five Opry Mills stores shared one street-level point, so four took Nominatim
+  POI hits (The Cheesecake Factory the mall's own point). Every add's hood is the town its address names.
+- **Empty-deals pass:** Saltgrass and Cheba Hut, no deals posted anywhere; no `-corr` file. Midnight is 00:00 throughout;
+  no unopened-menu or image-menu warnings.
+- **Spot check: round 1, 9 of 10 hits**, 0 misses, 1 unverifiable (Cheba Hut's site answers the fetch tools with 429; the
+  Chrome agent read it). The Cheesecake Factory was a hit on times; its prices rest on the Chrome read.
+- **Tests (274):** the per-zone counts (wilson 6 → 9, sumner 4 → 9, southeast 8 → 14), the "so far" note (now gone:
+  all 11 done), and a new label-row pin (the three zones' rows in All: Mt. Juliet; Hendersonville and Gallatin; Donelson
+  & Opry Mills).
+- **Data:** 344 → 358 venues (180 inKind), 392 → 428 windows. `generated` stays 2026-12-10 (fix39's date), and so does
+  the sitemap lastmod.
+
 ## 2026-12-10 — BLOCK-hh-radar-fix39: rutherford happy hours
 
 v2.11. The first town-zone run: Murfreesboro & Smyrna (Murfreesboro, Smyrna, La Vergne), under the v2zone block and

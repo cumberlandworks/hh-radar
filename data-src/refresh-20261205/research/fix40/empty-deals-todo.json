@@ -1,0 +1,43 @@
+[
+ {
+  "id": "nv-cheba-hut-donelson-329",
+  "name": "Cheba Hut Donelson",
+  "address": "329 Donelson Pike, Nashville, TN 37214",
+  "official_site": "https://www.chebahut.com/locations/nashville-donelson/",
+  "window_index": 0,
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "sources": [
+   "https://www.chebahut.com/locations/nashville-donelson/"
+  ],
+  "notes": "Deals not posted."
+ },
+ {
+  "id": "nv-saltgrass-steak-house-514",
+  "name": "Saltgrass Steak House",
+  "address": "514 Opry Mills Dr, Nashville, TN 37214",
+  "official_site": "https://www.saltgrass.com/location/saltgrass-nashville",
+  "window_index": 0,
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "19:00",
+  "sources": [
+   "https://www.saltgrass.com/location/saltgrass-nashville",
+   "https://www.saltgrass.com/bar/"
+  ],
+  "notes": "Deals not posted for this location."
+ }
+]

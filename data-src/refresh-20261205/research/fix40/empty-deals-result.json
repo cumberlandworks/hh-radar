@@ -1,0 +1,20 @@
+[
+ {
+  "id": "nv-cheba-hut-donelson-329",
+  "window_index": 0,
+  "found": false,
+  "deals": [],
+  "sources": [],
+  "notes": "Deals not posted.",
+  "research_notes": "Location page and chain happy-hour page both answered WebFetch with HTTP 429 on 2026-12-10, so no chain-wide page was read. Searches for Cheba Hut Donelson / Nashville happy hour returned only Nashville guides (Nashville Go, City Cast, Nashville Guru, Infatuation, StyleBlueprint, Scene) with no Cheba Hut entry, so no 2026-confirmed guide entry exists. No readable social posts found. No prices from any source."
+ },
+ {
+  "id": "nv-saltgrass-steak-house-514",
+  "window_index": 0,
+  "found": false,
+  "deals": [],
+  "sources": [],
+  "notes": "Deals not posted.",
+  "research_notes": "Location page (saltgrass.com/location/saltgrass-nashville) re-read 2026-12-10: Mon-Fri 3-7pm, no deals or prices. Its linked online-order menu (saltgrasssteakhouse.olo.com/menu/saltgrass-nashville-2) loaded only a 'Loading' shell with no menu text, so no happy-hour items seen. The Simon Opry Mills happy-hour post returned HTTP 307 with no content read; a search excerpt mentions bar-area-only happy hour and small plates/cocktails but gives no prices, and was not used. Chain bar page says times and prices vary by location, so its $3 Range Rattlers price is not used. No Nashville Guru or other 2026-confirmed guide entry found. No prices for this location from any usable source."
+ }
+]

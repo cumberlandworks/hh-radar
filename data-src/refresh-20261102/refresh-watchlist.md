@@ -20,6 +20,7 @@ radar), the Prime + Proper, answer. and Miel hours mismatches (see "Settled in f
 | Memories Bar & Grill (new in fix39) | rutherford | nv-memories-bar-and-grill-574 | 0–1 | Dec 10–16, 2026 (the venue's Specials page); happy hour 3–7 daily, no prices; Tuesday wings |
 | Boro Bourbon & Brews (new in fix39) | rutherford | nv-boro-bourbon-and-brews-124 | 0–1 | Dec 9–15, 2026 (the venue's specials page); Monday has its own 4–6 deals |
 | Parthenon Grille (new in fix39) | rutherford | nv-parthenon-grille-1962 | 0–1 | Oct 18–24, 2026: the specials page still shows only Sunday Oct 18 (happy hour, $7 appetizers after 3pm) and Wednesday Oct 21; already past when added, so the badge shows |
+| Barrel House Restaurant and Bar (new in fix40) | wilson | nv-barrel-house-restaurant-and-bar-3950 | 0 | Dec 10–16, 2026 (the venue's Specials page lists five dated days, 2–6pm; closed Tuesdays); $5 wells and house wine, 2-for-1 drafts |
 
 ## Pre-2026 menus
 
@@ -39,6 +40,7 @@ radar), the Prime + Proper, answer. and Miel hours mismatches (see "Settled in f
 | Philippe Chow (new in fix37) | gulch | ik-9357 | Daily 4:30–6pm at the bar (the venue's menu page, Dec 2026) | 5pm daily (Google listing, checked 2026-10-25) | New: re-check the opening time; the bar likely opens before the dining room |
 | Silo (new in fix37) | gulch | nv-silo-920 | Daily 10–11pm (the homepage flyer image) | The site's text: 6:30am–10pm most nights (Google: to 11pm Thu–Sat) | New: `low` with that reason |
 | Parthenon Grille (new in fix39) | rutherford | nv-parthenon-grille-1962 | SUN 15:00–21:00 (the specials page, Oct 18 post) | The venue's home page: Sunday 10am–8pm | New: the window keeps the posted 9pm with a note; re-check with the week post |
+| Cheba Hut Donelson (new in fix40) | southeast | nv-cheba-hut-donelson-329 | MON–FRI 15:00–18:00 (the hut's own page, no prices) | The hut's page: Mon–Thu 11am–10pm, Fri–Sat 11am–11pm, Sun 11am–9pm; Google (2026-12-10): an hour earlier Mon–Fri | New: hours kept as the venue posts them (med); re-check both |
 
 ### Settled in fix37
 - Prime + Proper: the venue's site says "Bar opens at 4pm daily", and Google lists happy hours daily from 4pm. Hours now
@@ -131,3 +133,28 @@ On the radar with a `temp_closed` range (open-ended; the card says "Temporarily 
     poster is champagne and bloody marys until 2pm and domestic bottles all day, Saturday and Sunday. No times posted.
   - Toot's daily specials on toots.com (e.g. $3 domestic bottles one weekday, $4 import bottles another) are not on the
     radar: the run took the happy hour only (brief step 6: specials only from the same source, not looked for).
+- fix40 (Mt. Juliet & Lebanon, Hendersonville & Gallatin, Antioch, Hermitage & Donelson, 2026-12-10):
+  - Jonathan's Grille Smyrna (160 W Sam Ridley Pkwy) and Murfreesboro (2911 Medical Center Pkwy): the chain's locations
+    page lists both, and its one specials page covers them, but they are in the rutherford zone fix39 ran (fix39's
+    discovery set Jonathan's aside as "other town"). Not added in fix40 (out of scope): an addendum or the next refresh
+    can add them with `fixes_common.jonathans`. Lebanon (100 Barton Village Blvd) is "COMING SOON!".
+  - Jonathan's Grille (Franklin, `nv-jonathans-grille-7135`): its record (fix33, from `daily-specials-1`) has the late-night
+    window as a special and Ladies Night as a note with no details; the page now says "LATE NIGHT HAPPY HOUR" and posts
+    Ladies Night's $8 items. Re-check it against fix40's three locations next refresh.
+  - Pooky Janes Kitchen & Pub (Old Hickory, not added): the only happy-hour source is a 2025 Nashville CVB press release
+    (Wed–Fri 3–7, $1 off beer, wine and wells); its own site and Instagram show none. If it posts one, add it.
+  - AJ's Restaurant (Opry Mills, not added): only Simon's mall page lists a happy hour (weekdays 2–5, half-off small
+    plates, draft beer and house wine); not the venue's own page.
+  - Red Robin Mt. Juliet (not added): the location page is Forbidden (403), as fix39's Murfreesboro one was.
+  - Dave & Buster's (`nv-dave-and-busters-540`): the location page's fine print says times and offers vary by location
+    and gives two different offer lists; only the $5 22 oz domestic draft (in both) is listed. Google's "Happy hours"
+    rows (Mon/Thu 4–7 and 10pm–12am, Fri 4–7, Sun 10pm–12am) agree with the times.
+  - Saltgrass Steak House (`nv-saltgrass-steak-house-514`): times but no deals; the chain's bar page says prices vary by
+    location. Its online-order menu loaded only an empty shell for the fetch tools.
+  - Cheba Hut Donelson: an Atly listing says "$1 off drafts every Monday through Friday" (third party, no hours); the hut's
+    own page posts no prices. The site answers the fetch tools with HTTP 429.
+  - Lyncoya Cafe (Hendersonville, not added): an aggregator claims half-price wine 4–6 weekdays; its own menu shows none.
+  - Calabria Brickoven Pizzeria (Mt. Juliet, not added): OpenTable lists "happy hour" as a feature with no times.
+  - Hooters Hermitage (not added, no happy hour found) was listed as temporarily closed on a search result; not
+    re-checked. Logan's Roadhouse Antioch: an aggregator says permanently closed (undated).
+  - Sam's Sports Grill (Hendersonville) is now Sam's Place (samsplace.net); no happy hour on its specials page.

@@ -1,0 +1,204 @@
+{
+  "added": [
+    {
+      "lead": "Barrel House Restaurant and Bar",
+      "name": "Barrel House Restaurant and Bar",
+      "city": "Mt. Juliet",
+      "neighborhood": "Mt. Juliet",
+      "address": "3950 N Mt Juliet Rd",
+      "zip": "37122",
+      "official_site": "https://www.barrelhousemj.com/",
+      "status": "open",
+      "hours": {
+        "MON": [["11:00", "21:00"]],
+        "WED": [["11:00", "21:00"]],
+        "THU": [["11:00", "21:00"]],
+        "FRI": [["11:00", "22:00"]],
+        "SAT": [["09:00", "22:00"]],
+        "SUN": [["09:00", "21:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://www.barrelhousemj.com/",
+      "windows": [
+        {
+          "days": ["MON", "WED", "THU", "FRI", "SAT"],
+          "start": "14:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "$5 well drinks", "price": 5},
+            {"type": "drink", "desc": "$5 6 oz house wines", "price": 5},
+            {"type": "drink", "desc": "Two-for-one drafts: Coors Light, Michelob Ultra, Bitburger, Guinness, All Day IPA", "price": null}
+          ],
+          "sources": [
+            {"url": "https://www.barrelhousemj.com/specials", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "posted_week": {"from": "2026-12-10", "to": "2026-12-16"},
+          "notes": "Posted for the week of Dec 10-16: Thu Dec 10, Fri Dec 11, Sat Dec 12, Mon Dec 14, Wed Dec 16, 2:00-6:00 PM. Closed Tuesdays.",
+          "research_notes": "The venue's Specials page lists those five dated days with 2:00 PM to 6:00 PM and the deals above; it does not say which area. The home page only mentions happy hours and specials with no times; the drink menu page has no happy hour. Days are from the dated list, so they may change week to week."
+        }
+      ]
+    },
+    {
+      "lead": "Jonathan's Grille (Mt. Juliet)",
+      "name": "Jonathan's Grille",
+      "city": "Mt. Juliet",
+      "neighborhood": "Mt. Juliet",
+      "address": "613 S Mt. Juliet Rd",
+      "zip": "37122",
+      "official_site": "https://www.jonathansgrille.com/",
+      "status": "open",
+      "hours": {
+        "MON": [["11:00", "00:00"]],
+        "TUE": [["11:00", "00:00"]],
+        "WED": [["11:00", "00:00"]],
+        "THU": [["11:00", "00:00"]],
+        "FRI": [["11:00", "01:00"]],
+        "SAT": [["11:00", "01:00"]],
+        "SUN": [["11:00", "00:00"]]
+      },
+      "hours_confidence": "med",
+      "hours_source": "researched 2026-12-10 (med confidence): https://www.jonathansgrille.com/locations",
+      "windows": [
+        {
+          "days": ["MON", "WED", "THU", "FRI", "SAT"],
+          "start": "15:00",
+          "end": "19:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "2-for-1 beers", "price": null},
+            {"type": "drink", "desc": "Double pour house wine", "price": null},
+            {"type": "drink", "desc": "Single liquor drinks, 2-for-1", "price": null}
+          ],
+          "sources": [
+            {"url": "https://www.jonathansgrille.com/daily-specials", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Chain-wide Tennessee pricing: the daily specials page marks these deals for Tennessee locations. 2-for-1 beers of the month also run all day Mon, Wed, Thu, Fri, Sat.",
+          "research_notes": "Daily specials page (jonathansgrille.com/daily-specials), a page shared by all locations, marks the deals as Tennessee locations. Mt. Juliet location (613 S Mt. Juliet Rd) is on jonathansgrille.com/locations. The page has no date."
+        },
+        {
+          "days": ["TUE"],
+          "start": "11:00",
+          "end": "22:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "2-for-1 beers all day", "price": null},
+            {"type": "drink", "desc": "2-for-1 beers, double pour house wine, single liquor drinks until 10pm", "price": null},
+            {"type": "food", "desc": "Buy 1 medium pizza, get 1 free", "price": null}
+          ],
+          "sources": [
+            {"url": "https://www.jonathansgrille.com/daily-specials", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Chain-wide Tennessee pricing. Tuesday is happy hour all day: from the 11:00 opening, with the broader drink deals until 10pm.",
+          "research_notes": "Daily specials page, Tuesday: 'HAPPY HOUR ALL DAY'. Start set to the posted 11:00 opening; the page's hours are unlabeled by location."
+        },
+        {
+          "days": ["MON", "WED", "THU", "FRI"],
+          "start": "15:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "food", "desc": "$8 select appetizers", "price": 8}
+          ],
+          "sources": [
+            {"url": "https://www.jonathansgrille.com/daily-specials", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Chain-wide pricing, all locations (no location marker on this deal).",
+          "research_notes": "Daily specials page, 3pm to 6pm $8 select appetizers Mon, Wed, Thu, Fri."
+        },
+        {
+          "days": ["WED"],
+          "start": "16:00",
+          "end": "19:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "$8 select wine and martinis", "price": 8},
+            {"type": "food", "desc": "$8 chicken tacos, margherita flatbread, fried pickles, or chicken quesadillas", "price": 8}
+          ],
+          "sources": [
+            {"url": "https://www.jonathansgrille.com/daily-specials", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Chain-wide pricing, all locations. Wednesday is also listed as Ladies Night.",
+          "research_notes": "Daily specials page, Wednesday 4pm to 7pm items."
+        },
+        {
+          "days": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"],
+          "start": "22:00",
+          "end": "close",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "2-for-1 beers, all drafts and bottles", "price": null},
+            {"type": "food", "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls, or margherita flatbread", "price": 8},
+            {"type": "food", "desc": "$8 12\" one-topping pizza", "price": 8}
+          ],
+          "sources": [
+            {"url": "https://www.jonathansgrille.com/daily-specials", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Late Night Happy Hour, 10 PM to close, every day. Chain-wide Tennessee pricing for the beer deal.",
+          "research_notes": "Daily specials page: 'Late Night Happy Hour 10 PM - close'; beer deal marked TN locations only."
+        }
+      ]
+    }
+  ],
+  "not_added": [
+    {"lead": "AJ's Bar & Grill", "reason": "no happy hour found", "url": "https://startpage.mapquest.com/us/tennessee/ajs-bar-grill-276340104"},
+    {"lead": "Basic.Eatery", "reason": "no happy hour found", "url": "https://www.joinlolo.com/merchants/basic-eatery-lebanon-tn-37087"},
+    {"lead": "Cedar City Brewing", "reason": "no happy hour found", "url": "https://www.cedarcitybrewing.com/"},
+    {"lead": "Coach's Eastgate Grille", "reason": "no happy hour found", "url": "https://roadtrippers.com/us/lebanon-tn/food-drink/coachs-eastgate-grille"},
+    {"lead": "East Nashville Beer Works Wilson County Taproom", "reason": "no happy hour found", "url": "https://eastnashbeerworks.com/taproom"},
+    {"lead": "Jimmys Sports Bar & Grill", "reason": "no happy hour found", "url": "https://www.yellowpages.com/37087/bars"},
+    {"lead": "Lebanon Public House", "reason": "no happy hour found", "url": "https://startpage.mapquest.com/us/tennessee/lebanon-public-house-754268321"},
+    {"lead": "Legends Sports Grill", "reason": "no happy hour found", "url": "https://www.toasttab.com/local/lebanon-tn-restaurants/best-bars-lounges-beer-wine-and-cocktails"},
+    {"lead": "Olivia Cocktail & Oyster Bar", "reason": "no happy hour found", "url": "https://startpage.mapquest.com/us/tennessee/olivia-cocktail-oyster-bar-778295562"},
+    {"lead": "Town Square Social", "reason": "no happy hour found", "url": "https://www.sociallebanon.com/Specials"},
+    {"lead": "Whiskey River Bar & Grill", "reason": "no happy hour found", "url": "https://www.yellowpages.com/37087/bars"},
+    {"lead": "Buffalo Wild Wings (Mt. Juliet)", "reason": "no happy hour found", "url": "https://directory.yext.com/en/buffalo-wild-wings-1629824779"},
+    {"lead": "Calabria Italian Kitchen", "reason": "no happy hour found", "url": "https://www.opentable.com/r/calabria-brickoven-pizzeria-mount-juliet"},
+    {"lead": "Kat's Bar & Grille", "reason": "no happy hour found", "url": "https://www.joinlolo.com/merchants/kats-bar-grille-mt-juliet-tn-37122"},
+    {"lead": "Kavanaugh's Irish Pub", "reason": "no happy hour found", "url": "https://www.yellowpages.com/mount-juliet-tn/bars"},
+    {"lead": "M.L. Rose Craft Beer & Burgers", "reason": "no happy hour found", "url": "https://toasttab.com/local/order/m-l-rose-craft-beer-burgers-providence-401-s-mt-juliet-rd/r-4d8b5cb0-20d2-44df-8d22-3b95443da275"},
+    {"lead": "Red Robin Gourmet Burgers (Mt. Juliet)", "reason": "no happy hour found", "url": "https://locations.redrobin.com/tn/mtjuliet/703"},
+    {"lead": "USA Sports Bar & Grill", "reason": "no happy hour found", "url": "https://www.city-data.com/restaurants/TN/USA-SPORTS-GRILL-BAR.html"}
+  ],
+  "research_notes_batch": {
+    "Red Robin Gourmet Burgers (Mt. Juliet)": "The location page locations.redrobin.com/tn/mtjuliet/703 returned HTTP 403 and never loaded. The www.redrobin.com Mt Juliet 703 page loaded but has no address, hours or happy hour. The chain's happy hour page (redrobin.com/happy-hour) says Mon-Fri 3-6 pm but names no Tennessee and no 'all locations' (bites 'only at participating locations'), so it does not qualify under step 11. Search excerpts not used.",
+    "Facebook/Instagram": "No Facebook or Instagram pages could be read; none used as sources.",
+    "Town Square Social": "Own site sociallebanon.com Specials and Drinks pages loaded with no happy hour content; Menu page not checked.",
+    "Cedar City Brewing": "Home page lists weekly lunch/dinner deals with no happy hour; the Specials page it links showed the same text. Hours: Mon-Thu 11-20, Fri-Sat 11-21:30, Sun 11-20.",
+    "East Nashville Beer Works Wilson County Taproom": "Taproom page shows hours and no happy hour; Toast page 403.",
+    "Barrel House": "Dated week post, so confidence med with posted_week.",
+    "Jonathan's Grille": "Zip 37122 is not posted on the locations page (613 S Mt. Juliet Rd, Mt. Juliet, TN); taken from the Mt. Juliet zip in directory listings. Hours on the locations page are unlabeled by location.",
+    "Buffalo Wild Wings (Mt. Juliet)": "Own location page not found (404 on guessed URL); directory shows 100 Adams Lane, 37122, no happy hour.",
+    "Calabria Italian Kitchen": "Listed as Calabria Brickoven Pizzeria, 1209 N Mount Juliet Rd; no own site found; OpenTable lists happy hour as a feature with no times.",
+    "Kat's Bar & Grille": "Only directory listings and a 2019 review found; no own site; address 2037 N Mt Juliet Rd.",
+    "Kavanaugh's Irish Pub": "Only directory listings; no own site or menu found.",
+    "M.L. Rose Craft Beer & Burgers": "Mt Juliet location is 401 S Mt Juliet Rd Ste 130; its Toast page returned 403; other M.L. Rose towns' happy hours not used.",
+    "USA Sports Bar & Grill": "151 Adams Ln #15, 37122; only directory/health-inspection listings found, status unconfirmed.",
+    "Legends Sports Grill": "Search showed only a Corpus Christi listing; no Lebanon source found.",
+    "Others": "AJ's Bar & Grill appears to be at 8283 Carthage Hwy, Lebanon; Jimmys at 1310 Sparta Pike; Whiskey River, Olivia, Lebanon Public House and Basic.Eatery have only directory listings."
+  }
+}

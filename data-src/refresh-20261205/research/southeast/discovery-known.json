@@ -1,0 +1,114 @@
+{
+ "zone": "southeast",
+ "towns": [
+  "Antioch",
+  "Hermitage",
+  "Donelson & Opry Mills"
+ ],
+ "leads_file": [
+  {
+   "name": "AJ's Restaurant (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null
+  },
+  {
+   "name": "Bavarian Bierhaus",
+   "town": "Donelson & Opry Mills",
+   "address": null
+  },
+  {
+   "name": "Cheba Hut Toasted Subs",
+   "town": "Donelson & Opry Mills",
+   "address": null
+  },
+  {
+   "name": "Chili's Grill & Bar (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null
+  },
+  {
+   "name": "P.F. Chang's (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null
+  },
+  {
+   "name": "Saltgrass Steak House (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null
+  },
+  {
+   "name": "The Cheesecake Factory (Opry Mills)",
+   "town": "Donelson & Opry Mills",
+   "address": null
+  },
+  {
+   "name": "Pooky Janes Kitchen & Pub",
+   "town": "Hermitage",
+   "address": null
+  }
+ ],
+ "listed_in_zone": [
+  {
+   "name": "Flour Your Dreams Bakery & Cafe",
+   "town": "Hermitage",
+   "address": "3968 Dodson Chapel Road",
+   "inkind": true
+  },
+  {
+   "name": "Gregorys Coffee - Opry Mills",
+   "town": "Donelson & Opry Mills",
+   "address": "439B Opry Mills Drive",
+   "inkind": true
+  },
+  {
+   "name": "Prince's Hot Chicken - Tanger Outlets",
+   "town": "Antioch",
+   "address": "4060 Cane Ridge Parkway",
+   "inkind": true
+  },
+  {
+   "name": "Salvo's Pizza - Hermitage",
+   "town": "Hermitage",
+   "address": "3966 Dodson Chapel Road",
+   "inkind": true
+  },
+  {
+   "name": "Sindoore",
+   "town": "Donelson & Opry Mills",
+   "address": "457 Donelson Pike",
+   "inkind": true
+  },
+  {
+   "name": "Slim & Husky's - Antioch",
+   "town": "Antioch",
+   "address": "5270 Hickory Hollow Pkwy",
+   "inkind": true
+  },
+  {
+   "name": "Steam Boys - Hermitage",
+   "town": "Hermitage",
+   "address": "3907 Lebanon Pike",
+   "inkind": true
+  },
+  {
+   "name": "Surefire Coffee Co. - Old Hickory",
+   "town": "Hermitage",
+   "address": "1243 Robinson Road",
+   "inkind": true
+  }
+ ],
+ "set_aside_by_fix38": [
+  {
+   "name": "Jasper's",
+   "note": "Nashville (Midtown)"
+  },
+  {
+   "name": "Saltgrass Steak House",
+   "note": "Donelson/Opry Mills (southeast zone)"
+  },
+  {
+   "name": "Calabria Brickoven Pizzeria Goodlettsville",
+   "note": "town not in the four zones"
+  }
+ ]
+}

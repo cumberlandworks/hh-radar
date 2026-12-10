@@ -2225,7 +2225,7 @@ test('index.html (v1.20 C1/C7/C9/C11): subtitle, location controls, one verify b
   assert.ok(html.includes("var dayWord = function (d) { return d === state.now.dayOfWeek ? 'today' : DAY_FULL[d]; };"));
   assert.ok(html.includes('See the Day Grid'));
   // v1.22: no data change, so venues.json keeps ?v=1.21 (C7).
-  assert.ok(html.includes("var APP_VERSION = 'v2.11';") && html.includes("venues.json?v=2.11") && html.includes('logic.js?v=2.11'));
+  assert.ok(html.includes("var APP_VERSION = 'v2.12';") && html.includes("venues.json?v=2.12") && html.includes('logic.js?v=2.12'));
 });
 
 // ---- v1.21 C2 (fix20 review): the dead-hour line names the next HAPPY HOUR ----
@@ -2835,17 +2835,24 @@ test('v2.10: every venue sits in the hood its address gives (hood_zone.js rezone
   assert.equal(by('ik-22893'), 'Hermitage');       // Surefire Coffee, Old Hickory 37138
   assert.equal(by('ik-20960'), 'Donelson & Opry Mills'); // Sindoore, 457 Donelson Pike 37214
   const n = (k) => venues.filter((v) => v.zone === k).length;
-  // v2.11 (fix39): Murfreesboro & Smyrna's zone run added 15 non-inKind venues (10 -> 25); the others are unchanged.
-  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [25, 6, 4, 8, 2]);
+  // v2.11 (fix39): Murfreesboro & Smyrna's zone run added 15 non-inKind venues (10 -> 25).
+  // v2.12 (fix40): the last three town zones' runs added Mt. Juliet & Lebanon 3 (6 -> 9), Hendersonville & Gallatin 5
+  // (4 -> 9) and Antioch, Hermitage & Donelson 6 (8 -> 14); Outer suburbs is unchanged.
+  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [25, 9, 9, 14, 2]);
 });
 
-test('v2.10: the "so far" note is back while town zones are still to run, listing the done zones in order', () => {
+test('v2.12: all 11 research zones are done, so the "so far" note is gone in All (it lists done zones while any is left)', () => {
   assert.equal(L27.V2_ZONE_KEYS.length, 11);
   const cov = require(path.join(__dirname, '..', 'venues.json')).coverage;
-  // v2.11 (fix39): Murfreesboro & Smyrna is the first town zone done, so it joins the list (after Franklin & Brentwood).
-  assert.equal(L27.v2CoverageNote(cov), 'Every happy hour so far: Downtown, Gulch & Midtown, Germantown & North, East, ' +
-    'South, West, Franklin & Brentwood, Murfreesboro & Smyrna. Other areas show inKind restaurants for now.');
+  // v2.11 (fix39) listed Murfreesboro & Smyrna after Franklin & Brentwood, with three town zones still to run.
+  // v2.12 (fix40): Mt. Juliet & Lebanon, Hendersonville & Gallatin and Antioch, Hermitage & Donelson ran, so
+  // coverage.v2_zones_done holds all 11 and the note is empty (fix33's rule for the 7 core zones, now for all 11).
+  // Compared sorted: merge_v2zone.py's ORDER files east before north, logic.js's V2_ZONE_KEYS north before east.
+  assert.deepEqual(cov.v2_zones_done.slice().sort(), L27.V2_ZONE_KEYS.slice().sort());
+  assert.equal(L27.v2CoverageNote(cov), '');
   assert.equal(L27.v2CoverageNote({ v2_zones_done: L27.V2_ZONE_KEYS.slice(0, 10) }).includes('Antioch'), false);
+  assert.ok(L27.v2CoverageNote({ v2_zones_done: L27.V2_ZONE_KEYS.slice(0, 10) }).startsWith('Every happy hour so far: '),
+    'with one zone left the note still lists the done ones');
   assert.ok(L27.validateVenues(data27([], { text: 't', v2_zones_done: ['rutherford'] })).length === 0, 'a town zone is a research zone');
 });
 test('v2.11: Murfreesboro & Smyrna\'s label row under the map names all three towns in All (each has a happy hour now)', () => {
@@ -2855,6 +2862,19 @@ test('v2.11: Murfreesboro & Smyrna\'s label row under the map names all three to
   const all = L27.scopeVenues(require(path.join(__dirname, '..', 'venues.json')).venues, 'all');
   assert.deepEqual(L18.chipHoodsByZone(all).rutherford, ['Murfreesboro', 'Smyrna', 'La Vergne']);
   assert.deepEqual(L18.chipHoodsByZone(REAL).rutherford, ['Murfreesboro']);
+});
+test('v2.12: the last three town zones\' label rows name the towns that have a happy hour now (All); inKind shows none', () => {
+  // fix40: before the zone runs these three zones held only inKind venues with no happy hour, so their rows were empty in
+  // both scopes. Now Mt. Juliet (Barrel House, Jonathan's, M.L. Rose), Hendersonville and Gallatin (Chili's, Jonathan's,
+  // Rock'n Dough, M.L. Rose) and Donelson & Opry Mills (Opry Mills' five, Cheba Hut) have one; Lebanon, Antioch and
+  // Hermitage still have none (every lead there was "no happy hour found" or closed). inKind scope is unchanged (empty).
+  const all = L27.scopeVenues(require(path.join(__dirname, '..', 'venues.json')).venues, 'all');
+  const rows = L18.chipHoodsByZone(all);
+  assert.deepEqual(rows.wilson, ['Mt. Juliet']);
+  assert.deepEqual(rows.sumner, ['Hendersonville', 'Gallatin']);
+  assert.deepEqual(rows.southeast, ['Donelson & Opry Mills']);
+  const ik = L18.chipHoodsByZone(REAL);
+  assert.deepEqual([ik.wilson, ik.sumner, ik.southeast], [[], [], []]);
 });
 test('v2.0 B1: scopeVenues — All is every venue, inKind only is inkind true', () => {
   const all = VENUES27.concat([nv27()]);

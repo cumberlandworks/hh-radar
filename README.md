@@ -50,9 +50,9 @@ its coverage line, Surprise me, the empty state, the feedback context line) read
 inKind cards keep their badge and inKind button; non-inKind cards have neither, and their grid row's K column is
 blank. The footer's venue and window counts are the whole file.
 
-**Status** (v2.11, 2026-12-10): **all 7 core zones and the first town zone (Murfreesboro & Smyrna) are done**; the
-other three town zones are still to come, so the Day Grid's "so far" line stays. 164
-non-inKind venues with a happy hour sit next to 180 inKind ones (344 venues, 392 windows in all). The December
+**Status** (v2.12, 2026-12-10): **all 11 research zones are done**: the 7 core zones and the four town zones (fix39
+ran Murfreesboro & Smyrna; fix40 ran the other three in one run), so the Day Grid's "so far" line is gone. 178
+non-inKind venues with a happy hour sit next to 180 inKind ones (358 venues, 428 windows in all). The December
 re-check (fix37) re-opened every window's source, ran the closure check on every non-inKind venue and pulled inKind's
 roster again; the zone table below is as of v2.6.
 
@@ -70,6 +70,9 @@ were checked and have none, **7** have only a special or lunch window.
 | West | fix32 (v2.5) | 11 | 10 | 13 |
 | Franklin & Brentwood | fix33 (v2.6) | 33 | 33 | 40 |
 | Murfreesboro & Smyrna | fix39 (v2.11) | 15 | 15 | 17 |
+| Mt. Juliet & Lebanon | fix40 (v2.12) | 3 | 3 | 6 |
+| Hendersonville & Gallatin | fix40 (v2.12) | 5 | 5 | 11 |
+| Antioch, Hermitage & Donelson | fix40 (v2.12) | 6 | 6 | 7 |
 
 "Added in the run" is each zone file's own count (`not-added-<zone>.md`, first line); "now" counts venues by the
 zone their own point puts them in, so a venue a run added but placed in a neighbouring zone (AVO, West → Gulch;
@@ -91,8 +94,10 @@ They show like Franklin & Brentwood: label rows under the map (the map stays the
 sheet, chips on desktop. Every venue is placed by its own address (`data-src/hood_zone.js` `rezoneHood`: the town the
 address names, then the Antioch/Hermitage/Donelson ZIPs; Old Hickory files under Hermitage). Murfreesboro & Smyrna
 was researched in fix39 (its files: `data-src/refresh-20261205/venues-20261210-08-rutherford.json`,
-`not-added-rutherford.md`, `research/rutherford/`). Until a zone run researches them, the other three hold inKind
-venues only, and their leads wait in `data-src/refresh-20261205/leads/`.
+`not-added-rutherford.md`, `research/rutherford/`). The other three ran together in fix40
+(`venues-20261210-09-wilson.json`, `-10-sumner.json`, `-11-southeast.json`, a `not-added-<zone>.md` each, and
+`research/fix40/` with `research/<zone>/`). Lebanon, Antioch and Hermitage still have no happy hour on the radar: every
+lead there was "no happy hour found" or closed.
 Outer suburbs (Dickson, Lewisburg) stays inKind only.
 
 **Schema additions** (`schema_version` stays 2; the file is a superset):

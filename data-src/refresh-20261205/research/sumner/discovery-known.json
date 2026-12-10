@@ -1,0 +1,139 @@
+{
+ "zone": "sumner",
+ "towns": [
+  "Hendersonville",
+  "Gallatin"
+ ],
+ "leads_file": [
+  {
+   "name": "Buffalo Wild Wings",
+   "town": "Gallatin",
+   "address": "1109 Nashville Pike, Gallatin, TN 37066"
+  },
+  {
+   "name": "Jonathan's Grille",
+   "town": "Gallatin",
+   "address": "224 Maharris Dr, Gallatin, TN"
+  },
+  {
+   "name": "Birdie Bros Bar & Restaurant",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Brixx Wood Fired Pizza + Craft Bar",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Buffalo Wild Wings",
+   "town": "Hendersonville",
+   "address": "310 Indian Lake Blvd, Hendersonville, TN 37075"
+  },
+  {
+   "name": "Cheeky Pete's Tavern",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Chili's Hendersonville",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Half Batch Brewing",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Lyncoya Cafe",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Main Street Pub & Eatery",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Moby Dicky's",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Safari's Brick Oven & Grille",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Sam's Sports Grill",
+   "town": "Hendersonville",
+   "address": "300 Indian Lake Blvd, Hendersonville, TN"
+  },
+  {
+   "name": "Tailgate Brewery",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "Tavern 76",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "The Clubhouse Sports Bar and Grill",
+   "town": "Hendersonville",
+   "address": null
+  },
+  {
+   "name": "The Local Hendersonville",
+   "town": "Hendersonville",
+   "address": "300 Indian Lake Blvd Building B100, Hendersonville, TN"
+  },
+  {
+   "name": "White Squirrel Brewery",
+   "town": "Hendersonville",
+   "address": null
+  }
+ ],
+ "listed_in_zone": [
+  {
+   "name": "Blue Coast Burrito - Hendersonville",
+   "town": "Hendersonville",
+   "address": "112 Saundersville Rd.",
+   "inkind": true
+  },
+  {
+   "name": "Just Love Coffee - Hendersonville",
+   "town": "Hendersonville",
+   "address": "117 Saundersville Rd, Suite 101",
+   "inkind": true
+  },
+  {
+   "name": "Pokemoto - Nashville",
+   "town": "Gallatin",
+   "address": "1025 Nashville Pike, Suite 130",
+   "inkind": true
+  },
+  {
+   "name": "Salvo's Pizza - Gallatin",
+   "town": "Gallatin",
+   "address": "565 Village Green Drive",
+   "inkind": true
+  }
+ ],
+ "set_aside_by_fix38": [
+  {
+   "name": "Jasper's",
+   "note": "Nashville (Midtown)"
+  },
+  {
+   "name": "Saltgrass Steak House",
+   "note": "Donelson/Opry Mills (southeast zone)"
+  },
+  {
+   "name": "Calabria Brickoven Pizzeria Goodlettsville",
+   "note": "town not in the four zones"
+  }
+ ]
+}

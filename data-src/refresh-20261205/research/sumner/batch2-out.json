@@ -1,0 +1,508 @@
+{
+ "added": [
+  {
+   "lead": "Chili's Hendersonville",
+   "name": "Chili's Grill & Bar",
+   "city": "Hendersonville",
+   "neighborhood": "Hendersonville",
+   "address": "218 Indian Lake Blvd",
+   "zip": "37075",
+   "official_site": "https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$3 Bud Light 16 oz, Miller Lite 16 oz, Coors Light 16 oz",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 Bud Light 22 oz, Modelo 16 oz, Miller Lite 22 oz, Coors Light 22 oz, Michelob Ultra 16 oz",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Modelo 22 oz, House Red & White Wine, Michelob Ultra 22 oz",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Margarita of the Month",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$7 Tequila Classic Margarita",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "",
+     "research_notes": "Chili's own Hendersonville location page (218 Indian Lake Blvd) lists Happy Hour Monday-Friday 3 PM-6 PM with the prices above. No food deals listed."
+    }
+   ]
+  },
+  {
+   "lead": "Jonathan's Grille",
+   "name": "Jonathan's Grille",
+   "city": "Gallatin",
+   "neighborhood": "Gallatin",
+   "address": "224 Maharris Dr",
+   "zip": "37066",
+   "official_site": "https://www.jonathansgrille.com/locations",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ]
+   },
+   "hours_confidence": "med",
+   "hours_source": "researched 2026-12-10 (med confidence): https://www.jonathansgrille.com/locations",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers and double-pour house wine and single-liquor drinks",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Chain-wide Tennessee pricing.",
+     "research_notes": "Chain-wide pages (jonathansgrille.com daily-specials and locations); Gallatin has no page of its own. Daily-specials page tags the beer/wine/liquor deals 'TN' (Tennessee locations); 3 to 7 PM on Mon, Wed, Thu, Fri, Sat. Hours page gives one set of hours for all locations (med confidence). Address from the locations page (no ZIP posted there); ZIP 37066 from the MapQuest listing for 224 Maharris Dr."
+    },
+    {
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers and double-pour house wine and single-liquor drinks, until 10 PM",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Buy one medium pizza, get one free",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Chain-wide Tennessee pricing. Happy hour all day: from the 11:00 opening.",
+     "research_notes": "Chain-wide pages (jonathansgrille.com daily-specials and locations); Gallatin has no page of its own. Daily-specials page tags the beer/wine/liquor deals 'TN' (Tennessee locations); Tuesday 'Happy hour all day', drinks until 10 PM (TN); BOGO medium pizza untagged."
+    },
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$8 select appetizers",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Chain-wide pricing, all locations (untagged item).",
+     "research_notes": "Chain-wide pages (jonathansgrille.com daily-specials and locations); Gallatin has no page of its own. Daily-specials page tags the beer/wine/liquor deals 'TN' (Tennessee locations); $8 select appetizers 3 to 6 PM listed Mon, Wed, Thu, Fri."
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "16:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$8 select wine and martinis",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$8 chicken tacos, margherita flatbread, fried pickles, chicken quesadillas",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Chain-wide pricing, all locations (untagged items).",
+     "research_notes": "Chain-wide pages (jonathansgrille.com daily-specials and locations); Gallatin has no page of its own. Daily-specials page tags the beer/wine/liquor deals 'TN' (Tennessee locations); Wednesday 4 to 7 PM items."
+    },
+    {
+     "days": [
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half-price select bottles of wine until 10 PM",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Chain-wide Tennessee pricing. All day: from the 11:00 opening.",
+     "research_notes": "Chain-wide pages (jonathansgrille.com daily-specials and locations); Gallatin has no page of its own. Daily-specials page tags the beer/wine/liquor deals 'TN' (Tennessee locations); Sunday half-price select bottles of wine until 10 PM."
+    },
+    {
+     "days": [
+      "SUN",
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "22:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, all drafts and bottles",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls, margherita flatbread",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$8 12\" one-topping pizza",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "Late night happy hour, 10 PM to close. Beer deal is chain-wide Tennessee pricing.",
+     "research_notes": "Chain-wide pages (jonathansgrille.com daily-specials and locations); Gallatin has no page of its own. Daily-specials page tags the beer/wine/liquor deals 'TN' (Tennessee locations); Late Night Happy Hour daily 10 PM to close; 2-for-1 beers marked 'TN LOCATIONS ONLY'."
+    }
+   ]
+  }
+ ],
+ "not_added": [
+  {
+   "lead": "Awedaddys Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "note": "Toast pages returned 403; no own site found; only unsourced aggregator mentions of weekday happy hour."
+  },
+  {
+   "lead": "Casa Roja Mexican Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.atly.com/location/CasaRojaMexicanGrill",
+   "note": "No own site or menu found; only an undated aggregator line."
+  },
+  {
+   "lead": "Dos Margaritas Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "note": "No own site found; listings give no happy hour days or times."
+  },
+  {
+   "lead": "Last Call Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "http://www.lastcallgallatin.com/",
+   "note": "Own site (1184 Long Hollow Pike) shows hours 11am-2am and a Specials link that 404s; no happy hour posted."
+  },
+  {
+   "lead": "Prince Street Pizza & Pub",
+   "reason": "no happy hour found",
+   "url": "https://members.gallatintn.org/events/details/gyp-happy-hour-34885",
+   "note": "Chamber event page returned 403; no venue happy hour found; Nashville Guru page is the Nashville location."
+  },
+  {
+   "lead": "Southside Sports Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "note": "Only directory listing (1420 S Water Ave); no site or happy hour."
+  },
+  {
+   "lead": "Uncle Hanks Bar & Grill",
+   "reason": "no happy hour found",
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "note": "Only directory listing; no site, hours or happy hour."
+  },
+  {
+   "lead": "Brixx Wood Fired Pizza + Craft Bar",
+   "reason": "no happy hour found",
+   "url": "https://brixxpizza.com/locations/hendersonville/",
+   "note": "Location page shows no happy hour. PDF not readable: https://brixxpizza.com/wp-content/uploads/2026/04/NSP-A-2026-01_HNDVLE.pdf (Hendersonville menu; executor to read it for a happy hour)."
+  },
+  {
+   "lead": "Catch Land & Sea",
+   "reason": "no happy hour found",
+   "url": "https://streetsofindianlake.com/frequently-asked-questions/",
+   "note": "No own site found; center page has no happy hour."
+  },
+  {
+   "lead": "Lyncoya Cafe",
+   "reason": "no happy hour found",
+   "url": "https://places.singleplatform.com/lyncoya-cafe/menu",
+   "note": "Own menu page shows no happy hour; only unsourced aggregator claim (half-price wine 4-6 weekdays)."
+  },
+  {
+   "lead": "Maru Iyagi Sushi & Grill",
+   "reason": "no happy hour found",
+   "url": "https://streetsofindianlake.com/frequently-asked-questions/",
+   "note": "No own site found; no happy hour in any result."
+  },
+  {
+   "lead": "Safari's Brick Oven & Grille",
+   "reason": "no happy hour found",
+   "url": "https://www.restaurantji.com/tn/hendersonville/safaris-brick-oven-and-grille-/",
+   "note": "Own domain safarisbrickovengrill.com now redirects to an unrelated site; no happy hour found elsewhere."
+  },
+  {
+   "lead": "Tailgate Brewery",
+   "reason": "no happy hour found",
+   "url": "https://www.tailgatebeer.com/specials",
+   "note": "Own specials page lists half-price pizza Wed, lunch pizza, Mug Club Tuesday beers; no happy hour."
+  },
+  {
+   "lead": "The Chop House",
+   "reason": "no happy hour found",
+   "url": "https://www.opentable.com/r/the-chop-house-hendersonville-reservations-hendersonville",
+   "note": "OpenTable page never loaded (timeout); a search excerpt claimed Tue-Thu 5:00-6:30PM but is not a source; no own site found."
+  },
+  {
+   "lead": "The Local Hendersonville",
+   "reason": "no happy hour found",
+   "url": "https://thelocalhendersonville.com/menu/",
+   "note": "Own site shows hours and 'daily specials' unspecified; menu is images only, no happy hour posted."
+  }
+ ]
+}

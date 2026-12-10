@@ -1,0 +1,361 @@
+[
+ {
+  "key": "nv-m-l-rose-mt-juliet-401#2",
+  "zone": "wilson",
+  "id": "nv-m-l-rose-mt-juliet-401",
+  "name": "M.L. Rose Mt. Juliet",
+  "address": "401 S Mt. Juliet Road, Mt. Juliet, TN 37122",
+  "window_index": 2,
+  "kind": "special",
+  "days": [
+   "SAT",
+   "SUN"
+  ],
+  "start": "10:00",
+  "end": "14:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 mimosas and Bloody Marys",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Weekend brunch, from the 10:00 opening until 2pm.",
+  "sources": [
+   "https://mlrose.com/mt-juliet/",
+   "https://mlrose.com/specials/"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-mt-juliet-613#4",
+  "zone": "wilson",
+  "id": "nv-jonathans-grille-mt-juliet-613",
+  "name": "Jonathan's Grille Mt. Juliet",
+  "address": "613 S Mt. Juliet Rd, Mt. Juliet, TN 37122",
+  "window_index": 4,
+  "kind": "special",
+  "days": [
+   "SUN"
+  ],
+  "start": "11:00",
+  "end": "22:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Half-price select bottles of wine",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Until 10pm, from the 11:00 opening.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-hendersonville-307#5",
+  "zone": "sumner",
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "name": "Jonathan's Grille Hendersonville",
+  "address": "307 Indian Lake Boulevard, Hendersonville, TN 37075",
+  "window_index": 5,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "22:00",
+  "end": "close",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, all drafts and bottles",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls or margherita flatbread",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 12\" one-topping pizza",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Late Night Happy Hour, 10pm to close every day. Chain-wide Tennessee pricing for the beer.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-gallatin-224#5",
+  "zone": "sumner",
+  "id": "nv-jonathans-grille-gallatin-224",
+  "name": "Jonathan's Grille Gallatin",
+  "address": "224 Maharris Drive, Gallatin, TN 37066",
+  "window_index": 5,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "22:00",
+  "end": "close",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, all drafts and bottles",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls or margherita flatbread",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 12\" one-topping pizza",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Late Night Happy Hour, 10pm to close every day. Chain-wide Tennessee pricing for the beer.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-cheba-hut-donelson-329#0",
+  "zone": "southeast",
+  "id": "nv-cheba-hut-donelson-329",
+  "name": "Cheba Hut Donelson",
+  "address": "329 Donelson Pike, Nashville, TN 37214",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "deals": [],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Deals not posted.",
+  "sources": [
+   "https://www.chebahut.com/locations/nashville-donelson/"
+  ]
+ },
+ {
+  "key": "nv-the-cheesecake-factory-opry-mills-253#0",
+  "zone": "southeast",
+  "id": "nv-the-cheesecake-factory-opry-mills-253",
+  "name": "The Cheesecake Factory Opry Mills",
+  "address": "253 Opry Mills Dr., Nashville, TN 37214",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "16:00",
+  "end": "18:00",
+  "area": "bar",
+  "deals": [
+   {
+    "type": "food",
+    "desc": "$10.95 appetizers: sliders, avocado or Tex Mex eggrolls, pot stickers, calamari, nachos and more, or the Happy Hour Burger",
+    "price": 10.95
+   },
+   {
+    "type": "food",
+    "desc": "$9.95 small plates: street corn, taquitos, stuffed mushrooms, crab bites and more",
+    "price": 9.95
+   },
+   {
+    "type": "drink",
+    "desc": "$8.50 specialty cocktails: mojito, Long Island, margarita and more",
+    "price": 8.5
+   },
+   {
+    "type": "drink",
+    "desc": "$8.50 select well drinks and wines by the glass",
+    "price": 8.5
+   },
+   {
+    "type": "drink",
+    "desc": "$4.95 select draft beers",
+    "price": 4.95
+   },
+   {
+    "type": "drink",
+    "desc": "$3.95 select bottled beers",
+    "price": 3.95
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "In the bar.",
+  "sources": [
+   "https://locations.thecheesecakefactory.com/tn/nashville-220.html",
+   "https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour/"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-hendersonville-307#2",
+  "zone": "sumner",
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "name": "Jonathan's Grille Hendersonville",
+  "address": "307 Indian Lake Boulevard, Hendersonville, TN 37075",
+  "window_index": 2,
+  "kind": "happy_hour",
+  "days": [
+   "TUE"
+  ],
+  "start": "11:00",
+  "end": "22:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks until 10pm",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Buy 1 medium pizza, get 1 free",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Happy hour all day: from the 11:00 opening to 10pm as posted. Chain-wide Tennessee pricing.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-rockn-dough-pizza-and-brewery-2145#1",
+  "zone": "sumner",
+  "id": "nv-rockn-dough-pizza-and-brewery-2145",
+  "name": "Rock'n Dough Pizza & Brewery",
+  "address": "2145 Nashville Pike, Gallatin, TN 37066",
+  "window_index": 1,
+  "kind": "special",
+  "days": [
+   "WED"
+  ],
+  "start": "11:00",
+  "end": "close",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Half off select whiskeys (2 oz pours)",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Whiskey Wednesday, all day: from the 11:00 opening.",
+  "sources": [
+   "https://www.rockndough.com/locations/gallatin/"
+  ]
+ },
+ {
+  "key": "nv-m-l-rose-gallatin-2145#2",
+  "zone": "sumner",
+  "id": "nv-m-l-rose-gallatin-2145",
+  "name": "M.L. Rose Gallatin",
+  "address": "2145 Nashville Pike, Gallatin, TN 37066",
+  "window_index": 2,
+  "kind": "special",
+  "days": [
+   "SAT",
+   "SUN"
+  ],
+  "start": "10:00",
+  "end": "14:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 mimosas and Bloody Marys",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Weekend brunch, from the 10:00 opening until 2pm.",
+  "sources": [
+   "https://mlrose.com/gallatin/",
+   "https://mlrose.com/specials/"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-gallatin-224#3",
+  "zone": "sumner",
+  "id": "nv-jonathans-grille-gallatin-224",
+  "name": "Jonathan's Grille Gallatin",
+  "address": "224 Maharris Drive, Gallatin, TN 37066",
+  "window_index": 3,
+  "kind": "special",
+  "days": [
+   "WED"
+  ],
+  "start": "16:00",
+  "end": "19:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$8 select wine and martinis",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 chicken tacos, margherita flatbread, fried pickles or chicken quesadillas",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Ladies Night.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ }
+]

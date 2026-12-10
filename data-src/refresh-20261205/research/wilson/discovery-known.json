@@ -1,0 +1,81 @@
+{
+ "zone": "wilson",
+ "towns": [
+  "Mt. Juliet",
+  "Lebanon"
+ ],
+ "leads_file": [
+  {
+   "name": "Barrel House Restaurant and Bar",
+   "town": "Mt. Juliet",
+   "address": "3950 N Mt Juliet Rd, Mt. Juliet, TN 37122"
+  },
+  {
+   "name": "Calabria Italian Kitchen",
+   "town": "Mt. Juliet",
+   "address": null
+  },
+  {
+   "name": "Jonathan's Grille (Mt. Juliet)",
+   "town": "Mt. Juliet",
+   "address": null
+  },
+  {
+   "name": "Red Robin Gourmet Burgers (Mt. Juliet)",
+   "town": "Mt. Juliet",
+   "address": null
+  }
+ ],
+ "listed_in_zone": [
+  {
+   "name": "Blue Coast Burrito - Mount Juliet",
+   "town": "Mt. Juliet",
+   "address": "640 S. Mt Juliet Road, Suite 230",
+   "inkind": true
+  },
+  {
+   "name": "Salvo's Pizza - Mt. Juliet",
+   "town": "Mt. Juliet",
+   "address": "12800 Lebanon Road",
+   "inkind": true
+  },
+  {
+   "name": "The Glade Diner",
+   "town": "Mt. Juliet",
+   "address": "8975 Stewarts Ferry Pike",
+   "inkind": true
+  },
+  {
+   "name": "The Glade Scoops & Sweets",
+   "town": "Mt. Juliet",
+   "address": "8965 Stewarts Ferry Pike",
+   "inkind": true
+  },
+  {
+   "name": "Tiff's Treats - Nashville Mt. Juliet",
+   "town": "Mt. Juliet",
+   "address": "64 Belinda Parkway",
+   "inkind": true
+  },
+  {
+   "name": "Ziggy's Pizza & Sandwich Shop",
+   "town": "Mt. Juliet",
+   "address": "8995 Stewarts Ferry Pike",
+   "inkind": true
+  }
+ ],
+ "set_aside_by_fix38": [
+  {
+   "name": "Jasper's",
+   "note": "Nashville (Midtown)"
+  },
+  {
+   "name": "Saltgrass Steak House",
+   "note": "Donelson/Opry Mills (southeast zone)"
+  },
+  {
+   "name": "Calabria Brickoven Pizzeria Goodlettsville",
+   "note": "town not in the four zones"
+  }
+ ]
+}

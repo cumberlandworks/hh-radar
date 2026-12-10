@@ -1,0 +1,101 @@
+[
+ {
+  "name": "Barrel House Restaurant and Bar",
+  "address": "3950 N Mt Juliet Rd, Mt. Juliet, TN 37122",
+  "need_hours": false,
+  "zone": "wilson"
+ },
+ {
+  "name": "Jonathan's Grille Mt. Juliet",
+  "address": "613 S Mt. Juliet Rd, Mt. Juliet, TN 37122",
+  "need_hours": false,
+  "zone": "wilson"
+ },
+ {
+  "name": "M.L. Rose Mt. Juliet",
+  "address": "401 S Mt. Juliet Road, Ste 130, Mt. Juliet, TN 37122",
+  "need_hours": false,
+  "zone": "wilson"
+ },
+ {
+  "name": "Chili's Hendersonville",
+  "address": "218 Indian Lake Blvd, Hendersonville, TN 37075",
+  "need_hours": false,
+  "zone": "sumner"
+ },
+ {
+  "name": "Rock'n Dough Pizza & Brewery",
+  "address": "2145 Nashville Pike, Gallatin, TN 37066",
+  "need_hours": false,
+  "zone": "sumner"
+ },
+ {
+  "name": "Jonathan's Grille Gallatin",
+  "address": "224 Maharris Drive, Gallatin, TN 37066",
+  "need_hours": false,
+  "zone": "sumner"
+ },
+ {
+  "name": "Jonathan's Grille Hendersonville",
+  "address": "307 Indian Lake Boulevard, Hendersonville, TN 37075",
+  "need_hours": false,
+  "zone": "sumner"
+ },
+ {
+  "name": "M.L. Rose Gallatin",
+  "address": "2145 Nashville Pike, Ste. 100, Gallatin, TN 37066",
+  "need_hours": false,
+  "zone": "sumner"
+ },
+ {
+  "name": "Birdie Bros Bar & Restaurant",
+  "address": "Hendersonville, TN",
+  "need_hours": false,
+  "zone": "sumner",
+  "researcher_said": "closed / moved: https://www.restaurantji.com/tn/hendersonville/birdie-bros-bar-and-restaurant-"
+ },
+ {
+  "name": "Bavarian Bierhaus",
+  "address": "121 Opry Mills Drive, Nashville, TN 37214",
+  "need_hours": false,
+  "zone": "southeast"
+ },
+ {
+  "name": "Chili's Opry Mills",
+  "address": "451 Opry Mills Drive, #R2, Nashville, TN 37214",
+  "need_hours": false,
+  "zone": "southeast"
+ },
+ {
+  "name": "The Cheesecake Factory Opry Mills",
+  "address": "253 Opry Mills Dr., Nashville, TN 37214",
+  "need_hours": false,
+  "zone": "southeast"
+ },
+ {
+  "name": "Saltgrass Steak House",
+  "address": "514 Opry Mills Dr, Nashville, TN 37214",
+  "need_hours": false,
+  "zone": "southeast"
+ },
+ {
+  "name": "Dave & Buster's",
+  "address": "540 Opry Mills Drive, Nashville, TN 37214",
+  "need_hours": true,
+  "zone": "southeast"
+ },
+ {
+  "name": "Nashville Palace",
+  "address": "Music Valley, Nashville, TN 37214",
+  "need_hours": false,
+  "zone": "southeast",
+  "researcher_said": "closed / moved: https://www.nashvillepalace.com/"
+ },
+ {
+  "name": "O'Charley's Restaurant & Bar (Hermitage)",
+  "address": "Hermitage, TN",
+  "need_hours": false,
+  "zone": "southeast",
+  "researcher_said": "closed / moved: https://www.wsmv.com/2026/09/09/ocharleys-locations-across-middle-tennessee-are-closing-heres-what-we-know/"
+ }
+]

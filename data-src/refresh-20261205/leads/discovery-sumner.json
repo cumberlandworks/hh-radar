@@ -1,0 +1,431 @@
+{
+ "agent": "discovery-sumner",
+ "fetched_at": "2026-12-10",
+ "searches": [
+  {
+   "query": "happy hour Hendersonville TN",
+   "useful_results": 1,
+   "note": "OpenTable happy-hour pages (many country mirrors) plus Airbnb tip for Sam's Sports Grill (known); Chop House appears in OpenTable listing"
+  },
+  {
+   "query": "reverse happy hour Hendersonville TN",
+   "useful_results": 0,
+   "note": "no reverse happy hour found; generic explainers"
+  },
+  {
+   "query": "late night happy hour Hendersonville TN",
+   "useful_results": 0,
+   "note": "Nashville roundups only"
+  },
+  {
+   "query": "happy hour Gallatin TN",
+   "useful_results": 3,
+   "note": "Jonathan's Grille (known), Our Spot, Awedaddy's, Yellow Pages bar list"
+  },
+  {
+   "query": "reverse happy hour Gallatin TN",
+   "useful_results": 1,
+   "note": "no reverse happy hour; Gallatin Young Professionals monthly happy hour at Prince Street Pizza and Pub (2023)"
+  },
+  {
+   "query": "late night happy hour Gallatin TN",
+   "useful_results": 1,
+   "note": "Yellow Pages list: Southside Sports Bar & Grill, Uncle Hanks, Chubbs, Dos Margaritas"
+  },
+  {
+   "query": "Streets of Indian Lake restaurants bar",
+   "useful_results": 1,
+   "note": "follow-up search of the center's FAQ listed tenants; Wanderlog mentions a sports bar and sushi"
+  },
+  {
+   "query": "downtown Gallatin TN restaurants bar",
+   "useful_results": 2,
+   "note": "Prince Street Pizza & Pub, Swaney Swift's on the Square, Uncle Hanks, Chubbs, Our Spot"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://www.opentable.com/features/best-happy-hour-restaurants-hendersonville-tn",
+   "title": "best happy hour restaurants hendersonville tn",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "timed out twice (also .co.uk mirror); used search snippet only"
+  },
+  {
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "title": "Gallatin bars (Yellow Pages)",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "403; names taken from search snippets"
+  },
+  {
+   "url": "https://livability.com/tn/gallatin/restaurants/",
+   "title": "Gallatin Public Square restaurants",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "403; snippet only"
+  },
+  {
+   "url": "https://livability.com/tn/hendersonville/restaurants/",
+   "title": "Hendersonville restaurants",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "403"
+  },
+  {
+   "url": "http://www.toasttab.com/local/gallatin-tn-restaurants",
+   "title": "Gallatin restaurants (Toast)",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "403"
+  },
+  {
+   "url": "https://streetsofindianlake.com",
+   "title": "The Streets of Indian Lake",
+   "date": null,
+   "ok": true,
+   "leads_taken": 0,
+   "note": "directory names Brixx, Catch Land and Sea, Everbowl, Handel's, Sam's Sports Grill; no addresses"
+  },
+  {
+   "url": "https://streetsofindianlake.com/frequently-asked-questions/",
+   "title": "Streets of Indian Lake FAQ",
+   "date": null,
+   "ok": true,
+   "leads_taken": 2,
+   "note": "seen via search snippet: dining list incl. Catch Land & Sea, Maru Iyagi Sushi & Grill; center address 300 Indian Lake Blvd"
+  },
+  {
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "title": "best bar Gallatin (ATLY)",
+   "date": null,
+   "ok": true,
+   "leads_taken": 6,
+   "note": "aggregator list of 8 Gallatin bars; happy hour mentions for Awedaddys and Casa Roja; low quality"
+  },
+  {
+   "url": "https://www.tnvacation.com/local/hendersonville-streets-indian-lake",
+   "title": "Streets of Indian Lake (TN Vacation)",
+   "date": null,
+   "ok": true,
+   "leads_taken": 0,
+   "note": "no tenant list"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Awedaddys Bar & Grill",
+   "town": "Gallatin",
+   "address": "727 Marina Private Rd, Gallatin, TN 37066",
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "aggregator says happy hour offers discounted drinks on weekdays; address from several listings"
+  },
+  {
+   "name": "Casa Roja Mexican Grill",
+   "town": "Gallatin",
+   "address": "122 W Franklin St, Gallatin, TN 37066",
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "aggregator lists weekday happy hour 4-7pm; liquor license status unclear, may be outdated"
+  },
+  {
+   "name": "Prince Street Pizza & Pub",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://members.gallatintn.org/events/details/gyp-happy-hour-34885",
+   "evidence": "2023 chamber event listing: Gallatin Young Professionals monthly happy hour held here; pub on the downtown square"
+  },
+  {
+   "name": "Our Spot",
+   "town": "Gallatin",
+   "address": "134 W Broadway, Gallatin, TN",
+   "site": null,
+   "url": "https://www.mapquest.com/us/tennessee/our-spot-429165281",
+   "evidence": "bar listing, no happy-hour mention seen (search snippet); downtown bar"
+  },
+  {
+   "name": "Uncle Hanks Bar & Grill",
+   "town": "Gallatin",
+   "address": "134 W Main St, Gallatin, TN",
+   "site": null,
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "evidence": "bar and grill listed downtown; no happy-hour mention seen, search snippet only"
+  },
+  {
+   "name": "Swaney Swift's on the Square",
+   "town": "Gallatin",
+   "address": "118 N Water Ave, Gallatin, TN",
+   "site": null,
+   "url": "https://livability.com/tn/gallatin/restaurants/",
+   "evidence": "downtown square restaurant; bar not confirmed, search snippet only"
+  },
+  {
+   "name": "Laci's Halftime Sports Bar and Grill",
+   "town": "Gallatin",
+   "address": "209 W Eastland Ave, Gallatin, TN 37066",
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "sports bar listing, no happy-hour mention seen; address from ATLY/city-data snippet"
+  },
+  {
+   "name": "Last Call Bar & Grill",
+   "town": "Gallatin",
+   "address": "1184 Long Hollow Pike, Gallatin, TN 37066",
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "bar and grill listing, no happy-hour mention seen; address from Bandsintown/city-data snippet"
+  },
+  {
+   "name": "Southside Sports Bar & Grill",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "evidence": "listed among Gallatin bars; no happy-hour mention, search snippet only"
+  },
+  {
+   "name": "Dos Margaritas Bar & Grill",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "evidence": "listed among Gallatin bars; no happy-hour mention, search snippet only"
+  },
+  {
+   "name": "Chubbs",
+   "town": "Gallatin",
+   "address": "122 W Franklin St, Gallatin, TN",
+   "site": null,
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "evidence": "Yellow Pages bar listing, snippet only; same address as Casa Roja, may be stale"
+  },
+  {
+   "name": "Rock'n Dough Pizza & Brewery",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "aggregator bar listing, no happy-hour mention; could not confirm address or that it still operates"
+  },
+  {
+   "name": "Garcia's Taqueria Sports Grill",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "aggregator bar listing, no happy-hour mention; unconfirmed address"
+  },
+  {
+   "name": "The Chop House",
+   "town": "Hendersonville",
+   "address": "200 N Anderson Ln, Hendersonville, TN 37075",
+   "site": null,
+   "url": "https://www.opentable.com/r/the-chop-house-hendersonville-reservations-hendersonville",
+   "evidence": "appears on OpenTable best-happy-hour page for Hendersonville; snippet gave no happy-hour detail, search snippet only"
+  },
+  {
+   "name": "Catch Land & Sea",
+   "town": "Hendersonville",
+   "address": "300 Indian Lake Blvd, Hendersonville, TN 37075",
+   "site": null,
+   "url": "https://streetsofindianlake.com/frequently-asked-questions/",
+   "evidence": "Streets of Indian Lake tenant; restaurant, bar not confirmed, no happy-hour mention seen"
+  },
+  {
+   "name": "Maru Iyagi Sushi & Grill",
+   "town": "Hendersonville",
+   "address": "300 Indian Lake Blvd, Hendersonville, TN 37075",
+   "site": null,
+   "url": "https://streetsofindianlake.com/frequently-asked-questions/",
+   "evidence": "Streets of Indian Lake tenant; sushi restaurant, bar not confirmed, no happy-hour mention seen"
+  }
+ ],
+ "skipped": [
+  {
+   "name": "Jonathan's Grille",
+   "why": "already known"
+  },
+  {
+   "name": "Buffalo Wild Wings (Gallatin)",
+   "why": "already known"
+  },
+  {
+   "name": "Sam's Sports Grill",
+   "why": "already known"
+  },
+  {
+   "name": "Brixx Wood Fired Pizza + Craft Bar",
+   "why": "already known"
+  },
+  {
+   "name": "The Local Hendersonville",
+   "why": "already known"
+  },
+  {
+   "name": "Tailgate Brewery",
+   "why": "already known"
+  },
+  {
+   "name": "Saltgrass Steak House",
+   "why": "other town"
+  },
+  {
+   "name": "Calabria Brick-Oven Pizzeria Goodlettsville",
+   "why": "other town"
+  },
+  {
+   "name": "Everbowl",
+   "why": "not a bar or restaurant"
+  },
+  {
+   "name": "Handel's Homemade Ice Cream",
+   "why": "not a bar or restaurant"
+  },
+  {
+   "name": "Black Elm Coffee Shop",
+   "why": "not a bar or restaurant"
+  },
+  {
+   "name": "Edley's Bar-B-Que (Gallatin?)",
+   "why": "over the limit"
+  }
+ ],
+ "accepted": [
+  {
+   "name": "Awedaddys Bar & Grill",
+   "town": "Gallatin",
+   "address": "727 Marina Private Rd, Gallatin, TN 37066",
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "aggregator says happy hour offers discounted drinks on weekdays; address from several listings"
+  },
+  {
+   "name": "Casa Roja Mexican Grill",
+   "town": "Gallatin",
+   "address": "122 W Franklin St, Gallatin, TN 37066",
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "aggregator lists weekday happy hour 4-7pm; liquor license status unclear, may be outdated"
+  },
+  {
+   "name": "Prince Street Pizza & Pub",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://members.gallatintn.org/events/details/gyp-happy-hour-34885",
+   "evidence": "2023 chamber event listing: Gallatin Young Professionals monthly happy hour held here; pub on the downtown square"
+  },
+  {
+   "name": "Our Spot",
+   "town": "Gallatin",
+   "address": "134 W Broadway, Gallatin, TN",
+   "site": null,
+   "url": "https://www.mapquest.com/us/tennessee/our-spot-429165281",
+   "evidence": "bar listing, no happy-hour mention seen (search snippet); downtown bar"
+  },
+  {
+   "name": "Uncle Hanks Bar & Grill",
+   "town": "Gallatin",
+   "address": "134 W Main St, Gallatin, TN",
+   "site": null,
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "evidence": "bar and grill listed downtown; no happy-hour mention seen, search snippet only"
+  },
+  {
+   "name": "Swaney Swift's on the Square",
+   "town": "Gallatin",
+   "address": "118 N Water Ave, Gallatin, TN",
+   "site": null,
+   "url": "https://livability.com/tn/gallatin/restaurants/",
+   "evidence": "downtown square restaurant; bar not confirmed, search snippet only"
+  },
+  {
+   "name": "Laci's Halftime Sports Bar and Grill",
+   "town": "Gallatin",
+   "address": "209 W Eastland Ave, Gallatin, TN 37066",
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "sports bar listing, no happy-hour mention seen; address from ATLY/city-data snippet"
+  },
+  {
+   "name": "Last Call Bar & Grill",
+   "town": "Gallatin",
+   "address": "1184 Long Hollow Pike, Gallatin, TN 37066",
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "bar and grill listing, no happy-hour mention seen; address from Bandsintown/city-data snippet"
+  },
+  {
+   "name": "Southside Sports Bar & Grill",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "evidence": "listed among Gallatin bars; no happy-hour mention, search snippet only"
+  },
+  {
+   "name": "Dos Margaritas Bar & Grill",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "evidence": "listed among Gallatin bars; no happy-hour mention, search snippet only"
+  },
+  {
+   "name": "Chubbs",
+   "town": "Gallatin",
+   "address": "122 W Franklin St, Gallatin, TN",
+   "site": null,
+   "url": "https://www.yellowpages.com/gallatin-tn/bars",
+   "evidence": "Yellow Pages bar listing, snippet only; same address as Casa Roja, may be stale"
+  },
+  {
+   "name": "Rock'n Dough Pizza & Brewery",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "aggregator bar listing, no happy-hour mention; could not confirm address or that it still operates"
+  },
+  {
+   "name": "Garcia's Taqueria Sports Grill",
+   "town": "Gallatin",
+   "address": null,
+   "site": null,
+   "url": "https://www.atly.com/united-states/tennessee/gallatin/best-bar",
+   "evidence": "aggregator bar listing, no happy-hour mention; unconfirmed address"
+  },
+  {
+   "name": "The Chop House",
+   "town": "Hendersonville",
+   "address": "200 N Anderson Ln, Hendersonville, TN 37075",
+   "site": null,
+   "url": "https://www.opentable.com/r/the-chop-house-hendersonville-reservations-hendersonville",
+   "evidence": "appears on OpenTable best-happy-hour page for Hendersonville; snippet gave no happy-hour detail, search snippet only"
+  },
+  {
+   "name": "Catch Land & Sea",
+   "town": "Hendersonville",
+   "address": "300 Indian Lake Blvd, Hendersonville, TN 37075",
+   "site": null,
+   "url": "https://streetsofindianlake.com/frequently-asked-questions/",
+   "evidence": "Streets of Indian Lake tenant; restaurant, bar not confirmed, no happy-hour mention seen"
+  },
+  {
+   "name": "Maru Iyagi Sushi & Grill",
+   "town": "Hendersonville",
+   "address": "300 Indian Lake Blvd, Hendersonville, TN 37075",
+   "site": null,
+   "url": "https://streetsofindianlake.com/frequently-asked-questions/",
+   "evidence": "Streets of Indian Lake tenant; sushi restaurant, bar not confirmed, no happy-hour mention seen"
+  }
+ ],
+ "executor_dedupe": "fix40 executor (dedupe_discovery.py): 16 leads checked against the four town lead files and every venue in venues.json; 16 accepted. "
+}
