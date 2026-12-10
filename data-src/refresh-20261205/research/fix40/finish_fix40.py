@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """fix40: the executor's fixes on research/geocoded-<zone>.json after geocode_v2zone.py (idempotent; re-run after a
 fresh geocode). Order: combine_fix40.py -> geocode_v2zone.py (each zone) -> this -> apply_google_hours.py -> merge.
-Usage: python3 finish_fix40.py <zone>
+Usage: python3 finish_fix40.py <zone> [<geocoded JSON>]
   - HOOD: every add's `hood` is the town its own address names (hood_zone.js townHoodFor: the city line, else a
     town-zone ZIP such as 37214 for Donelson & Opry Mills), else its researched neighborhood text. fix38's re-zone rule
     (tested: "every venue sits in the hood its address gives") puts the address's town first; the merge would otherwise
@@ -16,7 +16,8 @@ import json, os, subprocess, sys
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, '..')
 REPO = os.path.expanduser('~/Documents/hh-radar')
 zone = sys.argv[1]
-p = os.path.join(R, 'geocoded-%s.json' % zone); d = json.load(open(p))
+# Optional second argument: another geocoded file for the zone (the v2.12.1 addendum's geocoded-rutherford-b.json).
+p = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else os.path.join(R, 'geocoded-%s.json' % zone); d = json.load(open(p))
 CLOSED, NOT_CLOSED, TEMP, PTS = {}, {}, {}, {}
 cc = os.path.join(H, 'closure_calls_%s.py' % zone)
 if os.path.exists(cc):

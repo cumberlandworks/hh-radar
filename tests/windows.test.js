@@ -2225,7 +2225,7 @@ test('index.html (v1.20 C1/C7/C9/C11): subtitle, location controls, one verify b
   assert.ok(html.includes("var dayWord = function (d) { return d === state.now.dayOfWeek ? 'today' : DAY_FULL[d]; };"));
   assert.ok(html.includes('See the Day Grid'));
   // v1.22: no data change, so venues.json keeps ?v=1.21 (C7).
-  assert.ok(html.includes("var APP_VERSION = 'v2.12';") && html.includes("venues.json?v=2.12") && html.includes('logic.js?v=2.12'));
+  assert.ok(html.includes("var APP_VERSION = 'v2.12.1';") && html.includes("venues.json?v=2.12.1") && html.includes('logic.js?v=2.12.1'));
 });
 
 // ---- v1.21 C2 (fix20 review): the dead-hour line names the next HAPPY HOUR ----
@@ -2838,7 +2838,9 @@ test('v2.10: every venue sits in the hood its address gives (hood_zone.js rezone
   // v2.11 (fix39): Murfreesboro & Smyrna's zone run added 15 non-inKind venues (10 -> 25).
   // v2.12 (fix40): the last three town zones' runs added Mt. Juliet & Lebanon 3 (6 -> 9), Hendersonville & Gallatin 5
   // (4 -> 9) and Antioch, Hermitage & Donelson 6 (8 -> 14); Outer suburbs is unchanged.
-  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [25, 9, 9, 14, 2]);
+  // v2.12.1 (fix40 addendum, TJ "Yes, add them"): Jonathan's Grille Smyrna and Murfreesboro join Murfreesboro & Smyrna
+  // (25 -> 27); the chain's locations page lists both, and fix39's discovery had set Jonathan's aside as another town.
+  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [27, 9, 9, 14, 2]);
 });
 
 test('v2.12: all 11 research zones are done, so the "so far" note is gone in All (it lists done zones while any is left)', () => {

@@ -50,9 +50,10 @@ its coverage line, Surprise me, the empty state, the feedback context line) read
 inKind cards keep their badge and inKind button; non-inKind cards have neither, and their grid row's K column is
 blank. The footer's venue and window counts are the whole file.
 
-**Status** (v2.12, 2026-12-10): **all 11 research zones are done**: the 7 core zones and the four town zones (fix39
-ran Murfreesboro & Smyrna; fix40 ran the other three in one run), so the Day Grid's "so far" line is gone. 178
-non-inKind venues with a happy hour sit next to 180 inKind ones (358 venues, 428 windows in all). The December
+**Status** (v2.12.1, 2026-12-10): **all 11 research zones are done**: the 7 core zones and the four town zones (fix39
+ran Murfreesboro & Smyrna; fix40 ran the other three in one run, then added two Jonathan's Grille locations to
+Murfreesboro & Smyrna), so the Day Grid's "so far" line is gone. 180 non-inKind venues with a happy hour sit next to 180
+inKind ones (360 venues, 440 windows in all). The December
 re-check (fix37) re-opened every window's source, ran the closure check on every non-inKind venue and pulled inKind's
 roster again; the zone table below is as of v2.6.
 
@@ -69,7 +70,7 @@ were checked and have none, **7** have only a special or lunch window.
 | South | fix31 (v2.4) | 20 | 20 | 25 |
 | West | fix32 (v2.5) | 11 | 10 | 13 |
 | Franklin & Brentwood | fix33 (v2.6) | 33 | 33 | 40 |
-| Murfreesboro & Smyrna | fix39 (v2.11) | 15 | 15 | 17 |
+| Murfreesboro & Smyrna | fix39 (v2.11); 2 more in the fix40 addendum (v2.12.1) | 15 + 2 | 17 | 25 |
 | Mt. Juliet & Lebanon | fix40 (v2.12) | 3 | 3 | 6 |
 | Hendersonville & Gallatin | fix40 (v2.12) | 5 | 5 | 11 |
 | Antioch, Hermitage & Donelson | fix40 (v2.12) | 6 | 6 | 7 |

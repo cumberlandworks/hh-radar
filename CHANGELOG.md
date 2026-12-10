@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026-12-10 — v2.12.1: two Jonathan's Grille locations in Murfreesboro & Smyrna (fix40 addendum)
+
+TJ, on the fix40 report ("Should I add the Smyrna and Murfreesboro Jonathan's to that zone as a small addendum?"):
+"Yes, add them".
+
+- **Added: Jonathan's Grille Smyrna** (160 W Sam Ridley Pkwy, 37167) **and Jonathan's Grille Murfreesboro** (2911
+  Medical Center Pkwy, 37129), 12 windows (8 happy hour, 4 special; all med). The chain's locations page lists both, and
+  its one daily-specials page covers every Tennessee location; fix39's discovery had set Jonathan's aside as another
+  town. Same builder as fix40's three Jonathan's, so all five carry the same windows. ZIPs from each Google listing.
+- **Checks:** closure check (Smyrna open: the Times Free Press, 2026-10-23, calls it recently opened; Murfreesboro unclear
+  on the web, open on Google with no banner: pass). Nominatim: a house hit for Murfreesboro, a street-level hit for
+  Smyrna, both in their own towns. No empty deals, no unopened menus, midnight as 00:00.
+- **Spot check: 10 of 10 hits** (10 random of the 12 new windows, seed 401; both locations on the locations page, days,
+  times and prices as the specials page posts them).
+- **Merge:** `merge_v2zone.py --addendum --suffix b` on `venues-20261210-11-southeast.json` →
+  `venues-20261210-12-rutherford-b.json` (= venues.json) and `not-added-rutherford-b.md`. `coverage.v2_zones_done` is
+  unchanged; the coverage text's count is 180.
+- **Tests (274):** the per-zone count (rutherford 25 → 27) and the version pin. `logic.js` did not change.
+- **Images:** the og framing's Live now went 210 → 212 (both new locations run Tuesday's all-day happy hour), so
+  `og-preview.png` and the four LinkedIn shots were re-taken, as in fix40.
+- **Data:** 358 → 360 venues, 428 → 440 windows. `generated` stays 2026-12-10, and so does the sitemap lastmod.
+
 ## 2026-12-10 — BLOCK-hh-radar-fix40: wilson, sumner and southeast happy hours
 
 v2.12. The last three town zones in one run, under the v2zone block and its runbook, with the fix40 notes: Mt. Juliet &

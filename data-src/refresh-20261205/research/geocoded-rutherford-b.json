@@ -1,0 +1,631 @@
+{
+ "added": [
+  {
+   "name": "Jonathan's Grille Smyrna",
+   "city": "Smyrna",
+   "neighborhood": "Smyrna",
+   "address": "160 W Sam Ridley Parkway",
+   "zip": "37167",
+   "official_site": "https://www.jonathansgrille.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ]
+   },
+   "hours_confidence": "med",
+   "hours_source": "researched 2026-12-10 (med confidence): https://www.jonathansgrille.com/locations",
+   "hours_notes": "The site posts one set of hours for every location.",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide Tennessee pricing. Beers of the month are also 2-for-1 all day (not Tuesday).",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Smyrna at 160 W Sam Ridley Parkway (no ZIP; 37167 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$8 select appetizers",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide pricing, all locations.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Smyrna at 160 W Sam Ridley Parkway (no ZIP; 37167 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks until 10pm",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Buy 1 medium pizza, get 1 free",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Happy hour all day: from the 11:00 opening to 10pm as posted. Chain-wide Tennessee pricing.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Smyrna at 160 W Sam Ridley Parkway (no ZIP; 37167 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "16:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$8 select wine and martinis",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$8 chicken tacos, margherita flatbread, fried pickles or chicken quesadillas",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Ladies Night.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Smyrna at 160 W Sam Ridley Parkway (no ZIP; 37167 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half-price select bottles of wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Until 10pm, from the 11:00 opening.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Smyrna at 160 W Sam Ridley Parkway (no ZIP; 37167 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "22:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, all drafts and bottles",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls or margherita flatbread",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$8 12\" one-topping pizza",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Late Night Happy Hour, 10pm to close every day. Chain-wide Tennessee pricing for the beer.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Smyrna at 160 W Sam Ridley Parkway (no ZIP; 37167 from its Google listing). Undated pages, so med."
+    }
+   ],
+   "lead": "Jonathan's Grille Smyrna (executor addendum, from jonathansgrille.com)",
+   "lat": 35.9923882,
+   "lon": -86.5387226,
+   "geocode": {
+    "query": "160 W Sam Ridley Parkway",
+    "display_name": "Sam Ridley Parkway, Loafer's Corner, Smyrna, Rutherford County, Middle Tennessee, Tennessee, 37167, United States",
+    "osm_hood": null,
+    "point_hood": "Smyrna",
+    "addr_hood": "Smyrna",
+    "match": "ok"
+   },
+   "hood": "Smyrna"
+  },
+  {
+   "name": "Jonathan's Grille Murfreesboro",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "2911 Medical Center Pkwy",
+   "zip": "37129",
+   "official_site": "https://www.jonathansgrille.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ]
+   },
+   "hours_confidence": "med",
+   "hours_source": "researched 2026-12-10 (med confidence): https://www.jonathansgrille.com/locations",
+   "hours_notes": "The site posts one set of hours for every location.",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide Tennessee pricing. Beers of the month are also 2-for-1 all day (not Tuesday).",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Murfreesboro at 2911 Medical Center Pkwy (no ZIP; 37129 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$8 select appetizers",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide pricing, all locations.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Murfreesboro at 2911 Medical Center Pkwy (no ZIP; 37129 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks until 10pm",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Buy 1 medium pizza, get 1 free",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Happy hour all day: from the 11:00 opening to 10pm as posted. Chain-wide Tennessee pricing.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Murfreesboro at 2911 Medical Center Pkwy (no ZIP; 37129 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "16:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$8 select wine and martinis",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$8 chicken tacos, margherita flatbread, fried pickles or chicken quesadillas",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Ladies Night.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Murfreesboro at 2911 Medical Center Pkwy (no ZIP; 37129 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half-price select bottles of wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Until 10pm, from the 11:00 opening.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Murfreesboro at 2911 Medical Center Pkwy (no ZIP; 37129 from its Google listing). Undated pages, so med."
+    },
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "22:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beers, all drafts and bottles",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls or margherita flatbread",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$8 12\" one-topping pizza",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.jonathansgrille.com/daily-specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.jonathansgrille.com/locations",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Late Night Happy Hour, 10pm to close every day. Chain-wide Tennessee pricing for the beer.",
+     "research_notes": "fix40 executor: read jonathansgrille.com/daily-specials with curl (2026-12-10): one specials page for every location, drink deals marked '*TN LOCATIONS'. The locations page lists Murfreesboro at 2911 Medical Center Pkwy (no ZIP; 37129 from its Google listing). Undated pages, so med."
+    }
+   ],
+   "lead": "Jonathan's Grille Murfreesboro (executor addendum, from jonathansgrille.com)",
+   "lat": 35.8657904,
+   "lon": -86.4477731,
+   "geocode": {
+    "query": "2911 Medical Center Pkwy",
+    "display_name": "2911, Medical Center Parkway, Manson Park, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37129, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   },
+   "hood": "Murfreesboro"
+  }
+ ],
+ "not_added": []
+}

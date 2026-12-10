@@ -134,10 +134,8 @@ On the radar with a `temp_closed` range (open-ended; the card says "Temporarily 
   - Toot's daily specials on toots.com (e.g. $3 domestic bottles one weekday, $4 import bottles another) are not on the
     radar: the run took the happy hour only (brief step 6: specials only from the same source, not looked for).
 - fix40 (Mt. Juliet & Lebanon, Hendersonville & Gallatin, Antioch, Hermitage & Donelson, 2026-12-10):
-  - Jonathan's Grille Smyrna (160 W Sam Ridley Pkwy) and Murfreesboro (2911 Medical Center Pkwy): the chain's locations
-    page lists both, and its one specials page covers them, but they are in the rutherford zone fix39 ran (fix39's
-    discovery set Jonathan's aside as "other town"). Not added in fix40 (out of scope): an addendum or the next refresh
-    can add them with `fixes_common.jonathans`. Lebanon (100 Barton Village Blvd) is "COMING SOON!".
+  - Jonathan's Grille Smyrna (160 W Sam Ridley Pkwy) and Murfreesboro (2911 Medical Center Pkwy): **added in v2.12.1**
+    (the fix40 addendum, TJ "Yes, add them"). Lebanon (100 Barton Village Blvd) is "COMING SOON!": add it when it opens.
   - Jonathan's Grille (Franklin, `nv-jonathans-grille-7135`): its record (fix33, from `daily-specials-1`) has the late-night
     window as a special and Ladies Night as a note with no details; the page now says "LATE NIGHT HAPPY HOUR" and posts
     Ladies Night's $8 items. Re-check it against fix40's three locations next refresh.

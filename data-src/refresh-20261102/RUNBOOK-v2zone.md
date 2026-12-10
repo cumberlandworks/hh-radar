@@ -52,6 +52,19 @@ Each zone run reads this file next to the block. Newest first.
   whose towns gained happy hours. `coverage.v2_zones_done` is compared sorted: the merge's ORDER files east before north,
   `logic.js` V2_ZONE_KEYS north before east.
 - **og and LinkedIn after the last research zone:** re-taken from live with before copies (paste); see the fix40 report.
+  Render og from the local preview (the files that ship), commit it in the one push, then re-take it from live and
+  compare: fix40's live og was byte-identical, so no second push.
+- **Headless Chrome for the shot scripts** (`shots40.mjs`, `promo40.mjs`, `sofar-live40.mjs`, all on CDP port 9580):
+  start it with a window as wide as the og framing, or the og renders in the narrow layout (no chips, no map; fix40's
+  first try): `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --remote-debugging-port=9580
+  --user-data-dir=<scratchpad>/chrome-prof --window-size=1440,900 --no-first-run --no-default-browser-check about:blank`.
+  Serve the site copy from the scratchpad (`python3 -m http.server 8771 --bind 127.0.0.1`); stop both afterwards.
+- **An addendum to a done zone (fix40's v2.12.1, TJ "Yes, add them"):** build the records (`research/fix40/
+  addendum-rutherford/make_research_b.py`), geocode, `finish_fix40.py <zone> <geocoded file>`, then `merge_v2zone.py
+  <last venues file> <zone> <geocoded> --addendum --suffix b --out ../refresh-20261205/venues-<date>-<next NN>-<zone>-b.json`.
+  The next NN (12) keeps the file names in chain order; it writes `not-added-<zone>-b.md` and leaves the zone's own
+  not-added file alone. Run the closure check, the Google banner, the spot check (pool limited to the new ids:
+  `make_spotcheck_b.py`) and the tests as for a zone run; a patch version (v2.12.1).
 
 ## From fix38, made lasting in fix39 (2026-12-10, the first town zone)
 - **Town zones (rutherford 8, wilson 9, sumner 10, southeast 11):** `merge_v2zone.py` has them in `ORDER` and

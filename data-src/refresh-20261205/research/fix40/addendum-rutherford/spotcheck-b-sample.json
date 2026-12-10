@@ -1,0 +1,342 @@
+[
+ {
+  "key": "nv-jonathans-grille-murfreesboro-2911#0",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "name": "Jonathan's Grille Murfreesboro",
+  "address": "2911 Medical Center Pkwy, Murfreesboro, TN 37129",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT"
+  ],
+  "start": "15:00",
+  "end": "19:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "notes": "Chain-wide Tennessee pricing. Beers of the month are also 2-for-1 all day (not Tuesday).",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-smyrna-160#2",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-smyrna-160",
+  "name": "Jonathan's Grille Smyrna",
+  "address": "160 W Sam Ridley Parkway, Smyrna, TN 37167",
+  "window_index": 2,
+  "kind": "happy_hour",
+  "days": [
+   "TUE"
+  ],
+  "start": "11:00",
+  "end": "22:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks until 10pm",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Buy 1 medium pizza, get 1 free",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "notes": "Happy hour all day: from the 11:00 opening to 10pm as posted. Chain-wide Tennessee pricing.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-smyrna-160#5",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-smyrna-160",
+  "name": "Jonathan's Grille Smyrna",
+  "address": "160 W Sam Ridley Parkway, Smyrna, TN 37167",
+  "window_index": 5,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "22:00",
+  "end": "close",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, all drafts and bottles",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls or margherita flatbread",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 12\" one-topping pizza",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "notes": "Late Night Happy Hour, 10pm to close every day. Chain-wide Tennessee pricing for the beer.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-murfreesboro-2911#5",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "name": "Jonathan's Grille Murfreesboro",
+  "address": "2911 Medical Center Pkwy, Murfreesboro, TN 37129",
+  "window_index": 5,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "22:00",
+  "end": "close",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, all drafts and bottles",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "$8 spinach dip, queso, fried pickles, pepperoni pizza rolls or margherita flatbread",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 12\" one-topping pizza",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "notes": "Late Night Happy Hour, 10pm to close every day. Chain-wide Tennessee pricing for the beer.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-smyrna-160#4",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-smyrna-160",
+  "name": "Jonathan's Grille Smyrna",
+  "address": "160 W Sam Ridley Parkway, Smyrna, TN 37167",
+  "window_index": 4,
+  "kind": "special",
+  "days": [
+   "SUN"
+  ],
+  "start": "11:00",
+  "end": "22:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Half-price select bottles of wine",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "notes": "Until 10pm, from the 11:00 opening.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-murfreesboro-2911#2",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "name": "Jonathan's Grille Murfreesboro",
+  "address": "2911 Medical Center Pkwy, Murfreesboro, TN 37129",
+  "window_index": 2,
+  "kind": "happy_hour",
+  "days": [
+   "TUE"
+  ],
+  "start": "11:00",
+  "end": "22:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks until 10pm",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Buy 1 medium pizza, get 1 free",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "notes": "Happy hour all day: from the 11:00 opening to 10pm as posted. Chain-wide Tennessee pricing.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-murfreesboro-2911#3",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "name": "Jonathan's Grille Murfreesboro",
+  "address": "2911 Medical Center Pkwy, Murfreesboro, TN 37129",
+  "window_index": 3,
+  "kind": "special",
+  "days": [
+   "WED"
+  ],
+  "start": "16:00",
+  "end": "19:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$8 select wine and martinis",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 chicken tacos, margherita flatbread, fried pickles or chicken quesadillas",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "notes": "Ladies Night.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-smyrna-160#3",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-smyrna-160",
+  "name": "Jonathan's Grille Smyrna",
+  "address": "160 W Sam Ridley Parkway, Smyrna, TN 37167",
+  "window_index": 3,
+  "kind": "special",
+  "days": [
+   "WED"
+  ],
+  "start": "16:00",
+  "end": "19:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$8 select wine and martinis",
+    "price": 8
+   },
+   {
+    "type": "food",
+    "desc": "$8 chicken tacos, margherita flatbread, fried pickles or chicken quesadillas",
+    "price": 8
+   }
+  ],
+  "confidence": "med",
+  "notes": "Ladies Night.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-murfreesboro-2911#4",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "name": "Jonathan's Grille Murfreesboro",
+  "address": "2911 Medical Center Pkwy, Murfreesboro, TN 37129",
+  "window_index": 4,
+  "kind": "special",
+  "days": [
+   "SUN"
+  ],
+  "start": "11:00",
+  "end": "22:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "Half-price select bottles of wine",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "notes": "Until 10pm, from the 11:00 opening.",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ },
+ {
+  "key": "nv-jonathans-grille-smyrna-160#0",
+  "zone": "rutherford",
+  "id": "nv-jonathans-grille-smyrna-160",
+  "name": "Jonathan's Grille Smyrna",
+  "address": "160 W Sam Ridley Parkway, Smyrna, TN 37167",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT"
+  ],
+  "start": "15:00",
+  "end": "19:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beers, double-pour house wine and single-liquor drinks",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "notes": "Chain-wide Tennessee pricing. Beers of the month are also 2-for-1 all day (not Tuesday).",
+  "sources": [
+   "https://www.jonathansgrille.com/daily-specials",
+   "https://www.jonathansgrille.com/locations"
+  ]
+ }
+]
