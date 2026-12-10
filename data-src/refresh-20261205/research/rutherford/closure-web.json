@@ -1,0 +1,96 @@
+{
+  "Memories Bar & Grill": {
+    "status": "unclear",
+    "evidence": [],
+    "note": "Searched La Vergne closed 2026 and Waldron Rd; no closure news. Official site lists hours and a Dec 31 event with no year; no dated 2026 activity found."
+  },
+  "Champy's Famous Fried Chicken (Murfreesboro)": {
+    "status": "unclear",
+    "evidence": [],
+    "note": "No closure news for 1290 NW Broad St (only other chains/locations closed on NW Broad). Official location page lists hours, no 2026 date. A Boro Pulse piece dated 2026-05-07 only names Champy's as a landmark near the old Arby's."
+  },
+  "Parthenon Grille": {
+    "status": "unclear",
+    "evidence": [],
+    "note": "No closure news in DNJ/Pulse/WGNS results. MapQuest shows a bare 'Closed' tag (aggregator hint, undated); official site and Toast ordering page look live but carry no 2026 dates."
+  },
+  "Champy's Famous Fried Chicken (Smyrna)": {
+    "status": "open",
+    "evidence": [{"url": "https://champyschicken.com/locations/smyrna-tn", "date": "2026-08-12", "quote": "Smyrna brunch menu file dated 2026-08-12"}],
+    "note": "No closure news for 835 Isabella Ln; official page lists hours and brunch, no closure notice. Date comes from the menu file name only, so activity is modest."
+  },
+  "Drake's Murfreesboro": {
+    "status": "open",
+    "evidence": [{"url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/", "date": "2026-11", "quote": "Holiday gift card promotion (Nov 2026 upload)"}],
+    "note": "Only Drake's Indianapolis closed in 2026. Murfreesboro page shows Aug-Dec 2026 promo uploads (dated by image paths, not visible text), no closure notice."
+  },
+  "M.L. Rose Neighborhood Pub (Murfreesboro)": {
+    "status": "unclear",
+    "evidence": [],
+    "note": "Rutherford Source reports it opened 2025-11-24. No closure news; official page has no 2026 dates (store photo name hints at 'coming soon', likely a stale template)."
+  },
+  "Puckett's Grocery & Restaurant (Murfreesboro)": {
+    "status": "open",
+    "evidence": [{"url": "https://www.puckettsrestaurant.com/murfreesboro", "date": "2026-12-10", "quote": "Dec 11: Ashley Dawn; Dec 31: New Year's Eve"}],
+    "note": "Official page lists live music Dec 11 to Dec 31 2026 and Jan 1 2027; Nashville Parent dated 2026-06-09 says breakfast resumed on the Square. Closures found were Hendersonville and Cullman, not this location. MapQuest 'Closed' tag ignored."
+  },
+  "Boro Bourbon & Brews": {
+    "status": "open",
+    "evidence": [{"url": "https://www.bandsintown.com/e/107936540", "date": "2026-11-27", "quote": "Mark Anthony Ensemble at Boro Bourbon & Brews"}],
+    "note": "Search snippets show a Nov 27 2026 Bandsintown show and a Dec 4 2026 Happening Next show at this venue (Bandsintown page itself returned 403). Official site lists hours, no closure notice. MapQuest 'Closed' tag is an undated aggregator hint."
+  },
+  "Cedar Glade Brews": {
+    "status": "unclear",
+    "evidence": [],
+    "note": "No closure news (Mayday Brewery closure is a different venue). Official site has a 2026 copyright and a December 2026 calendar, but events widget is empty and the page has stale 2024 content; Rutherford Chamber listing stamped 2026-01-27. MapQuest 'Closed' tag undated."
+  },
+  "Firebirds Wood Fired Grill": {
+    "status": "unclear",
+    "evidence": [],
+    "note": "No closure reports for 2532 Medical Center Pkwy; no 2026-dated activity found (holiday feast pages are 2025 or older)."
+  },
+  "Red Robin Gourmet Burgers and Brews": {
+    "status": "unclear",
+    "evidence": [],
+    "note": "No closure news naming Murfreesboro; chain-wide closures reported but this site not named. Official page shows 'Open Today' (undated). MapQuest shows 'Closed' (aggregator hint)."
+  },
+  "Toot's West": {
+    "status": "open",
+    "evidence": [{"url": "https://toots.com/", "date": "2026-01-26", "quote": "We are closed Monday January 26th"}],
+    "note": "toots.com lists 2026 menus for all four locations and a Jan 26 2026 notice; no closure news for any Toot's."
+  },
+  "Toot's Broad Street": {
+    "status": "open",
+    "evidence": [{"url": "https://toots.com/", "date": "2026-01-26", "quote": "We are closed Monday January 26th"}],
+    "note": "Listed on toots.com with 2026 menu; no closure news."
+  },
+  "Toot's South": {
+    "status": "open",
+    "evidence": [{"url": "https://toots.com/", "date": "2026-01-26", "quote": "We are closed Monday January 26th"}],
+    "note": "Listed on toots.com with 2026 menu; no closure news."
+  },
+  "Toot's Smyrna": {
+    "status": "open",
+    "evidence": [{"url": "https://toots.com/", "date": "2026-01-26", "quote": "We are closed Monday January 26th"}],
+    "note": "Listed on toots.com with 2026 menu; no closure news."
+  },
+  "Cinco De Mayo Mexican Restaurant - Smyrna": {
+    "status": "unclear",
+    "evidence": [],
+    "note": "No closure news for 820 Expo Dr (the Smyrna closure found is Mi Camino Real, a different restaurant). Official site copyright 2015-24; MapQuest shows open, undated."
+  },
+  "The Boulevard Bar and Grill": {
+    "status": "open",
+    "evidence": [{"url": "https://ground.news/article/soccer-to-host-world-cup-final-watch-party-at-the-boulevard", "date": "2026-06-19", "quote": "watch party at The Boulevard Bar & Grille"}],
+    "note": "MTSU Athletics announced a July 19 2026 World Cup final watch party there. No closure news; official site blocked (403)."
+  },
+  "Party Fowl Murfreesboro": {
+    "status": "closed",
+    "evidence": [
+      {"url": "https://boropulse.com/?p=108689", "date": "2026-06-04", "quote": "former Party Fowl building at 127 SE Broad St."},
+      {"url": "https://www.partyfowl.com/locations", "date": "2026-12-10", "quote": "Murfreesboro is not listed"},
+      {"url": "https://www.wsmv.com/2026/11/19/party-fowls-donelson-location-permanently-close/", "date": "2026-11-18", "quote": "still has an operational location in East Nashville"}
+    ],
+    "note": "Supports researcher_said. Boro Pulse (2026-06-04) calls 127 SE Broad the 'former Party Fowl building' becoming a Melt n Dip; the Party Fowl locations page no longer lists Murfreesboro. Not a move: no new Murfreesboro address found. Caveat: the locations page and WSMV note are not Murfreesboro-specific and the chain is shrinking (page shows East Nashville and Donelson as closed too), but the Boro Pulse source is address-specific and dated."
+  }
+}

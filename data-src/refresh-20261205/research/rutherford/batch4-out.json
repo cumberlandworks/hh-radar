@@ -1,0 +1,255 @@
+{
+  "added": [
+    {
+      "lead": "Boro Bourbon & Brews",
+      "name": "Boro Bourbon & Brews",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "124 N Maple St",
+      "zip": "37130",
+      "official_site": "http://www.borobourbonandbrews.com/",
+      "status": "open",
+      "hours": {
+        "MON": [["15:00", "23:00"]],
+        "TUE": [["11:00", "23:00"]],
+        "WED": [["11:00", "23:00"]],
+        "THU": [["11:00", "23:00"]],
+        "FRI": [["11:00", "01:00"]],
+        "SAT": [["11:00", "01:00"]],
+        "SUN": [["11:00", "22:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): http://www.borobourbonandbrews.com/",
+      "windows": [
+        {
+          "days": ["TUE", "WED", "THU", "FRI"],
+          "start": "15:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "$2 off domestic bottles", "price": null},
+            {"type": "drink", "desc": "$2 off domestic drafts", "price": null},
+            {"type": "drink", "desc": "$2 off wine", "price": null},
+            {"type": "drink", "desc": "$2 off well liquor", "price": null},
+            {"type": "drink", "desc": "$2 off Bloody Marys", "price": null},
+            {"type": "drink", "desc": "$2 off mimosas", "price": null}
+          ],
+          "sources": [
+            {"url": "http://www.borobourbonandbrews.com/specials", "kind": "venue", "seen": "2026-12-10", "confirmed": null},
+            {"url": "http://www.borobourbonandbrews.com/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "posted_week": {"from": "2026-12-09", "to": "2026-12-15"},
+          "notes": "Deals from the venue's specials page for Dec 9-15; the home page says $2 off several appetizers too.",
+          "research_notes": "Specials page (week Dec 9-15) lists Tue/Wed/Thu/Fri 3-6 PM, $2 off domestic bottles, domestic drafts, wine, well liquor, Bloody Marys, mimosas. Home page: every weekday 3pm to 6pm, $2 off several appetizers, domestic beer, wine, Fireball shots, well liquor and more (no appetizer list given)."
+        },
+        {
+          "days": ["MON"],
+          "start": "16:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "$14.99 buckets", "price": 14.99},
+            {"type": "drink", "desc": "$5 well liquor", "price": 5},
+            {"type": "drink", "desc": "$5 wine", "price": 5},
+            {"type": "drink", "desc": "$3 Fireball", "price": 3},
+            {"type": "drink", "desc": "$4 domestic drafts", "price": 4}
+          ],
+          "sources": [
+            {"url": "http://www.borobourbonandbrews.com/specials", "kind": "venue", "seen": "2026-12-10", "confirmed": null},
+            {"url": "http://www.borobourbonandbrews.com/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "posted_week": {"from": "2026-12-09", "to": "2026-12-15"},
+          "notes": "Monday has its own 4-6 PM deals on the specials page.",
+          "research_notes": "Specials page for Dec 14 (Monday) says 4-6 PM with the deals listed; the home page says every weekday 3pm to 6pm. Used the specials page for Monday times and deals."
+        }
+      ]
+    },
+    {
+      "lead": "Cedar Glade Brews",
+      "name": "Cedar Glade Brews",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "906 Ridgely Road",
+      "zip": "37129",
+      "official_site": "https://www.cedargladebrews.com",
+      "status": "open",
+      "hours": {
+        "TUE": [["14:00", "21:00"]],
+        "WED": [["14:00", "21:00"]],
+        "THU": [["14:00", "21:00"]],
+        "FRI": [["14:00", "23:00"]],
+        "SAT": [["11:00", "23:00"]],
+        "SUN": [["11:00", "20:00"]]
+      },
+      "hours_confidence": "low",
+      "hours_source": "researched 2026-12-10 (low confidence): https://www.cedargladebrews.com",
+      "windows": [
+        {
+          "days": ["TUE", "WED", "THU"],
+          "start": "16:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "$2 off all CGB pints", "price": null}
+          ],
+          "sources": [
+            {"url": "https://www.cedargladebrews.com", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Site is not consistent: one section says half-priced CGB pints on Wed and Thu.",
+          "research_notes": "Own site (no update date): 'Weekly Hoppy Hour! $2 Off ALL CGB Pints! 4-6PM', 'Happy Hour on Tuesdays, Wednesdays and Thursdays 4-6pm'. A 'Half Priced CGB Pints' section says Wed and Thu 4-6pm; another calendar entry says $2 off all drafts. The site shows two conflicting hours lists (one has Tue closed, Wed/Thu open 4-9, Fri 4-11); used the list that matches the Tuesday happy hour (also matches Untappd's listing for 906 Ridgely Rd)."
+        }
+      ]
+    },
+    {
+      "lead": "Firebirds Wood Fired Grill",
+      "name": "Firebirds Wood Fired Grill",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "2532 Medical Center Pkwy",
+      "zip": "37129",
+      "official_site": "https://firebirdsrestaurants.com/murfreesboro",
+      "status": "open",
+      "hours": {
+        "MON": [["11:00", "22:00"]],
+        "TUE": [["11:00", "22:00"]],
+        "WED": [["11:00", "22:00"]],
+        "THU": [["11:00", "22:00"]],
+        "FRI": [["11:00", "23:00"]],
+        "SAT": [["10:00", "23:00"]],
+        "SUN": [["10:00", "22:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://firebirdsrestaurants.com/murfreesboro",
+      "windows": [
+        {
+          "days": ["MON", "TUE", "WED", "THU", "FRI"],
+          "start": "14:00",
+          "end": "18:00",
+          "area": "bar",
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "Double Black Diamond Martini $6.85", "price": 6.85},
+            {"type": "drink", "desc": "Lemonade Drop $6.15", "price": 6.15},
+            {"type": "drink", "desc": "Firebirds Perfect Margarita $7.10", "price": 7.10},
+            {"type": "drink", "desc": "Firebirds Perfect Margarita with Milagro Reposado $8.10", "price": 8.10},
+            {"type": "drink", "desc": "Siesta Sangria $6.95", "price": 6.95},
+            {"type": "drink", "desc": "Dirty Bird $7.25", "price": 7.25},
+            {"type": "drink", "desc": "Cherry Old Fashioned $6.85", "price": 6.85},
+            {"type": "drink", "desc": "Charred Orange Margarita $6.85", "price": 6.85},
+            {"type": "drink", "desc": "All draft beers half off", "price": null},
+            {"type": "drink", "desc": "Select glasses of wine half off", "price": null},
+            {"type": "food", "desc": "Prime Rib Sliders $9.60", "price": 9.60},
+            {"type": "food", "desc": "Crispy Cauliflower $6.10", "price": 6.10},
+            {"type": "food", "desc": "Roasted Garlic Parmesan Fries $6.10", "price": 6.10},
+            {"type": "food", "desc": "Chicken Chile Nachos $6.88", "price": 6.88},
+            {"type": "food", "desc": "Fired Up Shrimp $7.38", "price": 7.38},
+            {"type": "food", "desc": "Beef Sliders $7.13", "price": 7.13}
+          ],
+          "sources": [
+            {"url": "https://firebirdsrestaurants.com/murfreesboro/menu/happy-hour", "kind": "venue", "seen": "2026-12-10", "confirmed": null},
+            {"url": "https://firebirdsrestaurants.com/murfreesboro", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "high",
+          "notes": "FIREBAR and patio. Bar bites are for the FIREBAR and patio only.",
+          "research_notes": "This location's own happy-hour page: Monday through Friday 2PM-6PM in the FIREBAR and on the Patio, with the drink and shared-plate prices listed."
+        }
+      ]
+    },
+    {
+      "lead": "Red Robin",
+      "name": "Red Robin Gourmet Burgers and Brews",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "1986 Medical Center Pkwy",
+      "zip": "37129",
+      "official_site": "https://locations.redrobin.com/tn/murfreesboro/702/",
+      "status": "open",
+      "hours": {},
+      "hours_confidence": "low",
+      "hours_source": "none found 2026-12-10",
+      "windows": [
+        {
+          "days": ["MON", "TUE", "WED", "THU", "FRI"],
+          "start": "15:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [],
+          "sources": [
+            {"url": "https://locations.redrobin.com/tn/murfreesboro/702/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Deals not posted.",
+          "research_notes": "The location page (store 702) returned HTTP 403 to my fetch; its weekday 3-6pm happy hour ('Join us every weekday for Happy Hour from 3-6pm') and address 1986 Medical Center Pkwy, 37129 come from the page's text as returned by two web searches, so confidence is med. The www.redrobin.com Murfreesboro page fetched but shows no happy hour or hours. Red Robin's chain happy-hour pages (/happy-hour: Mon-Fri 3-6pm; /happy-hour-ca: Canada only) don't name Tennessee or all locations, so no chain prices were used. Hours not found."
+        }
+      ]
+    },
+    {
+      "lead": "Toots West",
+      "name": "Toot's West",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "4213 Franklin Rd",
+      "zip": "37128",
+      "official_site": "https://toots.com/",
+      "status": "open",
+      "hours": {
+        "MON": [["11:00", "23:00"]],
+        "TUE": [["11:00", "23:00"]],
+        "WED": [["11:00", "23:00"]],
+        "THU": [["11:00", "23:00"]],
+        "FRI": [["11:00", "00:00"]],
+        "SAT": [["11:00", "00:00"]],
+        "SUN": [["11:00", "23:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+      "windows": [
+        {
+          "days": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"],
+          "start": "20:00",
+          "end": "close",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "2 for 1 draft beer", "price": null},
+            {"type": "drink", "desc": "2 for 1 well drinks (one shot)", "price": null},
+            {"type": "drink", "desc": "2 for 1 daiquiris", "price": null},
+            {"type": "drink", "desc": "2 for 1 house wine (Peter Vella)", "price": null},
+            {"type": "drink", "desc": "2 for 1 on cocktails marked with the clock symbol on the menu", "price": null},
+            {"type": "food", "desc": "$10.00 Tri-cycle Samplers from 8 till close", "price": 10}
+          ],
+          "sources": [
+            {"url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "low",
+          "notes": "Deals from the venue's 2025 drink menu, still linked from its site. Every night, 8PM to close; no liquor and wine discount after 10pm.",
+          "research_notes": "Read the drink-menu PDF (page 1): 'Happy Hour 8PM to close every night! No liquor & wine discount after 10pm'. The 2026 West menu PDF (07/2026) shows no happy hour, and the toots.com Happy Hour and Daily Specials links go nowhere. Boropulse roundup also lists the 8pm 2-for-1. Hours from the toots.com Toot's West block (Sun-Thu 11am-11pm, Fri-Sat 11am-12am)."
+        }
+      ]
+    }
+  ],
+  "not_added": [
+    {"lead": "Miller's Ale House", "reason": "no happy hour found", "url": "https://millersalehouse.com/locations/murfreesboro/", "note": "Murfreesboro location page (1714 Old Fort Parkway, 37129; open daily 11:00-01:00) shows all-day beer specials but no happy hour days or times; the chain specials and bar pages name no happy hour."},
+    {"lead": "The Boulevard Bar and Grill", "reason": "guide not confirmed in 2026", "url": "https://boropulse.com/?p=58843", "note": "Venue site boulevardmurfreesboro.com returned 403 to fetch. Only guide with times is a Boropulse post from Dec 14, 2017 (Mon-Fri 3-6, 2-for-1 drafts); restaurantji/Frankiapp (updated Aug 2026) list happy hour as an amenity with no times."},
+    {"lead": "Cinco De Mayo Mexican Restaurant - Smyrna", "reason": "no happy hour found", "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/", "note": "HAND-OFF (image menu): Smyrna (820 Expo Drive, 37167) lists a Daily Happy Hour link to https://www.cincodemayomexicanrestaurant.com/drink-specials-low/ whose content is an image ('Drink Specials #1') I could not read; the other candidate is https://www.cincodemayomexicanrestaurant.com/drink-specials-high/ (image 'Drink Specials #2'). Site hours Mon-Thu 11-22, Fri 11-23, Sat 11-22:30, Sun 11-22."}
+  ]
+}

@@ -17,6 +17,9 @@ radar), the Prime + Proper, answer. and Miel hours mismatches (see "Settled in f
 | Germantown Pub | north | nv-germantown-pub-708 | 0–1 | Dec 8–14, 2026; no Thursday happy hour that week |
 | Streetcar Taps and Garden (Germantown) | north | nv-streetcar-taps-and-garden-germantown-1325 | 0 | Dated days Dec 8–11 and Dec 14, 3–6pm; deals still from Nashville Guru |
 | Pearl Diver (new in fix37) | east | ik-20004 | 0–1 | Dec 8–14, 2026; its specials page is a weekly schedule like Germantown Pub's. Wing Wednesday is listed again, so it recurs |
+| Memories Bar & Grill (new in fix39) | rutherford | nv-memories-bar-and-grill-574 | 0–1 | Dec 10–16, 2026 (the venue's Specials page); happy hour 3–7 daily, no prices; Tuesday wings |
+| Boro Bourbon & Brews (new in fix39) | rutherford | nv-boro-bourbon-and-brews-124 | 0–1 | Dec 9–15, 2026 (the venue's specials page); Monday has its own 4–6 deals |
+| Parthenon Grille (new in fix39) | rutherford | nv-parthenon-grille-1962 | 0–1 | Oct 18–24, 2026: the specials page still shows only Sunday Oct 18 (happy hour, $7 appetizers after 3pm) and Wednesday Oct 21; already past when added, so the badge shows |
 
 ## Pre-2026 menus
 
@@ -24,6 +27,8 @@ radar), the Prime + Proper, answer. and Miel hours mismatches (see "Settled in f
 |---|---|---|---|---|
 | Lyra | east | nv-lyra-935 | 0 | Prices from the Spring 2025 happy-hour PDF (`Happy-Hour-Spring-2025.pdf`), still the only menu the site links (2026-12-08). Food $8/$6/$4, drinks $7 cocktails and drafts, $6 wine. `low` |
 | answer. | west | nv-answer-132 | 0 | The "HH Menu 2020 to Print" PDF (modified 2025-03-04), still the only one linked (2026-12-08); it matches the window |
+| Toot's West, Broad Street, South, Smyrna (new in fix39) | rutherford | nv-toots-west-4213, nv-toots-broad-street-860, nv-toots-south-2992, nv-toots-smyrna-301 | 0 | `Toots-Drink-Menu-2025.pdf` (40th anniversary, 1985–2025), toots.com's one drink menu: "Happy Hour 8PM to close every night", 2-for-1. The 2026 location menus (0826) are food menus. `low` |
+| Cinco De Mayo Mexican Restaurant (Smyrna) (new in fix39) | rutherford | nv-cinco-de-mayo-mexican-restaurant-smyrna-820 | 0–4 | The "Drink Specials #1" flyer image (uploaded 2024/05) that Smyrna's "Daily Happy Hour" link opens. A second version (#2, higher prices) also exists on the site. `low` |
 
 ## Hours mismatch
 
@@ -33,6 +38,7 @@ radar), the Prime + Proper, answer. and Miel hours mismatches (see "Settled in f
 | Brugada Kitchen & Bar | downtown | ik-9475 | Mon–Thu 4–6, Fri–Sat 3–5, Sun 4–6 (Google's "Happy hours" rows, re-read 2026-12-08) | The venue's site: Mon–Thu 4:30–9pm; Google: Mon–Thu 4–10pm | Kept as TJ ruled in v2.7.2 (hours stay the venue's; the card's heads-up line stays). The venue's site still doesn't mention a happy hour |
 | Philippe Chow (new in fix37) | gulch | ik-9357 | Daily 4:30–6pm at the bar (the venue's menu page, Dec 2026) | 5pm daily (Google listing, checked 2026-10-25) | New: re-check the opening time; the bar likely opens before the dining room |
 | Silo (new in fix37) | gulch | nv-silo-920 | Daily 10–11pm (the homepage flyer image) | The site's text: 6:30am–10pm most nights (Google: to 11pm Thu–Sat) | New: `low` with that reason |
+| Parthenon Grille (new in fix39) | rutherford | nv-parthenon-grille-1962 | SUN 15:00–21:00 (the specials page, Oct 18 post) | The venue's home page: Sunday 10am–8pm | New: the window keeps the posted 9pm with a note; re-check with the week post |
 
 ### Settled in fix37
 - Prime + Proper: the venue's site says "Bar opens at 4pm daily", and Google lists happy hours daily from 4pm. Hours now
@@ -113,3 +119,15 @@ On the radar with a `temp_closed` range (open-ended; the card says "Temporarily 
   (opened May 2025). Nothing to change.
 - Guide-only windows: 44 left after fix37 switched 20 to a venue source (24 non-inKind, 20 inKind; fix34 #18 counted
   about 35 and 20).
+- fix39 (Murfreesboro & Smyrna, 2026-12-10):
+  - Hank's Honky Tonk (not added): times only in The Murfreesboro Pulse's round-up published 2026-06-04, with no confirmed
+    mark (brief step 3, strict reading). If TJ counts a 2026 publish date as confirmed, it is two low windows (Mon–Tue 3–6,
+    Wed–Sun 2–6, no deals) in `research/rutherford/batch1-out.json`.
+  - Red Robin Murfreesboro (not added): its location page is Forbidden to every tool, Chrome included; search extracts of it
+    say "every weekday for Happy Hour from 3-6pm". Re-try the page next refresh.
+  - Cedar Glade Brews (`nv-cedar-glade-brews-906`): the site says both "$2 off all CGB pints, Tue–Thu 4–6" and "half priced
+    CGB pints Wed and Thu 4–6"; the window has the first. Google's listing has a "Happy hours 4–6 PM" row. Med.
+  - The Boulevard Bar and Grill (not added): its weekend poster's alt text is "Happy Hour promotional poster", but the
+    poster is champagne and bloody marys until 2pm and domestic bottles all day, Saturday and Sunday. No times posted.
+  - Toot's daily specials on toots.com (e.g. $3 domestic bottles one weekday, $4 import bottles another) are not on the
+    radar: the run took the happy hour only (brief step 6: specials only from the same source, not looked for).

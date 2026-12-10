@@ -1,9 +1,9 @@
 {
  "schema_version": 2,
- "generated": "2026-12-08",
+ "generated": "2026-12-10",
  "generator": "merge_v2zone.py (hh-radar v2 zone runs, refresh-20261102)",
  "coverage": {
-  "text": "180 inKind partners in the Nashville metro per inKind map API 2026-12-08; every venue re-researched 2026-10-23; 615chuTNey dropped (permanently closed) | v2: 149 non-inKind venues with a happy hour, trust-bar checked, in Downtown, Gulch & Midtown, East, Germantown & North, South, West, Franklin & Brentwood (zone runs from 2026-11-03) | fix37 (2026-12-08): every window's source re-opened, closure check on every non-inKind venue",
+  "text": "180 inKind partners in the Nashville metro per inKind map API 2026-12-08; every venue re-researched 2026-10-23; 615chuTNey dropped (permanently closed) | v2: 164 non-inKind venues with a happy hour, trust-bar checked, in Downtown, Gulch & Midtown, East, Germantown & North, South, West, Franklin & Brentwood, Murfreesboro & Smyrna (zone runs from 2026-11-03) | fix37 (2026-12-08): every window's source re-opened, closure check on every non-inKind venue",
   "v2_zones_done": [
    "downtown",
    "gulch",
@@ -11,7 +11,8 @@
    "north",
    "south",
    "west",
-   "franklin"
+   "franklin",
+   "rutherford"
   ]
  },
  "venues": [
@@ -1783,6 +1784,100 @@
    ],
    "verified_no_hh": false,
    "checked": "2026-12-08"
+  },
+  {
+   "id": "ik-22072",
+   "inkind_id": 22072,
+   "name": "AVO",
+   "city": "Nashville",
+   "neighborhood": "Sylvan Park/The Nations",
+   "hood": "West End",
+   "zone": "gulch",
+   "address": "4 City Blvd #104",
+   "zip": "37209",
+   "lat": 36.152632,
+   "lon": -86.820117,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://avofoiav.inkind.com/",
+   "official_site": "https://www.eatavo.com/",
+   "status": "open",
+   "hours": {
+    "TUE": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:30",
+      "20:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:30",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.eatavo.com/",
+   "hours_confidence": "med",
+   "hours_notes": "Site footer says 11am-9pm Tue-Sat and 11am-8pm Sun; Pearl also says 11-9. Brunch Sat/Sun 11am-3pm. A Toast snippet showed a Tuesday split service (11-2, 4:30-9), unconfirmed.",
+   "windows": [
+    {
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://www.eatavo.com/",
+       "kind": "venue",
+       "seen": "2026-12-08",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-08",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Deals not posted.",
+     "research_notes": "Venue home page (undated, shows Fall/Winter hours) lists happy hour Tue-Fri 3-6pm; no deals posted on the home page or on https://www.eatavo.com/menu (menu shows only brunch cocktails). Home page lists Tue-Sat 11:30am-8:30pm and Sun 11:30am-8pm, Mon closed; its footer shows different hours (Tue-Sat 11-9, Sun 11-8). StyleBlueprint guide is undated so it does not fill deals. Closure search found no closure report; a May 2026 event listing shows it operating."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-08",
+   "disagreements": [
+    "Hours: homepage hours block 11:30-20:30 vs footer/Pearl 11:00-21:00."
+   ],
+   "notes": "Listed as non-inKind venue nv-avo-4 until 2026-12-08, when it joined inKind; its windows, hours and point carry over. Happy hour deals unknown; call (615) 329-2377 or annie@eatavo.com.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
   },
   {
    "id": "ik-12961",
@@ -4623,6 +4718,196 @@
    "checked": "2026-12-08"
   },
   {
+   "id": "nv-boro-bourbon-and-brews-124",
+   "name": "Boro Bourbon & Brews",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "124 N Maple St",
+   "zip": "37130",
+   "lat": 35.8469826,
+   "lon": -86.3923767,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "http://www.borobourbonandbrews.com/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): http://www.borobourbonandbrews.com/",
+   "windows": [
+    {
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off domestic bottles",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off domestic drafts",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off wine",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off well liquor",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off Bloody Marys",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off mimosas",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "http://www.borobourbonandbrews.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "http://www.borobourbonandbrews.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Deals from the venue's specials page for Dec 9-15; the home page says $2 off several appetizers too.",
+     "research_notes": "Specials page (week Dec 9-15) lists Tue/Wed/Thu/Fri 3-6 PM, $2 off domestic bottles, domestic drafts, wine, well liquor, Bloody Marys, mimosas. Home page: every weekday 3pm to 6pm, $2 off several appetizers, domestic beer, wine, Fireball shots, well liquor and more (no appetizer list given).",
+     "posted_week": {
+      "from": "2026-12-09",
+      "to": "2026-12-15"
+     }
+    },
+    {
+     "days": [
+      "MON"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$14.99 buckets",
+       "price": 14.99
+      },
+      {
+       "type": "drink",
+       "desc": "$5 well liquor",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$5 wine",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Fireball",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 domestic drafts",
+       "price": 4
+      }
+     ],
+     "sources": [
+      {
+       "url": "http://www.borobourbonandbrews.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "http://www.borobourbonandbrews.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Monday has its own 4-6 PM deals on the specials page.",
+     "research_notes": "Specials page for Dec 14 (Monday) says 4-6 PM with the deals listed; the home page says every weekday 3pm to 6pm. Used the specials page for Monday times and deals.",
+     "posted_week": {
+      "from": "2026-12-09",
+      "to": "2026-12-15"
+     }
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
    "id": "nv-bottle-cap-2403",
    "name": "Bottle Cap",
    "city": "Nashville",
@@ -6340,6 +6625,281 @@
    "checked": "2026-12-08"
   },
   {
+   "id": "nv-cedar-glade-brews-906",
+   "name": "Cedar Glade Brews",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "906 Ridgely Road",
+   "zip": "37129",
+   "lat": 35.851519,
+   "lon": -86.402215,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://www.cedargladebrews.com",
+   "status": "open",
+   "hours": {
+    "TUE": [
+     [
+      "14:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "14:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "14:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "14:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_confidence": "med",
+   "hours_source": "researched 2026-12-10 (low confidence): https://www.cedargladebrews.com",
+   "hours_notes": "The site shows two hours lists; this one matches Google's listing (Chrome, 2026-12-10).",
+   "windows": [
+    {
+     "days": [
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off all CGB pints",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cedargladebrews.com",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Site is not consistent: one section says half-priced CGB pints on Wed and Thu.",
+     "research_notes": "Own site (no update date): 'Weekly Hoppy Hour! $2 Off ALL CGB Pints! 4-6PM', 'Happy Hour on Tuesdays, Wednesdays and Thursdays 4-6pm'. A 'Half Priced CGB Pints' section says Wed and Thu 4-6pm; another calendar entry says $2 off all drafts. The site shows two conflicting hours lists (one has Tue closed, Wed/Thu open 4-9, Fri 4-11); used the list that matches the Tuesday happy hour (also matches Untappd's listing for 906 Ridgely Rd)."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "nv-champys-murfreesboro-1290",
+   "name": "Champy's Murfreesboro",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "1290 NW Broad St",
+   "zip": "37129",
+   "lat": 35.8632163,
+   "lon": -86.408088,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://champyschicken.com/locations/murfreesboro-tn",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://champyschicken.com/locations/murfreesboro-tn",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://champyschicken.com/locations/murfreesboro-tn",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Deals not posted. The venue says to ask your server about beer and drink specials.",
+     "research_notes": "This location's own page lists Happy Hour Monday-Friday 3pm-6pm and 'Ask your server about beer and drink specials!' with no prices. The Murfreesboro Pulse guide (published 2026-06-04, no confirmed mark) mentions 2-for-1 on most drinks; not used because the guide does not mark it confirmed."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "nv-champys-smyrna-835",
+   "name": "Champy's Smyrna",
+   "city": "Smyrna",
+   "neighborhood": "Smyrna",
+   "hood": "Smyrna",
+   "zone": "rutherford",
+   "address": "835 Isabella Lane",
+   "zip": "37167",
+   "lat": 35.9807221,
+   "lon": -86.5533641,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://champyschicken.com/locations/smyrna-tn",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://champyschicken.com/locations/smyrna-tn",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://champyschicken.com/locations/smyrna-tn",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Deals not posted.",
+     "research_notes": "Smyrna location page (835 Isabella Lane) says 'Happy Hour Mon-Fri 3pm-6pm' and 'Ask your server about beer and drink specials!' with no specific deals. Atly (undated, no confirmed date) mentions 2-for-1 beers Tuesdays, not used because the guide has no 2026 confirmed date."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
    "id": "nv-char-3988",
    "name": "Char",
    "city": "Nashville",
@@ -6493,6 +7053,68 @@
    ],
    "verified_no_hh": false,
    "checked": "2026-12-08"
+  },
+  {
+   "id": "ik-23266",
+   "inkind_id": 23266,
+   "name": "Charmers",
+   "city": "Nashville",
+   "neighborhood": "Germantown",
+   "hood": "Germantown",
+   "zone": "north",
+   "address": "1316 Adams St Ste 25",
+   "zip": "37208",
+   "lat": 36.1804318,
+   "lon": -86.7835428,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://charmers.inkind.com/",
+   "official_site": "https://charmersnashville.com/",
+   "status": "open",
+   "hours": {
+    "WED": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google listing 'Charmers' at 1316 Adams St Ste. 25. Mon and Tue closed. Google shows no website; charmersnashville.com is a 'Launching Soon' placeholder with no menu or happy hour.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [
+    "Sunday: Guru 17:00-00:00 vs Pearl 13:00-21:00."
+   ],
+   "notes": "Bar with no happy hour on either aggregator, but the venue's own site is a placeholder, so I left windows null rather than call it verified none. Operating status is inferred from a November 2026 Pearl page, not a venue source. Chrome 2026-12-08: the site (https://charmersnashville.com/) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
   },
   {
    "id": "ik-20518",
@@ -6978,6 +7600,250 @@
    ],
    "verified_no_hh": false,
    "checked": "2026-12-08"
+  },
+  {
+   "id": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820",
+   "name": "Cinco De Mayo Mexican Restaurant (Smyrna)",
+   "city": "Smyrna",
+   "neighborhood": "Smyrna",
+   "hood": "Smyrna",
+   "zone": "rutherford",
+   "address": "820 Expo Dr",
+   "zip": "37167",
+   "lat": 35.9736823,
+   "lon": -86.5750009,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://www.cincodemayomexicanrestaurant.com/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.cincodemayomexicanrestaurant.com/",
+   "hours_notes": "The site's one hours table for all locations; Google's listing for 820 Expo Dr agrees.",
+   "windows": [
+    {
+     "days": [
+      "FRI"
+     ],
+     "start": "20:00",
+     "end": "22:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$4.99 regular margaritas",
+       "price": 4.99
+      },
+      {
+       "type": "drink",
+       "desc": "$3.99 16 oz draft beers",
+       "price": 3.99
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Friday after 8pm, until 10pm. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    },
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$3.99 regular margaritas",
+       "price": 3.99
+      },
+      {
+       "type": "drink",
+       "desc": "$14.99 pitcher of regular margaritas",
+       "price": 14.99
+      },
+      {
+       "type": "drink",
+       "desc": "$4.99 32 oz domestic drafts",
+       "price": 4.99
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2.50 bottled beer",
+       "price": 2.5
+      },
+      {
+       "type": "drink",
+       "desc": "$3.99 well tequila",
+       "price": 3.99
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 regular margaritas for ladies",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    },
+    {
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$10.99 beer pitchers",
+       "price": 10.99
+      },
+      {
+       "type": "drink",
+       "desc": "$4.50 well drinks",
+       "price": 4.5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    },
+    {
+     "days": [
+      "SAT"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$16.99 pitcher of regular margaritas",
+       "price": 16.99
+      },
+      {
+       "type": "drink",
+       "desc": "$3.99 glass of sangria",
+       "price": 3.99
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
   },
   {
    "id": "ik-3389",
@@ -9512,6 +10378,268 @@
    ],
    "verified_no_hh": false,
    "checked": "2026-12-08"
+  },
+  {
+   "id": "nv-drakes-murfreesboro-2614",
+   "name": "Drake's Murfreesboro",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "2614 Roby Corlew Lane",
+   "zip": "37129",
+   "lat": 35.86138,
+   "lon": -86.4412708,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "17:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 O.G. Mini Burger (limit 10)",
+       "price": 2
+      },
+      {
+       "type": "food",
+       "desc": "$6 small BLT tots",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$6 small fried pickles",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$10 Sushi & Sapporo: 16 oz Sapporo and a California roll",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tailgate Burger with fries",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$10 Pints & Bites: 16 oz All American Lager and boneless bites",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$2 Busch Light",
+       "price": 2
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Drake's All American Lager, 16 oz",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 house wine",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Pixy Stix Martini",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Old Fashioned",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$8 Espresso Martini",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Half-price bottled wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://drakescomeplay.com/event/happy-hour-6/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide pricing at participating locations; the page names Murfreesboro.",
+     "research_notes": "Location page (2614 Roby Corlew Ln): 'Happy Hour ... Available Mon-Fri 2pm-5pm & 9pm-close'. fix39: the executor read the happy-hour page on the Mac: 'Available at participating locations listed below', one deal list for 'Mon-fri 2pm-5pm & 9pm-close', locations Murfreesboro TN, Cookeville TN and two in Kentucky. Undated pages, so med."
+    },
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "21:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 O.G. Mini Burger (limit 10)",
+       "price": 2
+      },
+      {
+       "type": "food",
+       "desc": "$6 small BLT tots",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$6 small fried pickles",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$10 Sushi & Sapporo: 16 oz Sapporo and a California roll",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tailgate Burger with fries",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$10 Pints & Bites: 16 oz All American Lager and boneless bites",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$2 Busch Light",
+       "price": 2
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Drake's All American Lager, 16 oz",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 house wine",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Pixy Stix Martini",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Old Fashioned",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$8 Espresso Martini",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Half-price bottled wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://drakescomeplay.com/event/happy-hour-6/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide pricing at participating locations; the page names Murfreesboro.",
+     "research_notes": "Location page (2614 Roby Corlew Ln): 'Happy Hour ... Available Mon-Fri 2pm-5pm & 9pm-close'. fix39: the executor read the happy-hour page on the Mac: 'Available at participating locations listed below', one deal list for 'Mon-fri 2pm-5pm & 9pm-close', locations Murfreesboro TN, Cookeville TN and two in Kentucky. Undated pages, so med."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
   },
   {
    "id": "nv-dukes-1000",
@@ -12112,6 +13240,186 @@
    "checked": "2026-12-08"
   },
   {
+   "id": "nv-firebirds-wood-fired-grill-2532",
+   "name": "Firebirds Wood Fired Grill",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "2532 Medical Center Pkwy",
+   "zip": "37129",
+   "lat": 35.8593111,
+   "lon": -86.4415701,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://firebirdsrestaurants.com/murfreesboro",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://firebirdsrestaurants.com/murfreesboro",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "area": "bar",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Double Black Diamond Martini $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "Lemonade Drop $6.15",
+       "price": 6.15
+      },
+      {
+       "type": "drink",
+       "desc": "Firebirds Perfect Margarita $7.10",
+       "price": 7.1
+      },
+      {
+       "type": "drink",
+       "desc": "Firebirds Perfect Margarita with Milagro Reposado $8.10",
+       "price": 8.1
+      },
+      {
+       "type": "drink",
+       "desc": "Siesta Sangria $6.95",
+       "price": 6.95
+      },
+      {
+       "type": "drink",
+       "desc": "Dirty Bird $7.25",
+       "price": 7.25
+      },
+      {
+       "type": "drink",
+       "desc": "Cherry Old Fashioned $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "Charred Orange Margarita $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "All draft beers half off",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Select glasses of wine half off",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Prime Rib Sliders $9.60",
+       "price": 9.6
+      },
+      {
+       "type": "food",
+       "desc": "Crispy Cauliflower $6.10",
+       "price": 6.1
+      },
+      {
+       "type": "food",
+       "desc": "Roasted Garlic Parmesan Fries $6.10",
+       "price": 6.1
+      },
+      {
+       "type": "food",
+       "desc": "Chicken Chile Nachos $6.88",
+       "price": 6.88
+      },
+      {
+       "type": "food",
+       "desc": "Fired Up Shrimp $7.38",
+       "price": 7.38
+      },
+      {
+       "type": "food",
+       "desc": "Beef Sliders $7.13",
+       "price": 7.13
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://firebirdsrestaurants.com/murfreesboro/menu/happy-hour",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://firebirdsrestaurants.com/murfreesboro",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "FIREBAR and patio. Bar bites are for the FIREBAR and patio only.",
+     "research_notes": "This location's own happy-hour page: Monday through Friday 2PM-6PM in the FIREBAR and on the Patio, with the drink and shared-plate prices listed."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
    "id": "ik-20756",
    "inkind_id": 20756,
    "name": "Fishmonger - Neuhoff",
@@ -13836,6 +15144,78 @@
    ],
    "verified_no_hh": false,
    "checked": "2026-11-04"
+  },
+  {
+   "id": "ik-22248",
+   "inkind_id": 22248,
+   "name": "Grain and Berry - Nashville",
+   "city": "Nashville",
+   "neighborhood": "Hillsboro Village & Belmont",
+   "hood": "Hillsboro Village & Belmont",
+   "zone": "gulch",
+   "address": "1806 20th Ave S",
+   "zip": "37212",
+   "lat": 36.1363584,
+   "lon": -86.7994138,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://grain-and-berry-nashville.inkind.com/",
+   "official_site": "https://grainandberry.com/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google shows 7 AM-8 PM all seven days. The brand site location page says 'Open til 8:00 PM' in its header but also 'open daily from 7:00 AM to 9:00 PM' in body copy. No happy hour or lunch special on the location or smoothies menu pages.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Acai/bowl shop; no happy hour surfaced but not conclusively checked, so windows is null. Last search quota exhausted before a second pass. Chrome 2026-12-08: the site (https://grainandberry.com/menu/smoothies/) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
   },
   {
    "id": "ik-11135",
@@ -19187,6 +20567,146 @@
    "checked": "2026-12-08"
   },
   {
+   "id": "nv-m-l-rose-neighborhood-pub-murfreesboro-2108",
+   "name": "M.L. Rose Neighborhood Pub (Murfreesboro)",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "2108 Medical Center Pkwy",
+   "zip": "37129",
+   "lat": 35.8577687,
+   "lon": -86.4308791,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://mlrose.com/murfreesboro/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://mlrose.com/murfreesboro/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beer, wine, and wells",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price classic cheeseburgers (no modifications)",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price chicken tenders",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/murfreesboro/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://mlrose.com/specials/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Called Neighbor Hour. Deals are from the chain's specials page, which is not tied to one location.",
+     "research_notes": "Murfreesboro page gives Mon-Wed 3-6pm; deals from mlrose.com/specials (not location-specific, undated). Rutherford Source opening article (Nov 2025) agrees: two-for-one drinks, cheeseburgers, chicken tenders."
+    },
+    {
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 on select drinks, all day",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/murfreesboro/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "All day: from the 11:00 opening.",
+     "research_notes": "Listed on the Murfreesboro page as Thursdays all day."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
    "id": "nv-m-l-rose-neighborhood-pub-melrose-2535",
    "name": "M.L. Rose Neighborhood Pub - Melrose",
    "city": "Nashville",
@@ -20532,6 +22052,136 @@
    ],
    "verified_no_hh": false,
    "checked": "2026-12-08"
+  },
+  {
+   "id": "nv-memories-bar-and-grill-574",
+   "name": "Memories Bar & Grill",
+   "city": "La Vergne",
+   "neighborhood": "La Vergne",
+   "hood": "La Vergne",
+   "zone": "rutherford",
+   "address": "574 Waldron Rd",
+   "zip": "37086",
+   "lat": 35.9909571,
+   "lon": -86.5973764,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://memoriesbargrill.com",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://memoriesbargrill.com",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://memoriesbargrill.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Deals not posted.",
+     "research_notes": "Venue's own Specials page (dated Dec 10-16) lists Happy Hour 3-7 PM every day, with no happy-hour prices. The page also lists $5 shot/drink specials 11 AM-12 PM (Dec 11 Tito's $5 11 AM-1 AM) which are not happy-hour. The drink menu page says it is being updated and shows no deals. Facebook/Instagram not used. atly.com guide page shows no happy hour and no date.",
+     "posted_week": {
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
+    },
+    {
+     "days": [
+      "TUE"
+     ],
+     "start": "17:00",
+     "end": "21:00",
+     "kind": "special",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Wings Night: 10 wings for $7.50",
+       "price": 7.5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://memoriesbargrill.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Wings Night, Tuesday 5-9 PM.",
+     "research_notes": "Venue Specials page, week of Dec 10-16. Venue home page says food specials Tue/Wed/Thu nights.",
+     "posted_week": {
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
   },
   {
    "id": "nv-mere-bulles-5201",
@@ -23004,6 +24654,78 @@
    "lunch_checked": true
   },
   {
+   "id": "ik-20892",
+   "inkind_id": 20892,
+   "name": "Noodles & Company - Cool Springs",
+   "city": "Franklin",
+   "neighborhood": "Franklin/Cool Springs",
+   "hood": "Franklin/Cool Springs",
+   "zone": "franklin",
+   "address": "995 Meridian Blvd, Suite 104",
+   "zip": "37067",
+   "lat": 35.9507819,
+   "lon": -86.8076519,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://rivercityrestaurantgroupffiaw.inkind.com/",
+   "official_site": "https://locations.noodles.com/tn/franklin/995-meridian-blvd",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): https://locations.noodles.com/tn/franklin/995-meridian-blvd",
+   "hours_confidence": "med",
+   "hours_notes": "Fri/Sat 10:00pm may be the delivery-hours figure.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Delicious Duos from $9.95 is an all-day chain offer, not a lunch special, so not recorded.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
    "id": "nv-north-italia-2159",
    "name": "North Italia",
    "city": "Nashville",
@@ -24432,6 +26154,130 @@
    "hours_confidence": "high",
    "hours_notes": "Saturday has a gap between brunch (ends 3pm) and dinner (4pm). Sunday gap is 3pm to 5pm.",
    "lunch_checked": true
+  },
+  {
+   "id": "nv-parthenon-grille-1962",
+   "name": "Parthenon Grille",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "1962 S Church St",
+   "zip": "37130",
+   "lat": 35.8178934,
+   "lon": -86.3962011,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://www.parthenongrille.com",
+   "status": "open",
+   "hours": {
+    "TUE": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.parthenongrille.com",
+   "windows": [
+    {
+     "days": [
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "21:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$7 appetizers after 3pm",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.parthenongrille.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Excluding holidays. The Specials page lists 3:00-9:00 PM, but the home page shows Sunday closing at 8:00 PM.",
+     "research_notes": "Venue Specials page, entry 'Sunday, October 18th: Happy Hour! $7 Appetizers after 3pm. Excluding Holidays.' (3:00 PM-9:00 PM). Page shows no year; Oct 18 is a Sunday in 2026. Only entries are Oct 18 and Oct 21, so this is a week-specific post that may be stale. Home page lists no happy hour. Murfreesboro Pulse (undated search snippet) says Mon-Sat 2-7, 2-for-1 drinks; not used.",
+     "posted_week": {
+      "from": "2026-10-18",
+      "to": "2026-10-24"
+     }
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "11:00",
+     "end": "20:30",
+     "kind": "special",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "All appetizers $7",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.parthenongrille.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Daily Specials, excluding holidays.",
+     "research_notes": "Venue Specials page entry 'Wednesday, October 21st: Daily Specials! All of our appetizers are $7. Excluding Holidays' 11:00 AM-8:30 PM.",
+     "posted_week": {
+      "from": "2026-10-18",
+      "to": "2026-10-24"
+     }
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
   },
   {
    "id": "ik-20004",
@@ -26172,6 +28018,125 @@
    "hours_confidence": "high",
    "hours_notes": "Closing times are later than inKind (Mon-Sat 21:00, Sun 18:00). These are the outlet center's mall-style hours.",
    "lunch_checked": true
+  },
+  {
+   "id": "nv-pucketts-grocery-and-restaurant-murfreesboro-114",
+   "name": "Puckett's Grocery & Restaurant (Murfreesboro)",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "114 N Church St",
+   "zip": "37130",
+   "lat": 35.8464453,
+   "lon": -86.3911879,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://www.puckettsrestaurant.com/murfreesboro",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.puckettsrestaurant.com/murfreesboro",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off all draft and bottle beers",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$7 A. Marshall Family Wines",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off all other wines and Puckett's Cocktails",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$8 bites: fried pickles, fried green beans, smoked sliders or half dozen wings",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.puckettsrestaurant.com/murfreesboro",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.puckettsrestaurant.com/s/071326-Murfreesboro-Bar-Menu.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": true,
+     "confidence": "high",
+     "notes": "Called Blue Raider Happy Hour.",
+     "research_notes": "Murfreesboro location page: Mon-Fri 3-6pm with these deals. fix39: the executor read the linked bar menu PDF (footer 'BORO 071326', July 2026) on the Mac, page 4: 'BLUE RAIDER HAPPY HOUR MONDAY-FRIDAY, 3-6PM', $2 off draft and bottle beers, $7 A. Marshall Family Wines, $2 off other wines and Puckett's cocktails, $8 happy hour bites. Same as the page; a 2026 menu, so high."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
   },
   {
    "id": "nv-pucketts-restaurant-500",
@@ -30570,6 +32535,366 @@
    "checked": "2026-11-04"
   },
   {
+   "id": "ik-22446",
+   "inkind_id": 22446,
+   "name": "Steam Boys - Franklin",
+   "city": "Franklin",
+   "neighborhood": "Franklin/Cool Springs",
+   "hood": "Franklin/Cool Springs",
+   "zone": "franklin",
+   "address": "4000 Longpoint Way",
+   "zip": "37064",
+   "lat": 35.8853573,
+   "lon": -86.817421,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "official_site": null,
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google listing 'Steam Boys' at 4000 Longpoint Wy #400, Franklin TN 37064. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Steam Boys site blocks my fetch tool (403). Web search quota ran out before I could find per-location hours. Not researched beyond this. Same status for the other four Steam Boys locations. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22449",
+   "inkind_id": 22449,
+   "name": "Steam Boys - Germantown",
+   "city": "Nashville",
+   "neighborhood": "Germantown",
+   "hood": "Germantown",
+   "zone": "north",
+   "address": "1200 2nd Avenue North",
+   "zip": "37208",
+   "lat": 36.1769571,
+   "lon": -86.784489,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "official_site": null,
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google listing 'Steam Boys' at 1200 2nd Ave N, Nashville TN 37208. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Nothing found; site blocked. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22450",
+   "inkind_id": 22450,
+   "name": "Steam Boys - Harding Place",
+   "city": "Nashville",
+   "neighborhood": "Berry Hill",
+   "hood": "Berry Hill",
+   "zone": "south",
+   "address": "412 Harding Place",
+   "zip": "37211",
+   "lat": 36.07934,
+   "lon": -86.728551,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "official_site": null,
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google listing 'Steam Boys' at 412 Harding Pl #105, Nashville TN 37211. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Nothing found beyond an Uber Eats listing existing. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22448",
+   "inkind_id": 22448,
+   "name": "Steam Boys - Hermitage",
+   "city": "Nashville",
+   "neighborhood": "Hermitage",
+   "hood": "Hermitage",
+   "zone": "southeast",
+   "address": "3907 Lebanon Pike",
+   "zip": "37076",
+   "lat": 36.1943832,
+   "lon": -86.6217494,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "official_site": null,
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google listing 'Steam Boys' at 3907 Lebanon Pike, Hermitage TN 37076. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Nothing found; site blocked. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22447",
+   "inkind_id": 22447,
+   "name": "Steam Boys - Nolensville",
+   "city": "Nolensville",
+   "neighborhood": "Brentwood",
+   "hood": "Brentwood",
+   "zone": "franklin",
+   "address": "3 Burkitt Commons Avenue",
+   "zip": "37135",
+   "lat": 35.9890408,
+   "lon": -86.6806853,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://steamboysfdiaz.inkind.com/",
+   "official_site": null,
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google listing 'Steam Boys' at 3 Burkitt Commons Ave Ste 300, Nolensville TN 37135. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Site returned 403; no hours found. A guide snippet suggests the Nolensville shop exists. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
    "id": "nv-stk-nashville-700",
    "name": "STK Nashville",
    "city": "Nashville",
@@ -30835,6 +33160,581 @@
    ],
    "verified_no_hh": false,
    "checked": "2026-12-08"
+  },
+  {
+   "id": "ik-22891",
+   "inkind_id": 22891,
+   "name": "Surefire Coffee Co. - Bellevue",
+   "city": "Nashville",
+   "neighborhood": "Bellevue",
+   "hood": "Bellevue",
+   "zone": "west",
+   "address": "8063 SR-100",
+   "zip": "37221",
+   "lat": 36.0443967,
+   "lon": -86.9554061,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "official_site": "https://surefirecoffee.co/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "WED": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "THU": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
+   "hours_confidence": "high",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Only the locations page was read.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22889",
+   "inkind_id": 22889,
+   "name": "Surefire Coffee Co. - Brentwood",
+   "city": "Brentwood",
+   "neighborhood": "Brentwood",
+   "hood": "Brentwood",
+   "zone": "franklin",
+   "address": "7777 Concord Road",
+   "zip": "37027",
+   "lat": 35.9957293,
+   "lon": -86.8019388,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "official_site": "https://surefirecoffee.co/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
+   "hours_confidence": "high",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Only the locations page was read; the menu page was not opened.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22892",
+   "inkind_id": 22892,
+   "name": "Surefire Coffee Co. - Broadway",
+   "city": "Nashville",
+   "neighborhood": "Lower Broadway",
+   "hood": "Lower Broadway",
+   "zone": "downtown",
+   "address": "601 Broadway A",
+   "zip": "37203",
+   "lat": 36.1592851,
+   "lon": -86.7802121,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "official_site": "https://surefirecoffee.co/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "06:30",
+      "18:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "06:30",
+      "18:30"
+     ]
+    ],
+    "WED": [
+     [
+      "06:30",
+      "18:30"
+     ]
+    ],
+    "THU": [
+     [
+      "06:30",
+      "18:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "06:30",
+      "18:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "06:30",
+      "18:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "06:30",
+      "18:30"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
+   "hours_confidence": "high",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Only the locations page was read.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22896",
+   "inkind_id": 22896,
+   "name": "Surefire Coffee Co. - Crieve Hall",
+   "city": "Nashville",
+   "neighborhood": "Berry Hill",
+   "hood": "Berry Hill",
+   "zone": "south",
+   "address": "4741 Trousdale Drive",
+   "zip": "37220",
+   "lat": 36.0788502,
+   "lon": -86.7590804,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "official_site": "https://surefirecoffee.co/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "WED": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "THU": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
+   "hours_confidence": "high",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Only the locations page was read.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22895",
+   "inkind_id": 22895,
+   "name": "Surefire Coffee Co. - East Bank",
+   "city": "Nashville",
+   "neighborhood": "East Bank & Fesslers",
+   "hood": "East Bank & Fesslers",
+   "zone": "east",
+   "address": "299 Cowan Street",
+   "zip": "37213",
+   "lat": 36.1757724,
+   "lon": -86.7774039,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "official_site": "https://surefirecoffee.co/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "WED": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "THU": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
+   "hours_confidence": "high",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Only the locations page was read.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22894",
+   "inkind_id": 22894,
+   "name": "Surefire Coffee Co. - East Nashville",
+   "city": "Nashville",
+   "neighborhood": "Gallatin Avenue & Eastwood",
+   "hood": "Gallatin Avenue & Eastwood",
+   "zone": "east",
+   "address": "1102 McKennie Avenue",
+   "zip": "37206",
+   "lat": 36.1917149,
+   "lon": -86.7445154,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "official_site": "https://surefirecoffee.co/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "16:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): https://surefirecoffee.co/locations",
+   "hours_confidence": "med",
+   "hours_notes": "Site lists 1217 Gallatin Ave, but inKind has 1102 McKennie Ave; a search snippet also lists 1102 McKennie. Hours may belong to a different East Nashville shop.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [
+    "Address 1217 Gallatin Ave (site) vs 1102 McKennie Ave (inKind)."
+   ],
+   "notes": "Only the locations page was read.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22890",
+   "inkind_id": 22890,
+   "name": "Surefire Coffee Co. - Germantown",
+   "city": "Nashville",
+   "neighborhood": "Germantown",
+   "hood": "Germantown",
+   "zone": "north",
+   "address": "1421B 2nd Avenue North",
+   "zip": "37208",
+   "lat": 36.1806919,
+   "lon": -86.7872699,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "official_site": "https://surefirecoffee.co/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "WED": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "THU": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "06:30",
+      "16:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
+   "hours_confidence": "high",
+   "hours_notes": "An older listing said Mon-Sat 7-4.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Only the locations page was read.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-22893",
+   "inkind_id": 22893,
+   "name": "Surefire Coffee Co. - Old Hickory",
+   "city": "Nashville",
+   "neighborhood": "Hermitage",
+   "hood": "Hermitage",
+   "zone": "southeast",
+   "address": "1243 Robinson Road",
+   "zip": "37138",
+   "lat": 36.2588788,
+   "lon": -86.6576734,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
+   "official_site": "https://surefirecoffee.co/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "WED": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "THU": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "06:30",
+      "17:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
+   "hours_confidence": "high",
+   "hours_notes": "Site says 1241 Robinson Rd; inKind says 1243.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [
+    "Address 1241 (site) vs 1243 (inKind) Robinson Rd."
+   ],
+   "notes": "Only the locations page was read.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
   },
   {
    "id": "ik-9525",
@@ -31960,6 +34860,66 @@
    "lunch_checked": true
   },
   {
+   "id": "ik-19234",
+   "inkind_id": 19234,
+   "name": "The Coffee House Cool Springs",
+   "city": "Franklin",
+   "neighborhood": "Franklin/Cool Springs",
+   "hood": "Franklin/Cool Springs",
+   "zone": "franklin",
+   "address": "6700 Tower Cir",
+   "zip": "37067",
+   "lat": 35.934897,
+   "lon": -86.8166276,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://the-coffee-house-at-second-and-bridge.inkind.com/",
+   "official_site": null,
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "07:15",
+      "15:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:15",
+      "15:30"
+     ]
+    ],
+    "WED": [
+     [
+      "07:15",
+      "15:30"
+     ]
+    ],
+    "THU": [
+     [
+      "07:15",
+      "15:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:15",
+      "13:30"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google Maps HAS a listing 'The Coffee House Cool Springs' at 6700 Tower Cir, Franklin TN 37067 (Two Franklin Park), 4.7 stars, 12 reviews, Restaurant. Sat and Sun closed. Its website link is thecoffeehousefranklin.com, which redirects to thecoffeehousefranklinshop.com (one multi-location site with d",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "inKind slug is 'the-coffee-house-at-second-and-bridge' (downtown Franklin, 144 2nd Ave N, serves Bongo Java per search snippet). No source found for a Tower Cir (6700) location; the inKind address may be a second shop or a data error. Web search returned nothing for that address. Needs a human look. Chrome 2026-12-08: the site (https://www.thecoffeehousefranklinshop.com/franklin-park-menu) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
    "id": "ik-19233",
    "inkind_id": 19233,
    "name": "The Coffee House Lewisburg",
@@ -32373,6 +35333,126 @@
    "hours_confidence": "high",
    "hours_notes": "Official site now says open daily, including Monday. Earlier record had Monday closed (from a prior read of the site).",
    "lunch_checked": true
+  },
+  {
+   "id": "ik-21257",
+   "inkind_id": 21257,
+   "name": "The Glade Diner",
+   "city": "Mt. Juliet",
+   "neighborhood": "Mt. Juliet",
+   "hood": "Mt. Juliet",
+   "zone": "wilson",
+   "address": "8975 Stewarts Ferry Pike",
+   "zip": "37122",
+   "lat": 36.1128629,
+   "lon": -86.4164282,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://mj-hospitality.inkind.com/",
+   "official_site": "https://thegladediner.com/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Sat and Sun closed. Site's Menu page is behind a sign-in wall (not signed in); home page shows no happy hour or lunch special.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Site is live, so likely operating; phone (615) 547-0414. Daily specials exist but unlisted. Hours not found. Yelp and Facebook not reachable via my tools. Chrome 2026-12-08: the site (https://thegladediner.com/) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
+   "id": "ik-21258",
+   "inkind_id": 21258,
+   "name": "The Glade Scoops & Sweets",
+   "city": "Mt. Juliet",
+   "neighborhood": "Mt. Juliet",
+   "hood": "Mt. Juliet",
+   "zone": "wilson",
+   "address": "8965 Stewarts Ferry Pike",
+   "zip": "37122",
+   "lat": 36.1130401,
+   "lon": -86.4165903,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://mj-hospitality.inkind.com/",
+   "official_site": null,
+   "status": "open",
+   "hours": {
+    "TUE": [
+     [
+      "13:00",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "13:00",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "13:00",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "13:00",
+      "20:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "13:00",
+      "20:30"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Google shows '1-8:30 PM' (read as 13:00-20:30). Sun and Mon closed. Menu page lists scoop prices, no happy hour or lunch special.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Nothing found. A dessert shop; happy hour unlikely but not checked beyond the diner site. Chrome 2026-12-08: the site (https://gladescoops.com/menu) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
   },
   {
    "id": "nv-the-goat-germantown-1220",
@@ -35449,6 +38529,530 @@
    "checked": "2026-12-08"
   },
   {
+   "id": "nv-toots-broad-street-860",
+   "name": "Toot's Broad Street",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "860 NW Broad St",
+   "zip": "37129",
+   "lat": 35.8552961,
+   "lon": -86.4026551,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://toots.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 well drinks (one shot)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 daiquiris",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 house wine (Peter Vella)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 cocktails marked with the clock",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tri-cycle Samplers",
+       "price": 10
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://toots.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Deals from Toot's 2025 drink menu, still linked from its site (one drink menu for every Toot's). Every night, 8pm to close; no liquor or wine discount after 10pm.",
+     "research_notes": "fix39: the executor rendered page 1 of toots.com's one drink menu, Toots-Drink-Menu-2025.pdf (40th anniversary, 1985-2025), and read it: 'HAPPY HOUR 8PM TO CLOSE EVERY NIGHT! No Liquor & Wine Discount After 10pm', 2 for 1 draft beer, well drinks, daiquiris, house wine; $10 Tri-cycle Samplers from 8 till close; page 2: clock items are 2 for 1 at happy hour. The 2026 location menus are food menus. A pre-2026 menu, so low."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "nv-toots-smyrna-301",
+   "name": "Toot's Smyrna",
+   "city": "Smyrna",
+   "neighborhood": "Smyrna",
+   "hood": "Smyrna",
+   "zone": "rutherford",
+   "address": "301 Sam Ridley Pkwy W",
+   "zip": "37167",
+   "lat": 35.987713,
+   "lon": -86.546073,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://toots.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 well drinks (one shot)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 daiquiris",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 house wine (Peter Vella)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 cocktails marked with the clock",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tri-cycle Samplers",
+       "price": 10
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://toots.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Deals from Toot's 2025 drink menu, still linked from its site (one drink menu for every Toot's). Every night, 8pm to close; no liquor or wine discount after 10pm.",
+     "research_notes": "fix39: the executor rendered page 1 of toots.com's one drink menu, Toots-Drink-Menu-2025.pdf (40th anniversary, 1985-2025), and read it: 'HAPPY HOUR 8PM TO CLOSE EVERY NIGHT! No Liquor & Wine Discount After 10pm', 2 for 1 draft beer, well drinks, daiquiris, house wine; $10 Tri-cycle Samplers from 8 till close; page 2: clock items are 2 for 1 at happy hour. The 2026 location menus are food menus. A pre-2026 menu, so low."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "nv-toots-south-2992",
+   "name": "Toot's South",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "2992 S Church St",
+   "zip": "37127",
+   "lat": 35.7865261,
+   "lon": -86.4007271,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://toots.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 well drinks (one shot)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 daiquiris",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 house wine (Peter Vella)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 cocktails marked with the clock",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tri-cycle Samplers",
+       "price": 10
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://toots.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Deals from Toot's 2025 drink menu, still linked from its site (one drink menu for every Toot's). Every night, 8pm to close; no liquor or wine discount after 10pm.",
+     "research_notes": "fix39: the executor rendered page 1 of toots.com's one drink menu, Toots-Drink-Menu-2025.pdf (40th anniversary, 1985-2025), and read it: 'HAPPY HOUR 8PM TO CLOSE EVERY NIGHT! No Liquor & Wine Discount After 10pm', 2 for 1 draft beer, well drinks, daiquiris, house wine; $10 Tri-cycle Samplers from 8 till close; page 2: clock items are 2 for 1 at happy hour. The 2026 location menus are food menus. A pre-2026 menu, so low."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "nv-toots-west-4213",
+   "name": "Toot's West",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "hood": "Murfreesboro",
+   "zone": "rutherford",
+   "address": "4213 Franklin Rd",
+   "zip": "37128",
+   "lat": 35.843233,
+   "lon": -86.4738607,
+   "tz": "America/Chicago",
+   "inkind": false,
+   "official_site": "https://toots.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 well drinks (one shot)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 daiquiris",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 house wine (Peter Vella)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 cocktails marked with the clock",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tri-cycle Samplers",
+       "price": 10
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://toots.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Deals from Toot's 2025 drink menu, still linked from its site (one drink menu for every Toot's). Every night, 8pm to close; no liquor or wine discount after 10pm.",
+     "research_notes": "fix39: the executor rendered page 1 of toots.com's one drink menu, Toots-Drink-Menu-2025.pdf (40th anniversary, 1985-2025), and read it: 'HAPPY HOUR 8PM TO CLOSE EVERY NIGHT! No Liquor & Wine Discount After 10pm', 2 for 1 draft beer, well drinks, daiquiris, house wine; $10 Tri-cycle Samplers from 8 till close; page 2: clock items are 2 for 1 at happy hour. The 2026 location menus are food menus. A pre-2026 menu, so low."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-10"
+  },
+  {
    "id": "ik-6336",
    "inkind_id": 6336,
    "name": "True Food Kitchen - Nashville",
@@ -36301,6 +39905,251 @@
    "hours_confidence": "med",
    "hours_notes": "Sunday closes at 21:00 on the site; inKind showed 20:00. Closed Mondays. The page's phone number has a 773 area code, which looks odd for Nashville, so double check the page is for the Germantown store.",
    "lunch_checked": true
+  },
+  {
+   "id": "ik-22400",
+   "inkind_id": 22400,
+   "name": "Up-Down Arcade Bar - Nashville",
+   "city": "Nashville",
+   "neighborhood": "East Nashville",
+   "hood": "Five Points & Main Street",
+   "zone": "east",
+   "address": "927 Woodland St",
+   "zip": "37206",
+   "lat": 36.1759275,
+   "lon": -86.7546274,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://jrsmanagementzxian.inkind.com/",
+   "official_site": "http://www.updownarcadebar.com/nashville/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "03:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "03:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "03:00"
+     ]
+    ],
+    "THU": [
+     [
+      "15:00",
+      "03:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "15:00",
+      "03:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "03:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "03:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-03 (high confidence): https://updownarcadebar.com/nashville/",
+   "hours_confidence": "high",
+   "hours_notes": "21+ to enter.",
+   "windows": [
+    {
+     "days": [
+      "MON"
+     ],
+     "start": "15:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Select drink deals",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "kind": "venue",
+       "seen": "2026-11-03",
+       "confirmed": null
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+       "kind": "guide",
+       "seen": "2026-11-03",
+       "confirmed": "2026-10-23"
+      }
+     ],
+     "last_verified": "2026-12-08",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "All day: from the 3:00 opening. Deals not itemized.",
+     "research_notes": "Venue site lists these specials but its day tabs did not load as text; day assignment from Nashville Guru business page (confirmed 10/23/26). Venue hours: Mon-Fri 3pm-3am, Sat-Sun 11am-3am."
+    },
+    {
+     "days": [
+      "TUE"
+     ],
+     "start": "15:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$1 off Tennessee beer on tap",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "kind": "venue",
+       "seen": "2026-11-03",
+       "confirmed": null
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+       "kind": "guide",
+       "seen": "2026-11-03",
+       "confirmed": "2026-10-23"
+      }
+     ],
+     "last_verified": "2026-12-08",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "All day: from the 3:00 opening.",
+     "research_notes": "Venue site lists these specials but its day tabs did not load as text; day assignment from Nashville Guru business page (confirmed 10/23/26). Venue hours: Mon-Fri 3pm-3am, Sat-Sun 11am-3am."
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "15:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$3 domestic tallboys",
+       "price": 3
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "kind": "venue",
+       "seen": "2026-11-03",
+       "confirmed": null
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+       "kind": "guide",
+       "seen": "2026-11-03",
+       "confirmed": "2026-10-23"
+      }
+     ],
+     "last_verified": "2026-12-08",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "All day: from the 3:00 opening.",
+     "research_notes": "fix35: Nashville Guru (confirmed 10/23/26): Wednesday specials all day, $3 domestic tallboys. Venue site: Wednesday tab $3 Domestic Tallboys with no time; Mon-Fri 3:00pm-3:00am. All-day rule: starts at the 3:00 opening, already the data."
+    },
+    {
+     "days": [
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "20:00",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 pizza slices",
+       "price": 2
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "kind": "venue",
+       "seen": "2026-11-03",
+       "confirmed": null
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+       "kind": "guide",
+       "seen": "2026-11-03",
+       "confirmed": "2026-10-23"
+      }
+     ],
+     "last_verified": "2026-12-08",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Until 8pm. Also 20 free tokens for the first 100 people.",
+     "research_notes": "Venue site lists these specials but its day tabs did not load as text; day assignment from Nashville Guru business page (confirmed 10/23/26). Venue hours: Mon-Fri 3pm-3am, Sat-Sun 11am-3am."
+    },
+    {
+     "days": [
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$30 six-pack of domestic cans",
+       "price": 30
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://updownarcadebar.com/nashville/",
+       "kind": "venue",
+       "seen": "2026-11-03",
+       "confirmed": null
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+       "kind": "guide",
+       "seen": "2026-11-03",
+       "confirmed": "2026-10-23"
+      }
+     ],
+     "last_verified": "2026-12-08",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "All day: from the 11:00 opening.",
+     "research_notes": "Venue site lists these specials but its day tabs did not load as text; day assignment from Nashville Guru business page (confirmed 10/23/26). Venue hours: Mon-Fri 3pm-3am, Sat-Sun 11am-3am."
+    }
+   ],
+   "verified_no_hh": false,
+   "checked": "2026-12-08",
+   "disagreements": [
+    "Site words the beer/tallboy/token deals as 'happy hour specials all night' with no day split; Guru assigns one deal per weekday."
+   ],
+   "notes": "Listed as non-inKind venue nv-up-down-nashville-927 until 2026-12-08, when it joined inKind; its windows, hours and point carry over. Weekday window start times use opening time (15:00 Mon-Fri, 11:00 Sat/Sun).",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
   },
   {
    "id": "ik-13144",
@@ -37636,6 +41485,72 @@
    "checked": "2026-11-03"
   },
   {
+   "id": "ik-21259",
+   "inkind_id": 21259,
+   "name": "Ziggy's Pizza & Sandwich Shop",
+   "city": "Mt. Juliet",
+   "neighborhood": "Mt. Juliet",
+   "hood": "Mt. Juliet",
+   "zone": "wilson",
+   "address": "8995 Stewarts Ferry Pike",
+   "zip": "37122",
+   "lat": 36.1128203,
+   "lon": -86.4161108,
+   "tz": "America/Chicago",
+   "inkind": true,
+   "inkind_url": "https://mj-hospitality.inkind.com/",
+   "official_site": null,
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:30",
+      "20:30"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
+   "hours_confidence": "med",
+   "hours_notes": "Sun closed. Ziggy's own site home page shows the Gladeville store 'Open today 10:30 am - 09:00 pm' (differs from Google's 8:30 PM close; read as of today). Site banner 'Super Bowl Sunday ... pizza deals, wing specials' is seasonal, no details or times; menu page shows no happy hour or lunch special.",
+   "windows": [],
+   "verified_no_hh": true,
+   "checked": "2026-12-08",
+   "disagreements": [],
+   "notes": "Found only a MapQuest listing at the same address. Not checked further. Chrome 2026-12-08: the site (https://ziggyspizza.com/menu-1) shows no happy hour or lunch special.",
+   "lunch_checked": true,
+   "neighborhood_source": "address (fix37)"
+  },
+  {
    "id": "ik-19427",
    "inkind_id": 19427,
    "name": "ZuZu",
@@ -37746,1732 +41661,6 @@
    "notes": "Dinner-only; no lunch special found. The window uses the Tue-Fri 5-7pm reading (TJ ruling 2026-10-25); the other reading is recorded above.",
    "hours_confidence": "high",
    "lunch_checked": true
-  },
-  {
-   "id": "ik-19234",
-   "inkind_id": 19234,
-   "name": "The Coffee House Cool Springs",
-   "city": "Franklin",
-   "neighborhood": "Franklin/Cool Springs",
-   "hood": "Franklin/Cool Springs",
-   "zone": "franklin",
-   "address": "6700 Tower Cir",
-   "zip": "37067",
-   "lat": 35.934897,
-   "lon": -86.8166276,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://the-coffee-house-at-second-and-bridge.inkind.com/",
-   "official_site": null,
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "07:15",
-      "15:30"
-     ]
-    ],
-    "TUE": [
-     [
-      "07:15",
-      "15:30"
-     ]
-    ],
-    "WED": [
-     [
-      "07:15",
-      "15:30"
-     ]
-    ],
-    "THU": [
-     [
-      "07:15",
-      "15:30"
-     ]
-    ],
-    "FRI": [
-     [
-      "07:15",
-      "13:30"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google Maps HAS a listing 'The Coffee House Cool Springs' at 6700 Tower Cir, Franklin TN 37067 (Two Franklin Park), 4.7 stars, 12 reviews, Restaurant. Sat and Sun closed. Its website link is thecoffeehousefranklin.com, which redirects to thecoffeehousefranklinshop.com (one multi-location site with d",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "inKind slug is 'the-coffee-house-at-second-and-bridge' (downtown Franklin, 144 2nd Ave N, serves Bongo Java per search snippet). No source found for a Tower Cir (6700) location; the inKind address may be a second shop or a data error. Web search returned nothing for that address. Needs a human look. Chrome 2026-12-08: the site (https://www.thecoffeehousefranklinshop.com/franklin-park-menu) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-20892",
-   "inkind_id": 20892,
-   "name": "Noodles & Company - Cool Springs",
-   "city": "Franklin",
-   "neighborhood": "Franklin/Cool Springs",
-   "hood": "Franklin/Cool Springs",
-   "zone": "franklin",
-   "address": "995 Meridian Blvd, Suite 104",
-   "zip": "37067",
-   "lat": 35.9507819,
-   "lon": -86.8076519,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://rivercityrestaurantgroupffiaw.inkind.com/",
-   "official_site": "https://locations.noodles.com/tn/franklin/995-meridian-blvd",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "10:30",
-      "21:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "10:30",
-      "21:00"
-     ]
-    ],
-    "WED": [
-     [
-      "10:30",
-      "21:00"
-     ]
-    ],
-    "THU": [
-     [
-      "10:30",
-      "21:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "10:30",
-      "22:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "10:30",
-      "22:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "10:30",
-      "21:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): https://locations.noodles.com/tn/franklin/995-meridian-blvd",
-   "hours_confidence": "med",
-   "hours_notes": "Fri/Sat 10:00pm may be the delivery-hours figure.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Delicious Duos from $9.95 is an all-day chain offer, not a lunch special, so not recorded.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-21257",
-   "inkind_id": 21257,
-   "name": "The Glade Diner",
-   "city": "Mt. Juliet",
-   "neighborhood": "Mt. Juliet",
-   "hood": "Mt. Juliet",
-   "zone": "wilson",
-   "address": "8975 Stewarts Ferry Pike",
-   "zip": "37122",
-   "lat": 36.1128629,
-   "lon": -86.4164282,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://mj-hospitality.inkind.com/",
-   "official_site": "https://thegladediner.com/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "10:30",
-      "20:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "10:30",
-      "20:00"
-     ]
-    ],
-    "WED": [
-     [
-      "10:30",
-      "20:00"
-     ]
-    ],
-    "THU": [
-     [
-      "10:30",
-      "20:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "10:30",
-      "20:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Sat and Sun closed. Site's Menu page is behind a sign-in wall (not signed in); home page shows no happy hour or lunch special.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Site is live, so likely operating; phone (615) 547-0414. Daily specials exist but unlisted. Hours not found. Yelp and Facebook not reachable via my tools. Chrome 2026-12-08: the site (https://thegladediner.com/) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-21258",
-   "inkind_id": 21258,
-   "name": "The Glade Scoops & Sweets",
-   "city": "Mt. Juliet",
-   "neighborhood": "Mt. Juliet",
-   "hood": "Mt. Juliet",
-   "zone": "wilson",
-   "address": "8965 Stewarts Ferry Pike",
-   "zip": "37122",
-   "lat": 36.1130401,
-   "lon": -86.4165903,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://mj-hospitality.inkind.com/",
-   "official_site": null,
-   "status": "open",
-   "hours": {
-    "TUE": [
-     [
-      "13:00",
-      "20:30"
-     ]
-    ],
-    "WED": [
-     [
-      "13:00",
-      "20:30"
-     ]
-    ],
-    "THU": [
-     [
-      "13:00",
-      "20:30"
-     ]
-    ],
-    "FRI": [
-     [
-      "13:00",
-      "20:30"
-     ]
-    ],
-    "SAT": [
-     [
-      "13:00",
-      "20:30"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google shows '1-8:30 PM' (read as 13:00-20:30). Sun and Mon closed. Menu page lists scoop prices, no happy hour or lunch special.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Nothing found. A dessert shop; happy hour unlikely but not checked beyond the diner site. Chrome 2026-12-08: the site (https://gladescoops.com/menu) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-21259",
-   "inkind_id": 21259,
-   "name": "Ziggy's Pizza & Sandwich Shop",
-   "city": "Mt. Juliet",
-   "neighborhood": "Mt. Juliet",
-   "hood": "Mt. Juliet",
-   "zone": "wilson",
-   "address": "8995 Stewarts Ferry Pike",
-   "zip": "37122",
-   "lat": 36.1128203,
-   "lon": -86.4161108,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://mj-hospitality.inkind.com/",
-   "official_site": null,
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "10:30",
-      "20:30"
-     ]
-    ],
-    "TUE": [
-     [
-      "10:30",
-      "20:30"
-     ]
-    ],
-    "WED": [
-     [
-      "10:30",
-      "20:30"
-     ]
-    ],
-    "THU": [
-     [
-      "10:30",
-      "20:30"
-     ]
-    ],
-    "FRI": [
-     [
-      "10:30",
-      "20:30"
-     ]
-    ],
-    "SAT": [
-     [
-      "10:30",
-      "20:30"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Sun closed. Ziggy's own site home page shows the Gladeville store 'Open today 10:30 am - 09:00 pm' (differs from Google's 8:30 PM close; read as of today). Site banner 'Super Bowl Sunday ... pizza deals, wing specials' is seasonal, no details or times; menu page shows no happy hour or lunch special.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Found only a MapQuest listing at the same address. Not checked further. Chrome 2026-12-08: the site (https://ziggyspizza.com/menu-1) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22072",
-   "inkind_id": 22072,
-   "name": "AVO",
-   "city": "Nashville",
-   "neighborhood": "Sylvan Park/The Nations",
-   "hood": "West End",
-   "zone": "gulch",
-   "address": "4 City Blvd #104",
-   "zip": "37209",
-   "lat": 36.152632,
-   "lon": -86.820117,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://avofoiav.inkind.com/",
-   "official_site": "https://www.eatavo.com/",
-   "status": "open",
-   "hours": {
-    "TUE": [
-     [
-      "11:30",
-      "20:30"
-     ]
-    ],
-    "WED": [
-     [
-      "11:30",
-      "20:30"
-     ]
-    ],
-    "THU": [
-     [
-      "11:30",
-      "20:30"
-     ]
-    ],
-    "FRI": [
-     [
-      "11:30",
-      "20:30"
-     ]
-    ],
-    "SAT": [
-     [
-      "11:30",
-      "20:30"
-     ]
-    ],
-    "SUN": [
-     [
-      "11:30",
-      "20:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-11-04 (med confidence): https://www.eatavo.com/",
-   "hours_confidence": "med",
-   "hours_notes": "Site footer says 11am-9pm Tue-Sat and 11am-8pm Sun; Pearl also says 11-9. Brunch Sat/Sun 11am-3pm. A Toast snippet showed a Tuesday split service (11-2, 4:30-9), unconfirmed.",
-   "windows": [
-    {
-     "days": [
-      "TUE",
-      "WED",
-      "THU",
-      "FRI"
-     ],
-     "start": "15:00",
-     "end": "18:00",
-     "kind": "happy_hour",
-     "deals": [],
-     "sources": [
-      {
-       "url": "https://www.eatavo.com/",
-       "kind": "venue",
-       "seen": "2026-12-08",
-       "confirmed": null
-      }
-     ],
-     "last_verified": "2026-12-08",
-     "corroborated": false,
-     "confidence": "med",
-     "notes": "Deals not posted.",
-     "research_notes": "Venue home page (undated, shows Fall/Winter hours) lists happy hour Tue-Fri 3-6pm; no deals posted on the home page or on https://www.eatavo.com/menu (menu shows only brunch cocktails). Home page lists Tue-Sat 11:30am-8:30pm and Sun 11:30am-8pm, Mon closed; its footer shows different hours (Tue-Sat 11-9, Sun 11-8). StyleBlueprint guide is undated so it does not fill deals. Closure search found no closure report; a May 2026 event listing shows it operating."
-    }
-   ],
-   "verified_no_hh": false,
-   "checked": "2026-12-08",
-   "disagreements": [
-    "Hours: homepage hours block 11:30-20:30 vs footer/Pearl 11:00-21:00."
-   ],
-   "notes": "Listed as non-inKind venue nv-avo-4 until 2026-12-08, when it joined inKind; its windows, hours and point carry over. Happy hour deals unknown; call (615) 329-2377 or annie@eatavo.com.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22248",
-   "inkind_id": 22248,
-   "name": "Grain and Berry - Nashville",
-   "city": "Nashville",
-   "neighborhood": "Hillsboro Village & Belmont",
-   "hood": "Hillsboro Village & Belmont",
-   "zone": "gulch",
-   "address": "1806 20th Ave S",
-   "zip": "37212",
-   "lat": 36.1363584,
-   "lon": -86.7994138,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://grain-and-berry-nashville.inkind.com/",
-   "official_site": "https://grainandberry.com/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "07:00",
-      "20:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "07:00",
-      "20:00"
-     ]
-    ],
-    "WED": [
-     [
-      "07:00",
-      "20:00"
-     ]
-    ],
-    "THU": [
-     [
-      "07:00",
-      "20:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "07:00",
-      "20:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "07:00",
-      "20:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "07:00",
-      "20:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google shows 7 AM-8 PM all seven days. The brand site location page says 'Open til 8:00 PM' in its header but also 'open daily from 7:00 AM to 9:00 PM' in body copy. No happy hour or lunch special on the location or smoothies menu pages.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Acai/bowl shop; no happy hour surfaced but not conclusively checked, so windows is null. Last search quota exhausted before a second pass. Chrome 2026-12-08: the site (https://grainandberry.com/menu/smoothies/) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22400",
-   "inkind_id": 22400,
-   "name": "Up-Down Arcade Bar - Nashville",
-   "city": "Nashville",
-   "neighborhood": "East Nashville",
-   "hood": "Five Points & Main Street",
-   "zone": "east",
-   "address": "927 Woodland St",
-   "zip": "37206",
-   "lat": 36.1759275,
-   "lon": -86.7546274,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://jrsmanagementzxian.inkind.com/",
-   "official_site": "http://www.updownarcadebar.com/nashville/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "15:00",
-      "03:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "15:00",
-      "03:00"
-     ]
-    ],
-    "WED": [
-     [
-      "15:00",
-      "03:00"
-     ]
-    ],
-    "THU": [
-     [
-      "15:00",
-      "03:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "15:00",
-      "03:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "11:00",
-      "03:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "11:00",
-      "03:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-11-03 (high confidence): https://updownarcadebar.com/nashville/",
-   "hours_confidence": "high",
-   "hours_notes": "21+ to enter.",
-   "windows": [
-    {
-     "days": [
-      "MON"
-     ],
-     "start": "15:00",
-     "end": "close",
-     "kind": "happy_hour",
-     "deals": [
-      {
-       "type": "drink",
-       "desc": "Select drink deals",
-       "price": null
-      }
-     ],
-     "sources": [
-      {
-       "url": "https://updownarcadebar.com/nashville/",
-       "kind": "venue",
-       "seen": "2026-11-03",
-       "confirmed": null
-      },
-      {
-       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
-       "kind": "guide",
-       "seen": "2026-11-03",
-       "confirmed": "2026-10-23"
-      }
-     ],
-     "last_verified": "2026-12-08",
-     "corroborated": false,
-     "confidence": "med",
-     "notes": "All day: from the 3:00 opening. Deals not itemized.",
-     "research_notes": "Venue site lists these specials but its day tabs did not load as text; day assignment from Nashville Guru business page (confirmed 10/23/26). Venue hours: Mon-Fri 3pm-3am, Sat-Sun 11am-3am."
-    },
-    {
-     "days": [
-      "TUE"
-     ],
-     "start": "15:00",
-     "end": "close",
-     "kind": "happy_hour",
-     "deals": [
-      {
-       "type": "drink",
-       "desc": "$1 off Tennessee beer on tap",
-       "price": null
-      }
-     ],
-     "sources": [
-      {
-       "url": "https://updownarcadebar.com/nashville/",
-       "kind": "venue",
-       "seen": "2026-11-03",
-       "confirmed": null
-      },
-      {
-       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
-       "kind": "guide",
-       "seen": "2026-11-03",
-       "confirmed": "2026-10-23"
-      }
-     ],
-     "last_verified": "2026-12-08",
-     "corroborated": false,
-     "confidence": "med",
-     "notes": "All day: from the 3:00 opening.",
-     "research_notes": "Venue site lists these specials but its day tabs did not load as text; day assignment from Nashville Guru business page (confirmed 10/23/26). Venue hours: Mon-Fri 3pm-3am, Sat-Sun 11am-3am."
-    },
-    {
-     "days": [
-      "WED"
-     ],
-     "start": "15:00",
-     "end": "close",
-     "kind": "happy_hour",
-     "deals": [
-      {
-       "type": "drink",
-       "desc": "$3 domestic tallboys",
-       "price": 3
-      }
-     ],
-     "sources": [
-      {
-       "url": "https://updownarcadebar.com/nashville/",
-       "kind": "venue",
-       "seen": "2026-11-03",
-       "confirmed": null
-      },
-      {
-       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
-       "kind": "guide",
-       "seen": "2026-11-03",
-       "confirmed": "2026-10-23"
-      }
-     ],
-     "last_verified": "2026-12-08",
-     "corroborated": false,
-     "confidence": "med",
-     "notes": "All day: from the 3:00 opening.",
-     "research_notes": "fix35: Nashville Guru (confirmed 10/23/26): Wednesday specials all day, $3 domestic tallboys. Venue site: Wednesday tab $3 Domestic Tallboys with no time; Mon-Fri 3:00pm-3:00am. All-day rule: starts at the 3:00 opening, already the data."
-    },
-    {
-     "days": [
-      "FRI"
-     ],
-     "start": "15:00",
-     "end": "20:00",
-     "kind": "happy_hour",
-     "deals": [
-      {
-       "type": "food",
-       "desc": "$2 pizza slices",
-       "price": 2
-      }
-     ],
-     "sources": [
-      {
-       "url": "https://updownarcadebar.com/nashville/",
-       "kind": "venue",
-       "seen": "2026-11-03",
-       "confirmed": null
-      },
-      {
-       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
-       "kind": "guide",
-       "seen": "2026-11-03",
-       "confirmed": "2026-10-23"
-      }
-     ],
-     "last_verified": "2026-12-08",
-     "corroborated": false,
-     "confidence": "med",
-     "notes": "Until 8pm. Also 20 free tokens for the first 100 people.",
-     "research_notes": "Venue site lists these specials but its day tabs did not load as text; day assignment from Nashville Guru business page (confirmed 10/23/26). Venue hours: Mon-Fri 3pm-3am, Sat-Sun 11am-3am."
-    },
-    {
-     "days": [
-      "SUN"
-     ],
-     "start": "11:00",
-     "end": "close",
-     "kind": "happy_hour",
-     "deals": [
-      {
-       "type": "drink",
-       "desc": "$30 six-pack of domestic cans",
-       "price": 30
-      }
-     ],
-     "sources": [
-      {
-       "url": "https://updownarcadebar.com/nashville/",
-       "kind": "venue",
-       "seen": "2026-11-03",
-       "confirmed": null
-      },
-      {
-       "url": "https://nashvilleguru.com/businesses/up-down-nashville",
-       "kind": "guide",
-       "seen": "2026-11-03",
-       "confirmed": "2026-10-23"
-      }
-     ],
-     "last_verified": "2026-12-08",
-     "corroborated": false,
-     "confidence": "med",
-     "notes": "All day: from the 11:00 opening.",
-     "research_notes": "Venue site lists these specials but its day tabs did not load as text; day assignment from Nashville Guru business page (confirmed 10/23/26). Venue hours: Mon-Fri 3pm-3am, Sat-Sun 11am-3am."
-    }
-   ],
-   "verified_no_hh": false,
-   "checked": "2026-12-08",
-   "disagreements": [
-    "Site words the beer/tallboy/token deals as 'happy hour specials all night' with no day split; Guru assigns one deal per weekday."
-   ],
-   "notes": "Listed as non-inKind venue nv-up-down-nashville-927 until 2026-12-08, when it joined inKind; its windows, hours and point carry over. Weekday window start times use opening time (15:00 Mon-Fri, 11:00 Sat/Sun).",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22446",
-   "inkind_id": 22446,
-   "name": "Steam Boys - Franklin",
-   "city": "Franklin",
-   "neighborhood": "Franklin/Cool Springs",
-   "hood": "Franklin/Cool Springs",
-   "zone": "franklin",
-   "address": "4000 Longpoint Way",
-   "zip": "37064",
-   "lat": 35.8853573,
-   "lon": -86.817421,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://steamboysfdiaz.inkind.com/",
-   "official_site": null,
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "WED": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "THU": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google listing 'Steam Boys' at 4000 Longpoint Wy #400, Franklin TN 37064. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Steam Boys site blocks my fetch tool (403). Web search quota ran out before I could find per-location hours. Not researched beyond this. Same status for the other four Steam Boys locations. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22447",
-   "inkind_id": 22447,
-   "name": "Steam Boys - Nolensville",
-   "city": "Nolensville",
-   "neighborhood": "Brentwood",
-   "hood": "Brentwood",
-   "zone": "franklin",
-   "address": "3 Burkitt Commons Avenue",
-   "zip": "37135",
-   "lat": 35.9890408,
-   "lon": -86.6806853,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://steamboysfdiaz.inkind.com/",
-   "official_site": null,
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "WED": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "THU": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google listing 'Steam Boys' at 3 Burkitt Commons Ave Ste 300, Nolensville TN 37135. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Site returned 403; no hours found. A guide snippet suggests the Nolensville shop exists. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22448",
-   "inkind_id": 22448,
-   "name": "Steam Boys - Hermitage",
-   "city": "Nashville",
-   "neighborhood": "Hermitage",
-   "hood": "Hermitage",
-   "zone": "southeast",
-   "address": "3907 Lebanon Pike",
-   "zip": "37076",
-   "lat": 36.1943832,
-   "lon": -86.6217494,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://steamboysfdiaz.inkind.com/",
-   "official_site": null,
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "WED": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "THU": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "11:00",
-      "21:30"
-     ]
-    ],
-    "SAT": [
-     [
-      "11:00",
-      "21:30"
-     ]
-    ],
-    "SUN": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google listing 'Steam Boys' at 3907 Lebanon Pike, Hermitage TN 37076. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Nothing found; site blocked. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22449",
-   "inkind_id": 22449,
-   "name": "Steam Boys - Germantown",
-   "city": "Nashville",
-   "neighborhood": "Germantown",
-   "hood": "Germantown",
-   "zone": "north",
-   "address": "1200 2nd Avenue North",
-   "zip": "37208",
-   "lat": 36.1769571,
-   "lon": -86.784489,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://steamboysfdiaz.inkind.com/",
-   "official_site": null,
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "WED": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "THU": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "11:00",
-      "21:30"
-     ]
-    ],
-    "SAT": [
-     [
-      "11:00",
-      "21:30"
-     ]
-    ],
-    "SUN": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google listing 'Steam Boys' at 1200 2nd Ave N, Nashville TN 37208. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Nothing found; site blocked. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22450",
-   "inkind_id": 22450,
-   "name": "Steam Boys - Harding Place",
-   "city": "Nashville",
-   "neighborhood": "Berry Hill",
-   "hood": "Berry Hill",
-   "zone": "south",
-   "address": "412 Harding Place",
-   "zip": "37211",
-   "lat": 36.07934,
-   "lon": -86.728551,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://steamboysfdiaz.inkind.com/",
-   "official_site": null,
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "WED": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "THU": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "11:00",
-      "21:30"
-     ]
-    ],
-    "SAT": [
-     [
-      "11:00",
-      "21:30"
-     ]
-    ],
-    "SUN": [
-     [
-      "11:00",
-      "21:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google listing 'Steam Boys' at 412 Harding Pl #105, Nashville TN 37211. Official site home and Locations pages (location list loads dynamically) show no happy hour or lunch special; menus are on a Popmenu order page, not opened.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Nothing found beyond an Uber Eats listing existing. Chrome 2026-12-08: the site (https://www.steamboys.com/) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22889",
-   "inkind_id": 22889,
-   "name": "Surefire Coffee Co. - Brentwood",
-   "city": "Brentwood",
-   "neighborhood": "Brentwood",
-   "hood": "Brentwood",
-   "zone": "franklin",
-   "address": "7777 Concord Road",
-   "zip": "37027",
-   "lat": 35.9957293,
-   "lon": -86.8019388,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
-   "official_site": "https://surefirecoffee.co/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "WED": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "THU": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
-   "hours_confidence": "high",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Only the locations page was read; the menu page was not opened.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22890",
-   "inkind_id": 22890,
-   "name": "Surefire Coffee Co. - Germantown",
-   "city": "Nashville",
-   "neighborhood": "Germantown",
-   "hood": "Germantown",
-   "zone": "north",
-   "address": "1421B 2nd Avenue North",
-   "zip": "37208",
-   "lat": 36.1806919,
-   "lon": -86.7872699,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
-   "official_site": "https://surefirecoffee.co/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "WED": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "THU": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
-   "hours_confidence": "high",
-   "hours_notes": "An older listing said Mon-Sat 7-4.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Only the locations page was read.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22891",
-   "inkind_id": 22891,
-   "name": "Surefire Coffee Co. - Bellevue",
-   "city": "Nashville",
-   "neighborhood": "Bellevue",
-   "hood": "Bellevue",
-   "zone": "west",
-   "address": "8063 SR-100",
-   "zip": "37221",
-   "lat": 36.0443967,
-   "lon": -86.9554061,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
-   "official_site": "https://surefirecoffee.co/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "WED": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "THU": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
-   "hours_confidence": "high",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Only the locations page was read.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22892",
-   "inkind_id": 22892,
-   "name": "Surefire Coffee Co. - Broadway",
-   "city": "Nashville",
-   "neighborhood": "Lower Broadway",
-   "hood": "Lower Broadway",
-   "zone": "downtown",
-   "address": "601 Broadway A",
-   "zip": "37203",
-   "lat": 36.1592851,
-   "lon": -86.7802121,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
-   "official_site": "https://surefirecoffee.co/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "06:30",
-      "18:30"
-     ]
-    ],
-    "TUE": [
-     [
-      "06:30",
-      "18:30"
-     ]
-    ],
-    "WED": [
-     [
-      "06:30",
-      "18:30"
-     ]
-    ],
-    "THU": [
-     [
-      "06:30",
-      "18:30"
-     ]
-    ],
-    "FRI": [
-     [
-      "06:30",
-      "18:30"
-     ]
-    ],
-    "SAT": [
-     [
-      "06:30",
-      "18:30"
-     ]
-    ],
-    "SUN": [
-     [
-      "06:30",
-      "18:30"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
-   "hours_confidence": "high",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Only the locations page was read.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22893",
-   "inkind_id": 22893,
-   "name": "Surefire Coffee Co. - Old Hickory",
-   "city": "Nashville",
-   "neighborhood": "Hermitage",
-   "hood": "Hermitage",
-   "zone": "southeast",
-   "address": "1243 Robinson Road",
-   "zip": "37138",
-   "lat": 36.2588788,
-   "lon": -86.6576734,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
-   "official_site": "https://surefirecoffee.co/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "WED": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "THU": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "06:30",
-      "17:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
-   "hours_confidence": "high",
-   "hours_notes": "Site says 1241 Robinson Rd; inKind says 1243.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [
-    "Address 1241 (site) vs 1243 (inKind) Robinson Rd."
-   ],
-   "notes": "Only the locations page was read.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22894",
-   "inkind_id": 22894,
-   "name": "Surefire Coffee Co. - East Nashville",
-   "city": "Nashville",
-   "neighborhood": "Gallatin Avenue & Eastwood",
-   "hood": "Gallatin Avenue & Eastwood",
-   "zone": "east",
-   "address": "1102 McKennie Avenue",
-   "zip": "37206",
-   "lat": 36.1917149,
-   "lon": -86.7445154,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
-   "official_site": "https://surefirecoffee.co/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "WED": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "THU": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "07:00",
-      "16:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): https://surefirecoffee.co/locations",
-   "hours_confidence": "med",
-   "hours_notes": "Site lists 1217 Gallatin Ave, but inKind has 1102 McKennie Ave; a search snippet also lists 1102 McKennie. Hours may belong to a different East Nashville shop.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [
-    "Address 1217 Gallatin Ave (site) vs 1102 McKennie Ave (inKind)."
-   ],
-   "notes": "Only the locations page was read.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22895",
-   "inkind_id": 22895,
-   "name": "Surefire Coffee Co. - East Bank",
-   "city": "Nashville",
-   "neighborhood": "East Bank & Fesslers",
-   "hood": "East Bank & Fesslers",
-   "zone": "east",
-   "address": "299 Cowan Street",
-   "zip": "37213",
-   "lat": 36.1757724,
-   "lon": -86.7774039,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
-   "official_site": "https://surefirecoffee.co/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "WED": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "THU": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
-   "hours_confidence": "high",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Only the locations page was read.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-22896",
-   "inkind_id": 22896,
-   "name": "Surefire Coffee Co. - Crieve Hall",
-   "city": "Nashville",
-   "neighborhood": "Berry Hill",
-   "hood": "Berry Hill",
-   "zone": "south",
-   "address": "4741 Trousdale Drive",
-   "zip": "37220",
-   "lat": 36.0788502,
-   "lon": -86.7590804,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://surefirecoffeecortiau.inkind.com/",
-   "official_site": "https://surefirecoffee.co/",
-   "status": "open",
-   "hours": {
-    "MON": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "TUE": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "WED": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "THU": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "06:30",
-      "16:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (high confidence): https://surefirecoffee.co/locations",
-   "hours_confidence": "high",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [],
-   "notes": "Only the locations page was read.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
-  },
-  {
-   "id": "ik-23266",
-   "inkind_id": 23266,
-   "name": "Charmers",
-   "city": "Nashville",
-   "neighborhood": "Germantown",
-   "hood": "Germantown",
-   "zone": "north",
-   "address": "1316 Adams St Ste 25",
-   "zip": "37208",
-   "lat": 36.1804318,
-   "lon": -86.7835428,
-   "tz": "America/Chicago",
-   "inkind": true,
-   "inkind_url": "https://charmers.inkind.com/",
-   "official_site": "https://charmersnashville.com/",
-   "status": "open",
-   "hours": {
-    "WED": [
-     [
-      "17:00",
-      "00:00"
-     ]
-    ],
-    "THU": [
-     [
-      "17:00",
-      "00:00"
-     ]
-    ],
-    "FRI": [
-     [
-      "17:00",
-      "01:00"
-     ]
-    ],
-    "SAT": [
-     [
-      "17:00",
-      "01:00"
-     ]
-    ],
-    "SUN": [
-     [
-      "15:00",
-      "22:00"
-     ]
-    ]
-   },
-   "hours_source": "researched 2026-12-08 (med confidence): Google listing (Chrome) 2026-12-08",
-   "hours_confidence": "med",
-   "hours_notes": "Google listing 'Charmers' at 1316 Adams St Ste. 25. Mon and Tue closed. Google shows no website; charmersnashville.com is a 'Launching Soon' placeholder with no menu or happy hour.",
-   "windows": [],
-   "verified_no_hh": true,
-   "checked": "2026-12-08",
-   "disagreements": [
-    "Sunday: Guru 17:00-00:00 vs Pearl 13:00-21:00."
-   ],
-   "notes": "Bar with no happy hour on either aggregator, but the venue's own site is a placeholder, so I left windows null rather than call it verified none. Operating status is inferred from a November 2026 Pearl page, not a venue source. Chrome 2026-12-08: the site (https://charmersnashville.com/) shows no happy hour or lunch special.",
-   "lunch_checked": true,
-   "neighborhood_source": "address (fix37)"
   }
  ]
 }

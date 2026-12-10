@@ -1,0 +1,64 @@
+[
+ {
+  "id": "nv-champys-famous-fried-chicken-murfreesboro-1290",
+  "name": "Champy's Famous Fried Chicken (Murfreesboro)",
+  "address": "1290 NW Broad St, Murfreesboro, TN 37129",
+  "official_site": "https://champyschicken.com/locations/murfreesboro-tn",
+  "window_index": 0,
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "sources": [
+   "https://champyschicken.com/locations/murfreesboro-tn"
+  ],
+  "notes": "Deals not posted. The venue says to ask your server about beer and drink specials."
+ },
+ {
+  "id": "nv-champys-famous-fried-chicken-smyrna-835",
+  "name": "Champy's Famous Fried Chicken (Smyrna)",
+  "address": "835 Isabella Lane, Smyrna, TN 37167",
+  "official_site": "https://champyschicken.com/locations/smyrna-tn",
+  "window_index": 0,
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "sources": [
+   "https://champyschicken.com/locations/smyrna-tn"
+  ],
+  "notes": "Deals not posted."
+ },
+ {
+  "id": "nv-memories-bar-and-grill-574",
+  "name": "Memories Bar & Grill",
+  "address": "574 Waldron Rd, La Vergne, TN 37086",
+  "official_site": "https://memoriesbargrill.com",
+  "window_index": 0,
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "15:00",
+  "end": "19:00",
+  "sources": [
+   "https://memoriesbargrill.com/specials"
+  ],
+  "notes": "Deals not posted."
+ }
+]

@@ -543,7 +543,9 @@ test('MAP_EXEMPT_HOODS: exactly the two Bellevue venues sit outside the map exte
   // exempt) and two placed in Berry Hill by street address, south of the drawn South zone (Steam Boys - Harding Place,
   // 412 Harding Pl; Surefire Coffee Co. - Crieve Hall, 4741 Trousdale Dr). Neither has a happy hour, so neither ever
   // draws a dot; fix38's town zones may give them a better home.
-  assert.deepEqual(outside.map((v) => v.hood), ['Bellevue', 'Bellevue', 'Berry Hill', 'Bellevue', 'Berry Hill'],
+  // v2.11 (fix39): compared as a sorted list. merge_v2zone.py re-sorts the file by name, which moved the rows fix37
+  // had appended at the end; the same five venues, in another order.
+  assert.deepEqual(outside.map((v) => v.hood).sort(), ['Bellevue', 'Bellevue', 'Bellevue', 'Berry Hill', 'Berry Hill'],
     'the exemption must not silently grow: ' + outside.map((v) => v.name + '/' + v.hood).join(', '));
 });
 
@@ -2223,7 +2225,7 @@ test('index.html (v1.20 C1/C7/C9/C11): subtitle, location controls, one verify b
   assert.ok(html.includes("var dayWord = function (d) { return d === state.now.dayOfWeek ? 'today' : DAY_FULL[d]; };"));
   assert.ok(html.includes('See the Day Grid'));
   // v1.22: no data change, so venues.json keeps ?v=1.21 (C7).
-  assert.ok(html.includes("var APP_VERSION = 'v2.10.1';") && html.includes("venues.json?v=2.10.1") && html.includes('logic.js?v=2.10.1'));
+  assert.ok(html.includes("var APP_VERSION = 'v2.11';") && html.includes("venues.json?v=2.11") && html.includes('logic.js?v=2.11'));
 });
 
 // ---- v1.21 C2 (fix20 review): the dead-hour line names the next HAPPY HOUR ----
@@ -2833,16 +2835,26 @@ test('v2.10: every venue sits in the hood its address gives (hood_zone.js rezone
   assert.equal(by('ik-22893'), 'Hermitage');       // Surefire Coffee, Old Hickory 37138
   assert.equal(by('ik-20960'), 'Donelson & Opry Mills'); // Sindoore, 457 Donelson Pike 37214
   const n = (k) => venues.filter((v) => v.zone === k).length;
-  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [10, 6, 4, 8, 2]);
+  // v2.11 (fix39): Murfreesboro & Smyrna's zone run added 15 non-inKind venues (10 -> 25); the others are unchanged.
+  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [25, 6, 4, 8, 2]);
 });
 
-test('v2.10: the "so far" note is back while the town zones have no non-inKind research, listing all 11 in order', () => {
+test('v2.10: the "so far" note is back while town zones are still to run, listing the done zones in order', () => {
   assert.equal(L27.V2_ZONE_KEYS.length, 11);
   const cov = require(path.join(__dirname, '..', 'venues.json')).coverage;
+  // v2.11 (fix39): Murfreesboro & Smyrna is the first town zone done, so it joins the list (after Franklin & Brentwood).
   assert.equal(L27.v2CoverageNote(cov), 'Every happy hour so far: Downtown, Gulch & Midtown, Germantown & North, East, ' +
-    'South, West, Franklin & Brentwood. Other areas show inKind restaurants for now.');
+    'South, West, Franklin & Brentwood, Murfreesboro & Smyrna. Other areas show inKind restaurants for now.');
   assert.equal(L27.v2CoverageNote({ v2_zones_done: L27.V2_ZONE_KEYS.slice(0, 10) }).includes('Antioch'), false);
   assert.ok(L27.validateVenues(data27([], { text: 't', v2_zones_done: ['rutherford'] })).length === 0, 'a town zone is a research zone');
+});
+test('v2.11: Murfreesboro & Smyrna\'s label row under the map names all three towns in All (each has a happy hour now)', () => {
+  // fix39: the row lists the zone's hoods that have a happy hour (v1.16 rule). Before the zone run only JoJo's
+  // (Murfreesboro, inKind) had one; now Smyrna (Champy's, Toot's, Cinco De Mayo) and La Vergne (Memories) do too.
+  // inKind scope still shows Murfreesboro only (see the zoneChipState test).
+  const all = L27.scopeVenues(require(path.join(__dirname, '..', 'venues.json')).venues, 'all');
+  assert.deepEqual(L18.chipHoodsByZone(all).rutherford, ['Murfreesboro', 'Smyrna', 'La Vergne']);
+  assert.deepEqual(L18.chipHoodsByZone(REAL).rutherford, ['Murfreesboro']);
 });
 test('v2.0 B1: scopeVenues — All is every venue, inKind only is inkind true', () => {
   const all = VENUES27.concat([nv27()]);

@@ -3,6 +3,8 @@
 
 Usage: python3 merge_v2zone.py <current venues.json> <zone> <geocoded research JSON> [--date YYYY-MM-DD] [--suffix b]
        [--addendum]   (fix28: a late lead for a zone already done; needs --suffix, writes not-added-<zone>-<suffix>.md)
+       [--out <path>] (fix39: write the venues file there, and not-added-<zone>.md in the same folder, instead of
+                       venues-v2-<NN>-<zone>.json next to this script; the town zones' files live in refresh-20261205/)
 
 The research JSON is the subagents' {added, not_added} (BRIEF-v2zone.md shape), combined, after
 geocode_v2zone.py (and the D3 hours pass) have filled lat/lon. It:
@@ -26,9 +28,13 @@ in the not-added file's "placed elsewhere" section; one in an outer suburb is no
 import json, os, subprocess, sys, datetime, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ORDER = {'downtown': 1, 'gulch': 2, 'east': 3, 'north': 4, 'south': 5, 'west': 6, 'franklin': 7}
+# fix39 (from the fix38 report): the four town zones fix38 added (v2.10) run after the 7 core zones.
+ORDER = {'downtown': 1, 'gulch': 2, 'east': 3, 'north': 4, 'south': 5, 'west': 6, 'franklin': 7,
+         'rutherford': 8, 'wilson': 9, 'sumner': 10, 'southeast': 11}
 ZONE_LABEL = {'downtown': 'Downtown', 'gulch': 'Gulch & Midtown', 'north': 'Germantown & North', 'east': 'East',
-              'south': 'South', 'west': 'West', 'franklin': 'Franklin & Brentwood'}
+              'south': 'South', 'west': 'West', 'franklin': 'Franklin & Brentwood',
+              'rutherford': 'Murfreesboro & Smyrna', 'wilson': 'Mt. Juliet & Lebanon',
+              'sumner': 'Hendersonville & Gallatin', 'southeast': 'Antioch, Hermitage & Donelson'}
 KEY_ORDER = ['id', 'name', 'city', 'neighborhood', 'hood', 'zone', 'address', 'zip', 'lat', 'lon', 'tz', 'inkind',
              'official_site', 'status', 'hours', 'hours_confidence', 'hours_source', 'hours_notes', 'windows',
              'verified_no_hh', 'checked', 'notes']
@@ -117,6 +123,9 @@ def main():
     if suffix:
         args.remove(suffix)
     addendum = '--addendum' in sys.argv
+    out_arg = sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else None
+    if out_arg:
+        args.remove(out_arg)
     if addendum and not suffix:
         sys.exit('--addendum needs --suffix, so the zone file and its not-added file are kept')
     venues_path, zone, research_path = args
@@ -190,17 +199,21 @@ def main():
     cov['v2_zones_done'] = [z for z in ORDER if z in cov['v2_zones_done'] or z == zone]
     n_ik = sum(1 for v in data['venues'] if v['inkind'])
     n_nv = len(data['venues']) - n_ik
-    base = cov['text'].split(' | v2: ')[0]
+    base, _, rest = cov['text'].partition(' | v2: ')
+    # fix39: keep any segment after the v2 one (fix37 added " | fix37 (2026-12-08): ..."); the old split dropped it.
+    tail = (' | ' + rest.split(' | ', 1)[1]) if ' | ' in rest else ''
     # fix31: "zone runs from" keeps the first zone run's date (fix30's file said 2026-11-03; fix31's merge had moved it).
     prev = re.search(r'\(zone runs from (\d{4}-\d\d-\d\d)\)', cov['text'])
     since = prev.group(1) if prev else date
     cov['text'] = base + ' | v2: %d non-inKind venues with a happy hour, trust-bar checked, in %s (zone runs from %s)' % (
-        n_nv, ', '.join(ZONE_LABEL[z] for z in cov['v2_zones_done']), since)
+        n_nv, ', '.join(ZONE_LABEL[z] for z in cov['v2_zones_done']), since) + tail
     data['coverage'] = cov
     data['generated'] = date
     data['generator'] = 'merge_v2zone.py (hh-radar v2 zone runs, refresh-20261102)'
 
-    out = os.path.join(HERE, 'venues-v2-%02d-%s%s.json' % (ORDER[zone], zone, '-' + suffix if suffix else ''))
+    out = os.path.abspath(out_arg) if out_arg else \
+        os.path.join(HERE, 'venues-v2-%02d-%s%s.json' % (ORDER[zone], zone, '-' + suffix if suffix else ''))
+    out_dir = os.path.dirname(out)
     tmp = out + '.tmp'
     json.dump(data, open(tmp, 'w'), indent=1, ensure_ascii=False)
     res = helper('validate', {'path': tmp})
@@ -227,7 +240,7 @@ def main():
         lines += ['## Map seam warnings: added, but the point is outside its zone polygon (%d)' % len(seam),
                   'Settle each before the tests: a MAP_SEAM_EXCEPTIONS line in tests/windows.test.js, or a corrected point.']
         lines += ['- %s (`%s`), %s: %s / %s; the point is inside: %s' % s_ for s_ in seam] + ['']
-    open(os.path.join(HERE, 'not-added-%s%s.md' % (zone, '-' + suffix if addendum else '')), 'w').write('\n'.join(lines))
+    open(os.path.join(out_dir, 'not-added-%s%s.md' % (zone, '-' + suffix if addendum else '')), 'w').write('\n'.join(lines))
 
     print(json.dumps({'out': out, 'added': len(added), 'not_added': len(not_added),
                       'not_added_by_reason': {r: len(v) for r, v in by_reason.items()},

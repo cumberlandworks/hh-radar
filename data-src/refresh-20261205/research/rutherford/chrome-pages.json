@@ -1,0 +1,18 @@
+{
+ "read_at": "2026-12-10",
+ "pages": [
+  {"key": "red-robin", "url": "https://locations.redrobin.com/tn/murfreesboro/702/", "ok": false, "address": null, "hours": null, "happy_hour_text": null, "links": [],
+   "note": "Page returned a bare JSON body {\"message\":\"Forbidden\"} in Chrome (tried twice); nothing readable. Google listing (not this page) gives 1986 Medical Center Pkwy, Murfreesboro, TN 37129 and hours Mon-Thu/Sun 11AM-10PM, Fri-Sat 11AM-11PM."},
+  {"key": "boulevard", "url": "https://boulevardmurfreesboro.com/specials-2", "ok": true, "address": "2154 Middle Tennessee Boulevard, Murfreesboro, TN 37130 (phone (615) 624-8002)",
+   "hours": "Sun-Wed 11:00AM-10:00PM; Thu-Sat 11:00AM-11:00PM (footer 'All hours')",
+   "happy_hour_text": null,
+   "links": [{"label": "Specials", "url": "https://boulevardmurfreesboro.com/specials-2"}],
+   "note": "No Cloudflare block. Home page has no happy hour text. 'Specials' (More menu) page is mostly images. Posted: 'Nacho Average Saturday' $20 combo, 60 oz domestic pitcher + ultimate nachos; Lunch Specials available from 11AM until 2PM, $10 each (Mon pick two; Tue beef or chicken tacos (2) with chips & salsa; Wed smashburger with fries; Thu house salad with grilled or fried chicken; Fri fish & chips (2)); Every Wednesday Italian Night starts at 6PM, 1/2 off bottles of wine, $12 Italian inspired entrees; Trivia Night every Wednesday 7:00 PM, 'BTW $12 Italian inspired menu from 6-9 with 1/2 off wine'; Weekend Specials poster (alt text 'Happy Hour promotional poster'): 'come party with us every saturday & sunday' - 1/2 OFF champagne bottles til 2pm; $5.50 32oz bloody marys til 2pm; $3.75 domestic bottles all day; 'follow us on instagram to check out our other specials @theboulevard_boro'. Also Dogs on the Patio menu and a kids card pack promo. No weekday happy hour posted."},
+  {"key": "cinco-smyrna", "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/", "ok": true, "address": "820 Expo Drive, Smyrna TN 37167 (615-267-0378), marked 'Now Open!'",
+   "hours": "Locations page 'Hours - all locations': Mon-Thurs 11:00 am - 10:00 pm; Fri 11:00 am - 11:00 pm; Sat 11:00 am - 10:30 pm; Sun 11:00 am - 10:00 pm",
+   "happy_hour_text": "Sunday - Tuesday all day: Regular Margaritas $3.99; Pitcher of Regular Margaritas $14.99; 32 oz. Domestic Drafts $4.99. Wednesday all day: $2.50 Bottled Beer, $3.99 Well Tequila, 2 for 1 Regular Margaritas for the Ladies! Thursday all day: All Beer Pitchers $10.99; Well Drinks $4.50. Friday after 8pm: Regular Margaritas $4.99; All 16 oz. Draft Beers $3.99. Saturday all day: Pitcher of Regular Margaritas $16.99; Glass of Sangria $3.99. Happy hours until 10 p.m.",
+   "links": [{"label": "Daily Happy Hour (Smyrna)", "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/"}, {"label": "Order Online (Smyrna)", "url": "https://order.toasttab.com/online/cinco-de-mayo-smy..."}],
+   "image_title": "Drink Specials #1",
+   "note": "Locations page lists Smyrna with Our Menu, Daily Happy Hour, Order Online, Lunch Menu, Drink Menu, Loyalty Program. Clicking 'Daily Happy Hour' opened /drink-specials-low/ (page title 'Drink Specials Main'; image alt 'Drink Specials #1'). Friday line on the image word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99'. 'Happy hours until 10 p.m.' sits under the Saturday block. The Order Online href was truncated in the accessibility tree."}
+ ]
+}

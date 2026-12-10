@@ -1,0 +1,156 @@
+{
+ "agent": "discovery-rutherford",
+ "fetched_at": "2026-12-10",
+ "searches": [
+  {
+   "query": "happy hour Murfreesboro TN",
+   "useful_results": 2,
+   "note": "OpenTable list, Boropulse roundup, Drake's own page; others already known"
+  },
+  {
+   "query": "reverse happy hour Murfreesboro TN",
+   "useful_results": 1,
+   "note": "no reverse-specific venues; Drake's evening window again"
+  },
+  {
+   "query": "late night happy hour Murfreesboro TN",
+   "useful_results": 1,
+   "note": "Drake's; Bar Louie and Miller's already known"
+  },
+  {
+   "query": "happy hour Smyrna TN",
+   "useful_results": 0,
+   "note": "mostly Smyrna GA and Nashville"
+  },
+  {
+   "query": "reverse happy hour Smyrna TN",
+   "useful_results": 0,
+   "note": "nothing in Smyrna TN"
+  },
+  {
+   "query": "late night happy hour Smyrna TN",
+   "useful_results": 1,
+   "note": "Chappy's Bar and Grill search snippet only"
+  },
+  {
+   "query": "happy hour La Vergne TN",
+   "useful_results": 0,
+   "note": "only Nashville/Franklin results"
+  },
+  {
+   "query": "reverse happy hour La Vergne TN",
+   "useful_results": 0,
+   "note": "nothing in La Vergne"
+  },
+  {
+   "query": "late night happy hour La Vergne TN",
+   "useful_results": 0,
+   "note": "nothing in La Vergne"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+   "title": "Drake's Murfreesboro, TN",
+   "date": null,
+   "ok": true,
+   "leads_taken": 1,
+   "note": "venue page mentions Happy Hour; address shown"
+  },
+  {
+   "url": "https://startpage.mapquest.com/us/tennessee/chappys-bar-and-grill-346548620",
+   "title": "Chappy's Bar and Grill",
+   "date": null,
+   "ok": true,
+   "leads_taken": 1,
+   "note": "search snippet mentions Happy Hour; fetched page text did not mention it (weak evidence)"
+  },
+  {
+   "url": "https://boropulse.com/?p=68746",
+   "title": "Boropulse happy hour roundup",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "fetch timed out twice"
+  },
+  {
+   "url": "https://www.opentable.com/features/best-happy-hour-restaurants-murfreesboro-tn",
+   "title": "OpenTable best happy hour restaurants Murfreesboro",
+   "date": null,
+   "ok": false,
+   "leads_taken": 0,
+   "note": "fetch timed out twice (two hosts)"
+  }
+ ],
+ "leads": [
+  {
+   "name": "Drake's Murfreesboro",
+   "town": "Murfreesboro",
+   "address": "2614 Roby Corlew Lane, Murfreesboro, TN 37129",
+   "site": "https://drakescomeplay.com/",
+   "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+   "evidence": "venue page: Happy Hour mentioned"
+  },
+  {
+   "name": "Chappy's Bar and Grill",
+   "town": "Smyrna",
+   "address": "104 Gils St, Smyrna, TN 37167",
+   "site": "https://chappysbar.com/",
+   "url": "https://startpage.mapquest.com/us/tennessee/chappys-bar-and-grill-346548620",
+   "evidence": "search result snippet: Happy Hour (weak; MapQuest page itself did not confirm)"
+  }
+ ],
+ "skipped": [
+  {
+   "name": "Bar Louie",
+   "why": "already known"
+  },
+  {
+   "name": "Firebirds Wood Fired Grill",
+   "why": "already known"
+  },
+  {
+   "name": "BJ's Restaurant & Brewhouse",
+   "why": "already known"
+  },
+  {
+   "name": "Puckett's Restaurant",
+   "why": "already known"
+  },
+  {
+   "name": "Miller's Ale House",
+   "why": "already known"
+  },
+  {
+   "name": "Jasper's",
+   "why": "other town"
+  },
+  {
+   "name": "Jonathan's Grille",
+   "why": "other town"
+  },
+  {
+   "name": "Bar Louie (Brentwood)",
+   "why": "other town"
+  }
+ ],
+ "accepted": [
+  {
+   "name": "Drake's Murfreesboro",
+   "town": "Murfreesboro",
+   "address": "2614 Roby Corlew Lane, Murfreesboro, TN 37129",
+   "site": "https://drakescomeplay.com/",
+   "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+   "evidence": "venue page: Happy Hour mentioned"
+  },
+  {
+   "name": "Chappy's Bar and Grill",
+   "town": "Smyrna",
+   "address": "104 Gils St, Smyrna, TN 37167",
+   "site": "https://chappysbar.com/",
+   "url": "https://startpage.mapquest.com/us/tennessee/chappys-bar-and-grill-346548620",
+   "evidence": "search result snippet: Happy Hour (weak; MapQuest page itself did not confirm)"
+  }
+ ],
+ "executor_dedupe": "fix39 executor: both checked against leads-rutherford.json (32) and every venue in venues.json: no match (Drake's Cool Springs, Franklin, is another location). Both accepted."
+}

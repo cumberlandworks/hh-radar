@@ -50,9 +50,9 @@ its coverage line, Surprise me, the empty state, the feedback context line) read
 inKind cards keep their badge and inKind button; non-inKind cards have neither, and their grid row's K column is
 blank. The footer's venue and window counts are the whole file.
 
-**Status** (v2.9, 2026-12-08; v2.10 adds the four town zones, whose runs are still to come, so the Day Grid's "so far"
-line is back): **all 7 core zones are done**. 149
-non-inKind venues with a happy hour sit next to 180 inKind ones (329 venues, 368 windows in all). The December
+**Status** (v2.11, 2026-12-10): **all 7 core zones and the first town zone (Murfreesboro & Smyrna) are done**; the
+other three town zones are still to come, so the Day Grid's "so far" line stays. 164
+non-inKind venues with a happy hour sit next to 180 inKind ones (344 venues, 392 windows in all). The December
 re-check (fix37) re-opened every window's source, ran the closure check on every non-inKind venue and pulled inKind's
 roster again; the zone table below is as of v2.6.
 
@@ -69,6 +69,7 @@ were checked and have none, **7** have only a special or lunch window.
 | South | fix31 (v2.4) | 20 | 20 | 25 |
 | West | fix32 (v2.5) | 11 | 10 | 13 |
 | Franklin & Brentwood | fix33 (v2.6) | 33 | 33 | 40 |
+| Murfreesboro & Smyrna | fix39 (v2.11) | 15 | 15 | 17 |
 
 "Added in the run" is each zone file's own count (`not-added-<zone>.md`, first line); "now" counts venues by the
 zone their own point puts them in, so a venue a run added but placed in a neighbouring zone (AVO, West → Gulch;
@@ -88,8 +89,10 @@ West, Franklin & Brentwood) and the four town zones around Nashville (fix38, TJ'
 
 They show like Franklin & Brentwood: label rows under the map (the map stays the core schematic), rows in the Where
 sheet, chips on desktop. Every venue is placed by its own address (`data-src/hood_zone.js` `rezoneHood`: the town the
-address names, then the Antioch/Hermitage/Donelson ZIPs; Old Hickory files under Hermitage). Until a zone run
-researches them, the four hold inKind venues only, and their leads wait in `data-src/refresh-20261205/leads/`.
+address names, then the Antioch/Hermitage/Donelson ZIPs; Old Hickory files under Hermitage). Murfreesboro & Smyrna
+was researched in fix39 (its files: `data-src/refresh-20261205/venues-20261210-08-rutherford.json`,
+`not-added-rutherford.md`, `research/rutherford/`). Until a zone run researches them, the other three hold inKind
+venues only, and their leads wait in `data-src/refresh-20261205/leads/`.
 Outer suburbs (Dickson, Lewisburg) stays inKind only.
 
 **Schema additions** (`schema_version` stays 2; the file is a superset):

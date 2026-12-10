@@ -145,7 +145,10 @@ def main():
         sys.exit('validate failed, nothing written:\n  ' + '\n  '.join(res['errors'][:40]))
     os.replace(tmp, out)
     for v, c in removed:
-        print('not-added: %s' % record_removal(v['zone'], v, c, date))
+        # fix39: a zone whose not-added file sits beside the out file (the town zones, refresh-20261205/) records there.
+        here_out = os.path.dirname(os.path.abspath(out))
+        folder = here_out if os.path.exists(os.path.join(here_out, 'not-added-%s.md' % v['zone'])) else HERE
+        print('not-added: %s' % record_removal(v['zone'], v, c, date, folder))
     for r in rows:
         print('%s | %s | w%s | before %s | %s | after %s deals | %s' % r)
     print('lint warnings: %d' % len(res['warnings']))

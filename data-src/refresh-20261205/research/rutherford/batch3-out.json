@@ -1,0 +1,203 @@
+{
+  "added": [
+    {
+      "lead": "Drake's Murfreesboro",
+      "name": "Drake's Murfreesboro",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "2614 Roby Corlew Lane",
+      "zip": "37129",
+      "official_site": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+      "status": "open",
+      "hours": {
+        "MON": [["11:00","23:00"]],
+        "TUE": [["11:00","23:00"]],
+        "WED": [["11:00","23:00"]],
+        "THU": [["11:00","23:00"]],
+        "FRI": [["11:00","00:00"]],
+        "SAT": [["11:00","00:00"]],
+        "SUN": [["11:00","23:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+      "windows": [
+        {
+          "days": ["MON","TUE","WED","THU","FRI"],
+          "start": "14:00",
+          "end": "17:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "food", "desc": "$2 O.G. Mini Burger (limit 10)", "price": 2},
+            {"type": "food", "desc": "$6 Small BLT Tots", "price": 6},
+            {"type": "food", "desc": "$6 Small Fried Pickles", "price": 6},
+            {"type": "food", "desc": "$10 Sushi & Sapporo: 16oz Sapporo and a California roll", "price": 10},
+            {"type": "food", "desc": "$10 Tailgate Burger: two 1/4 lb patties with fries (no substitutions or additions)", "price": 10},
+            {"type": "food", "desc": "$10 Pints & Bites: 16oz Drake's All American Lager and JB's Boneless Bites", "price": 10},
+            {"type": "drink", "desc": "$2 Busch Light", "price": 2},
+            {"type": "drink", "desc": "$3 Drake's All American Lager (16oz)", "price": 3},
+            {"type": "drink", "desc": "$4 House Wine", "price": 4},
+            {"type": "drink", "desc": "$6 Pixy Stix Martini", "price": 6},
+            {"type": "drink", "desc": "$6 Old Fashioned", "price": 6},
+            {"type": "drink", "desc": "$8 Espresso Martini", "price": 8},
+            {"type": "drink", "desc": "Half-price bottled wine", "price": null}
+          ],
+          "sources": [
+            {"url": "https://drakescomeplay.com/event/happy-hour-6/", "kind": "venue", "seen": "2026-12-10", "confirmed": null},
+            {"url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Happy hour page lists Murfreesboro among participating locations; it does not say whether each deal applies to both windows.",
+          "research_notes": "Location page (this address) says Mon-Fri 2pm-5pm and 9pm-close; the linked happy-hour event page lists the deals. Undated venue pages, so med."
+        },
+        {
+          "days": ["MON","TUE","WED","THU","FRI"],
+          "start": "21:00",
+          "end": "close",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "food", "desc": "$2 O.G. Mini Burger (limit 10)", "price": 2},
+            {"type": "food", "desc": "$6 Small BLT Tots", "price": 6},
+            {"type": "food", "desc": "$6 Small Fried Pickles", "price": 6},
+            {"type": "food", "desc": "$10 Sushi & Sapporo: 16oz Sapporo and a California roll", "price": 10},
+            {"type": "food", "desc": "$10 Tailgate Burger: two 1/4 lb patties with fries (no substitutions or additions)", "price": 10},
+            {"type": "food", "desc": "$10 Pints & Bites: 16oz Drake's All American Lager and JB's Boneless Bites", "price": 10},
+            {"type": "drink", "desc": "$2 Busch Light", "price": 2},
+            {"type": "drink", "desc": "$3 Drake's All American Lager (16oz)", "price": 3},
+            {"type": "drink", "desc": "$4 House Wine", "price": 4},
+            {"type": "drink", "desc": "$6 Pixy Stix Martini", "price": 6},
+            {"type": "drink", "desc": "$6 Old Fashioned", "price": 6},
+            {"type": "drink", "desc": "$8 Espresso Martini", "price": 8},
+            {"type": "drink", "desc": "Half-price bottled wine", "price": null}
+          ],
+          "sources": [
+            {"url": "https://drakescomeplay.com/event/happy-hour-6/", "kind": "venue", "seen": "2026-12-10", "confirmed": null},
+            {"url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Late-night window; the happy hour page does not say whether every deal applies to both windows.",
+          "research_notes": "Same sources as the afternoon window: 9pm-close Mon-Fri."
+        }
+      ]
+    },
+    {
+      "lead": "M.L. Rose Neighborhood Pub",
+      "name": "M.L. Rose Neighborhood Pub (Murfreesboro)",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "2108 Medical Center Pkwy, Suite G",
+      "zip": "37129",
+      "official_site": "https://mlrose.com/murfreesboro/",
+      "status": "open",
+      "hours": {
+        "MON": [["11:00","21:00"]],
+        "TUE": [["11:00","22:00"]],
+        "WED": [["11:00","22:00"]],
+        "THU": [["11:00","22:00"]],
+        "FRI": [["11:00","23:00"]],
+        "SAT": [["10:00","23:00"]],
+        "SUN": [["10:00","21:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://mlrose.com/murfreesboro/",
+      "windows": [
+        {
+          "days": ["MON","TUE","WED"],
+          "start": "15:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "2-for-1 beer, wine, and wells", "price": null},
+            {"type": "food", "desc": "Half-price classic cheeseburgers (no modifications)", "price": null},
+            {"type": "food", "desc": "Half-price chicken tenders", "price": null}
+          ],
+          "sources": [
+            {"url": "https://mlrose.com/murfreesboro/", "kind": "venue", "seen": "2026-12-10", "confirmed": null},
+            {"url": "https://mlrose.com/specials/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "Called Neighbor Hour. Deals are from the chain's specials page, which is not tied to one location.",
+          "research_notes": "Murfreesboro page gives Mon-Wed 3-6pm; deals from mlrose.com/specials (not location-specific, undated). Rutherford Source opening article (Nov 2025) agrees: two-for-one drinks, cheeseburgers, chicken tenders."
+        },
+        {
+          "days": ["THU"],
+          "start": "11:00",
+          "end": "close",
+          "area": null,
+          "kind": "special",
+          "deals": [
+            {"type": "drink", "desc": "2-for-1 on select drinks, all day", "price": null}
+          ],
+          "sources": [
+            {"url": "https://mlrose.com/murfreesboro/", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "All day: from the 11:00 opening.",
+          "research_notes": "Listed on the Murfreesboro page as Thursdays all day."
+        }
+      ]
+    },
+    {
+      "lead": "Puckett's Restaurant",
+      "name": "Puckett's Grocery & Restaurant (Murfreesboro)",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "114 N Church St",
+      "zip": "37130",
+      "official_site": "https://www.puckettsrestaurant.com/murfreesboro",
+      "status": "open",
+      "hours": {
+        "MON": [["07:00","21:00"]],
+        "TUE": [["07:00","21:00"]],
+        "WED": [["07:00","21:00"]],
+        "THU": [["07:00","21:00"]],
+        "FRI": [["07:00","22:00"]],
+        "SAT": [["07:00","22:00"]],
+        "SUN": [["07:00","21:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://www.puckettsrestaurant.com/murfreesboro",
+      "windows": [
+        {
+          "days": ["MON","TUE","WED","THU","FRI"],
+          "start": "15:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {"type": "drink", "desc": "$2 off all draft and bottle beers", "price": null},
+            {"type": "drink", "desc": "$7 A. Marshall Family Wines", "price": 7},
+            {"type": "drink", "desc": "$2 off all other wines and Puckett's Cocktails", "price": null},
+            {"type": "food", "desc": "$8 bar bites: fried pickles, fried green beans, smoked sliders (two brisket, two pulled pork), or a half dozen cherrywood-smoked wings", "price": 8}
+          ],
+          "sources": [
+            {"url": "https://www.puckettsrestaurant.com/murfreesboro", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "notes": "",
+          "research_notes": "Deals and times from the Murfreesboro location page (undated). PDF not readable: https://www.puckettsrestaurant.com/s/071326-Murfreesboro-Bar-Menu.pdf (Murfreesboro bar menu; executor to check it for happy hour differences). Boropulse and MapQuest guides agree on Mon-Fri 3-6."
+        }
+      ]
+    }
+  ],
+  "not_added": [
+    {"lead": "BJ's Restaurant & Brewhouse", "reason": "no happy hour found", "url": "https://opentable.com/r/bjs-restaurant-and-brewhouse-murfreesboro"},
+    {"lead": "Campus Pub of Murfreesboro", "reason": "guide not confirmed in 2026", "url": "https://www.atly.com/location/CampusPubOfMurfreesboro"},
+    {"lead": "Slick Pig BBQ", "reason": "no happy hour found", "url": "https://slickpigbbq.com/our-locations/"},
+    {"lead": "Toot's South", "reason": "no happy hour found", "url": "https://toots.com/"},
+    {"lead": "Chappy's Bar and Grill", "reason": "guide not confirmed in 2026", "url": "https://startpage.mapquest.com/us/tennessee/chappys-bar-and-grill-346548620"}
+  ],
+  "research_notes": "BJ's: bjsrestaurants.com returned HTTP 403 for every page, so the venue source could not be read; only undated BoroPulse (3-7pm weekdays) and OpenTable amenity. Campus Pub: 903 Gunnerson Ave; only undated atly/BoroPulse guides, no site. Slick Pig: location page (Tue-Sat 11-8) shows no happy hour; BoroPulse 8pm 2-for-1 conflicts with closing time. Toot's South: toots.com shows only daily drink specials and a Happy Hour logo, no days or times. Chappy's: chappysbar.com fails with an SSL error and no Facebook page was readable; MapQuest says only that it has happy hour, no times, no 2026 date. Drake's: the chain page lists Murfreesboro as participating."
+}

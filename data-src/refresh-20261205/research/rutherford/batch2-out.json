@@ -1,0 +1,53 @@
+{
+  "added": [
+    {
+      "lead": "Champy's Smyrna",
+      "name": "Champy's Famous Fried Chicken",
+      "city": "Smyrna",
+      "neighborhood": "Smyrna",
+      "address": "835 Isabella Lane",
+      "zip": "37167",
+      "official_site": "https://champyschicken.com/locations/smyrna-tn",
+      "status": "open",
+      "hours": {
+        "MON": [["10:30", "22:00"]],
+        "TUE": [["10:30", "22:00"]],
+        "WED": [["10:30", "22:00"]],
+        "THU": [["10:30", "22:00"]],
+        "FRI": [["10:30", "23:00"]],
+        "SAT": [["10:00", "23:00"]],
+        "SUN": [["10:00", "22:00"]]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://champyschicken.com/locations/smyrna-tn",
+      "windows": [
+        {
+          "days": ["MON", "TUE", "WED", "THU", "FRI"],
+          "start": "15:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [],
+          "sources": [
+            {"url": "https://champyschicken.com/locations/smyrna-tn", "kind": "venue", "seen": "2026-12-10", "confirmed": null}
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "high",
+          "notes": "Deals not posted.",
+          "research_notes": "Smyrna location page (835 Isabella Lane) says 'Happy Hour Mon-Fri 3pm-6pm' and 'Ask your server about beer and drink specials!' with no specific deals. Atly (undated, no confirmed date) mentions 2-for-1 beers Tuesdays, not used because the guide has no 2026 confirmed date."
+        }
+      ]
+    }
+  ],
+  "not_added": [
+    {"lead": "Bar Louie", "reason": "no happy hour found", "url": "https://locations.barlouie.com/tn/murfreesboro/"},
+    {"lead": "Burger Bar", "reason": "no happy hour found", "url": "https://www.atly.com/location/BurgerBar5"},
+    {"lead": "Demos' Restaurant", "reason": "no happy hour found", "url": "https://www.ubereats.com/store/demos-restaurant-murfreesboro/8XNXMP6lScqroSBwJXL3vQ"},
+    {"lead": "Happy's Sports Lounge", "reason": "no happy hour found", "url": "https://happys-sports-lounge.locable.com"},
+    {"lead": "Party Fowl Murfreesboro", "reason": "closed / moved", "url": "https://www.partyfowl.com/locations"},
+    {"lead": "Sir Pizza-Veterans Parkway", "reason": "no happy hour found", "url": "https://startpage.mapquest.com/us/tennessee/sir-pizza-veterans-parkway-400286984"},
+    {"lead": "Toot's Broad Street", "reason": "no happy hour found", "url": "https://startpage.mapquest.com/us/tennessee/toots-restaurant-5053916"},
+    {"lead": "Sullivan's Sports Bar", "reason": "guide not confirmed in 2026", "url": "https://www.atly.com/location/Sullivan's-Sports-Bar"}
+  ]
+}

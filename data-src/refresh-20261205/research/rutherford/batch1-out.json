@@ -1,0 +1,479 @@
+{
+  "added": [
+    {
+      "lead": "Memories Bar & Grill",
+      "name": "Memories Bar & Grill",
+      "city": "La Vergne",
+      "neighborhood": "La Vergne",
+      "address": "574 Waldron Rd",
+      "zip": "37086",
+      "official_site": "https://memoriesbargrill.com",
+      "status": "open",
+      "hours": {
+        "MON": [
+          [
+            "15:00",
+            "00:00"
+          ]
+        ],
+        "TUE": [
+          [
+            "15:00",
+            "00:00"
+          ]
+        ],
+        "WED": [
+          [
+            "15:00",
+            "00:00"
+          ]
+        ],
+        "THU": [
+          [
+            "11:00",
+            "00:00"
+          ]
+        ],
+        "FRI": [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ],
+        "SAT": [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ],
+        "SUN": [
+          [
+            "11:00",
+            "00:00"
+          ]
+        ]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://memoriesbargrill.com",
+      "windows": [
+        {
+          "days": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "start": "15:00",
+          "end": "19:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [],
+          "sources": [
+            {
+              "url": "https://memoriesbargrill.com/specials",
+              "kind": "venue",
+              "seen": "2026-12-10",
+              "confirmed": null
+            }
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "posted_week": {
+            "from": "2026-12-10",
+            "to": "2026-12-16"
+          },
+          "notes": "Deals not posted.",
+          "research_notes": "Venue's own Specials page (dated Dec 10-16) lists Happy Hour 3-7 PM every day, with no happy-hour prices. The page also lists $5 shot/drink specials 11 AM-12 PM (Dec 11 Tito's $5 11 AM-1 AM) which are not happy-hour. The drink menu page says it is being updated and shows no deals. Facebook/Instagram not used. atly.com guide page shows no happy hour and no date."
+        },
+        {
+          "days": [
+            "TUE"
+          ],
+          "start": "17:00",
+          "end": "21:00",
+          "area": null,
+          "kind": "special",
+          "deals": [
+            {
+              "type": "food",
+              "desc": "Wings Night: 10 wings for $7.50",
+              "price": 7.5
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://memoriesbargrill.com/specials",
+              "kind": "venue",
+              "seen": "2026-12-10",
+              "confirmed": null
+            }
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "posted_week": {
+            "from": "2026-12-10",
+            "to": "2026-12-16"
+          },
+          "notes": "Wings Night, Tuesday 5-9 PM.",
+          "research_notes": "Venue Specials page, week of Dec 10-16. Venue home page says food specials Tue/Wed/Thu nights."
+        }
+      ]
+    },
+    {
+      "lead": "Champy's Murfreesboro",
+      "name": "Champy's Famous Fried Chicken (Murfreesboro)",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "1290 NW Broad St",
+      "zip": "37129",
+      "official_site": "https://champyschicken.com/locations/murfreesboro-tn",
+      "status": "open",
+      "hours": {
+        "MON": [
+          [
+            "10:30",
+            "22:00"
+          ]
+        ],
+        "TUE": [
+          [
+            "10:30",
+            "22:00"
+          ]
+        ],
+        "WED": [
+          [
+            "10:30",
+            "22:00"
+          ]
+        ],
+        "THU": [
+          [
+            "10:30",
+            "22:00"
+          ]
+        ],
+        "FRI": [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        "SAT": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "SUN": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://champyschicken.com/locations/murfreesboro-tn",
+      "windows": [
+        {
+          "days": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ],
+          "start": "15:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [],
+          "sources": [
+            {
+              "url": "https://champyschicken.com/locations/murfreesboro-tn",
+              "kind": "venue",
+              "seen": "2026-12-10",
+              "confirmed": null
+            }
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "high",
+          "notes": "Deals not posted. The venue says to ask your server about beer and drink specials.",
+          "research_notes": "This location's own page lists Happy Hour Monday-Friday 3pm-6pm and 'Ask your server about beer and drink specials!' with no prices. The Murfreesboro Pulse guide (published 2026-06-04, no confirmed mark) mentions 2-for-1 on most drinks; not used because the guide does not mark it confirmed."
+        }
+      ]
+    },
+    {
+      "lead": "Hank's Honky Tonk",
+      "name": "Hank's Honky Tonk",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "2341 Memorial Blvd",
+      "zip": "37129",
+      "official_site": "https://www.hankshonkytonk.com",
+      "status": "open",
+      "hours": {
+        "MON": [
+          [
+            "14:00",
+            "23:00"
+          ]
+        ],
+        "TUE": [
+          [
+            "14:00",
+            "23:00"
+          ]
+        ],
+        "WED": [
+          [
+            "14:00",
+            "23:00"
+          ]
+        ],
+        "THU": [
+          [
+            "14:00",
+            "23:00"
+          ]
+        ],
+        "FRI": [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ],
+        "SAT": [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ],
+        "SUN": [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://www.hankshonkytonk.com",
+      "windows": [
+        {
+          "days": [
+            "MON",
+            "TUE"
+          ],
+          "start": "15:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [],
+          "sources": [
+            {
+              "url": "https://boropulse.com/2026/06/happyhour/",
+              "kind": "guide",
+              "seen": "2026-12-10",
+              "confirmed": "2026-06-04"
+            },
+            {
+              "url": "https://www.hankshonkytonk.com",
+              "kind": "venue",
+              "seen": "2026-12-10",
+              "confirmed": null
+            }
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "low",
+          "notes": "Times as listed by The Murfreesboro Pulse, published 2026-06-04. Check with the venue. Deals not posted.",
+          "research_notes": "Venue home page shows hours and address only, no happy hour; no specials page; Facebook/Instagram not readable. The only 2026 source is The Murfreesboro Pulse guide article dated 2026-06-04 (no separate confirmed mark; article date used). Restaurantjump lists 2-6pm daily (undated), not used. If the merge wants a stricter guide rule, treat this as guide not confirmed in 2026."
+        },
+        {
+          "days": [
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "start": "14:00",
+          "end": "18:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [],
+          "sources": [
+            {
+              "url": "https://boropulse.com/2026/06/happyhour/",
+              "kind": "guide",
+              "seen": "2026-12-10",
+              "confirmed": "2026-06-04"
+            },
+            {
+              "url": "https://www.hankshonkytonk.com",
+              "kind": "venue",
+              "seen": "2026-12-10",
+              "confirmed": null
+            }
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "low",
+          "notes": "Times as listed by The Murfreesboro Pulse, published 2026-06-04. Check with the venue. Deals not posted.",
+          "research_notes": "Same as the Mon-Tue window: Pulse guide lists 2-6pm Wednesday through Sunday."
+        }
+      ]
+    },
+    {
+      "lead": "Parthenon Grille",
+      "name": "Parthenon Grille",
+      "city": "Murfreesboro",
+      "neighborhood": "Murfreesboro",
+      "address": "1962 S Church St",
+      "zip": "37130",
+      "official_site": "https://www.parthenongrille.com",
+      "status": "open",
+      "hours": {
+        "TUE": [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        "WED": [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        "THU": [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        "FRI": [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        "SAT": [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        "SUN": [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ]
+      },
+      "hours_confidence": "high",
+      "hours_source": "researched 2026-12-10 (high confidence): https://www.parthenongrille.com",
+      "windows": [
+        {
+          "days": [
+            "SUN"
+          ],
+          "start": "15:00",
+          "end": "21:00",
+          "area": null,
+          "kind": "happy_hour",
+          "deals": [
+            {
+              "type": "food",
+              "desc": "$7 appetizers after 3pm",
+              "price": 7
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.parthenongrille.com/specials",
+              "kind": "venue",
+              "seen": "2026-12-10",
+              "confirmed": null
+            }
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "posted_week": {
+            "from": "2026-10-18",
+            "to": "2026-10-24"
+          },
+          "notes": "Excluding holidays. The Specials page lists 3:00-9:00 PM, but the home page shows Sunday closing at 8:00 PM.",
+          "research_notes": "Venue Specials page, entry 'Sunday, October 18th: Happy Hour! $7 Appetizers after 3pm. Excluding Holidays.' (3:00 PM-9:00 PM). Page shows no year; Oct 18 is a Sunday in 2026. Only entries are Oct 18 and Oct 21, so this is a week-specific post that may be stale. Home page lists no happy hour. Murfreesboro Pulse (undated search snippet) says Mon-Sat 2-7, 2-for-1 drinks; not used."
+        },
+        {
+          "days": [
+            "WED"
+          ],
+          "start": "11:00",
+          "end": "20:30",
+          "area": null,
+          "kind": "special",
+          "deals": [
+            {
+              "type": "food",
+              "desc": "All appetizers $7",
+              "price": 7
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.parthenongrille.com/specials",
+              "kind": "venue",
+              "seen": "2026-12-10",
+              "confirmed": null
+            }
+          ],
+          "last_verified": "2026-12-10",
+          "corroborated": false,
+          "confidence": "med",
+          "posted_week": {
+            "from": "2026-10-18",
+            "to": "2026-10-24"
+          },
+          "notes": "Daily Specials, excluding holidays.",
+          "research_notes": "Venue Specials page entry 'Wednesday, October 21st: Daily Specials! All of our appetizers are $7. Excluding Holidays' 11:00 AM-8:30 PM."
+        }
+      ]
+    }
+  ],
+  "not_added": [
+    {
+      "lead": "Buffalo Wild Wings (Murfreesboro)",
+      "reason": "no happy hour found",
+      "url": "https://www.buffalowildwings.com/locations/us/tn/murfreesboro/2535-medical-center-parkway/sports-bar-1670/"
+    },
+    {
+      "lead": "Sir Pizza-Main Street",
+      "reason": "no happy hour found",
+      "url": "https://www.atly.com/location/Sir-Pizza-Main-Street"
+    },
+    {
+      "lead": "TN Axe and Smash",
+      "reason": "no happy hour found",
+      "url": "https://www.tnaxeandsmash.com/specials"
+    },
+    {
+      "lead": "Buffalo Wild Wings (Smyrna)",
+      "reason": "no happy hour found",
+      "url": "https://www.buffalowildwings.com/locations/us/tn/smyrna/430-sam-ridley-parkway-west/sports-bar-149/"
+    },
+    {
+      "lead": "Hickory Falls Wood-Fired Grille & Bar",
+      "reason": "no happy hour found",
+      "url": "https://www.allmenus.com/tn/smyrna/697764-hickory-falls-wood-fired-grille-bar/menu/"
+    }
+  ]
+}

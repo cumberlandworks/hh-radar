@@ -1,5 +1,38 @@
 # Changelog
 
+## 2026-12-10 — BLOCK-hh-radar-fix39: rutherford happy hours
+
+v2.11. The first town-zone run: Murfreesboro & Smyrna (Murfreesboro, Smyrna, La Vergne), under the v2zone block and
+its runbook, with fix38's notes.
+
+- **Leads: 34.** fix38's 32 (Murfreesboro 26, Smyrna 5, La Vergne 1), plus 2 from a light discovery pass (open searches
+  for happy hour, reverse happy hour and late-night happy hour in each town): Drake's Murfreesboro and Chappy's (Smyrna).
+  One more venue came from a venue's own site: Toot's Smyrna (toots.com lists it beside the three Murfreesboro Toot's).
+- **Added: 15 non-inKind venues, 24 windows** (17 happy hour, 7 special): Boro Bourbon & Brews; Cedar Glade Brews;
+  Champy's Murfreesboro and Champy's Smyrna; Cinco De Mayo (Smyrna); Drake's Murfreesboro; Firebirds; M.L. Rose (Murfreesboro);
+  Memories Bar & Grill (La Vergne); Parthenon Grille; Puckett's (Murfreesboro); Toot's West, Broad Street, South and
+  Smyrna. By town: Murfreesboro 11, Smyrna 3, La Vergne 1. Confidence: 2 high, 13 med, 9 low.
+- **Not added: 20.** No happy hour found 14 (Bar Louie and BJ's post no times; Red Robin's location page is Forbidden to
+  every tool, and its times were only in search extracts); guide not confirmed in 2026 4 (Hank's Honky Tonk's only
+  source is a June 2026 Murfreesboro Pulse round-up with no confirmed mark); closed / moved 2 (Hickory Falls, by its own
+  site, closed December 26, 2025; Party Fowl Murfreesboro, a dated Pulse story and Google "Permanently closed").
+- **Executor reads:** Puckett's Murfreesboro bar menu PDF (July 2026: Blue Raider Happy Hour, now high); Drake's
+  happy-hour page (names Murfreesboro); Toot's one drink menu (2025, rendered: "Happy Hour 8PM to close every night",
+  low, applied to all four locations); Cinco De Mayo's flyer image (May 2024, low; its Smyrna "Daily Happy Hour" link
+  opens version #1); Champy's two menu PDFs (food only). Chrome: Google banners for 18 venues, three blocked pages.
+- **Closure check:** 9 open on dated 2026 activity, 8 unclear but open on Google with no banner (pass). None removed
+  among the adds.
+- **Empty-deals pass:** 3 windows (both Champy's, Memories), no deals posted anywhere; no `-corr` file.
+- **Spot check: round 1, 9 of 10 hits**, 0 misses, 1 unverifiable (Cinco De Mayo's image; the executor read it). On
+  the checker's note, both Champy's windows went from high to med (undated pages).
+- **Tooling:** `merge_v2zone.py` knows the four town zones (ORDER 8–11, their labels), takes `--out` (the town zones'
+  files live in `refresh-20261205/`), and keeps the coverage text's tail (fix37's segment was being dropped).
+  `apply_corrections.py` records a removal in the not-added file beside its out file.
+- **Tests (273):** the per-zone counts (rutherford 10 → 25), the "so far" note (Murfreesboro & Smyrna joins), a new
+  label-row pin (the rutherford row names Murfreesboro, Smyrna and La Vergne in All), and the map-exempt check compared
+  sorted (the merge re-sorts the file by name, which moved fix37's appended rows; their content is unchanged).
+- **Data:** 329 → 344 venues (180 inKind), 368 → 392 windows. `generated` 2026-12-10; sitemap lastmod too.
+
 ## 2026-12-09 — v2.10.1: no sideways scroll from 600px up
 
 TJ, on fix38's report ("Should I fix the sideways scroll now?"): "Yes, fix it".

@@ -3,6 +3,47 @@
 The block is md5-pinned, so lasting changes to how a zone run works live here and in the tooling it names.
 Each zone run reads this file next to the block. Newest first.
 
+## From fix38, made lasting in fix39 (2026-12-10, the first town zone)
+- **Town zones (rutherford 8, wilson 9, sumner 10, southeast 11):** `merge_v2zone.py` has them in `ORDER` and
+  `ZONE_LABEL` (Murfreesboro & Smyrna; Mt. Juliet & Lebanon; Hendersonville & Gallatin; Antioch, Hermitage & Donelson).
+- **Where a town-zone run's files go:** `refresh-20261205/` (thread and repo `data-src/`), not `refresh-20261102/`.
+  - The merge takes `--out`: `merge_v2zone.py <venues.json> <zone> <geocoded> --date <d> --out
+    ../refresh-20261205/venues-<YYYYMMDD>-<NN>-<zone>.json` writes the venues file there and `not-added-<zone>.md` beside
+    it. fix39 wrote `venues-20261210-08-rutherford.json`.
+  - Research: `refresh-20261205/research/<zone>/` (batches, combine and finish scripts, hours, closure, empty-deals,
+    spot check) and `refresh-20261205/research/{research,geocoded}-<zone>.json`. The tools stay in `refresh-20261102/`;
+    run them with paths. PDFs and images read on the Mac stay in the thread folder (`research/<zone>/pdf/`).
+  - `apply_corrections.py` records a removal in the `not-added-<zone>.md` beside its out file when there is one.
+  - P2's previous file is the venues file of the last run, wherever it lives (fix39: `venues-20261209-05-town-zones.json`).
+- **Leads:** `refresh-20261205/leads/leads-<zone>.json` (fix38). Don't re-run `refresh-20261102/build_leads.js`: it would
+  write empty town lead files. `make_batches.py` (in `research/rutherford/`) is the worked example: it gives a repeated
+  lead name its town, so `lead` stays unique.
+- **Light discovery before S1:** one Sonnet agent runs open searches ("happy hour <town> TN", "reverse happy hour <town>
+  TN", "late night happy hour <town> TN" for each town) and adds up to 15 leads, leads only, deduped against the leads
+  file and venues.json, into `leads/discovery-<zone>.json` (`accepted`). fix39's added 2: these searches are thin for
+  the towns (OpenTable pages and other states' Smyrna dominate).
+- **Town wording (S1 and S3b task lines):** `city` and `neighborhood` are the venue's own town; "outside Nashville core
+  zones" means outside the zone's towns; the closure searches use the town (and its local outlets: for Rutherford the
+  Daily News Journal, Murfreesboro Pulse, Rutherford Source, WGNS). Chains are researched at this town's location only,
+  from its own page. Most leads have no address: researchers find the posted one, never coordinates.
+  The S1 task line fix39 used is `research/rutherford/task-line-s1.md`.
+- **A chain's one menu for every location (fix39, Toot's):** when the venue's site links a single drink menu for all its
+  locations, every location the site lists gets the window, including one that wasn't a lead (Toot's Smyrna), and the
+  researchers who missed it are corrected in the combine step.
+- **A search extract of a page that never loads is not a source (fix33's Corner Pub, again in fix39's Red Robin):** if
+  the page is blocked to WebFetch, curl and Chrome, the lead is not added; note it under near misses.
+- **A guide article's publish date is not a "confirmed" mark (brief step 3, strict, fix39's Hank's Honky Tonk):** every
+  guide window so far rests on a guide's own "confirmed" date. Listed for TJ in the watchlist's near misses.
+- **The address names the hood:** a venue whose point is nearer another town's centroid (Cinco De Mayo, 820 Expo Dr,
+  Smyrna, near La Vergne) gets `hood` set from its address in the finish script, so `rezoneHood` (and its test) agree.
+- **The merge re-sorts the file by name.** fix37's appended inKind rows moved into name order in fix39 (content
+  unchanged); a test that pinned file order now compares sorted.
+- **The coverage text keeps its tail:** the merge used to drop everything after the v2 segment (fix37's " | fix37
+  ..."); it keeps it now.
+- **Tests a town-zone run moves:** the per-zone venue counts in the v2.10 re-zone test, the "so far" note text, and the
+  rutherford label-row pin (`chipHoodsByZone(All)`); a zone whose towns gain happy hours adds its own row pin.
+- **Ship:** sitemap `<lastmod>` = the new `generated`; one IndexNow ping once Pages serves the release.
+
 ## From fix37 (2026-12-08, the December re-check)
 - **A re-check of everything listed** has its own worked example: `data-src/refresh-20261205/` (briefs
   `BRIEF-recheck.md`, `BRIEF-retry-chrome.md`, `BRIEF-banner-chrome.md`, `BRIEF-spotcheck.md`; the chain

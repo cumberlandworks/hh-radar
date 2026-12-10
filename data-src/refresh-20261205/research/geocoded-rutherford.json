@@ -1,0 +1,2357 @@
+{
+ "added": [
+  {
+   "lead": "Memories Bar & Grill",
+   "name": "Memories Bar & Grill",
+   "city": "La Vergne",
+   "neighborhood": "La Vergne",
+   "address": "574 Waldron Rd",
+   "zip": "37086",
+   "official_site": "https://memoriesbargrill.com",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://memoriesbargrill.com",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://memoriesbargrill.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "posted_week": {
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     },
+     "notes": "Deals not posted.",
+     "research_notes": "Venue's own Specials page (dated Dec 10-16) lists Happy Hour 3-7 PM every day, with no happy-hour prices. The page also lists $5 shot/drink specials 11 AM-12 PM (Dec 11 Tito's $5 11 AM-1 AM) which are not happy-hour. The drink menu page says it is being updated and shows no deals. Facebook/Instagram not used. atly.com guide page shows no happy hour and no date."
+    },
+    {
+     "days": [
+      "TUE"
+     ],
+     "start": "17:00",
+     "end": "21:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Wings Night: 10 wings for $7.50",
+       "price": 7.5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://memoriesbargrill.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "posted_week": {
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     },
+     "notes": "Wings Night, Tuesday 5-9 PM.",
+     "research_notes": "Venue Specials page, week of Dec 10-16. Venue home page says food specials Tue/Wed/Thu nights."
+    }
+   ],
+   "lat": 35.9909571,
+   "lon": -86.5973764,
+   "geocode": {
+    "query": "574 Waldron Rd",
+    "display_name": "574, Waldron Road, Rocksprings, La Vergne, Rutherford County, Middle Tennessee, Tennessee, 37086, United States",
+    "osm_hood": null,
+    "point_hood": "La Vergne",
+    "addr_hood": "La Vergne",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Champy's Murfreesboro",
+   "name": "Champy's Murfreesboro",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "1290 NW Broad St",
+   "zip": "37129",
+   "official_site": "https://champyschicken.com/locations/murfreesboro-tn",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://champyschicken.com/locations/murfreesboro-tn",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://champyschicken.com/locations/murfreesboro-tn",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Deals not posted. The venue says to ask your server about beer and drink specials.",
+     "research_notes": "This location's own page lists Happy Hour Monday-Friday 3pm-6pm and 'Ask your server about beer and drink specials!' with no prices. The Murfreesboro Pulse guide (published 2026-06-04, no confirmed mark) mentions 2-for-1 on most drinks; not used because the guide does not mark it confirmed."
+    }
+   ],
+   "lat": 35.8632163,
+   "lon": -86.408088,
+   "geocode": {
+    "query": "1290 NW Broad St",
+    "display_name": "Champy's, 1290, Northwest Broad Street, Battleground Estates, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37129, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Parthenon Grille",
+   "name": "Parthenon Grille",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "1962 S Church St",
+   "zip": "37130",
+   "official_site": "https://www.parthenongrille.com",
+   "status": "open",
+   "hours": {
+    "TUE": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.parthenongrille.com",
+   "windows": [
+    {
+     "days": [
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "21:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$7 appetizers after 3pm",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.parthenongrille.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "posted_week": {
+      "from": "2026-10-18",
+      "to": "2026-10-24"
+     },
+     "notes": "Excluding holidays. The Specials page lists 3:00-9:00 PM, but the home page shows Sunday closing at 8:00 PM.",
+     "research_notes": "Venue Specials page, entry 'Sunday, October 18th: Happy Hour! $7 Appetizers after 3pm. Excluding Holidays.' (3:00 PM-9:00 PM). Page shows no year; Oct 18 is a Sunday in 2026. Only entries are Oct 18 and Oct 21, so this is a week-specific post that may be stale. Home page lists no happy hour. Murfreesboro Pulse (undated search snippet) says Mon-Sat 2-7, 2-for-1 drinks; not used."
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "11:00",
+     "end": "20:30",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "All appetizers $7",
+       "price": 7
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.parthenongrille.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "posted_week": {
+      "from": "2026-10-18",
+      "to": "2026-10-24"
+     },
+     "notes": "Daily Specials, excluding holidays.",
+     "research_notes": "Venue Specials page entry 'Wednesday, October 21st: Daily Specials! All of our appetizers are $7. Excluding Holidays' 11:00 AM-8:30 PM."
+    }
+   ],
+   "lat": 35.8178934,
+   "lon": -86.3962011,
+   "geocode": {
+    "query": "1962 S Church St",
+    "display_name": "Parthenon Grille, 1962, South Church Street, Riverdale, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37130, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Champy's Smyrna",
+   "name": "Champy's Smyrna",
+   "city": "Smyrna",
+   "neighborhood": "Smyrna",
+   "address": "835 Isabella Lane",
+   "zip": "37167",
+   "official_site": "https://champyschicken.com/locations/smyrna-tn",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://champyschicken.com/locations/smyrna-tn",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [],
+     "sources": [
+      {
+       "url": "https://champyschicken.com/locations/smyrna-tn",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Deals not posted.",
+     "research_notes": "Smyrna location page (835 Isabella Lane) says 'Happy Hour Mon-Fri 3pm-6pm' and 'Ask your server about beer and drink specials!' with no specific deals. Atly (undated, no confirmed date) mentions 2-for-1 beers Tuesdays, not used because the guide has no 2026 confirmed date."
+    }
+   ],
+   "lat": 35.9807221,
+   "lon": -86.5533641,
+   "geocode": {
+    "query": "835 Isabella Lane",
+    "display_name": "Champy's World Famous Fried Chicken, 835, Isabella Lane, Hunter's Point, Loafer's Corner, Smyrna, Rutherford County, Middle Tennessee, Tennessee, 37167, United States",
+    "osm_hood": "Hunter's Point",
+    "point_hood": "Smyrna",
+    "addr_hood": "Smyrna",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Drake's Murfreesboro",
+   "name": "Drake's Murfreesboro",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "2614 Roby Corlew Lane",
+   "zip": "37129",
+   "official_site": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "17:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 O.G. Mini Burger (limit 10)",
+       "price": 2
+      },
+      {
+       "type": "food",
+       "desc": "$6 small BLT tots",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$6 small fried pickles",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$10 Sushi & Sapporo: 16 oz Sapporo and a California roll",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tailgate Burger with fries",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$10 Pints & Bites: 16 oz All American Lager and boneless bites",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$2 Busch Light",
+       "price": 2
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Drake's All American Lager, 16 oz",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 house wine",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Pixy Stix Martini",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Old Fashioned",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$8 Espresso Martini",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Half-price bottled wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://drakescomeplay.com/event/happy-hour-6/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide pricing at participating locations; the page names Murfreesboro.",
+     "research_notes": "Location page (2614 Roby Corlew Ln): 'Happy Hour ... Available Mon-Fri 2pm-5pm & 9pm-close'. fix39: the executor read the happy-hour page on the Mac: 'Available at participating locations listed below', one deal list for 'Mon-fri 2pm-5pm & 9pm-close', locations Murfreesboro TN, Cookeville TN and two in Kentucky. Undated pages, so med."
+    },
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "21:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 O.G. Mini Burger (limit 10)",
+       "price": 2
+      },
+      {
+       "type": "food",
+       "desc": "$6 small BLT tots",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$6 small fried pickles",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$10 Sushi & Sapporo: 16 oz Sapporo and a California roll",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tailgate Burger with fries",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$10 Pints & Bites: 16 oz All American Lager and boneless bites",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$2 Busch Light",
+       "price": 2
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Drake's All American Lager, 16 oz",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 house wine",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Pixy Stix Martini",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Old Fashioned",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$8 Espresso Martini",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Half-price bottled wine",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://drakescomeplay.com/event/happy-hour-6/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Chain-wide pricing at participating locations; the page names Murfreesboro.",
+     "research_notes": "Location page (2614 Roby Corlew Ln): 'Happy Hour ... Available Mon-Fri 2pm-5pm & 9pm-close'. fix39: the executor read the happy-hour page on the Mac: 'Available at participating locations listed below', one deal list for 'Mon-fri 2pm-5pm & 9pm-close', locations Murfreesboro TN, Cookeville TN and two in Kentucky. Undated pages, so med."
+    }
+   ],
+   "lat": 35.86138,
+   "lon": -86.4412708,
+   "geocode": {
+    "query": "2614 Roby Corlew Lane",
+    "display_name": "Drake's, 2614, Roby Corlew Lane, Deerfield, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37129, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "M.L. Rose Neighborhood Pub",
+   "name": "M.L. Rose Neighborhood Pub (Murfreesboro)",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "2108 Medical Center Pkwy, Suite G",
+   "zip": "37129",
+   "official_site": "https://mlrose.com/murfreesboro/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://mlrose.com/murfreesboro/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beer, wine, and wells",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price classic cheeseburgers (no modifications)",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price chicken tenders",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/murfreesboro/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://mlrose.com/specials/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Called Neighbor Hour. Deals are from the chain's specials page, which is not tied to one location.",
+     "research_notes": "Murfreesboro page gives Mon-Wed 3-6pm; deals from mlrose.com/specials (not location-specific, undated). Rutherford Source opening article (Nov 2025) agrees: two-for-one drinks, cheeseburgers, chicken tenders."
+    },
+    {
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 on select drinks, all day",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://mlrose.com/murfreesboro/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "All day: from the 11:00 opening.",
+     "research_notes": "Listed on the Murfreesboro page as Thursdays all day."
+    }
+   ],
+   "lat": 35.8577687,
+   "lon": -86.4308791,
+   "geocode": {
+    "query": "2108 Medical Center Pkwy",
+    "display_name": "Medical Center Parkway, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37129, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Puckett's Restaurant",
+   "name": "Puckett's Grocery & Restaurant (Murfreesboro)",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "114 N Church St",
+   "zip": "37130",
+   "official_site": "https://www.puckettsrestaurant.com/murfreesboro",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.puckettsrestaurant.com/murfreesboro",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off all draft and bottle beers",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$7 A. Marshall Family Wines",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off all other wines and Puckett's Cocktails",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$8 bites: fried pickles, fried green beans, smoked sliders or half dozen wings",
+       "price": 8
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.puckettsrestaurant.com/murfreesboro",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://www.puckettsrestaurant.com/s/071326-Murfreesboro-Bar-Menu.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": true,
+     "confidence": "high",
+     "research_notes": "Murfreesboro location page: Mon-Fri 3-6pm with these deals. fix39: the executor read the linked bar menu PDF (footer 'BORO 071326', July 2026) on the Mac, page 4: 'BLUE RAIDER HAPPY HOUR MONDAY-FRIDAY, 3-6PM', $2 off draft and bottle beers, $7 A. Marshall Family Wines, $2 off other wines and Puckett's cocktails, $8 happy hour bites. Same as the page; a 2026 menu, so high.",
+     "notes": "Called Blue Raider Happy Hour."
+    }
+   ],
+   "lat": 35.8464453,
+   "lon": -86.3911879,
+   "geocode": {
+    "query": "114 N Church St",
+    "display_name": "Pucketts Restaurant, 114, North Church Street, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37130, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Boro Bourbon & Brews",
+   "name": "Boro Bourbon & Brews",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "124 N Maple St",
+   "zip": "37130",
+   "official_site": "http://www.borobourbonandbrews.com/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): http://www.borobourbonandbrews.com/",
+   "windows": [
+    {
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off domestic bottles",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off domestic drafts",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off wine",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off well liquor",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off Bloody Marys",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off mimosas",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "http://www.borobourbonandbrews.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "http://www.borobourbonandbrews.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "posted_week": {
+      "from": "2026-12-09",
+      "to": "2026-12-15"
+     },
+     "notes": "Deals from the venue's specials page for Dec 9-15; the home page says $2 off several appetizers too.",
+     "research_notes": "Specials page (week Dec 9-15) lists Tue/Wed/Thu/Fri 3-6 PM, $2 off domestic bottles, domestic drafts, wine, well liquor, Bloody Marys, mimosas. Home page: every weekday 3pm to 6pm, $2 off several appetizers, domestic beer, wine, Fireball shots, well liquor and more (no appetizer list given)."
+    },
+    {
+     "days": [
+      "MON"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$14.99 buckets",
+       "price": 14.99
+      },
+      {
+       "type": "drink",
+       "desc": "$5 well liquor",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$5 wine",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Fireball",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 domestic drafts",
+       "price": 4
+      }
+     ],
+     "sources": [
+      {
+       "url": "http://www.borobourbonandbrews.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "http://www.borobourbonandbrews.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "posted_week": {
+      "from": "2026-12-09",
+      "to": "2026-12-15"
+     },
+     "notes": "Monday has its own 4-6 PM deals on the specials page.",
+     "research_notes": "Specials page for Dec 14 (Monday) says 4-6 PM with the deals listed; the home page says every weekday 3pm to 6pm. Used the specials page for Monday times and deals."
+    }
+   ],
+   "lat": 35.8469826,
+   "lon": -86.3923767,
+   "geocode": {
+    "query": "124 N Maple St",
+    "display_name": "Boro Bourbon & Brews, 124, North Maple Street, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37130, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Cedar Glade Brews",
+   "name": "Cedar Glade Brews",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "906 Ridgely Road",
+   "zip": "37129",
+   "official_site": "https://www.cedargladebrews.com",
+   "status": "open",
+   "hours": {
+    "TUE": [
+     [
+      "14:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "14:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "14:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "14:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_confidence": "med",
+   "hours_source": "researched 2026-12-10 (low confidence): https://www.cedargladebrews.com",
+   "windows": [
+    {
+     "days": [
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off all CGB pints",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cedargladebrews.com",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "med",
+     "notes": "Site is not consistent: one section says half-priced CGB pints on Wed and Thu.",
+     "research_notes": "Own site (no update date): 'Weekly Hoppy Hour! $2 Off ALL CGB Pints! 4-6PM', 'Happy Hour on Tuesdays, Wednesdays and Thursdays 4-6pm'. A 'Half Priced CGB Pints' section says Wed and Thu 4-6pm; another calendar entry says $2 off all drafts. The site shows two conflicting hours lists (one has Tue closed, Wed/Thu open 4-9, Fri 4-11); used the list that matches the Tuesday happy hour (also matches Untappd's listing for 906 Ridgely Rd)."
+    }
+   ],
+   "hours_notes": "The site shows two hours lists; this one matches Google's listing (Chrome, 2026-12-10).",
+   "lat": 35.851519,
+   "lon": -86.402215,
+   "geocode": {
+    "query": "906 Ridgely Road",
+    "display_name": "906, Ridgely Road, Battleground Estates, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37129, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Firebirds Wood Fired Grill",
+   "name": "Firebirds Wood Fired Grill",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "2532 Medical Center Pkwy",
+   "zip": "37129",
+   "official_site": "https://firebirdsrestaurants.com/murfreesboro",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://firebirdsrestaurants.com/murfreesboro",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "area": "bar",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Double Black Diamond Martini $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "Lemonade Drop $6.15",
+       "price": 6.15
+      },
+      {
+       "type": "drink",
+       "desc": "Firebirds Perfect Margarita $7.10",
+       "price": 7.1
+      },
+      {
+       "type": "drink",
+       "desc": "Firebirds Perfect Margarita with Milagro Reposado $8.10",
+       "price": 8.1
+      },
+      {
+       "type": "drink",
+       "desc": "Siesta Sangria $6.95",
+       "price": 6.95
+      },
+      {
+       "type": "drink",
+       "desc": "Dirty Bird $7.25",
+       "price": 7.25
+      },
+      {
+       "type": "drink",
+       "desc": "Cherry Old Fashioned $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "Charred Orange Margarita $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "All draft beers half off",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Select glasses of wine half off",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Prime Rib Sliders $9.60",
+       "price": 9.6
+      },
+      {
+       "type": "food",
+       "desc": "Crispy Cauliflower $6.10",
+       "price": 6.1
+      },
+      {
+       "type": "food",
+       "desc": "Roasted Garlic Parmesan Fries $6.10",
+       "price": 6.1
+      },
+      {
+       "type": "food",
+       "desc": "Chicken Chile Nachos $6.88",
+       "price": 6.88
+      },
+      {
+       "type": "food",
+       "desc": "Fired Up Shrimp $7.38",
+       "price": 7.38
+      },
+      {
+       "type": "food",
+       "desc": "Beef Sliders $7.13",
+       "price": 7.13
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://firebirdsrestaurants.com/murfreesboro/menu/happy-hour",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://firebirdsrestaurants.com/murfreesboro",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "high",
+     "notes": "FIREBAR and patio. Bar bites are for the FIREBAR and patio only.",
+     "research_notes": "This location's own happy-hour page: Monday through Friday 2PM-6PM in the FIREBAR and on the Patio, with the drink and shared-plate prices listed."
+    }
+   ],
+   "lat": 35.8593111,
+   "lon": -86.4415701,
+   "geocode": {
+    "query": "2532 Medical Center Pkwy",
+    "display_name": "2532, Medical Center Parkway, Deerfield, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37129, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "lead": "Toots West",
+   "name": "Toot's West",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "4213 Franklin Rd",
+   "zip": "37128",
+   "official_site": "https://toots.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 well drinks (one shot)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 daiquiris",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 house wine (Peter Vella)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 cocktails marked with the clock",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tri-cycle Samplers",
+       "price": 10
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://toots.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Deals from Toot's 2025 drink menu, still linked from its site (one drink menu for every Toot's). Every night, 8pm to close; no liquor or wine discount after 10pm.",
+     "research_notes": "fix39: the executor rendered page 1 of toots.com's one drink menu, Toots-Drink-Menu-2025.pdf (40th anniversary, 1985-2025), and read it: 'HAPPY HOUR 8PM TO CLOSE EVERY NIGHT! No Liquor & Wine Discount After 10pm', 2 for 1 draft beer, well drinks, daiquiris, house wine; $10 Tri-cycle Samplers from 8 till close; page 2: clock items are 2 for 1 at happy hour. The 2026 location menus are food menus. A pre-2026 menu, so low."
+    }
+   ],
+   "lat": 35.843233,
+   "lon": -86.4738607,
+   "geocode": {
+    "query": "4213 Franklin Rd",
+    "display_name": "Toots West, 4213, Franklin Road, Franklin Road Estates, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37128, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "name": "Toot's Broad Street",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "860 NW Broad St",
+   "zip": "37129",
+   "official_site": "https://toots.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 well drinks (one shot)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 daiquiris",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 house wine (Peter Vella)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 cocktails marked with the clock",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tri-cycle Samplers",
+       "price": 10
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://toots.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Deals from Toot's 2025 drink menu, still linked from its site (one drink menu for every Toot's). Every night, 8pm to close; no liquor or wine discount after 10pm.",
+     "research_notes": "fix39: the executor rendered page 1 of toots.com's one drink menu, Toots-Drink-Menu-2025.pdf (40th anniversary, 1985-2025), and read it: 'HAPPY HOUR 8PM TO CLOSE EVERY NIGHT! No Liquor & Wine Discount After 10pm', 2 for 1 draft beer, well drinks, daiquiris, house wine; $10 Tri-cycle Samplers from 8 till close; page 2: clock items are 2 for 1 at happy hour. The 2026 location menus are food menus. A pre-2026 menu, so low."
+    }
+   ],
+   "lead": "Toot's Broad Street",
+   "lat": 35.8552961,
+   "lon": -86.4026551,
+   "geocode": {
+    "query": "860 NW Broad St",
+    "display_name": "Toot's, 860, Northwest Broad Street, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37129, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "name": "Toot's South",
+   "city": "Murfreesboro",
+   "neighborhood": "Murfreesboro",
+   "address": "2992 S Church St",
+   "zip": "37127",
+   "official_site": "https://toots.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 well drinks (one shot)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 daiquiris",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 house wine (Peter Vella)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 cocktails marked with the clock",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tri-cycle Samplers",
+       "price": 10
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://toots.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Deals from Toot's 2025 drink menu, still linked from its site (one drink menu for every Toot's). Every night, 8pm to close; no liquor or wine discount after 10pm.",
+     "research_notes": "fix39: the executor rendered page 1 of toots.com's one drink menu, Toots-Drink-Menu-2025.pdf (40th anniversary, 1985-2025), and read it: 'HAPPY HOUR 8PM TO CLOSE EVERY NIGHT! No Liquor & Wine Discount After 10pm', 2 for 1 draft beer, well drinks, daiquiris, house wine; $10 Tri-cycle Samplers from 8 till close; page 2: clock items are 2 for 1 at happy hour. The 2026 location menus are food menus. A pre-2026 menu, so low."
+    }
+   ],
+   "lead": "Toot's South",
+   "lat": 35.7865261,
+   "lon": -86.4007271,
+   "geocode": {
+    "query": "2992 S Church St",
+    "display_name": "2992, South Church Street, River Shores, Murfreesboro, Rutherford County, Middle Tennessee, Tennessee, 37127, United States",
+    "osm_hood": null,
+    "point_hood": "Murfreesboro",
+    "addr_hood": "Murfreesboro",
+    "match": "ok"
+   }
+  },
+  {
+   "name": "Toot's Smyrna",
+   "city": "Smyrna",
+   "neighborhood": "Smyrna",
+   "address": "301 Sam Ridley Pkwy W",
+   "zip": "37167",
+   "official_site": "https://toots.com/",
+   "status": "open",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://toots.com/",
+   "windows": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 well drinks (one shot)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 daiquiris",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 house wine (Peter Vella)",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 cocktails marked with the clock",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$10 Tri-cycle Samplers",
+       "price": 10
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      },
+      {
+       "url": "https://toots.com/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Deals from Toot's 2025 drink menu, still linked from its site (one drink menu for every Toot's). Every night, 8pm to close; no liquor or wine discount after 10pm.",
+     "research_notes": "fix39: the executor rendered page 1 of toots.com's one drink menu, Toots-Drink-Menu-2025.pdf (40th anniversary, 1985-2025), and read it: 'HAPPY HOUR 8PM TO CLOSE EVERY NIGHT! No Liquor & Wine Discount After 10pm', 2 for 1 draft beer, well drinks, daiquiris, house wine; $10 Tri-cycle Samplers from 8 till close; page 2: clock items are 2 for 1 at happy hour. The 2026 location menus are food menus. A pre-2026 menu, so low."
+    }
+   ],
+   "lead": "Toot's Smyrna (executor, from toots.com)",
+   "geocode": {
+    "query": "301 Sam Ridley Parkway, Smyrna (\"301 Sam Ridley Pkwy W, Smyrna\" had no hit; of three house hits, the one ~80 m from toots.com's own map pin)",
+    "display_name": "301, Sam Ridley Parkway, Loafer's Corner, Smyrna, Rutherford County, Middle Tennessee, Tennessee, 37167, United States",
+    "osm_hood": null,
+    "point_hood": "Smyrna",
+    "addr_hood": "Smyrna",
+    "match": "house hit, W dropped (point checked against the site map pin)",
+    "by": "executor fix39 retry"
+   },
+   "lat": 35.987713,
+   "lon": -86.546073
+  },
+  {
+   "name": "Cinco De Mayo Mexican Restaurant (Smyrna)",
+   "city": "Smyrna",
+   "neighborhood": "Smyrna",
+   "address": "820 Expo Dr",
+   "zip": "37167",
+   "official_site": "https://www.cincodemayomexicanrestaurant.com/",
+   "status": "open",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_confidence": "high",
+   "hours_source": "researched 2026-12-10 (high confidence): https://www.cincodemayomexicanrestaurant.com/",
+   "hours_notes": "The site's one hours table for all locations; Google's listing for 820 Expo Dr agrees.",
+   "windows": [
+    {
+     "days": [
+      "FRI"
+     ],
+     "start": "20:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$4.99 regular margaritas",
+       "price": 4.99
+      },
+      {
+       "type": "drink",
+       "desc": "$3.99 16 oz draft beers",
+       "price": 3.99
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "Friday after 8pm, until 10pm. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    },
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$3.99 regular margaritas",
+       "price": 3.99
+      },
+      {
+       "type": "drink",
+       "desc": "$14.99 pitcher of regular margaritas",
+       "price": 14.99
+      },
+      {
+       "type": "drink",
+       "desc": "$4.99 32 oz domestic drafts",
+       "price": 4.99
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    },
+    {
+     "days": [
+      "WED"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2.50 bottled beer",
+       "price": 2.5
+      },
+      {
+       "type": "drink",
+       "desc": "$3.99 well tequila",
+       "price": 3.99
+      },
+      {
+       "type": "drink",
+       "desc": "2-for-1 regular margaritas for ladies",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    },
+    {
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$10.99 beer pitchers",
+       "price": 10.99
+      },
+      {
+       "type": "drink",
+       "desc": "$4.50 well drinks",
+       "price": 4.5
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    },
+    {
+     "days": [
+      "SAT"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$16.99 pitcher of regular margaritas",
+       "price": 16.99
+      },
+      {
+       "type": "drink",
+       "desc": "$3.99 glass of sangria",
+       "price": 3.99
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+       "kind": "venue",
+       "seen": "2026-12-10",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-10",
+     "corroborated": false,
+     "confidence": "low",
+     "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+     "research_notes": "fix39: the executor read the flyer image the Smyrna 'Daily Happy Hour' link opens (drink-specials-low, 'Drink Specials #1', uploaded 2024/05) on the Mac, and the Chrome agent read it word for word: 'Friday after 8pm - Regular Margaritas $4.99 - All 16 oz. Draft Beers $3.99', 'Happy hours until 10 p.m.'; the other days are 'all day'. A pre-2026 menu, so low."
+    }
+   ],
+   "lead": "Cinco De Mayo Mexican Restaurant - Smyrna",
+   "lat": 35.9736823,
+   "lon": -86.5750009,
+   "geocode": {
+    "query": "820 Expo Dr",
+    "display_name": "820, Expo Drive, Smyrna, Rutherford County, Middle Tennessee, Tennessee, 37167, United States",
+    "osm_hood": null,
+    "point_hood": "La Vergne",
+    "addr_hood": "Smyrna",
+    "match": "ok"
+   },
+   "hood": "Smyrna"
+  }
+ ],
+ "not_added": [
+  {
+   "lead": "Buffalo Wild Wings (Murfreesboro)",
+   "reason": "no happy hour found",
+   "url": "https://www.buffalowildwings.com/locations/us/tn/murfreesboro/2535-medical-center-parkway/sports-bar-1670/"
+  },
+  {
+   "lead": "Sir Pizza-Main Street",
+   "reason": "no happy hour found",
+   "url": "https://www.atly.com/location/Sir-Pizza-Main-Street"
+  },
+  {
+   "lead": "TN Axe and Smash",
+   "reason": "no happy hour found",
+   "url": "https://www.tnaxeandsmash.com/specials"
+  },
+  {
+   "lead": "Buffalo Wild Wings (Smyrna)",
+   "reason": "no happy hour found",
+   "url": "https://www.buffalowildwings.com/locations/us/tn/smyrna/430-sam-ridley-parkway-west/sports-bar-149/"
+  },
+  {
+   "lead": "Hickory Falls Wood-Fired Grille & Bar",
+   "reason": "closed / moved",
+   "url": "https://hickoryfallsrestaurant.com/",
+   "detail": "fix39 executor: the venue's own site: 'Hickory Falls closed for business on December 26, 2025' (gift-card refunds ended September 1, 2026)."
+  },
+  {
+   "lead": "Bar Louie",
+   "reason": "no happy hour found",
+   "url": "https://locations.barlouie.com/tn/murfreesboro/340",
+   "detail": "fix39 executor: the location page (2615 Medical Center Pkwy) says 'Happy Hour times may vary by location. Contact your local Bar Louie to receive Happy Hour times.' No times posted."
+  },
+  {
+   "lead": "Burger Bar",
+   "reason": "no happy hour found",
+   "url": "https://www.atly.com/location/BurgerBar5"
+  },
+  {
+   "lead": "Demos' Restaurant",
+   "reason": "no happy hour found",
+   "url": "https://www.ubereats.com/store/demos-restaurant-murfreesboro/8XNXMP6lScqroSBwJXL3vQ"
+  },
+  {
+   "lead": "Happy's Sports Lounge",
+   "reason": "no happy hour found",
+   "url": "https://happys-sports-lounge.locable.com"
+  },
+  {
+   "lead": "Party Fowl Murfreesboro",
+   "reason": "closed / moved",
+   "url": "https://boropulse.com/?p=108689",
+   "detail": "fix39 closure check: Murfreesboro Pulse (2026-06-04) calls 127 SE Broad St the 'former Party Fowl building', to become a Melt n Dip; Party Fowl's locations page no longer lists Murfreesboro; Google 'Permanently closed' (Chrome, 2026-12-10)."
+  },
+  {
+   "lead": "Sir Pizza-Veterans Parkway",
+   "reason": "no happy hour found",
+   "url": "https://startpage.mapquest.com/us/tennessee/sir-pizza-veterans-parkway-400286984"
+  },
+  {
+   "lead": "Sullivan's Sports Bar",
+   "reason": "guide not confirmed in 2026",
+   "url": "https://www.atly.com/location/Sullivan's-Sports-Bar"
+  },
+  {
+   "lead": "BJ's Restaurant & Brewhouse",
+   "reason": "no happy hour found",
+   "url": "https://opentable.com/r/bjs-restaurant-and-brewhouse-murfreesboro",
+   "detail": "fix39 executor: the Murfreesboro location page (read with curl) carries only the chain's all-locations happy-hour block ($4 domestic bottles, $5 BJ's beers, 'See your location for more details'), with no days or times."
+  },
+  {
+   "lead": "Campus Pub of Murfreesboro",
+   "reason": "guide not confirmed in 2026",
+   "url": "https://www.atly.com/location/CampusPubOfMurfreesboro"
+  },
+  {
+   "lead": "Slick Pig BBQ",
+   "reason": "no happy hour found",
+   "url": "https://slickpigbbq.com/our-locations/"
+  },
+  {
+   "lead": "Chappy's Bar and Grill",
+   "reason": "guide not confirmed in 2026",
+   "url": "https://startpage.mapquest.com/us/tennessee/chappys-bar-and-grill-346548620"
+  },
+  {
+   "lead": "Miller's Ale House",
+   "reason": "no happy hour found",
+   "url": "https://millersalehouse.com/locations/murfreesboro/",
+   "detail": "Murfreesboro location page (1714 Old Fort Parkway, 37129; open daily 11:00-01:00) shows all-day beer specials but no happy hour days or times; the chain specials and bar pages name no happy hour."
+  },
+  {
+   "lead": "The Boulevard Bar and Grill",
+   "reason": "no happy hour found",
+   "url": "https://boulevardmurfreesboro.com/specials-2",
+   "detail": "fix39 executor (Chrome): the venue's site posts lunch specials, Wednesday Italian night and a weekend poster (champagne and bloody marys until 2pm, domestic bottles all day), but no happy-hour times. The only times are a 2017 Murfreesboro Pulse post."
+  },
+  {
+   "lead": "Hank's Honky Tonk",
+   "reason": "guide not confirmed in 2026",
+   "url": "https://boropulse.com/2026/06/happyhour/",
+   "detail": "fix39 executor: the venue's site shows no happy hour; the only source with times is The Murfreesboro Pulse's round-up (published 2026-06-04) with no confirmed mark on the entry (brief step 3). Restaurantjump lists 2-6pm daily, undated."
+  },
+  {
+   "lead": "Red Robin",
+   "reason": "no happy hour found",
+   "url": "https://locations.redrobin.com/tn/murfreesboro/702/",
+   "detail": "fix39 executor: the location page is Forbidden to WebFetch, curl and Chrome; the weekday 3-6pm was only in search extracts of it. redrobin.com's Murfreesboro page shows no happy hour; the chain page names no state."
+  }
+ ]
+}

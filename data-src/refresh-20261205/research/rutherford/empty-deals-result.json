@@ -1,0 +1,52 @@
+[
+ {
+  "id": "nv-champys-famous-fried-chicken-murfreesboro-1290",
+  "window_index": 0,
+  "found": false,
+  "deals": [],
+  "sources": [
+   {
+    "url": "https://champyschicken.com/locations/murfreesboro-tn",
+    "kind": "venue",
+    "seen": "2026-12-10",
+    "confirmed": null
+   }
+  ],
+  "notes": "Deals not posted. The venue says to ask your server about beer and drink specials.",
+  "research_notes": "Opened the Murfreesboro location page: 'Happy Hour Mon-Fri 3pm-6pm', 'Ask your server about beer and drink specials!', no prices. Opened linked menu PDF https://champyschicken.com/s/champys-menu-murfreesboro-81226.pdf (redirects to static1.squarespace.com); PDF not readable: https://static1.squarespace.com/static/5ecd19ef35865f0f800d2702/t/6a7e2b846b732d1fbb7e692d/1786653572915/champys-menu-murfreesboro-8.12.26.pdf. Brunch PDF is not a happy hour menu. No chain-wide Tennessee happy-hour page found (champyschicken.com/our-menu redirects to /locations, a location list). Nashville Guru's Champy's entry is the downtown Nashville location, a different venue, so not used. No 2026-confirmed guide entry for this location.",
+  "executor_note": "fix39 executor: read the linked menu PDF on the Mac (pdf2txt.swift and a sips render of page 1, research/rutherford/pdf/champys-*.pdf, dated 8.12.26): a food menu (plates, sides, desserts, tea), no drinks or happy hour. Deals not posted stands; no correction."
+ },
+ {
+  "id": "nv-champys-famous-fried-chicken-smyrna-835",
+  "window_index": 0,
+  "found": false,
+  "deals": [],
+  "sources": [
+   {
+    "url": "https://champyschicken.com/locations/smyrna-tn",
+    "kind": "venue",
+    "seen": "2026-12-10",
+    "confirmed": null
+   }
+  ],
+  "notes": "Deals not posted.",
+  "research_notes": "Opened the Smyrna location page: 'Happy Hour Mon-Fri 3pm-6pm', 'Ask your server about beer and drink specials!', only regular soft drink and tea prices listed (not specials). Opened linked menu PDF https://champyschicken.com/s/champys-menu-smyrna-2026-08-12.pdf (redirects to static1.squarespace.com); PDF not readable: https://static1.squarespace.com/static/5ecd19ef35865f0f800d2702/t/6a7f1de3d640f477e465e6db/1786715619199/champys-menu-smyrna-2026-08-12.pdf. No chain-wide Tennessee happy-hour page found. Nashville location guide entries are a different venue. No 2026-confirmed guide entry for Smyrna.",
+  "executor_note": "fix39 executor: read the linked menu PDF on the Mac (pdf2txt.swift and a sips render of page 1, research/rutherford/pdf/champys-*.pdf, dated 8.12.26): a food menu (plates, sides, desserts, tea), no drinks or happy hour. Deals not posted stands; no correction."
+ },
+ {
+  "id": "nv-memories-bar-and-grill-574",
+  "window_index": 0,
+  "found": false,
+  "deals": [],
+  "sources": [
+   {
+    "url": "https://memoriesbargrill.com/specials",
+    "kind": "venue",
+    "seen": "2026-12-10",
+    "confirmed": null
+   }
+  ],
+  "notes": "Deals not posted.",
+  "research_notes": "Opened https://memoriesbargrill.com/specials: 'Happy Hour!' daily 3:00-7:00 PM with no prices. The page lists separate dated daily drink specials (e.g. $5 shots at 11:00 AM-12:00 PM, Tito's $5 11:00 AM-1:00 AM Fri) and Tuesday wings 10 for $7.50 5-9 PM, but these are not tied to the 3-7 PM happy hour, so not added. Opened https://memoriesbargrill.com home page (no happy hour deals) and https://memoriesbargrill.com/drink-menu ('We are updating our menu. Please stay tuned.'). The food-menu page is linked but is food only, not fetched for happy hour. No PDFs linked. Web search found no guide entry confirmed in 2026 for this venue."
+ }
+]

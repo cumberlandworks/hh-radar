@@ -1,0 +1,339 @@
+[
+ {
+  "key": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820#4",
+  "id": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820",
+  "name": "Cinco De Mayo Mexican Restaurant (Smyrna)",
+  "address": "820 Expo Dr, Smyrna, TN 37167",
+  "window_index": 4,
+  "kind": "special",
+  "days": [
+   "SAT"
+  ],
+  "start": "11:00",
+  "end": "22:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$16.99 pitcher of regular margaritas",
+    "price": 16.99
+   },
+   {
+    "type": "drink",
+    "desc": "$3.99 glass of sangria",
+    "price": 3.99
+   }
+  ],
+  "confidence": "low",
+  "posted_week": null,
+  "notes": "All day until 10pm: from the 11:00 opening. Deals from the venue's May 2024 drink-specials flyer, still linked from its Smyrna listing as Daily Happy Hour.",
+  "sources": [
+   "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/"
+  ]
+ },
+ {
+  "key": "nv-parthenon-grille-1962#1",
+  "id": "nv-parthenon-grille-1962",
+  "name": "Parthenon Grille",
+  "address": "1962 S Church St, Murfreesboro, TN 37130",
+  "window_index": 1,
+  "kind": "special",
+  "days": [
+   "WED"
+  ],
+  "start": "11:00",
+  "end": "20:30",
+  "area": null,
+  "deals": [
+   {
+    "type": "food",
+    "desc": "All appetizers $7",
+    "price": 7
+   }
+  ],
+  "confidence": "med",
+  "posted_week": {
+   "from": "2026-10-18",
+   "to": "2026-10-24"
+  },
+  "notes": "Daily Specials, excluding holidays.",
+  "sources": [
+   "https://www.parthenongrille.com/specials"
+  ]
+ },
+ {
+  "key": "nv-memories-bar-and-grill-574#0",
+  "id": "nv-memories-bar-and-grill-574",
+  "name": "Memories Bar & Grill",
+  "address": "574 Waldron Rd, La Vergne, TN 37086",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "start": "15:00",
+  "end": "19:00",
+  "area": null,
+  "deals": [],
+  "confidence": "med",
+  "posted_week": {
+   "from": "2026-12-10",
+   "to": "2026-12-16"
+  },
+  "notes": "Deals not posted.",
+  "sources": [
+   "https://memoriesbargrill.com/specials"
+  ]
+ },
+ {
+  "key": "nv-parthenon-grille-1962#0",
+  "id": "nv-parthenon-grille-1962",
+  "name": "Parthenon Grille",
+  "address": "1962 S Church St, Murfreesboro, TN 37130",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "SUN"
+  ],
+  "start": "15:00",
+  "end": "21:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "food",
+    "desc": "$7 appetizers after 3pm",
+    "price": 7
+   }
+  ],
+  "confidence": "med",
+  "posted_week": {
+   "from": "2026-10-18",
+   "to": "2026-10-24"
+  },
+  "notes": "Excluding holidays. The Specials page lists 3:00-9:00 PM, but the home page shows Sunday closing at 8:00 PM.",
+  "sources": [
+   "https://www.parthenongrille.com/specials"
+  ]
+ },
+ {
+  "key": "nv-champys-famous-fried-chicken-murfreesboro-1290#0",
+  "id": "nv-champys-famous-fried-chicken-murfreesboro-1290",
+  "name": "Champy's Famous Fried Chicken (Murfreesboro)",
+  "address": "1290 NW Broad St, Murfreesboro, TN 37129",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "deals": [],
+  "confidence": "high",
+  "posted_week": null,
+  "notes": "Deals not posted. The venue says to ask your server about beer and drink specials.",
+  "sources": [
+   "https://champyschicken.com/locations/murfreesboro-tn"
+  ]
+ },
+ {
+  "key": "nv-pucketts-grocery-and-restaurant-murfreesboro-114#0",
+  "id": "nv-pucketts-grocery-and-restaurant-murfreesboro-114",
+  "name": "Puckett's Grocery & Restaurant (Murfreesboro)",
+  "address": "114 N Church St, Murfreesboro, TN 37130",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$2 off all draft and bottle beers",
+    "price": null
+   },
+   {
+    "type": "drink",
+    "desc": "$7 A. Marshall Family Wines",
+    "price": 7
+   },
+   {
+    "type": "drink",
+    "desc": "$2 off all other wines and Puckett's Cocktails",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "$8 bites: fried pickles, fried green beans, smoked sliders or half dozen wings",
+    "price": 8
+   }
+  ],
+  "confidence": "high",
+  "posted_week": null,
+  "notes": "Called Blue Raider Happy Hour.",
+  "sources": [
+   "https://www.puckettsrestaurant.com/murfreesboro",
+   "https://www.puckettsrestaurant.com/s/071326-Murfreesboro-Bar-Menu.pdf"
+  ]
+ },
+ {
+  "key": "nv-m-l-rose-neighborhood-pub-murfreesboro-2108#1",
+  "id": "nv-m-l-rose-neighborhood-pub-murfreesboro-2108",
+  "name": "M.L. Rose Neighborhood Pub (Murfreesboro)",
+  "address": "2108 Medical Center Pkwy, Murfreesboro, TN 37129",
+  "window_index": 1,
+  "kind": "special",
+  "days": [
+   "THU"
+  ],
+  "start": "11:00",
+  "end": "close",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 on select drinks, all day",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "All day: from the 11:00 opening.",
+  "sources": [
+   "https://mlrose.com/murfreesboro/"
+  ]
+ },
+ {
+  "key": "nv-m-l-rose-neighborhood-pub-murfreesboro-2108#0",
+  "id": "nv-m-l-rose-neighborhood-pub-murfreesboro-2108",
+  "name": "M.L. Rose Neighborhood Pub (Murfreesboro)",
+  "address": "2108 Medical Center Pkwy, Murfreesboro, TN 37129",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "2-for-1 beer, wine, and wells",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Half-price classic cheeseburgers (no modifications)",
+    "price": null
+   },
+   {
+    "type": "food",
+    "desc": "Half-price chicken tenders",
+    "price": null
+   }
+  ],
+  "confidence": "med",
+  "posted_week": null,
+  "notes": "Called Neighbor Hour. Deals are from the chain's specials page, which is not tied to one location.",
+  "sources": [
+   "https://mlrose.com/murfreesboro/",
+   "https://mlrose.com/specials/"
+  ]
+ },
+ {
+  "key": "nv-boro-bourbon-and-brews-124#1",
+  "id": "nv-boro-bourbon-and-brews-124",
+  "name": "Boro Bourbon & Brews",
+  "address": "124 N Maple St, Murfreesboro, TN 37130",
+  "window_index": 1,
+  "kind": "happy_hour",
+  "days": [
+   "MON"
+  ],
+  "start": "16:00",
+  "end": "18:00",
+  "area": null,
+  "deals": [
+   {
+    "type": "drink",
+    "desc": "$14.99 buckets",
+    "price": 14.99
+   },
+   {
+    "type": "drink",
+    "desc": "$5 well liquor",
+    "price": 5
+   },
+   {
+    "type": "drink",
+    "desc": "$5 wine",
+    "price": 5
+   },
+   {
+    "type": "drink",
+    "desc": "$3 Fireball",
+    "price": 3
+   },
+   {
+    "type": "drink",
+    "desc": "$4 domestic drafts",
+    "price": 4
+   }
+  ],
+  "confidence": "med",
+  "posted_week": {
+   "from": "2026-12-09",
+   "to": "2026-12-15"
+  },
+  "notes": "Monday has its own 4-6 PM deals on the specials page.",
+  "sources": [
+   "http://www.borobourbonandbrews.com/specials",
+   "http://www.borobourbonandbrews.com/"
+  ]
+ },
+ {
+  "key": "nv-champys-famous-fried-chicken-smyrna-835#0",
+  "id": "nv-champys-famous-fried-chicken-smyrna-835",
+  "name": "Champy's Famous Fried Chicken (Smyrna)",
+  "address": "835 Isabella Lane, Smyrna, TN 37167",
+  "window_index": 0,
+  "kind": "happy_hour",
+  "days": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI"
+  ],
+  "start": "15:00",
+  "end": "18:00",
+  "area": null,
+  "deals": [],
+  "confidence": "high",
+  "posted_week": null,
+  "notes": "Deals not posted.",
+  "sources": [
+   "https://champyschicken.com/locations/smyrna-tn"
+  ]
+ }
+]
