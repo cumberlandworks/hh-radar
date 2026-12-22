@@ -1,0 +1,260 @@
+{
+ "venues": [
+  {
+   "id": 14555,
+   "name": "615chuTNey",
+   "address": "7075 Highway 70 South",
+   "city": "Nashville",
+   "zip": "37221",
+   "mode": "new",
+   "inkind_url": "https://615chutneyapiae.inkind.com/",
+   "tj_question": "Dropped in October/December as permanently closed (Google banner, parked domain), yet inKind lists it Open. Any dated sign it operates now?"
+  },
+  {
+   "id": 17295,
+   "name": "Black Elm Coffee - Hendersonville",
+   "address": "251 West Main Street",
+   "city": "Hendersonville",
+   "zip": "37075",
+   "mode": "new",
+   "inkind_url": "https://blackelmcoffeeemiag.inkind.com/"
+  },
+  {
+   "id": 17296,
+   "name": "Black Elm Coffee - Gallatin",
+   "address": "106 Public Square",
+   "city": "Gallatin",
+   "zip": "37066",
+   "mode": "new",
+   "inkind_url": "https://blackelmcoffeeemiag.inkind.com/"
+  },
+  {
+   "id": 17297,
+   "name": "Black Elm Coffee - Longhollow",
+   "address": "1188 Long Hollow Pike",
+   "city": "Gallatin",
+   "zip": "37066",
+   "mode": "new",
+   "inkind_url": "https://blackelmcoffeeemiag.inkind.com/"
+  },
+  {
+   "id": 23041,
+   "name": "The Cupcake Collection - Hendersonville",
+   "address": "235 E Main St Ste 110",
+   "city": "Hendersonville",
+   "zip": "37075",
+   "mode": "new",
+   "inkind_url": "https://the-cupcake-collection.inkind.com/"
+  },
+  {
+   "id": 23042,
+   "name": "The Cupcake Collection - Nashville",
+   "address": "1213 6th Ave N",
+   "city": "Nashville",
+   "zip": "37208",
+   "mode": "new",
+   "inkind_url": "https://the-cupcake-collection.inkind.com/"
+  },
+  {
+   "id": 23424,
+   "name": "Ingrassia & Sons Italian Deli",
+   "address": "461 Humphreys St",
+   "city": "Nashville",
+   "zip": "37203",
+   "mode": "new",
+   "inkind_url": "https://ingrassia-sons-italian-deli.inkind.com/"
+  },
+  {
+   "id": 23878,
+   "name": "E+ROSE Wedgewood - Houston #2",
+   "address": "1400 3rd Avenue South",
+   "city": "Nashville",
+   "zip": "37210",
+   "mode": "new",
+   "inkind_url": "https://erosetiiau.inkind.com/"
+  },
+  {
+   "id": 23987,
+   "name": "CHERRIES",
+   "address": "839 Dickerson Pike",
+   "city": "Nashville",
+   "zip": "37207",
+   "mode": "reverify",
+   "inkind_url": "https://cherries.inkind.com/",
+   "current": {
+    "official_site": "https://cherriesnashville.com",
+    "hours": {
+     "MON": [
+      [
+       "16:00",
+       "23:00"
+      ]
+     ],
+     "TUE": [
+      [
+       "16:00",
+       "23:00"
+      ]
+     ],
+     "WED": [
+      [
+       "16:00",
+       "23:00"
+      ]
+     ],
+     "THU": [
+      [
+       "16:00",
+       "23:00"
+      ]
+     ],
+     "FRI": [
+      [
+       "16:00",
+       "00:00"
+      ]
+     ],
+     "SAT": [
+      [
+       "13:00",
+       "00:00"
+      ]
+     ],
+     "SUN": [
+      [
+       "13:00",
+       "23:00"
+      ]
+     ]
+    },
+    "hours_source": "researched 2026-11-03 (med confidence): https://cherriesnashville.com/menu",
+    "windows": [
+     {
+      "days": [
+       "MON",
+       "TUE",
+       "WED",
+       "THU",
+       "FRI"
+      ],
+      "start": "16:00",
+      "end": "20:00",
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "$8 cocktails: House Marg, Daiquiri #9, Buck Cherry, House Old-Fashioned",
+        "price": 8
+       },
+       {
+        "type": "drink",
+        "desc": "$6 house red, house white or house bubbles",
+        "price": 6
+       },
+       {
+        "type": "drink",
+        "desc": "$4 cold snack can",
+        "price": 4
+       },
+       {
+        "type": "food",
+        "desc": "Small batch guacamole $8",
+        "price": 8
+       },
+       {
+        "type": "food",
+        "desc": "Wood-roasted wings $11",
+        "price": 11
+       },
+       {
+        "type": "food",
+        "desc": "Wood-fired fajita tacos (2) $10",
+        "price": 10
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://cherriesnashville.com/menu",
+        "kind": "venue",
+        "seen": "2026-12-08",
+        "confirmed": null
+       },
+       {
+        "url": "https://nashvilleguru.com/businesses/cherries",
+        "kind": "guide",
+        "seen": "2026-11-03",
+        "confirmed": "2026-10-19"
+       }
+      ],
+      "last_verified": "2026-12-08",
+      "corroborated": true,
+      "confidence": "med",
+      "notes": "Daily until 8pm; start time is the 4pm opening (not posted).",
+      "research_notes": "Venue menu page says happy hour runs daily until 8pm, no start time posted; start set to the venue's opening time that day. Venue page undated. Nashville Guru business page shows the same days/deals, last confirmed 10/19/26."
+     },
+     {
+      "days": [
+       "SAT",
+       "SUN"
+      ],
+      "start": "13:00",
+      "end": "20:00",
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "$8 cocktails: House Marg, Daiquiri #9, Buck Cherry, House Old-Fashioned",
+        "price": 8
+       },
+       {
+        "type": "drink",
+        "desc": "$6 house red, house white or house bubbles",
+        "price": 6
+       },
+       {
+        "type": "drink",
+        "desc": "$4 cold snack can",
+        "price": 4
+       },
+       {
+        "type": "food",
+        "desc": "Small batch guacamole $8",
+        "price": 8
+       },
+       {
+        "type": "food",
+        "desc": "Wood-roasted wings $11",
+        "price": 11
+       },
+       {
+        "type": "food",
+        "desc": "Wood-fired fajita tacos (2) $10",
+        "price": 10
+       }
+      ],
+      "sources": [
+       {
+        "url": "https://cherriesnashville.com/menu",
+        "kind": "venue",
+        "seen": "2026-12-08",
+        "confirmed": null
+       },
+       {
+        "url": "https://nashvilleguru.com/businesses/cherries",
+        "kind": "guide",
+        "seen": "2026-11-03",
+        "confirmed": "2026-10-19"
+       }
+      ],
+      "last_verified": "2026-12-08",
+      "corroborated": true,
+      "confidence": "med",
+      "notes": "Daily until 8pm; start time is the 1pm opening (not posted).",
+      "research_notes": "Venue menu page says happy hour runs daily until 8pm, no start time posted; start set to the venue's opening time that day. Venue page undated. Nashville Guru business page shows the same days/deals, last confirmed 10/19/26."
+     }
+    ],
+    "notes": null
+   }
+  }
+ ]
+}

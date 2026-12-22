@@ -1,0 +1,183 @@
+{
+ "batch": "inkind-new",
+ "researched_at": "2026-12-22",
+ "venues": [
+  {
+   "id": 14555, "name": "615chuTNey", "mode": "new", "still_operating": false,
+   "official_site": null,
+   "hours": null, "hours_sources": [], "hours_confidence": "low",
+   "hours_notes": "Not researched further; closed.",
+   "windows": null, "retired_windows": [], "verified_no_hh": false, "lunch_checked": false,
+   "tj_question_answer": "No dated sign of operation after May 2026. Yelp's title reads '615CHUTNEY - A VERY INDIAN AFFAIR - CLOSED - Updated December 2026', MapQuest says permanently closed, and a search summary says Uber Eats showed it closed as of 2026-09-22. The latest positive sign found is an OpenTable diner review of a 2026-05-26 visit (seen via search summary only). inKind's 'Open' is not supported by anything dated.",
+   "checked_sources": [
+    {"url": "https://www.yelp.com/biz/615chutney-nashville-4", "ok": false, "quote": "Search result title: '615CHUTNEY - A VERY INDIAN AFFAIR - CLOSED - Updated December 2026' (page fetch 403)", "confirmed_on": null},
+    {"url": "https://www.mapquest.com/us/tennessee/615chutney-421715915", "ok": true, "quote": "615chuTNey - A Very Indian Affair - CLOSED (search result title)", "confirmed_on": null},
+    {"url": "https://www.ubereats.com/store/615chutney-a-very-indian-affair/NVqo8TH7T-SwWCZ8jn0l9g", "ok": false, "quote": "Search summary: closed on Uber Eats as of Sep 22, 2026 (page fetch 403)", "confirmed_on": null},
+    {"url": "https://www.opentable.com/r/615chutney-nashville", "ok": false, "quote": "Search summary: diner review of a May 26, 2026 visit (page did not answer)", "confirmed_on": null},
+    {"url": "https://www.nashvillechutney.com/", "ok": false, "quote": "HTTP 404, both the home page and the location page", "confirmed_on": null}
+   ],
+   "disagreements": ["inKind lists it Open; Yelp and MapQuest mark it closed. Some undated or older listings (Tripadvisor, Apple Maps) still show hours."],
+   "notes": "Closure evidence: https://www.yelp.com/biz/615chutney-nashville-4 (title says CLOSED, updated December 2026). Read from search results only; a browser check of Google would confirm it."
+  },
+  {
+   "id": 17295, "name": "Black Elm Coffee - Hendersonville", "mode": "new", "still_operating": true,
+   "official_site": "https://blackelm.coffee/pages/hendersonville",
+   "hours": {"MON": [["06:30","18:00"]], "TUE": [["06:30","18:00"]], "WED": [["06:30","18:00"]], "THU": [["06:30","18:00"]], "FRI": [["06:30","18:00"]], "SAT": [["06:30","18:00"]], "SUN": [["08:00","15:00"]]},
+   "hours_sources": [{"url": "https://blackelm.coffee/pages/hendersonville", "quote": "Monday-Saturday: 6:30 AM-6 PM; Sunday: 8 AM-3 PM", "date": null}],
+   "hours_confidence": "high",
+   "hours_notes": "251 W Main St #100. Matches the home page table on blackelm.coffee.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true,
+   "tj_question_answer": null,
+   "checked_sources": [
+    {"url": "https://blackelm.coffee/", "ok": true, "quote": "Three locations with hours; no happy hour or lunch special", "confirmed_on": "2026-12-22"},
+    {"url": "https://blackelm.coffee/pages/hendersonville", "ok": true, "quote": "No current deals listed", "confirmed_on": "2026-12-22"},
+    {"url": "https://blackelm.coffee/pages/menu", "ok": true, "quote": "Menu temporarily unavailable; no happy hour, lunch specials, combos or daily deals mentioned", "confirmed_on": "2026-12-22"}
+   ],
+   "disagreements": ["Sunday hours: official site 08:00-15:00; some third-party listings show 12:00-18:00 or 07:00-15:00. Official site used."],
+   "notes": "No Dec 24-25 or Dec 31-Jan 1 closure or pause found posted. The online menu was unavailable, so the no-deal finding rests on the site pages and a web search."
+  },
+  {
+   "id": 17296, "name": "Black Elm Coffee - Gallatin", "mode": "new", "still_operating": true,
+   "official_site": "https://blackelm.coffee/pages/gallatin-public-square",
+   "hours": {"MON": [["06:30","18:00"]], "TUE": [["06:30","18:00"]], "WED": [["06:30","18:00"]], "THU": [["06:30","18:00"]], "FRI": [["06:30","18:00"]], "SAT": [["06:30","18:00"]], "SUN": [["12:00","18:00"]]},
+   "hours_sources": [{"url": "https://blackelm.coffee/pages/gallatin-public-square", "quote": "Monday-Saturday: 6:30 AM-6 PM; Sunday: 12 PM-6 PM", "date": null}],
+   "hours_confidence": "high",
+   "hours_notes": "106 Public Square Ste 100.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true,
+   "tj_question_answer": null,
+   "checked_sources": [
+    {"url": "https://blackelm.coffee/pages/gallatin-public-square", "ok": true, "quote": "No specific promotions or discounts", "confirmed_on": "2026-12-22"},
+    {"url": "https://blackelm.coffee/pages/menu", "ok": true, "quote": "Menu temporarily unavailable; no deals mentioned", "confirmed_on": "2026-12-22"}
+   ],
+   "disagreements": [],
+   "notes": "No Dec 24-25 or Dec 31-Jan 1 closure or pause found posted."
+  },
+  {
+   "id": 17297, "name": "Black Elm Coffee - Longhollow", "mode": "new", "still_operating": true,
+   "official_site": "https://blackelm.coffee/pages/gallatin-long-hollow-coffee",
+   "hours": {"MON": [["06:30","18:00"]], "TUE": [["06:30","18:00"]], "WED": [["06:30","18:00"]], "THU": [["06:30","18:00"]], "FRI": [["06:30","18:00"]], "SAT": [["06:30","18:00"]], "SUN": [["08:00","15:00"]]},
+   "hours_sources": [{"url": "https://blackelm.coffee/pages/gallatin-long-hollow-coffee", "quote": "Monday-Saturday: 6:30 AM-6 PM; Sunday: 8 AM-3 PM", "date": null}],
+   "hours_confidence": "high",
+   "hours_notes": "1188 Long Hollow Pike.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true,
+   "tj_question_answer": null,
+   "checked_sources": [
+    {"url": "https://blackelm.coffee/pages/gallatin-long-hollow-coffee", "ok": true, "quote": "No current deals or promotions", "confirmed_on": "2026-12-22"},
+    {"url": "https://blackelm.coffee/pages/menu", "ok": true, "quote": "Menu temporarily unavailable; no deals mentioned", "confirmed_on": "2026-12-22"}
+   ],
+   "disagreements": [],
+   "notes": "No Dec 24-25 or Dec 31-Jan 1 closure or pause found posted."
+  },
+  {
+   "id": 23041, "name": "The Cupcake Collection - Hendersonville", "mode": "new", "still_operating": true,
+   "official_site": "https://www.thecupcakecollection.com/pages/hendersonville-bakery",
+   "hours": null, "hours_sources": [], "hours_confidence": "low",
+   "hours_notes": "NEEDS BROWSER PASS: the venue's site lists no hours for this location and Google could not be read. Third-party readings (not used): Yelp Mon 9:30-19:00, Sat closed, Sun 11:00-16:00; Toast Mon 9:30-18:45, Sun 11:00-15:45.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true,
+   "tj_question_answer": null,
+   "checked_sources": [
+    {"url": "https://www.thecupcakecollection.com/pages/hendersonville-bakery", "ok": true, "quote": "235 E Main St., Suite 110; no hours, closures or food/drink specials", "confirmed_on": "2026-12-22"},
+    {"url": "https://www.thecupcakecollection.com/pages/contact", "ok": true, "quote": "No hours listed for Hendersonville", "confirmed_on": "2026-12-22"},
+    {"url": "https://order.toasttab.com/online/cupcake-collection-hendersonville", "ok": false, "quote": "Not read; toasttab pages returned 403", "confirmed_on": null}
+   ],
+   "disagreements": ["Third-party closing times differ (18:45 vs 19:00)."],
+   "notes": "No Dec 24-25 or Dec 31-Jan 1 closure or pause found posted. The site's gift-card bonus offer is not a happy hour or lunch deal and was not recorded."
+  },
+  {
+   "id": 23042, "name": "The Cupcake Collection - Nashville", "mode": "new", "still_operating": true,
+   "official_site": "https://www.thecupcakecollection.com/",
+   "hours": {"MON": [["09:30","17:00"]], "TUE": [["09:30","17:00"]], "WED": [["09:30","17:00"]], "THU": [["09:30","17:00"]], "FRI": [["09:30","17:00"]], "SUN": [["11:00","16:00"]]},
+   "hours_sources": [{"url": "https://www.thecupcakecollection.com/pages/contact", "quote": "Monday to Friday, 9:30 AM to 5:00 PM; Sunday, 11:00 AM to 4:00 PM; closed Saturdays", "date": null}],
+   "hours_confidence": "med",
+   "hours_notes": "1213 6th Ave N (Germantown). Third parties show later or earlier weekday closing; a browser check of Google is worthwhile.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true,
+   "tj_question_answer": null,
+   "checked_sources": [
+    {"url": "https://www.thecupcakecollection.com/pages/contact", "ok": true, "quote": "Germantown hours; no holiday closures mentioned", "confirmed_on": "2026-12-22"},
+    {"url": "https://www.thecupcakecollection.com/", "ok": true, "quote": "No daily specials; only a gift card offer", "confirmed_on": "2026-12-22"}
+   ],
+   "disagreements": ["Weekday closing: official site 17:00; Yelp 18:00; WhereTraveler 16:30; Tripadvisor shows Friday 16:00."],
+   "notes": "No Dec 24-25 or Dec 31-Jan 1 closure or pause found posted."
+  },
+  {
+   "id": 23424, "name": "Ingrassia & Sons Italian Deli", "mode": "new", "still_operating": true,
+   "official_site": "https://ingrassiasdeli.com/",
+   "hours": {"MON": [["10:30","15:00"]], "TUE": [["10:30","15:00"]], "WED": [["10:30","15:00"]], "THU": [["10:30","15:00"]], "FRI": [["10:30","20:00"]], "SAT": [["10:30","20:00"]], "SUN": [["10:30","15:00"]]},
+   "hours_sources": [{"url": "https://ingrassiasdeli.com/", "quote": "Sunday through Thursday 10:30 AM to 3:00 PM; Friday and Saturday 10:30 AM to 8:00 PM", "date": null}],
+   "hours_confidence": "high",
+   "hours_notes": "ingrassiaandsons.com redirects to a WordPress page that points to ingrassiasdeli.com.",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true,
+   "tj_question_answer": null,
+   "checked_sources": [
+    {"url": "https://ingrassiasdeli.com/", "ok": true, "quote": "Hours; no happy hour, lunch or daily specials", "confirmed_on": "2026-12-22"},
+    {"url": "https://ingrassiasdeli.com/menu", "ok": true, "quote": "No lunch specials, combos or happy hour", "confirmed_on": "2026-12-22"},
+    {"url": "https://nashvilleguru.com/businesses/ingrassia-sons", "ok": true, "quote": "No happy hour or lunch special listed", "confirmed_on": null},
+    {"url": "https://www.yelp.com/biz/ingrassia-and-sons-italian-deli-nashville", "ok": false, "quote": "Search summary: 'Upcoming special hours: Fri, Dec 25, 2026: Closed' (page fetch 403)", "confirmed_on": null}
+   ],
+   "disagreements": ["Apple Maps shows Fri-Sat close 19:45; a TikTok profile says open daily 10:30-15:00. Official site used."],
+   "notes": "HOLIDAY: closed Fri 2026-12-25, per Yelp special hours as quoted in search results: https://www.yelp.com/biz/ingrassia-and-sons-italian-deli-nashville . Nothing found for Dec 24, Dec 31 or Jan 1."
+  },
+  {
+   "id": 23878, "name": "E+ROSE Wedgewood - Houston #2", "mode": "new", "still_operating": true,
+   "official_site": "https://eandrose.com/locations.html",
+   "hours": {"MON": [["07:00","17:00"]], "TUE": [["07:00","17:00"]], "WED": [["07:00","17:00"]], "THU": [["07:00","17:00"]], "FRI": [["07:00","17:00"]], "SAT": [["07:00","14:00"]], "SUN": [["08:00","14:00"]]},
+   "hours_sources": [{"url": "https://eandrose.com/locations.html", "quote": "Mon to Fri 7:00 am to 5:00 pm / Sat 7:00 am to 2:00 pm / Sun 8:00 am to 2:00 pm", "date": null}],
+   "hours_confidence": "high",
+   "hours_notes": "1400 3rd Ave S is listed on the company site as 'The Kollective', inside a larger building. It is not the Wedgewood-Houston cafe at 610 Merritt Ave (different hours).",
+   "windows": [], "retired_windows": [], "verified_no_hh": true, "lunch_checked": true,
+   "tj_question_answer": null,
+   "checked_sources": [
+    {"url": "https://eandrose.com/locations.html", "ok": true, "quote": "The Kollective, 1400 3rd Ave S, with hours; no holiday notices", "confirmed_on": "2026-12-22"},
+    {"url": "https://eandrose.com/order/the-kollective", "ok": true, "quote": "No happy hour, lunch specials, combos or holiday hours", "confirmed_on": "2026-12-22"}
+   ],
+   "disagreements": [],
+   "notes": "No Dec 24-25 or Dec 31-Jan 1 closure or pause found posted."
+  },
+  {
+   "id": 23987, "name": "CHERRIES", "mode": "reverify", "still_operating": true,
+   "official_site": "https://cherriesnashville.com",
+   "hours": {"MON": [["16:00","23:00"]], "TUE": [["16:00","23:00"]], "WED": [["16:00","23:00"]], "THU": [["16:00","23:00"]], "FRI": [["16:00","00:00"]], "SAT": [["13:00","00:00"]], "SUN": [["13:00","23:00"]]},
+   "hours_sources": [
+    {"url": "https://cherriesnashville.com/", "quote": "Mon-Thu 4 pm - 11 pm; Fri 4 pm - 12 am; Sat 1 pm - 12 am; Sun 1 pm - 11 pm", "date": null},
+    {"url": "https://cherriesnashville.com/menu", "quote": "Same hours", "date": null}
+   ],
+   "hours_confidence": "high",
+   "hours_notes": "Unchanged from the current record.",
+   "windows": [
+    {"kind": "happy_hour", "days": ["MON","TUE","WED","THU","FRI"], "start": "16:00", "end": "20:00", "area": null,
+     "deals": [
+      {"type": "drink", "desc": "$8 cocktails: House Marg, Daiquiri #9, Buck Cherry, House Old-Fashioned", "price": "$8"},
+      {"type": "drink", "desc": "$6 house red, house white or house bubbles", "price": "$6"},
+      {"type": "drink", "desc": "$4 cold snack can", "price": "$4"},
+      {"type": "food", "desc": "Small batch guacamole", "price": "$8"},
+      {"type": "food", "desc": "Wood-roasted wings", "price": "$11"},
+      {"type": "food", "desc": "Wood-fired fajita tacos (2)", "price": "$10"}
+     ],
+     "sources": ["https://cherriesnashville.com/menu", "https://nashvilleguru.com/businesses/cherries"],
+     "last_verified": "2026-12-22", "corroborated": true, "confidence": "med", "change": "same",
+     "notes": "Venue says daily until 8pm; start time is the 4pm opening (not posted). Guru last confirmed 10/19/26."},
+    {"kind": "happy_hour", "days": ["SAT","SUN"], "start": "13:00", "end": "20:00", "area": null,
+     "deals": [
+      {"type": "drink", "desc": "$8 cocktails: House Marg, Daiquiri #9, Buck Cherry, House Old-Fashioned", "price": "$8"},
+      {"type": "drink", "desc": "$6 house red, house white or house bubbles", "price": "$6"},
+      {"type": "drink", "desc": "$4 cold snack can", "price": "$4"},
+      {"type": "food", "desc": "Small batch guacamole", "price": "$8"},
+      {"type": "food", "desc": "Wood-roasted wings", "price": "$11"},
+      {"type": "food", "desc": "Wood-fired fajita tacos (2)", "price": "$10"}
+     ],
+     "sources": ["https://cherriesnashville.com/menu", "https://nashvilleguru.com/businesses/cherries"],
+     "last_verified": "2026-12-22", "corroborated": true, "confidence": "med", "change": "same",
+     "notes": "Venue says daily until 8pm; start time is the 1pm opening (not posted). Guru last confirmed 10/19/26."}
+   ],
+   "retired_windows": [], "verified_no_hh": false, "lunch_checked": true,
+   "tj_question_answer": null,
+   "checked_sources": [
+    {"url": "https://cherriesnashville.com/menu", "ok": true, "quote": "Happy Hour: Daily until 8pm", "confirmed_on": "2026-12-22"},
+    {"url": "https://cherriesnashville.com/", "ok": true, "quote": "Hours; no holiday closure announcements", "confirmed_on": "2026-12-22"},
+    {"url": "https://nashvilleguru.com/businesses/cherries", "ok": true, "quote": "Daily until 8:00 PM, last confirmed on 10/19/26", "confirmed_on": "2026-10-19"}
+   ],
+   "disagreements": ["One unnamed directory in search results lists Tuesday as closed; the official site shows Tuesday open."],
+   "notes": "No Dec 24-25 or Dec 31-Jan 1 closure or happy-hour pause found posted. Instagram (@cherriesnash) was not checked."
+  }
+ ]
+}

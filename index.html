@@ -15,7 +15,7 @@
 <meta http-equiv="Cache-Control" content="no-cache">
 <!-- v2.7 B3: start the data as soon as the head is parsed. Same URL and ?v= as the fetch at the
      end of this file; bump them together. -->
-<link rel="preload" href="venues.json?v=2.12.1" as="fetch" crossorigin>
+<link rel="preload" href="venues.json?v=2.13" as="fetch" crossorigin>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -153,6 +153,8 @@
   .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 10px 16px 0; gap: 10px; }
   .toggle { display: inline-flex; gap: 6px; }
   .note { font-size: 12px; color: var(--text-dim); padding: 6px 16px 0; }
+  /* v2.13: on NOW the holiday note lines up with the location line under it, which has no side padding. */
+  #view-now .holiday-note { padding: 6px 0 4px; }
 
   /* ---- v1.4 C5: ONE pill component ----
      Zone pills, hood chips, day tabs, the Time/Distance/Name sort and the
@@ -953,6 +955,7 @@
   <div class="content" id="content">
     <main id="view-now"></main>
     <main id="view-grid" style="display:none">
+      <div class="note holiday-note" id="grid-holiday" hidden></div>
       <div class="grid-sticky" id="grid-sticky">
         <div class="day-select" id="day-select"></div>
         <div class="sort-select" id="sort-select"></div>
@@ -1068,12 +1071,12 @@
      so a stale cached logic.js next to a fresh index.html is a hard crash, not just a
      stale-looking page. GitHub Pages serves both with the same max-age=600 (measured), so
      bump this query string every time APP_VERSION below changes. -->
-<script src="logic.js?v=2.12.1"></script>
+<script src="logic.js?v=2.13"></script>
 <script>
 (function () {
   'use strict';
   var L = window.hhRadarLogic;
-  var APP_VERSION = 'v2.12.1';
+  var APP_VERSION = 'v2.13';
   // v1.10 C5 / v1.13 C1: the tip link (TJ's Venmo, see README "Tip link"). Empty =
   // nothing renders and nothing is in the DOM (L.tipSectionHtml).
   var TIP_URL = 'https://venmo.com/u/Tjwhite-';
@@ -1368,6 +1371,11 @@
     var cls = st.state === 'no-hours' ? ' none' : (HOURS_CLOSED[st.state] ? ' closed' : '');
     return '<div class="hours-line' + cls + '">' + text + '</div>';
   }
+  // v2.13 (fix41 C5): "Closed Dec 24–25" / "No happy hour Dec 31", from two weeks before.
+  function offDatesHtml(venue, win) {
+    var text = L.offDatesLine(venue, win, state.now);
+    return text ? '<div class="hours-line off-dates"><b>' + escapeHtml(text) + '</b></div>' : '';
+  }
   // Expanded card only: the whole week (a split day shows as two ranges) and one line
   // saying where the hours came from.
   function weekHoursHtml(venue) {
@@ -1490,6 +1498,7 @@
         '</div>' +
         '<div class="card-meta">' + escapeHtml(venue.neighborhood || venue.city) + (distanceLabel ? ' · ' + distanceLabel : '') + '</div>' +
         hoursLineHtml(venue, day) +
+        offDatesHtml(venue, win) +
         verdictLineHtml(travel) +
         addressLinkHtml(venue, 'card-addr') +
         '<div class="badges">' + (venue.inkind ? badgeHtml('inkind', 'inKind', BADGE_TIPS.inkind) : '') +
@@ -1586,6 +1595,11 @@
     return html;
   }
 
+  // v2.13 (fix41 C6): one line at the top of NOW and the Day Grid, Dec 23 to Jan 2 only.
+  function holidayNoteHtml() {
+    var text = L.holidayNote(state.now);
+    return text ? '<div class="note holiday-note">' + escapeHtml(text) + '</div>' : '';
+  }
   function renderNow() {
     var el = document.getElementById('view-now');
     var sections = buildNowSections();
@@ -1613,10 +1627,10 @@
       } else {
         msg = 'No happy hours found in this dataset.';
       }
-      el.innerHTML = surpriseHtml('now') + geoNoteHtml() + '<div class="empty">' + msg + '</div>';
+      el.innerHTML = holidayNoteHtml() + surpriseHtml('now') + geoNoteHtml() + '<div class="empty">' + msg + '</div>';
       return;
     }
-    var html = surpriseHtml('now') + geoNoteHtml();
+    var html = holidayNoteHtml() + surpriseHtml('now') + geoNoteHtml();
     html += nowSectionHtml('Live now', sections.live, 'live') + nowSectionHtml('Starting soon', sections.soon, 'soon');
     el.innerHTML = html + badgeKeyHtml();
   }
@@ -1705,6 +1719,15 @@
     return items;
   }
 
+  // v2.13 (fix41 C5): what a row draws. A window paused on that date drops out; when the
+  // whole day is off (closed, or all paused) every window stays, so the row can say so.
+  function dayIntervalsShown(venue, day) {
+    var items = dayIntervalsForVenue(venue, day);
+    if (L.dayOff(venue, state.now, day)) return items;
+    var ymd = L.dateOfDay(state.now, day, 1);
+    return items.filter(function (it) { return !L.pausedOn(it.win, ymd); });
+  }
+
   // C2 default "Time" order: windows active now (today's tab only) by soonest
   // end time, else by earliest start time; happy_hour ranks before a special
   // that starts at the same time.
@@ -1762,6 +1785,8 @@
   function renderGrid() {
     var el = document.getElementById('grid-inner');
     var day = state.day;
+    var holiday = L.holidayNote(state.now), hEl = document.getElementById('grid-holiday');
+    hEl.textContent = holiday; hEl.hidden = !holiday; // v2.13 (fix41 C6)
     var dayBase = L.DAY_INDEX[day] * 1440;
     var nowT = L.minutesSinceWeekStart(state.now);
     var nowPos = nowT - dayBase;
@@ -1770,7 +1795,7 @@
     var visibleVenues = filteredVenues();
     var candidates = visibleVenues.map(function (venue) {
       // v1.12 C3: the grid's weekday stands for its next date (today or later).
-      return { venue: venue, items: dayIntervalsForVenue(venue, day), closed: L.tempClosedFor(venue, state.now, day, 1) };
+      return { venue: venue, items: dayIntervalsShown(venue, day), closed: L.dayOff(venue, state.now, day) };
     }).filter(function (r) { return r.items.length > 0; });
 
     // v1.13 C3: only normal blocks set the left edge (no all-day bars, no closed rows).
@@ -1811,7 +1836,7 @@
         return '<div class="' + bandCls + '" style="left:' + ((b.start - GRID_START) / GRID_SPAN * 100) +
           '%;width:' + ((b.end - b.start) / GRID_SPAN * 100) + '%"></div>';
       }).join('');
-      var blocks = r.closed ? '<div class="grid-closed">Closed (temporary)</div>' : items.map(function (it) {
+      var blocks = r.closed ? '<div class="grid-closed">' + (r.closed === 'paused' ? 'No happy hour this date' : 'Closed (temporary)') + '</div>' : items.map(function (it) {
         var startPos = Math.max(it.startAbs - dayBase, GRID_START);
         var endPos = Math.min(it.endAbs - dayBase, GRID_END);
         if (endPos <= startPos) return '';
@@ -3486,7 +3511,7 @@
     el.innerHTML = '<b>Could not load happy hour data.</b><br>' + escapeHtml(msg);
   }
 
-  fetch('venues.json?v=2.12.1').then(function (r) {
+  fetch('venues.json?v=2.13').then(function (r) {
     if (!r.ok) throw new Error('venues.json HTTP ' + r.status);
     return r.json();
   }).then(function (data) {

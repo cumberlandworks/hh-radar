@@ -133,7 +133,7 @@
   function nextStart(venue, dateInTz, opts) {
     opts = opts || {};
     var t = minutesSinceWeekStart(dateInTz);
-    var today = opts.skipTempClosed && venue.temp_closed ? ymdOf(dateInTz) : null;
+    var today = opts.skipTempClosed ? ymdOf(dateInTz) : null;
     var best = null;
     for (var w = 0; w < venue.windows.length; w++) {
       var win = venue.windows[w];
@@ -142,7 +142,8 @@
       var intervals = resolveWindow(venue, win);
       for (var i = 0; i < intervals.length; i++) {
         var mins = minutesUntilWrapped(t, intervals[i].startAbs);
-        if (today && tempClosureOn(venue, addDaysYMD(today, Math.floor((t % 1440 + mins) / 1440)))) continue;
+        if (today && (venue.temp_closed || win.paused) &&
+            occurrenceOffOn(venue, win, addDaysYMD(today, Math.floor((t % 1440 + mins) / 1440)))) continue;
         if (best === null || mins < best.minutesFromNow) {
           best = { minutesFromNow: mins, day: intervals[i].day, start: win.start, window: win };
         }
@@ -960,7 +961,7 @@
         continue;
       }
       if (hasIntervalOn(v, day)) {
-        if (now && tempClosedFor(v, now, day, 1)) closed++; else onDay++;
+        if (now && dayOff(v, now, day)) closed++; else onDay++; // v2.13: closed, or every window paused
         continue;
       }
       var nextDay = null;
@@ -1136,10 +1137,73 @@
   }
   // The occurrence a NOW card is about (running, else next) falls on a closed date.
   function windowTempClosedNow(venue, win, now) {
-    if (!venue || !venue.temp_closed) return false;
+    if (!venue || !(venue.temp_closed || (win && win.paused))) return false;
     var iv = activeOrNextInterval(venue, win, now);
     if (!iv) return false;
-    return tempClosedFor(venue, now, iv.day, isActive(venue, win, now) ? -1 : 1);
+    return occurrenceOff(venue, win, now, iv.day, isActive(venue, win, now) ? -1 : 1);
+  }
+
+  // ---- v2.13 (fix41 C5): paused dates and the card's holiday line ----
+  // `paused: [{date, source, note?}]` on a window: the venue is open that date but this
+  // window is not on (a posted holiday pause). The date is the day the window starts on.
+  function pausedOn(win, ymd) {
+    var list = win && win.paused;
+    if (!ymd || !Array.isArray(list)) return null;
+    for (var i = 0; i < list.length; i++) if (list[i] && list[i].date === ymd) return list[i];
+    return null;
+  }
+  function occurrenceOffOn(venue, win, ymd) { return !!(tempClosureOn(venue, ymd) || pausedOn(win, ymd)); }
+  function occurrenceOff(venue, win, now, day, dir) { return occurrenceOffOn(venue, win, dateOfDay(now, day, dir)); }
+  // The Day Grid row's state on the date `day` stands for: 'closed' (the venue), 'paused'
+  // (open, but every window that day is paused), or ''.
+  function dayOff(venue, now, day) {
+    var ymd = dateOfDay(now, day, 1);
+    if (tempClosureOn(venue, ymd)) return 'closed';
+    var wins = (venue.windows || []).filter(function (w) { return w.days.indexOf(day) !== -1; });
+    return wins.length && wins.every(function (w) { return pausedOn(w, ymd); }) ? 'paused' : '';
+  }
+  var MONTH_ABBR = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  // [{from, to}] -> "Dec 24–25, Dec 31–Jan 1": touching ranges join, order by date.
+  function fmtDateRanges(ranges) {
+    var merged = [];
+    ranges.slice().sort(function (a, b) { return a.from < b.from ? -1 : (a.from > b.from ? 1 : 0); }).forEach(function (r) {
+      var last = merged[merged.length - 1];
+      if (last && r.from <= addDaysYMD(last.to, 1)) { if (r.to > last.to) last.to = r.to; }
+      else merged.push({ from: r.from, to: r.to });
+    });
+    function md(ymd) { var p = ymd.split('-').map(Number); return MONTH_ABBR[p[1] - 1] + ' ' + p[2]; }
+    return merged.map(function (r) {
+      if (r.from === r.to) return md(r.from);
+      return md(r.from) + '\u2013' + (r.from.slice(0, 7) === r.to.slice(0, 7) ? String(Number(r.to.slice(8))) : md(r.to));
+    }).join(', ');
+  }
+  // "Closed Dec 24–25" / "No happy hour Dec 31": dated closures and pauses that end today or
+  // later and start within two weeks. Open-ended closures have their own hours line.
+  var OFF_DATES_AHEAD = 14;
+  function offDatesLine(venue, win, now) {
+    var today = ymdOf(now);
+    if (!today) return '';
+    var last = addDaysYMD(today, OFF_DATES_AHEAD);
+    function near(r) { return r && r.from && r.to && r.to >= today && r.from <= last; }
+    var closed = ((venue && venue.temp_closed) || []).filter(near);
+    var paused = ((win && win.paused) || []).map(function (p) { return { from: p.date, to: p.date }; }).filter(near)
+      .filter(function (r) { return !tempClosureOn(venue, r.from); });
+    var noun = win && win.kind === 'lunch' ? 'lunch special' : (win && win.kind === 'special' ? 'special' : 'happy hour');
+    var out = [];
+    if (closed.length) out.push('Closed ' + fmtDateRanges(closed));
+    if (paused.length) out.push('No ' + noun + ' ' + fmtDateRanges(paused));
+    return out.join(' \u00b7 ');
+  }
+
+  // ---- v2.13 (fix41 C6): the holiday note ----
+  // One line at the top of NOW and the Day Grid, both dates inclusive, by the page clock.
+  var HOLIDAY_NOTE = {
+    from: '2026-12-23', to: '2027-01-02',
+    text: 'Holiday weeks: many happy hours pause Dec 24\u201325 and Dec 31\u2013Jan 1. Check before you go.',
+  };
+  function holidayNote(now) {
+    var today = ymdOf(now);
+    return today && today >= HOLIDAY_NOTE.from && today <= HOLIDAY_NOTE.to ? HOLIDAY_NOTE.text : '';
   }
 
   // ---- v1.12 C4: deals outside posted hours ----
@@ -1750,12 +1814,12 @@
     var out = [];
     for (var i = 0; i < venues.length; i++) {
       var venue = venues[i];
-      if (now && tempClosedFor(venue, now, day, 1)) continue; // v1.12 C3
-      var windows = venue.windows || [];
+            var windows = venue.windows || [];
       for (var w = 0; w < windows.length; w++) {
         var win = windows[w];
         if (win.kind !== 'happy_hour') continue;
         if (win.days.indexOf(day) === -1) continue;
+        if (now && occurrenceOff(venue, win, now, day, 1)) continue; // v1.12 C3, v2.13 paused
         var c = surpriseCandidate(venue, win, day, 'later', null);
         if (!taken || !taken[c.key]) out.push(c);
       }
@@ -1805,7 +1869,7 @@
           if (inIntervalWrapped(t, intervals[a].startAbs, intervals[a].endAbs)) { live = intervals[a]; break; }
         }
         // v1.12 C3: an occurrence on a temporarily closed date is in neither pool.
-        if (live && tempClosedFor(venue, dateInTz, live.day, -1)) continue;
+        if (live && occurrenceOff(venue, win, dateInTz, live.day, -1)) continue;
         if (live) {
           var lc = surpriseCandidate(venue, win, live.day, 'live', 0);
           nowPool.push(lc);
@@ -1820,7 +1884,7 @@
           if (soonest === null || mins < soonest.mins) soonest = { mins: mins, iv: intervals[b] };
         }
         if (!soonest) continue;
-        if (tempClosedFor(venue, dateInTz, soonest.iv.day, 1)) continue;
+        if (occurrenceOff(venue, win, dateInTz, soonest.iv.day, 1)) continue;
         if (soonest.mins <= 120) {
           var sc = surpriseCandidate(venue, win, soonest.iv.day, 'soon', soonest.mins);
           nowPool.push(sc);
@@ -2220,6 +2284,17 @@
         // v2.7 C2: reader text, on the card face.
         if (w.verify_reason !== undefined && (typeof w.verify_reason !== 'string' || !w.verify_reason || /\btoday\b/i.test(w.verify_reason))) {
           fail(wp + ': verify_reason must be a non-empty string that does not say "today"');
+        }
+        // v2.13 (fix41 C5): dates this window is not on although the venue is open.
+        if (w.paused !== undefined) {
+          if (!Array.isArray(w.paused) || !w.paused.length) fail(wp + ': paused must be a non-empty array');
+          else w.paused.forEach(function (pd, pi) {
+            var pp = wp + '.paused[' + pi + ']';
+            if (!pd || typeof pd.date !== 'string' || !YMD_RE.test(pd.date)) { fail(pp + ': date must be YYYY-MM-DD'); return; }
+            if (Array.isArray(w.days) && w.days.indexOf(weekdayOfYMD(pd.date)) === -1) fail(pp + ': ' + pd.date + ' is not one of the window\'s days');
+            if (!isHttpUrl(pd.source)) fail(pp + ': source must be a URL');
+            if (pd.note !== undefined && typeof pd.note !== 'string') fail(pp + ': note must be a string');
+          });
         }
         if (w.posted_week !== undefined) {
           var pw = w.posted_week;
@@ -2655,6 +2730,11 @@
     tempClosureOn: tempClosureOn,
     tempClosedFor: tempClosedFor,
     windowTempClosedNow: windowTempClosedNow,
+    pausedOn: pausedOn,
+    dayOff: dayOff,
+    fmtDateRanges: fmtDateRanges,
+    offDatesLine: offDatesLine,
+    holidayNote: holidayNote,
     dateOfDay: dateOfDay,
     addDaysYMD: addDaysYMD,
     weekdayOfYMD: weekdayOfYMD,

@@ -1,0 +1,157 @@
+{ "group": "f4", "checked_at": "2026-12-22", "venues": [
+{"id":"nv-lockeland-table-1520","name":"Lockeland Table","windows":[
+ {"index":0,"result":"same","source_opened":"http://lockelandtable.com","quote":"Community Hour: Monday through Saturday, 4:00-6:00 p.m.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"http://lockelandtable.com","new_hours":null,"quote":"Hours: Mon-Wed 4-9 p.m., Thu-Sat 4-10 p.m."},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Footer conflicts with the Hours section (4-10 every day Mon-Sat). https://lockelandtable.com/nye shows a New Year's Eve 2026 menu but posts no changed hours or Community Hour pause."},
+{"id":"ik-12246","name":"Love & Exile","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.loveandexile.bar/menu","quote":"DAILY HAPPY HOUR | All Night Monday | 4pm - 6pm, Tuesday - Friday","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"changed","source_opened":"https://www.loveandexile.bar/menu","quote":"All Night Monday | 4pm - 6pm, Tuesday - Friday | 2 for 1 mimosas ALL DAY SATURDAY & SUNDAY","new":{"days":["MON"],"start":"16:00","end":"22:00","area":"whole restaurant","kind":"happy_hour","deals":[]},"what_changed":"removed 2-for-1 mimosas from Monday: the venue lists them for Saturday and Sunday; Monday is all-night happy hour with no deals itemized","posted_week_now":null,"venue_source":"https://www.loveandexile.bar/menu","tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"The venue banner now gives the happy hour days and times. The half-off wine-by-the-glass and draft deals in window 0 are settled only by third-party Do615 (https://do615.com/events/weekly/wed/happy-hour-at-love-and-exile-1753390204). Monday probably carries those same deals, but no page says so outright. Clearly missing window: SAT-SUN all day 2-for-1 mimosas."},
+{"id":"ik-19731","name":"Noir Kitchen & Cocktails","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.thelocalround.com/venue/noir-kitchen-cocktails","quote":"every day, 2-6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://noironmain.com/","what":"mentions happy hour specials, no days, times or deals; no menu PDF link now"},{"url":"https://noironmain.com/menu","what":"no happy hour section"},{"url":"https://noironmain.com/drinks/drinks","what":"no happy hour"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://noironmain.com/","new_hours":null,"quote":"Mon-Thu 11-11, Fri 11-midnight, Sat 10-midnight, Sun 10-11"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Window settled only by third-party pages (The Local Round; a NashvilleGo search snippet agrees). Nashville Guru's page now shows no happy hour. The venue site no longer links a Happy Hour Menu PDF."},
+{"id":"nv-smokers-abbey-604","name":"Smokers Abbey","windows":[
+ {"index":0,"result":"same","source_opened":"https://smokersabbey.com/","quote":"Happy Hour (Monday-Friday): until 5pm; 2-for-1 draft beers, $1 off cans","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://smokersabbey.com/","quote":"Sunday: $1 off craft and domestic cans; Make it a double for +$3 on all wells","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-10968","name":"The Amsterdamian","windows":[
+ {"index":0,"result":"same","source_opened":"https://theamsterdamian.com/menu","quote":"Sun-Thu 5pm-7pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"All listed items and prices are on the menu page. The fetched text did not state the 'bar' area either way."},
+{"id":"ik-11912","name":"The Authentique","windows":[
+ {"index":0,"result":"same","source_opened":"https://the-authentique.com/","quote":"Tuesday to Thursday, 5:00 to 6:30 pm ... Happy hour. $5 house wines.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://the-authentique.com/","quote":"Every Wednesday ... Half price crêpes","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://the-authentique.com/","new_hours":null,"quote":"Tue-Thu 5-10 pm, Fri-Sat 5 pm-midnight; closed Sun and Mon"},
+ "watch_answer":null,
+ "closure_sign":{"url":"https://the-authentique.com/","quote":"closed Tuesday December 22 through Wednesday December 30","detail":"temporary holiday closure"},
+ "holiday":[
+  {"date":"2026-12-24","what":"closed","detail":"closed Dec 22-30","url":"https://the-authentique.com/","quote":"closed Tuesday December 22 through Wednesday December 30"},
+  {"date":"2026-12-25","what":"closed","detail":"closed Dec 22-30","url":"https://the-authentique.com/","quote":"closed Tuesday December 22 through Wednesday December 30"}],
+ "notes":"Closed Dec 22-30, open as usual Dec 31. The house wine names are now 'red, white, sparkling and rosé' at the same $5."},
+{"id":"nv-the-treehouse-1011","name":"The Treehouse","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/the-treehouse","quote":"Monday through Friday, 4:00 to 6:00 pm; $8 cocktails, 2-for-1 beers, $8 house wine","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://treehousenashville.com/","what":"403"},{"url":"https://treehousenashville.com/menu","what":"403"}],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Settled only by third-party Nashville Guru (last confirmed 10/20/26). Venue site returns 403."},
+{"id":"ik-22400","name":"Up-Down Arcade Bar - Nashville","windows":[
+ {"index":0,"result":"same","source_opened":"https://updownarcadebar.com/nashville/","quote":"Happy Hour Specials All Night","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://updownarcadebar.com/nashville/","quote":"$1 OFF Tennessee Beer on Tap","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://updownarcadebar.com/nashville/","quote":"$3 Domestic Tallboys","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":3,"result":"same","source_opened":"https://updownarcadebar.com/nashville/","quote":"First 100 people get 20 Free tokens $2 slices until 8pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":4,"result":"same","source_opened":"https://updownarcadebar.com/nashville/","quote":"$30 For A Six-Pack Of Domestic Cans","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://updownarcadebar.com/nashville/","new_hours":null,"quote":"Monday-Friday 3pm-3am; Saturday and Sunday 11am-3am"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"The venue page lists seven day tabs and seven specials in the same order but the fetched text does not tie them; the day assignment is confirmed by third-party Nashville Guru (https://nashvilleguru.com/businesses/up-down-nashville, confirmed 10/23/26). Thu (10-cent tokens) and Sat (2-for-1 tokens) token specials are not listed windows."},
+{"id":"ik-7491","name":"312 Pizza Company","windows":[
+ {"index":0,"result":"same","source_opened":"https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials","quote":"Dec 24: 2-6 PM happy hour: $3 off menu cocktails, $2 off drafts, $2 off wine by the glass","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials","quote":"Wednesday, Dec 23: Happy hour 2-9 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials","quote":"Monday, Dec 28: 4-9 PM: 25% off pizza, dine-in or carryout","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":3,"result":"same","source_opened":"https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials","quote":"11 AM-9 PM: 12\" cheese pizzas for $10 and deep dish cheese pizzas for $19","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":4,"result":"same","source_opened":"https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials","quote":"Sunday, Dec 27: 11 AM-9 PM: $5 drafts, 20% off pizza, $2 off slices, bucket of beer special","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://312pizzaco.com/","new_hours":null,"quote":"Fri-Sat 11-10; Sun, Mon, Wed, Thu 11-9; Tuesday not listed"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[
+  {"date":"2026-12-24","what":"early_close","detail":"open until 4pm; standing line with no year","url":"https://312pizzaco.com/","quote":"Open until 4pm on Christmas Eve"},
+  {"date":"2026-12-25","what":"closed","detail":"standing line with no year","url":"https://312pizzaco.com/","quote":"Closed on Christmas Day"}],
+ "notes":"The specials calendar still lists happy hour 2-6 on Dec 24 and Dec 25, which conflicts with the home page holiday lines."},
+{"id":"ik-18202","name":"Bag Lady's Fry Joint","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.bagladys.com/our-menu","quote":"buy one get the second half off, daily 3–6 PM and 9–10 PM, all day Wednesday and Sunday","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://www.bagladys.com/our-menu","quote":"daily 3–6 PM and 9–10 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://www.bagladys.com/our-menu","quote":"all day Wednesday and Sunday","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":3,"result":"same","source_opened":"https://www.bagladys.com/our-menu","quote":"all day Wednesday and Sunday","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.bagladys.com/visit","new_hours":null,"quote":"Sunday-Thursday 11 AM-8 PM; Friday-Saturday 11 AM-10 AM (sic)"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Visit page shows Fri-Sat as '11 AM - 10 AM', evidently a typo for 10 PM."},
+{"id":"nv-barrel-proof-1010","name":"Barrel Proof","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.barrelproofnash.com/menu","quote":"HAPPY HOUR EVERY DAY 4-6PM; $7 MINI FROZEN MARGS, DAIQUIRIS, OLD FASHIONEDS, scotch highballs","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Possibly missing window: 'MONDAY - ALL DAY HAPPY HOUR'."},
+{"id":"nv-butchertown-hall-1416","name":"Butchertown Hall","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.butchertownhall.com/s/NEWHappyWeb.pdf","quote":"4P-6P SUN-FRI","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.butchertownhall.com/","new_hours":null,"quote":"Mon-Thu 4-9, Fri-Sat 4-10, Sun 4-8; brunch Fri 11-3, Sat-Sun 10-3"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-cherries-839","name":"Cherries","windows":[
+ {"index":0,"result":"same","source_opened":"https://cherriesnashville.com/menu","quote":"Happy Hour (daily, until 8pm)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://cherriesnashville.com/menu","quote":"Happy Hour (daily, until 8pm)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://cherriesnashville.com/menu","new_hours":null,"quote":"Mon-Thu 4-11, Fri 4-12, Sat 1-12, Sun 1-11"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-16864","name":"ELEVEN11","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/eleven-eleven","quote":"Wednesday, Thursday, and Sunday, 5 PM to 1 AM; $11.11 cocktail menu","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://eleven11nashville.com/","what":"no happy hour text"},{"url":"https://eleven11nashville.com/menu.html","what":"image-only menus"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://eleven11nashville.com/","new_hours":null,"quote":"Bar: Wednesday through Sunday, 5 pm to 1 am"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Settled only by third-party Nashville Guru (last confirmed 10/29/26)."},
+{"id":"nv-folk-823","name":"Folk","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.goodasfolk.com/menu","quote":"Available Every Day from 5:00 pm - 6:00 pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.goodasfolk.com/contact","new_hours":null,"quote":"Sunday to Wednesday 5-9pm; Thursday to Saturday 5-10pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-13246","name":"Germantown Cafe","windows":[
+ {"index":1,"result":"same","source_opened":"https://germantowncafe.com/","quote":"Happy Hour: Mon-Fri 3:30-6:30pm in bar | Sat 7:30-9pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://germantowncafe.com/","quote":"Sat 7:30-9pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[
+  {"date":"2026-12-24","what":"closed","detail":"standing closed-holidays policy","url":"https://germantowncafe.com/","quote":"Christmas Eve, Christmas Day, Morning After Christmas"},
+  {"date":"2026-12-25","what":"closed","detail":"standing closed-holidays policy","url":"https://germantowncafe.com/","quote":"Christmas Eve, Christmas Day, Morning After Christmas"},
+  {"date":"2027-01-01","what":"closed","detail":"standing closed-holidays policy","url":"https://germantowncafe.com/","quote":"Closed Holidays: New Year's Day"}],
+ "notes":"The deals and prices are settled only by third-party Nashville Guru (confirmed 10/23/26); the venue gives times only. Guru still disagrees on end times (Mon 9pm, Sat 9:30pm). The venue also shows Tue-Fri 3:30-6:30 (not in the input list)."},
+{"id":"nv-henrietta-red-1200","name":"Henrietta Red","windows":[
+ {"index":0,"result":"same","source_opened":"https://henriettared.com/s/HRBeverageBook1002.pdf","quote":"HAPPY HOUR | 5-6PM EVERY DAY","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"http://www.henriettared.com","new_hours":null,"quote":"Dinner: Tuesday to Saturday 5pm-10pm; Sunday 5pm-9pm; brunch Sat-Sun 10-2"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Home page has one section showing Tue-Thu dinner ending 9pm; contact page says 10pm."},
+{"id":"nv-plane-jane-1315","name":"Plane Jane","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.planejanebar.com/","quote":"Tuesdays: All day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://www.planejanebar.com/","quote":"Wednesday to Saturday: 5pm to 7pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://www.planejanebar.com/","quote":"Sunday: 3pm to 7pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.planejanebar.com/","new_hours":null,"quote":"Tue-Thu 5pm-12am, Fri-Sat 5pm-2am, Sun 3pm-10pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-sidecar-bar-1318","name":"Sidecar Bar","windows":[
+ {"index":0,"result":"same","source_opened":"https://sidecarbarnash.com/drinks","quote":"Monday through Friday, 4 PM to 7 PM; $2 off wines, well drinks, and drafts","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://sidecarbarnash.com","new_hours":null,"quote":"Mon-Wed 4-12, Thu 4-1, Fri 4-2, Sat 11-2, Sun 11-12"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-sonnys-patio-pub-and-refuge-1322","name":"Sonny's Patio Pub & Refuge","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/sonnys","quote":"Mon-Fri, 3:00-6:00 PM: $6 Sonny's Selects, $5 draft beer, $4 wines, $5 good mood food","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.sonnysnashville.com/","what":"no happy hour text"},{"url":"https://www.sonnysnashville.com/dailyspecials","what":"image-only specials"}],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://nashvilleguru.com/businesses/sonnys","quote":"Sat & Sun, 10:00 AM-2:00 PM: $6 mimosas, $6 spritzes, $6 Bloody Marys","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.sonnysnashville.com/brunch","what":"shows Sat-Sun 10-2; drink menu is image-only"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.sonnysnashville.com/","new_hours":null,"quote":"Mon-Thu 11-11, Fri 11-1, Sat 10-1, Sun 10-11"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Deals settled only by third-party Nashville Guru (confirmed 10/27/26). Guru also lists a Tuesday all-day Tequila Tuesday, not a listed window."},
+{"id":"nv-the-goat-germantown-1220","name":"The Goat (Germantown)","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.lcgoat.com/s/Goat-New-Happy-Hour-Menu-kred.pdf","quote":"EVERY DAY | 3 PM - 6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.lcgoat.com/locations/germantown/","new_hours":null,"quote":"Every day, 11:00 AM to 12:00 AM"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-20285","name":"The Loading Dock","windows":[
+ {"index":0,"result":"same","source_opened":"https://loadingdocknashville.com/","quote":"Grumpy Hour: weekdays 7 to 9 AM, free 8oz coffee with any breakfast order","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://loadingdocknashville.com/","new_hours":null,"quote":"Monday to Friday 7-4; Saturday and Sunday 8-3"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-von-elrods-beer-hall-and-kitchen-1004","name":"Von Elrod's Beer Hall & Kitchen","windows":[
+ {"index":0,"result":"same","source_opened":"https://vonelrods.com/","quote":"Happy Hour (Wed-Fri, 3pm-6pm)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://vonelrods.com/","quote":"$10 Big Stein Thursdays, 4pm until close","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://vonelrods.com/","new_hours":null,"quote":"Wed-Thu 3pm-10pm; Fri-Sun 11am-10pm; Mon-Tue closed"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-waldos-chicken-and-beer-germantown-1120","name":"Waldo's Chicken & Beer (Germantown)","windows":[
+ {"index":0,"result":"same","source_opened":"https://waldoschicken.com/germantown","quote":"2-for-1 draft beer and $5 Waldo-Ritas daily from 3 to 6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://waldoschicken.com/germantown","quote":"plus all day Tuesday and Sunday","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://waldoschicken.com/germantown","new_hours":null,"quote":"11-9 Sunday through Thursday; 11-10 Friday and Saturday"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-bartaco-2526","name":"bartaco","windows":[
+ {"index":0,"result":"same","source_opened":"https://bartaco.com/location/nashville-tn/","quote":"high tide happy hour (at the bar) weekdays 3-6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[
+  {"date":"2026-12-24","what":"early_close","detail":"11am-9pm; current location page, no year shown","url":"https://bartaco.com/location/nashville-tn/","quote":"holiday hours christmas eve 11am-9pm"},
+  {"date":"2026-12-25","what":"closed","detail":"current location page, no year shown","url":"https://bartaco.com/location/nashville-tn/","quote":"christmas day closed"}],
+ "notes":""},
+{"id":"nv-bottle-cap-2403","name":"Bottle Cap","windows":[
+ {"index":0,"result":"same","source_opened":"https://bottlecapnashville.com/food-drink/","quote":"Monday through Friday, 3pm to 7pm; $1 off drafts, $15 domestic buckets, $7 mules and crushes","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://bottlecapnashville.com/special-events/","quote":"Wednesday: the same specials run all day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://bottlecapnashville.com/","new_hours":null,"quote":"Mon-Thu 11am-11pm; Fri-Sat 10am-12am; Sun 10am-11pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""}
+]}

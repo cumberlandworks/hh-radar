@@ -67,7 +67,7 @@ def norm_deals(deals, inkind):
             continue
         p = d.get('price')
         if inkind:
-            p = (p if str(p).startswith('$') else '$' + str(p)) if p not in (None, '') else None
+            p = ('$' + str(p) if re.fullmatch(r'\d+(\.\d+)?', str(p)) else str(p)) if p not in (None, '') else None  # fix41: never "$50% off"
         else:
             p = price_nv(p)
         out.append({'type': d['type'], 'desc': d['desc'].strip()[:140], 'price': p})
@@ -116,6 +116,11 @@ def main():
     res = {}
     for f in sorted(glob.glob(os.path.join(rdir, '*.json'))):
         for rv in json.load(open(f))['venues']:
+            old = res.get(rv['id'])
+            if old:  # fix41: a venue's windows may be split over several result files
+                rv = dict(rv, windows=old.get('windows', []) + rv.get('windows', []))
+                if ((rv.get('hours') or {}).get('result') or 'skipped') == 'skipped':
+                    rv['hours'] = old.get('hours')
             res[rv['id']] = rv
     ov = json.load(open(opath)) if os.path.exists(opath) else []
     win_ov = {(o['id'], o['index']): o for o in ov if 'index' in o and 'result' in o}

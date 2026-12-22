@@ -208,11 +208,11 @@ test('isAllDay (v1.13 C2): the start time no longer matters; a short special is 
   assert.equal(isAllDay(v, win(['SAT'], '08:00', '13:00', { kind: 'special' })), true, '8am, 5h: still all-day by span');
 });
 
-test('isAllDay (v1.13 C2): on the real data The Loading Dock and JBJ\'s Sunday 10-2 are blocks, Two Hands stays all-day', () => {
+test('isAllDay (v1.13 C2): on the real data The Loading Dock is a block, a Sunday 10-2 special too, Two Hands stays all-day', () => {
   const dock = REAL.find((v) => v.name === 'The Loading Dock');
   assert.equal(isAllDay(dock, dock.windows.find((w) => w.kind === 'special' && w.start === '07:00')), false);
-  const jbj = REAL.find((v) => v.name === "JBJ's Nashville");
-  assert.equal(isAllDay(jbj, jbj.windows.find((w) => w.start === '10:00' && w.end === '14:00')), false);
+  // v2.13 (fix41): JBJ's Bottoms Up Brunch left its site, so its Sunday 10-2 shape is synthetic now.
+  assert.equal(isAllDay(venue({}, []), win(['SUN'], '10:00', '14:00', { kind: 'special' })), false);
   const th = REAL.find((v) => v.name === 'Two Hands - Nashville');
   assert.ok(th.windows.filter((w) => w.kind === 'special').every((w) => isAllDay(th, w)), 'Two Hands 8am specials run >= 5h');
 });
@@ -919,8 +919,10 @@ test('dayCoverageCounts: measured SUN and TUE against venues.json', () => {
   // v2.7 (fix35 data): JoJo's posted happy hour names no days, so it runs on its open days, Sunday too.
   // v2.9 (fix37): 22 new inKind venues (20 checked with no happy hour; AVO and Up-Down joined from the non-inKind list),
   // Connie's left inKind, Middleman and Momotaro gained happy hours, and the December re-check moved some days.
-  assert.deepEqual(pick(dayCoverageCounts(venues, 'SUN')), { onDay: 43, otherDays: 34, none: 103, unchecked: 0 });
-  assert.deepEqual(pick(dayCoverageCounts(venues, 'TUE')), { onDay: 61, otherDays: 16, none: 103, unchecked: 0 });
+  // v2.13 (fix41): 51 North closed; seven new inKind venues with no happy hour; Cherries joined from the non-inKind list;
+  // Playdate, Nicky's and Moto moved days.
+  assert.deepEqual(pick(dayCoverageCounts(venues, 'SUN')), { onDay: 42, otherDays: 35, none: 110, unchecked: 0 });
+  assert.deepEqual(pick(dayCoverageCounts(venues, 'TUE')), { onDay: 62, otherDays: 15, none: 110, unchecked: 0 });
 });
 
 test('dayCoverageCounts: "none" is exactly the verified-no-HH empty roster, not a day artefact', () => {
@@ -1640,14 +1642,15 @@ test('dealPriceLabel: otherwise the price, with a leading minus read as "off"', 
 // v1.24 data step: the Detroit Cowboy patio window (4 priced deals, all shown) is gone: 426/349 -> 422/345.
 // v2.9 (fix37): the December re-check rewrote deal lists (Philippe Chow, Dog Haus, JINYA, Two Hands, V Modern, Blue Sushi...),
 // Connie's left and Middleman joined: 416/337 -> 410/327.
-test('dealPriceLabel: measured on venues.json — 410 priced deals (v2.9 data), 327 still show a price', () => {
+// v2.13 (fix41): the full re-open rewrote more lists (Love & Exile, Nicky's, Verna, Germantown Cafe, Cajun Steamer...), 51 North left.: 410/327 -> 419/316.
+test('dealPriceLabel: measured on venues.json — 419 priced deals (v2.13 data), 316 still show a price', () => {
   let priced = 0, shown = 0;
   REAL.forEach((v) => v.windows.forEach((w) => w.deals.forEach((d) => {
     if (d.price) priced++;
     if (dealPriceLabel(d) !== null) shown++;
   })));
-  assert.equal(priced, 410);
-  assert.equal(shown, 327);
+  assert.equal(priced, 419);
+  assert.equal(shown, 316);
   const auth = REAL.find((v) => v.name === 'The Authentique').windows.find((w) => w.kind === 'special');
   assert.deepEqual(auth.deals.map((d) => [d.desc, dealPriceLabel(d)]), [['All crepes', '50% off']]);
   const dog = REAL.find((v) => v.name === 'Dog Haus - East Nashville (Biergarten)');
@@ -1749,15 +1752,14 @@ test('outsideHoursDays: back-to-back ranges are one stretch, past-midnight close
 // v1.24 data step (TJ ruling): Acme Monday hours, Detroit Cowboy patio window and ZuZu's times no longer warn.
 // v2.9 (fix37): NoWhere Special's Friday is now 5-9pm, inside its hours; Philippe Chow's happy hour moved to 4:30pm at
 // the bar, before the 5pm dinner hours on file (on the refresh watchlist); Present Tense's Cocktail Hour ends at 5.
-test('outside-hours lint: measured on venues.json — 6 venues, 8 windows (v1.14, v1.24, fix35, fix37 data)', () => {
+// v2.13 (fix41): 51 North closed; Philippe Chow's site now opens at 4:30pm; the Detroit Cowboy's Monday Industry Night runs
+// to 11:30pm, past its posted 10pm close.
+test('outside-hours lint: measured on venues.json — 5 venues, 5 windows (v1.14, v1.24, fix35, fix37, fix41 data)', () => {
   const lines = REAL.flatMap(lintOutsideHours);
   assert.deepEqual(lines, [
-    '51 North Taproom: happy_hour window 11:00–23:00 outside posted hours on MON',
-    '51 North Taproom: special window 11:00–23:00 outside posted hours on WED',
-    '51 North Taproom: special window 11:00–23:00 outside posted hours on THU',
     'Brugada Kitchen & Bar: happy_hour window 16:00–18:00 outside posted hours on MON/TUE/WED/THU',
-    'Philippe Chow - Nashville: happy_hour window 16:30–18:00 outside posted hours on MON/TUE/WED/THU/FRI/SAT/SUN',
     'Present Tense: happy_hour window 16:00–17:00 outside posted hours on THU',
+    'The Detroit Cowboy: happy_hour window 21:00–23:30 outside posted hours on MON',
     'The Side Piece Nashville: happy_hour window 15:00–18:00 outside posted hours on WED',
     'Verna Café & Bar: happy_hour window 15:00–18:00 outside posted hours on MON/THU/FRI/SAT/SUN',
   ]);
@@ -1977,10 +1979,10 @@ test('venueScheduleParts (v1.18 C2): East on Saturday — the four "other days" 
   assert.deepEqual(hh('Pearl Diver'), ['Mon–Fri 4–6pm']);
   assert.deepEqual(hh('The Amsterdamian'), ['Mon–Thu, Sun 5–7pm']); // v2.9: was Tue–Fri
   assert.deepEqual(hh('The Authentique'), ['Tue–Thu 5–6:30pm']);
-  assert.deepEqual(hh('Two Ten Jack'), ['Mon–Thu 4–6pm']);
+  assert.deepEqual(hh('Two Ten Jack'), ['Mon–Fri 4–6pm']); // v2.13: the venue posts it itself now, Friday too
   // The count includes specials (hasIntervalOn reads every window), so they are listed, after.
   // v1.20 C3: the special's "close" end is resolved from Wednesday's hours.
-  assert.deepEqual(got['Pearl Diver'], [{ text: 'Mon–Fri 4–6pm', kind: 'happy_hour' }, { text: 'Wed 4pm–12am', kind: 'special' }]);
+  assert.deepEqual(got['Pearl Diver'], [{ text: 'Mon–Fri 4–6pm', kind: 'happy_hour' }, { text: 'Wed 4–6pm', kind: 'special' }]);
 });
 
 test('venueScheduleParts (v1.18 C2): happy hours first, exact repeats once; time style', () => {
@@ -2154,10 +2156,9 @@ test('windowTimeLabel (v1.20 C3): "close" resolved; past midnight; differing clo
   assert.equal(L20.windowTimeLabel(v1, win(['TUE'], '16:30', '18:30')), '4:30–6:30pm');
   assert.equal(L20.compactRangeHM('16:30', '18:30'), '4:30–6:30');
   assert.equal(L20.compactRangeHM('11:00', '14:00'), '11–2');
-  // Real data: 51 North's weekend all-day happy hour closes 11pm Sat, 9pm Sun.
-  const n51 = byName('51 North Taproom');
-  assert.equal(L20.windowLine(n51, n51.windows.find((w) => w.days.join() === 'SAT,SUN' && w.kind === 'happy_hour')),
-    'Happy hour · Sat, Sun 11am until close');
+  // 51 North's old weekend shape (it closed Dec 2026, so the data is synthetic now): 11pm Sat, 9pm Sun.
+  const n51 = venue({ SAT: [['11:00', '23:00']], SUN: [['11:00', '21:00']] }, [w4]);
+  assert.equal(L20.windowLine(n51, n51.windows[0]), 'Happy hour · Sat, Sun 11am until close');
 });
 
 test('dayHoursStatus (v1.20 C4): the Day Grid card describes the selected day, not the clock', () => {
@@ -2200,7 +2201,7 @@ test('zoneCountFor (v1.20 C10): a partly-on zone counts only its ticked neighbor
 test('sourceNoteLines (v1.20 C8): a sentence from the data, never the research prose', () => {
   const st = byName('Single Tree BBQ');
   assert.deepEqual(L20.sourceNoteLines(st, st.windows[0]),
-    ['Checked on singletreebbq.com · 2026-10-23', 'Sources disagree — check before you go']);
+    ['Checked on singletreebbq.com · 2026-12-22', 'Sources disagree — check before you go']);
   const v = venue({}, []);
   assert.deepEqual(L20.sourceNoteLines(v, win(['MON'], '16:00', '18:00', { sources: ['https://www.example.com/hh'], last_verified: '2026-10-01' })),
     ['Checked on example.com · 2026-10-01']);
@@ -2225,7 +2226,7 @@ test('index.html (v1.20 C1/C7/C9/C11): subtitle, location controls, one verify b
   assert.ok(html.includes("var dayWord = function (d) { return d === state.now.dayOfWeek ? 'today' : DAY_FULL[d]; };"));
   assert.ok(html.includes('See the Day Grid'));
   // v1.22: no data change, so venues.json keeps ?v=1.21 (C7).
-  assert.ok(html.includes("var APP_VERSION = 'v2.12.1';") && html.includes("venues.json?v=2.12.1") && html.includes('logic.js?v=2.12.1'));
+  assert.ok(html.includes("var APP_VERSION = 'v2.13';") && html.includes("venues.json?v=2.13") && html.includes('logic.js?v=2.13'));
 });
 
 // ---- v1.21 C2 (fix20 review): the dead-hour line names the next HAPPY HOUR ----
@@ -2360,7 +2361,8 @@ test('sheetHistory (v1.22 C1): a history that throws still opens and closes the 
 
 // ---- C2: no grey cards, a badge instead ----
 const JBJ = REAL.find((v) => v.name === "JBJ's Nashville");
-const JBJ_BRUNCH = JBJ.windows.find((w) => w.kind === 'special' && w.start === '10:00');
+// v2.13 (fix41): the brunch left JBJ's site, so this is its old window, kept as a fixture.
+const JBJ_BRUNCH = win(['SAT', 'SUN'], '10:00', '14:00', { kind: 'special', deals: [{ type: 'drink', desc: 'Bottoms Up Brunch', price: '$55' }] });
 test('onlyBadgeFor (v1.22 C2): TJ\'s JBJ\'s brunch is DRINKS ONLY in Food first, nothing in Drink first', () => {
   assert.equal(L20.onlyBadgeFor(JBJ_BRUNCH, 'food'), 'drinks-only');
   assert.equal(L20.onlyBadgeFor(JBJ_BRUNCH, 'drink'), null);
@@ -2418,8 +2420,10 @@ test('gridRowTimes (v1.22 C4): one happy hour, several windows tagged, past midn
     win(['TUE'], '10:00', '14:00', { kind: 'special', deals: [{ type: 'drink', desc: 'c' }] }),
   ]);
   assert.equal(L20.gridRowTimes(v3, 'TUE', itemsOn(v3, 'TUE')).times, 'Special 10am–2pm · Lunch 11am–2pm · 4–6pm');
-  // TJ's JBJ's Sunday: the brunch, and the game-day special to close (2am), "close" resolved.
-  assert.equal(L20.gridRowTimes(JBJ, 'SUN', itemsOn(JBJ, 'SUN')).times, 'Special 10am–2pm · Special 11am–2am');
+  // TJ's JBJ's Sunday: the brunch, and the game-day special to close (2am), "close" resolved. v2.13: both windows as they were.
+  const jbjOld = venue(JBJ.hours, [JBJ_BRUNCH, win(['SAT', 'SUN'], '11:00', 'close', { kind: 'special', deals: [{ type: 'drink', desc: '$8 drinks' }] })]);
+  assert.equal(L20.gridRowTimes(jbjOld, 'SUN', itemsOn(jbjOld, 'SUN')).times, 'Special 10am–2pm · Special 11am–2am');
+  assert.equal(L20.gridRowTimes(JBJ, 'SUN', itemsOn(JBJ, 'SUN')).times, 'Special 10am–9pm');
 });
 test('fmtRangeHM (v1.22 C4): a range past midnight keeps both am/pm', () => {
   assert.equal(L20.fmtRangeHM('11:00', '02:00'), '11am–2am');
@@ -2447,10 +2451,11 @@ test('NO_DEALS_TEXT (v1.22 C5): Present Tense\'s card and grid row say "Deals no
   assert.deepEqual([tb.times, tb.noDeals], ['4–6pm · Special 4–11pm', '4–6pm: deals not posted, ask at the bar']);
   assert.deepEqual(tb.parts, [{ tag: '', time: '4–6pm' }, { tag: 'Special', time: '4–11pm' }]);
   // The no-deal happy hours (D5): five, four since LinQ's post listed its deals (fix35), seven with Brugada's three (v2.7.1, v2.7.2),
-  // eight with AVO's (v2.9: it joined inKind; its venue posts times but no deals).
+  // eight with AVO's (v2.9: it joined inKind; its venue posts times but no deals), eleven with Chauhan's, Two Ten Jack's and
+  // ZuZu's (v2.13: the venues post the times, and the deals shown before were only on old guide pages).
   const bare = [];
   REAL.forEach((v) => v.windows.forEach((w) => { if (w.kind === 'happy_hour' && !w.deals.length) bare.push(v.name); }));
-  assert.equal(bare.length, 8);
+  assert.equal(bare.length, 11);
   const fs = require('node:fs');
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
   assert.ok(!html.includes('No deal details published'));
@@ -2840,7 +2845,8 @@ test('v2.10: every venue sits in the hood its address gives (hood_zone.js rezone
   // (4 -> 9) and Antioch, Hermitage & Donelson 6 (8 -> 14); Outer suburbs is unchanged.
   // v2.12.1 (fix40 addendum, TJ "Yes, add them"): Jonathan's Grille Smyrna and Murfreesboro join Murfreesboro & Smyrna
   // (25 -> 27); the chain's locations page lists both, and fix39's discovery had set Jonathan's aside as another town.
-  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [27, 9, 9, 14, 2]);
+  // v2.13 (fix41): four new inKind venues in Hendersonville & Gallatin (9 -> 13); Pooky Jane's in Hermitage (14 -> 15).
+  assert.deepEqual(['rutherford', 'wilson', 'sumner', 'southeast', 'outer'].map(n), [27, 9, 13, 15, 2]);
 });
 
 test('v2.12: all 11 research zones are done, so the "so far" note is gone in All (it lists done zones while any is left)', () => {
@@ -2874,7 +2880,7 @@ test('v2.12: the last three town zones\' label rows name the towns that have a h
   const rows = L18.chipHoodsByZone(all);
   assert.deepEqual(rows.wilson, ['Mt. Juliet']);
   assert.deepEqual(rows.sumner, ['Hendersonville', 'Gallatin']);
-  assert.deepEqual(rows.southeast, ['Donelson & Opry Mills']);
+  assert.deepEqual(rows.southeast, ['Hermitage', 'Donelson & Opry Mills']); // v2.13 (fix41): Pooky Jane's (Hermitage)
   const ik = L18.chipHoodsByZone(REAL);
   assert.deepEqual([ik.wilson, ik.sumner, ik.southeast], [[], [], []]);
 });
@@ -3327,4 +3333,68 @@ test('v2.10.1: the toolbar wraps at every width and the inKind note never forces
   assert.ok(phoneBlock.includes('.scope-note { flex: 1 0 100%; }'), 'phones keep the note on its own line');
   assert.equal((css.match(/\.scope-note \{ flex: 1 0 100%/g) || []).length, 1, 'only phones give the note a full-width box');
   assert.ok(/\.controls \.toolbar \{ flex: 0 1 auto; min-width: 0;/.test(css), 'landscape phones: the toolbar may shrink to the screen');
+});
+
+// ==================== v2.13 (fix41): the holiday note, dated closures on the card, paused windows ====================
+const L41 = require('../logic.js');
+const HOLIDAY_TEXT = 'Holiday weeks: many happy hours pause Dec 24–25 and Dec 31–Jan 1. Check before you go.';
+
+test('holiday note (v2.13 C6): first day, last day, and the day after, by the page clock', () => {
+  assert.equal(L41.holidayNote(nowAt('2026-12-22T23:59')), '', 'the day before');
+  assert.equal(L41.holidayNote(nowAt('2026-12-23T00:00')), HOLIDAY_TEXT, 'first day');
+  assert.equal(L41.holidayNote(nowAt('2026-12-24T17:30')), HOLIDAY_TEXT);
+  assert.equal(L41.holidayNote(nowAt('2027-01-02T23:59')), HOLIDAY_TEXT, 'last day');
+  assert.equal(L41.holidayNote(nowAt('2027-01-03T00:00')), '', 'gone on Jan 3');
+  assert.equal(L41.holidayNote(nowAt('2027-12-24T17:30')), '', 'not next year');
+  assert.equal(L41.holidayNote({ dayOfWeek: 'THU', hour: 17, minute: 30 }), '', 'no calendar date, no note');
+});
+
+test('holiday note (v2.13 C6): at the top of NOW (with or without cards) and of the Day Grid', () => {
+  const html = htmlV27();
+  assert.equal((html.match(/holidayNoteHtml\(\) \+ surpriseHtml\('now'\)/g) || []).length, 2, 'NOW list and NOW empty state');
+  assert.ok(html.indexOf('id="grid-holiday"') > html.indexOf('<main id="view-grid"'));
+  assert.ok(html.indexOf('id="grid-holiday"') < html.indexOf('id="grid-sticky"'), 'above the day tabs');
+  assert.ok(html.includes('hEl.textContent = holiday; hEl.hidden = !holiday;'));
+});
+
+test('dated closures (v2.13 C5): the card says "Closed Dec 24–25" from two weeks before until it is over', () => {
+  const v = vV27({ temp_closed: [{ from: '2026-12-24', to: '2026-12-25', note: '', source: 'https://x.test/n' }] });
+  const w = v.windows[0];
+  assert.equal(L41.offDatesLine(v, w, nowAt('2026-12-22T17:00')), 'Closed Dec 24–25');
+  assert.equal(L41.offDatesLine(v, w, nowAt('2026-12-25T17:00')), 'Closed Dec 24–25');
+  assert.equal(L41.offDatesLine(v, w, nowAt('2026-12-26T17:00')), '');
+  assert.equal(L41.offDatesLine(v, w, nowAt('2026-12-09T17:00')), '', 'more than two weeks out');
+  assert.equal(L41.offDatesLine(vV27({}), w, nowAt('2026-12-24T17:00')), '');
+  const open = vV27({ temp_closed: [{ from: '2026-12-08', note: '', source: 'https://x.test/n', seen: '2026-12-08' }] });
+  assert.equal(L41.offDatesLine(open, w, nowAt('2026-12-24T17:00')), '', 'open-ended closures have their own line');
+  assert.equal(L41.fmtDateRanges([{ from: '2027-01-01', to: '2027-01-01' }, { from: '2026-12-31', to: '2026-12-31' }, { from: '2026-12-25', to: '2026-12-25' }]),
+    'Dec 25, Dec 31–Jan 1', 'touching dates join, across the year too');
+  assert.ok(htmlV27().includes('offDatesHtml(venue, win) +'));
+});
+
+test('paused windows (v2.13 C5): off on that date only, everywhere a closed date is', () => {
+  const win = wV27({ days: ['THU', 'FRI'], start: '16:00', end: '18:00', paused: [{ date: '2026-12-31', source: 'https://x.test/n' }] });
+  const v = vV27({ windows: [win] });
+  const nye = nowAt('2026-12-31T17:00'), before = nowAt('2026-12-24T17:00'), next = nowAt('2027-01-01T17:00');
+  assert.equal(L41.offDatesLine(v, win, before), 'No happy hour Dec 31');
+  assert.equal(L41.nowEntries([v], before).live.length, 1, 'Dec 24 runs');
+  assert.deepEqual(L41.nowEntries([v], nye), { live: [], soon: [] });
+  assert.equal(L41.nowEntries([v], next).live.length, 1, 'Jan 1 runs');
+  assert.equal(L41.surprisePools([v], nye, {}).now.length, 0);
+  assert.equal(L41.nextStartAcrossVenues([v], nowAt('2026-12-31T10:00')).next.day, 'FRI');
+  assert.equal(L41.dayOff(v, nye, 'THU'), 'paused');
+  assert.equal(L41.dayOff(v, nye, 'FRI'), '');
+  assert.equal(L41.dayCoverageCounts([v], 'THU', nye).closed, 1);
+  const two = vV27({ windows: [win, wV27({ days: ['THU'], start: '20:00', end: '22:00' })] });
+  assert.equal(L41.dayOff(two, nye, 'THU'), '', 'another window still runs that day');
+  assert.equal(L41.dayCoverageCounts([two], 'THU', nye).onDay, 1);
+});
+
+test('validateVenues (v2.13 C5): paused needs a date the window runs on and a source URL', () => {
+  const run = (paused) => errsV27((v) => { v.windows[0].days = ['THU']; v.windows[0].paused = paused; });
+  assert.deepEqual(run([{ date: '2026-12-31', source: 'https://x.test/n', note: 'Private party' }]), []);
+  assert.ok(run([]).some((e) => /paused must be a non-empty array/.test(e)));
+  assert.ok(run([{ date: '12/31', source: 'https://x.test/n' }]).some((e) => /date must be YYYY-MM-DD/.test(e)));
+  assert.ok(run([{ date: '2027-01-01', source: 'https://x.test/n' }]).some((e) => /not one of the window's days/.test(e)));
+  assert.ok(run([{ date: '2026-12-31', source: 'their Instagram' }]).some((e) => /source must be a URL/.test(e)));
 });

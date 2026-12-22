@@ -1,0 +1,519 @@
+{
+ "nv-bavarian-bierhaus-121": {
+  "name": "Bavarian Bierhaus",
+  "windows": [
+   {
+    "index": 0,
+    "result": "couldnt_load",
+    "source_opened": "https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials",
+    "quote": "We are updating our specials Please stay tuned",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials",
+      "what": "renders in browser but only the placeholder; no happy hour shown"
+     },
+     {
+      "url": "https://bavarianbierhaus.com/",
+      "what": "holiday banner and popup; no happy hour text"
+     },
+     {
+      "url": "https://www.facebook.com/bavarianbierhausnashville",
+      "what": "'This content isn't available right now' (login page)"
+     },
+     {
+      "url": "https://www.instagram.com/bierhausnashville/",
+      "what": "login/sign-up wall; no captions readable"
+     },
+     {
+      "url": "https://www.google.com/search?q=Bavarian+Bierhaus+121+Opry+Mills+Drive+Nashville+happy+hour",
+      "what": "search snippet of the venue's specials page still reads '$2 OFF Bier, Wine, & Cocktails in the Bar Monday-Friday 2-5pm' (cached snippet, not the live page)"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": "Posted closures, https://bavarianbierhaus.com/ banner: 'Christmas - We will be Closing at 5pm on Christmas Eve, and closed all day on Christmas.' Popup 'Holiday Hours' on the same page: 12.24.26 11 AM - 5 PM; 12.25.26 CLOSED; 12.31.26 11 AM - 6 PM."
+ },
+ "nv-the-cheesecake-factory-opry-mills-253": {
+  "name": "The Cheesecake Factory Opry Mills",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour/",
+    "quote": "Monday – Friday 4:00 p.m. – 6:00 p.m. in Our Bar",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour/",
+      "what": "renders in browser; all six price tiers match ($10.95, $9.95, $8.50 cocktails, $8.50 wells/wine, $4.95 draft, $3.95 bottle)"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": ""
+ },
+ "ik-13114": {
+  "name": "360 Bistro",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.360bistro.com/menus/happy-hour",
+    "quote": "Available 3:30-5:30 M-F at the bar and bar tables only.",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://www.360bistro.com/menus/happy-hour",
+      "what": "loads in browser (sections lazy-load); all wines, cocktails, wells, beer and food prices match"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "SUN": "5PM-9PM",
+   "MON": "11AM-9PM",
+   "TUE": "11AM-9PM",
+   "WED": "11AM-9PM",
+   "THU": "11AM-9PM",
+   "FRI": "11AM-10PM",
+   "SAT": "11AM-10PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "HOURS from the venue site footer, https://www.360bistro.com/menus/happy-hour . Same footer: 'Christmas Day: Closed' and 'New Year's Day: Closed'. No Dec 24 or Dec 31 line seen."
+ },
+ "nv-p-f-changs-439": {
+  "name": "P.F. Chang's",
+  "windows": [
+   {
+    "index": 0,
+    "result": "couldnt_load",
+    "source_opened": "https://www.pfchangs.com/menu/happy-hour",
+    "quote": "$6 Beer & Wine | $9 Cocktails & Sake / $12 Appetizers & Whisky | $15 Sushi & Sip",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://locations.pfchangs.com/us/tn/franklin/439-cool-springs-blvd/9914-cool-springs.html",
+      "what": "redirects to the location locator"
+     },
+     {
+      "url": "https://locations.pfchangs.com/tn/franklin/439-cool-springs-blvd.html",
+      "what": "location page loads; 'Happy Hour' offer link but no days or times"
+     },
+     {
+      "url": "https://www.pfchangs.com/menu/happy-hour",
+      "what": "all price tiers match the radar; no times and no days read on the page; 'hours and offerings may vary by location'"
+     },
+     {
+      "url": "https://www.google.com/search?q=P.F.+Chang%27s+439+Cool+Springs+Blvd+Franklin+happy+hour+hours",
+      "what": "AI overview and third-party listings (happable) say Mon-Fri 3-6 PM; search snippet of the official page says 'Monday - Friday every week!'. Not venue-confirmed times"
+     }
+    ]
+   }
+  ],
+  "listing_status": "open",
+  "banner": null,
+  "hours": {
+   "MON": "11AM-10PM",
+   "TUE": "11AM-10PM",
+   "WED": "11AM-10PM",
+   "THU": "11AM-10PM",
+   "FRI": "2PM-9PM (Christmas holiday hours)",
+   "SAT": "11AM-11PM",
+   "SUN": "11AM-10PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "Hours for the week of Dec 22 match on the Google listing and https://locations.pfchangs.com/tn/franklin/439-cool-springs-blvd.html . 'Friday, 2026-12-25: 2:00 PM - 9:00 PM'; 'Thursday, 2026-12-24: 11:00 AM - 10:00 PM'. FRI shown is Christmas Day only, so the normal Friday hours were not shown. No Dec 31/Jan 1 posting seen."
+ },
+ "ik-9475": {
+  "name": "Brugada Kitchen & Bar",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+    "quote": "Happy hours: Tuesday 4–6 PM, Wednesday 4–6 PM, Monday 4–6 PM",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": []
+   },
+   {
+    "index": 1,
+    "result": "same",
+    "source_opened": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+    "quote": "Happy hours: Saturday 3–5 PM; Friday (Christmas) 3–5 PM 'Hours might differ'",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": []
+   },
+   {
+    "index": 2,
+    "result": "same",
+    "source_opened": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+    "quote": "Happy hours: Sunday 4–6 PM",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": []
+   }
+  ],
+  "listing_status": "open",
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Google listing rows match all three windows (Thu and Fri rows are holiday rows: 4-6 and 3-5, 'Hours might differ'). OpenTable (https://www.opentable.com/r/brugada-kitchen-and-bar-nashville) disagrees on weekends. Its Happy Hour Menu tab (menu 'last updated on 11/4/2026') says 'Available 4pm-6pm Monday-Thursday, 2:30pm-5pm Friday-Sunday', and its Hours of operation block says 'Happy Hour Fri–Sun 2:30 pm–4:00 pm'. So OpenTable contradicts itself and the listing for Fri-Sun. OpenTable deals: $10 Caesar salad, flatbread, smash burger, hot chicken sandwich; $8 select spirits, $6 select wine, $5 domestic beers. brugadabar.com home page showed no happy hour.",
+  "notes": "Google listing: Thu Dec 24 (Christmas Eve) '3–7:30 PM' Holiday hours; Fri Dec 25 '10 AM–2 AM' marked 'Hours might differ'. URL: https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville"
+ },
+ "ik-13745": {
+  "name": "Vintage Vine 100",
+  "windows": [
+   {
+    "index": 0,
+    "result": "couldnt_load",
+    "source_opened": "https://vintagevine100.com/happy-hour",
+    "quote": "Content coming in a future build phase.",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://vintagevine100.com/",
+      "what": "home has no happy hour text; 'Happy Hour' link goes to the placeholder"
+     },
+     {
+      "url": "https://vintagevine100.com/happy-hour",
+      "what": "placeholder"
+     },
+     {
+      "url": "https://vintagevine100.com/menu",
+      "what": "current menu loads; no happy hour section or $7/$8 pricing seen in the text read"
+     },
+     {
+      "url": "https://www.instagram.com/vintagevine100/",
+      "what": "profile has a 'Happy Hour' highlight (needs login); no captions readable"
+     },
+     {
+      "url": "https://www.facebook.com/vintagevine100/",
+      "what": "login popup; only an Aug 2025 event post visible"
+     },
+     {
+      "url": "https://linktr.ee/GetCorked",
+      "what": "no happy hour link"
+     },
+     {
+      "url": "https://www.google.com/search?q=Vintage+Vine+100+4051+Aspen+Grove+Drive+Franklin+TN",
+      "what": "Google listing Happy hours rows: Mon-Fri 3-6 PM, Sat/Sun Closed"
+     }
+    ]
+   }
+  ],
+  "listing_status": "open",
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Not gone: the Google listing still shows Happy hours 3-6 PM Monday through Friday (the radar has Tue-Fri, no Monday); Sat and Sun 'Closed'; Thu Dec 24 and Fri Dec 25 rows marked 'Hours might differ'. Instagram also keeps a 'Happy Hour' highlight. The venue's own site has only a placeholder, so deals and prices could not be verified. Listing: https://www.google.com/search?q=Vintage+Vine+100+4051+Aspen+Grove+Drive+Franklin+TN",
+  "notes": "No venue-posted Dec 24-25 or Dec 31-Jan 1 hours seen. Listing shows 3-10 PM Dec 24 and 3-11 PM Dec 25, both 'Hours might differ'."
+ },
+ "ik-17673": {
+  "name": "Two Ten Jack",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://www.twotenjack.com/eastnashville",
+    "quote": "Happy Hour Monday - Friday / 4pm - 6pm",
+    "new": {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": []
+    },
+    "what_changed": "Friday added (now Mon-Fri 4-6). The venue posts no happy hour items or prices ('drink and food specials' only), so none of the radar's six deals is confirmed; new.deals is empty because nothing is posted, not because the deals are confirmed ended.",
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://www.twotenjack.com/",
+      "what": "FAQ: 'Happy Hour runs Monday through Friday, 4–6 PM, with drink and food specials.'"
+     },
+     {
+      "url": "https://www.twotenjack.com/eastnashville",
+      "what": "same days/times; lunch/dinner/drinks menu images show no happy hour section (dinner edamame $7)"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": "The East Nashville page's hours differ from the radar's: Mon-Thu 11am-2pm / 5pm-9pm, Fri 11am-2pm / 5pm-10pm, Sat 5pm-10pm, Sun closed (radar has dinner from 4pm). No holiday notice seen. URL: https://www.twotenjack.com/eastnashville"
+ },
+ "ik-12246": {
+  "name": "Love & Exile",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://images.squarespace-cdn.com/content/v1/6484d02c8f362142f5141ed6/c1090b45-163f-4497-a014-db6fa012091c/new+cocktail+menu.PNG",
+    "quote": "Happy Hour MONDAY all day! TUE-FRIDAY 4-6 pm; wells • wines • drafts 5",
+    "new": {
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "whole restaurant",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Wells, wines and drafts",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Montucky Cold Snacks",
+       "price": "$3"
+      },
+      {
+       "type": "drink",
+       "desc": "Aperitivo spritz",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Cazadores blanco margarita or paloma",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Cazadores reposado margarita or paloma",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Dip trio: chips, salsa, queso, French onion dip",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Kettle cooked chips with caramelized French onion dip",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Whipped ricotta dip",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Whipped goat cheese dip",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Hummus",
+       "price": "$7"
+      }
+     ]
+    },
+    "what_changed": "Same days/times. Half-off wine and draft replaced by flat prices ($5 wells/wines/drafts) plus new drinks and food.",
+    "venue_source": null,
+    "tried": []
+   },
+   {
+    "index": 1,
+    "result": "changed",
+    "source_opened": "https://images.squarespace-cdn.com/content/v1/6484d02c8f362142f5141ed6/c1090b45-163f-4497-a014-db6fa012091c/new+cocktail+menu.PNG",
+    "quote": "DAILY HAPPY HOUR | All Night Monday",
+    "new": {
+     "days": [
+      "MON"
+     ],
+     "start": "16:00",
+     "end": "close",
+     "area": "whole restaurant",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Wells, wines and drafts",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Montucky Cold Snacks",
+       "price": "$3"
+      },
+      {
+       "type": "drink",
+       "desc": "Aperitivo spritz",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Cazadores blanco margarita or paloma",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Cazadores reposado margarita or paloma",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Dip trio: chips, salsa, queso, French onion dip",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Kettle cooked chips with caramelized French onion dip",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Whipped ricotta dip",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Whipped goat cheese dip",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Hummus",
+       "price": "$7"
+      }
+     ]
+    },
+    "what_changed": "Monday all day now carries the full happy hour menu, not just 2-for-1 mimosas (mimosas are listed as an everyday special at $12).",
+    "venue_source": null,
+    "tried": []
+   },
+   {
+    "index": 2,
+    "result": "changed",
+    "source_opened": "https://www.loveandexile.bar/menu",
+    "quote": "2 for 1 mimosas ALL DAY SATURDAY & SUNDAY",
+    "new": {
+     "days": [
+      "SAT",
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "close",
+     "area": "whole restaurant",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 mimosas (menu everyday special)",
+       "price": "$12"
+      }
+     ]
+    },
+    "what_changed": "Weekend list of Campo Bravo drinks, $3 beers, wells, wines and snacks is gone from the current menu; only 2-for-1 mimosas is posted for Sat/Sun.",
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://images.squarespace-cdn.com/content/v1/6484d02c8f362142f5141ed6/c1090b45-163f-4497-a014-db6fa012091c/new+cocktail+menu.PNG",
+      "what": "current drinks menu image read: happy hour box covers Monday and Tue-Fri only"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Conflict settled by the venue's current menu image (https://images.squarespace-cdn.com/content/v1/6484d02c8f362142f5141ed6/c1090b45-163f-4497-a014-db6fa012091c/new+cocktail+menu.PNG, linked from https://www.loveandexile.bar/menu) and the site banner: happy hour is Monday all day and Tue-Fri 4-6; weekends only have 2-for-1 mimosas. The menu also lists Uncle Jerry's sangria $9 as an everyday special.",
+  "notes": "Monday 'all night/all day' end given as close (hours show Mon 4-10 PM). Sat/Sun start 12:00 taken from opening time; banner says ALL DAY. No holiday notice seen. A $25 email-signup popup and a cookie bar were left untouched."
+ },
+ "ik-12184": {
+  "name": "Black Tap Craft Burgers & Beer - Nashville",
+  "windows": [
+   {
+    "index": 0,
+    "result": "couldnt_load",
+    "source_opened": "https://blacktap.com/location/nashville/",
+    "quote": "sun - thurs: 11am - 11pm fri - sat: 11am - 1am",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://blacktap.com/best-happy-hour/east-nashville-tn/",
+      "what": "now redirects to /burger-restaurant/east-nashville-tn/; no happy hour"
+     },
+     {
+      "url": "https://blacktap.com/best-happy-hour/downtown-nashville-tn/",
+      "what": "redirects to a burger page; no happy hour"
+     },
+     {
+      "url": "https://blacktap.com/location/nashville/",
+      "what": "loads; no happy hour text"
+     },
+     {
+      "url": "https://blacktap.com/restaurant-menu/nashville/",
+      "what": "full Nashville menu loads; no happy hour section, no happy hour prices"
+     },
+     {
+      "url": "https://www.instagram.com/blacktapnash/",
+      "what": "'Profile isn't available' (guessed handle)"
+     },
+     {
+      "url": "https://www.facebook.com/blacktapnashville/",
+      "what": "login popup; only 2024 posts visible, none read about happy hour"
+     },
+     {
+      "url": "https://www.google.com/search?q=%22Black+Tap%22+Nashville+happy+hour",
+      "what": "third parties (Nashville Guru, joinpearl Nov 2026) list bar-only 3-6 PM Mon-Thu/Fri"
+     }
+    ]
+   }
+  ],
+  "listing_status": "open",
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "The venue's site currently posts no happy hour days, times or deals for Nashville: both /best-happy-hour/ pages redirect to burger pages, and neither the location page nor the menu mentions one. Not marked gone, because current socials could not be read. Third-party listings show 3-6 PM, which would differ from the radar's 4-7: worth a phone check (615) 808-0969. The Google listing has no Happy hours row.",
+  "notes": "Google listing holiday rows (https://www.google.com/search?q=Black+Tap+Craft+Burgers+%26+Beer+140+3rd+Ave+N+Nashville): Thu Dec 24 '11 AM–8 PM' Holiday hours; Fri Dec 25 'Closed' Holiday hours. Google AI overview says Dec 31 11 AM-12 AM (not seen on a venue page or listing row)."
+ }
+}

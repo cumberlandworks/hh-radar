@@ -1,0 +1,123 @@
+{
+ "added": [
+  {
+   "lead": "Pooky Janes Kitchen & Pub",
+   "name": "Pooky Jane's Kitchen & Pub",
+   "city": "Old Hickory",
+   "neighborhood": "Hermitage",
+   "address": "4957 Lebanon Pike",
+   "zip": "37138",
+   "status": "open",
+   "official_site": "https://pookyjanes.com/",
+   "hours": {
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_confidence": "med",
+   "hours_source": "Google listing (Chrome) 2026-12-22; the venue site posts no hours",
+   "windows": [
+    {
+     "days": [
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$1 off beer, house wine and well liquors",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://pookyjanes.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-22",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-22",
+     "corroborated": false,
+     "confidence": "med"
+    },
+    {
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "22:00",
+     "area": null,
+     "kind": "special",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Two-for-one on all bar drinks (max 3 rounds per customer)",
+       "price": null
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://pookyjanes.com/specials",
+       "kind": "venue",
+       "seen": "2026-12-22",
+       "confirmed": null
+      }
+     ],
+     "last_verified": "2026-12-22",
+     "corroborated": false,
+     "confidence": "med"
+    }
+   ],
+   "notes": "Its own specials page posts both every week. 21 and over after 11pm.",
+   "geocode": {
+    "query": "4957 Lebanon Pike, 37138",
+    "match": "house",
+    "display_name": "4957, Lebanon Pike, Sherwood Forest, Nashville, 37138",
+    "by": "executor fix41"
+   },
+   "lat": 36.215871,
+   "lon": -86.5865952,
+   "hood": "Hermitage"
+  }
+ ],
+ "not_added": []
+}

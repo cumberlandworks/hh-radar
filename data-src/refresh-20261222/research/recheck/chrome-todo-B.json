@@ -1,0 +1,1692 @@
+{
+ "items": [
+  {
+   "id": "ik-9315",
+   "name": "Kayne Prime",
+   "address": "1103 McGavock Street",
+   "city": "Nashville",
+   "official_site": "https://kayneprimenashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "Site refuses fetches. HOURS too.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "17:00",
+     "end": "18:00",
+     "area": "bar & lounge seating only",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Old Fashioneds, Martinis, Manhattans, Spritz & select wine",
+       "price": "$11"
+      },
+      {
+       "type": "food",
+       "desc": "Complimentary snack",
+       "price": null
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://kayneprimenashville.com/events",
+       "what": "403"
+      },
+      {
+       "url": "https://kayneprimenashville.com/",
+       "what": "403"
+      }
+     ]
+    },
+    {
+     "kind": "happy_hour",
+     "days": [
+      "FRI"
+     ],
+     "start": "16:30",
+     "end": "18:00",
+     "area": "bar & lounge seating only",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Old Fashioneds, Martinis, Manhattans, Spritz & select wine",
+       "price": "$11"
+      },
+      {
+       "type": "food",
+       "desc": "Complimentary snack",
+       "price": null
+      }
+     ],
+     "index": 1,
+     "tried": [
+      {
+       "url": "https://kayneprimenashville.com/events",
+       "what": "403"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-9316",
+   "name": "Moto",
+   "address": "1120 McGavock Street",
+   "city": "Nashville",
+   "official_site": "https://www.motonashville.com/",
+   "hours": {
+    "TUE": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "23:00"
+     ]
+    ]
+   },
+   "tasks": "Site refuses fetches; also https://www.mstreetnashville.com/moto . HOURS too.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "17:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Select wines",
+       "price": "$9"
+      },
+      {
+       "type": "drink",
+       "desc": "Select cocktails",
+       "price": "$9"
+      },
+      {
+       "type": "drink",
+       "desc": "40% off all bottles under $100",
+       "price": null
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://nashvilleguru.com/businesses/moto",
+       "what": "loads, no happy hour"
+      },
+      {
+       "url": "https://nashvilleguru.com/?p=3467",
+       "what": "loads, no happy hour"
+      },
+      {
+       "url": "https://www.motonashville.com/",
+       "what": "403"
+      },
+      {
+       "url": "https://www.motonashville.com/events/happy-hour",
+       "what": "403"
+      },
+      {
+       "url": "https://www.mstreetnashville.com/moto",
+       "what": "403"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-9314",
+   "name": "Saint Anejo",
+   "address": "1120 McGavock Street",
+   "city": "Nashville",
+   "official_site": "https://saintanejonashville.com",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "HOURS only, venue site.",
+   "windows": []
+  },
+  {
+   "id": "ik-9318",
+   "name": "Virago",
+   "address": "1120 McGavock Street",
+   "city": "Nashville",
+   "official_site": "https://www.viragonashville.com",
+   "hours": {
+    "MON": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "HOURS only, venue site.",
+   "windows": []
+  },
+  {
+   "id": "ik-15771",
+   "name": "Nacho Daddy - Nashville",
+   "address": "800 19th Ave S #104",
+   "city": "Nashville",
+   "official_site": "https://nachodaddy.com/nashville",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "03:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:30",
+      "03:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:30",
+      "23:00"
+     ]
+    ]
+   },
+   "tasks": "HOURS only, venue site.",
+   "windows": []
+  },
+  {
+   "id": "nv-sedona-taphouse-1120",
+   "name": "Sedona Taphouse",
+   "address": "1120 3rd Avenue North",
+   "city": "Nashville",
+   "official_site": "https://sedonataphouse.com/locations/nashville-tn/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ]
+   },
+   "tasks": "HOURS only, venue site.",
+   "windows": []
+  },
+  {
+   "id": "ik-6336",
+   "name": "True Food Kitchen - Nashville",
+   "address": "3996 Hillsboro Pike",
+   "city": "Nashville",
+   "official_site": "https://www.truefoodkitchen.com/locations/nashville/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "HOURS only, venue location page.",
+   "windows": []
+  },
+  {
+   "id": "ik-2613",
+   "name": "The Hampton Social - Nashville",
+   "address": "201 1st. Ave S.",
+   "city": "Nashville",
+   "official_site": "https://thehamptonsocial.com/nashville",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "09:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "09:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Site refuses fetches. HOURS too.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "select areas of the restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Specialty cocktails: Hampton Skinny Marg, Golden Hour, Pearl Diver, or a Martini",
+       "price": "$9"
+      },
+      {
+       "type": "drink",
+       "desc": "Select beers",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Select wines",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Select bites: Wagyu Smashburger Tacos, Guacamole, Honey-Glazed Brussels Sprouts, Buffalo Cauliflower, Truffle Parmesan Fries",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Fresh oysters",
+       "price": "$1.50"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://thehamptonsocial.com/events/weekday-happy-hour",
+       "what": "403"
+      },
+      {
+       "url": "https://thehamptonsocial.com/nashville-happenings",
+       "what": "403"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/the-hampton-social",
+       "what": "no happy hour shown"
+      },
+      {
+       "url": "https://www.opentable.de/r/the-hampton-social-nashville",
+       "what": "timeout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-12668",
+   "name": "The Mockingbird",
+   "address": "121 A 12th Avenue North",
+   "city": "Nashville",
+   "official_site": "https://www.mockingbirdnashville.com",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "14:30"
+     ],
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:30",
+      "14:30"
+     ],
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:30",
+      "14:30"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "Site refuses fetches: https://www.mockingbirdnashville.com/menus/happy-hour-ordering . HOURS too.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Cabbage Patch Kids (fried brussels sprouts)",
+       "price": "$6"
+      },
+      {
+       "type": "food",
+       "desc": "Don't Worry Brie Happy, 3pc (grilled cheese, whipped brie)",
+       "price": "$6"
+      },
+      {
+       "type": "food",
+       "desc": "Gettin' Kooky (chocolate chip cookie)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Rice Rice Baby, 4pc (pimento cheese arancini)",
+       "price": "$6"
+      },
+      {
+       "type": "food",
+       "desc": "Side Fries",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Tater Tots",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Chill Out (two scoops ice cream)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Feeling Grate (mac & cheese)",
+       "price": "$6"
+      },
+      {
+       "type": "food",
+       "desc": "Mockingburger Jr. (4oz)",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Roasted Potatoes",
+       "price": "$6"
+      },
+      {
+       "type": "food",
+       "desc": "HH Small House Salad",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Beer of the Day",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Dealer's Choice Cocktail",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "House Champagne (glass)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Pinot Noir (glass)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Classic Margarita",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Gruner Veltliner (glass)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "MB Rose (glass)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Spicy Margarita",
+       "price": "$6"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.mockingbirdnashville.com/menus/happy-hour-ordering",
+       "what": "403"
+      },
+      {
+       "url": "https://www.opentable.com/r/the-mockingbird-nashville",
+       "what": "timeout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-mojos-tacos-230",
+   "name": "Mojo's Tacos",
+   "address": "230 Franklin Rd",
+   "city": "Franklin",
+   "official_site": "https://mojostacos.com/",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "09:00",
+      "20:00"
+     ]
+    ]
+   },
+   "tasks": "Deals and prices from the drink menu (happy hour section) for the Franklin Road location if the menu has a location picker.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$6 house lime margarita",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$7 blackberry or strawberry margarita",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$8 skinny margarita",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "$7 passionfruit sangria",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$8 house red or white wine",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "$5 draft beer",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$10 pint and a shot",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$25 margarita pitcher",
+       "price": 25
+      },
+      {
+       "type": "drink",
+       "desc": "$20 beer pitcher",
+       "price": 20
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://mojostacos.com/",
+       "what": "shows Mon-Fri 3-6 but no deals"
+      },
+      {
+       "url": "https://mojostacos.com/drink-menu?menu_id=1166624",
+       "what": "Thompsons Station page; Happy Hour Specials items not rendered"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-cheba-hut-donelson-329",
+   "name": "Cheba Hut Donelson",
+   "address": "329 Donelson Pike",
+   "city": "Nashville",
+   "official_site": "https://www.chebahut.com/locations/nashville-donelson/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "Hut page https://www.chebahut.com/locations/nashville-donelson/ : happy hour and HOURS.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.chebahut.com/locations/nashville-donelson/",
+       "what": "429 twice"
+      },
+      {
+       "url": "https://www.chebahut.com/locations/nashville-donelson",
+       "what": "429"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-14558",
+   "name": "Chauhan Ale & Masala House",
+   "address": "123 12th Avenue North",
+   "city": "Nashville",
+   "official_site": "https://www.chauhannashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:30",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "Site refuses fetches: home, menus, https://chauhannashville.com/menus/happy-hour/ . Is the happy hour current? HOURS too.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "SUN"
+     ],
+     "start": "16:30",
+     "end": "17:30",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Happy hour drinks",
+       "price": "$6"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.chauhannashville.com/",
+       "what": "403"
+      },
+      {
+       "url": "https://www.chauhannashville.com/menus",
+       "what": "403"
+      },
+      {
+       "url": "https://chauhannashville.com/menus/happy-hour/",
+       "what": "403"
+      },
+      {
+       "url": "https://www.chauhannashville.com/reservations",
+       "what": "403"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/chauhan-ale-masala-house",
+       "what": "loaded; no happy hour details"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-14947",
+   "name": "JoJo's Fish House",
+   "address": "1626 Middle Tennessee Boulevard",
+   "city": "Murfreesboro",
+   "official_site": "https://jojosfishhouse.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "tasks": "Read https://jojosfishhouse.com/murfreesboro-middle-tennessee-jojo-s-fish-house-happy-hours-specials (dated entries, script-rendered): the current week's happy hours with days, times, deals. HOURS from the site.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "14:00",
+     "end": "17:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 beer, bottles and draft",
+       "price": null
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.instagram.com/p/DfPau4nASTq/",
+       "what": "Instagram login wall"
+      },
+      {
+       "url": "https://jojosfishhouse.com/",
+       "what": "loaded; no happy hour text"
+      },
+      {
+       "url": "https://jojosfishhouse.com/murfreesboro-middle-tennessee-jojo-s-fish-house-happy-hours-specials",
+       "what": "loaded; no dated entries, times or deals"
+      },
+      {
+       "url": "https://www.jojosfishhouse.com/events",
+       "what": "'No events at this time'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-18632",
+   "name": "Single Tree BBQ",
+   "address": "2805 Old Fort Pkwy Suite O",
+   "city": "Murfreesboro",
+   "official_site": "https://singletreebbq.com",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "15:00"
+     ]
+    ]
+   },
+   "tasks": "Site refuses fetches: menu page, lunch section. HOURS too.",
+   "windows": [
+    {
+     "kind": "lunch",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "11:00",
+     "end": "14:00",
+     "area": "dine-in only",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Lunch plate with fries: pulled pork, burger, tenders, slaw dog or bologna",
+       "price": "$6.99"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://singletreebbq.com/menu",
+       "what": "403"
+      },
+      {
+       "url": "https://singletreebbq.com",
+       "what": "403"
+      },
+      {
+       "url": "https://www.toasttab.com/local/order/singletreebbq/r-4ff8962e-e343-4e3d-a08f-73abb8fb6bcc",
+       "what": "403"
+      },
+      {
+       "url": "https://order.toasttab.com/online/singletreebbq",
+       "what": "403"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-14440",
+   "name": "JBJ's Nashville",
+   "address": "405 Broadway",
+   "city": "Nashville",
+   "official_site": "https://www.jbjsnash.com/",
+   "hours": {
+    "MON": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "09:00",
+      "02:00"
+     ]
+    ]
+   },
+   "tasks": "Is the $55 Bottoms Up Brunch (Sat-Sun 10-2) still posted (venue site, OpenTable)?",
+   "windows": [
+    {
+     "kind": "special",
+     "days": [
+      "SAT",
+      "SUN"
+     ],
+     "start": "10:00",
+     "end": "14:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Bottoms Up Brunch: 90-minute experience with up to five drinks (mimosas, vodka cocktails, Bloody Marys)",
+       "price": "$55"
+      }
+     ],
+     "index": 3,
+     "tried": [
+      {
+       "url": "https://www.opentable.com/r/jbjs-nashville",
+       "what": "timed out"
+      },
+      {
+       "url": "https://opentable.com/r/jbjs-nashville",
+       "what": "timed out"
+      },
+      {
+       "url": "https://www.opentable.com/r/jbjs-nashville?lang=es",
+       "what": "403"
+      },
+      {
+       "url": "https://www.jbjsnash.com/brunch",
+       "what": "404"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-ramones-oyster-bar-and-citrus-club-625",
+   "name": "Ramone's Oyster Bar & Citrus Club",
+   "address": "625 Hamilton Ave",
+   "city": "Nashville",
+   "official_site": "https://www.mercadobtown.com/ramones",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "CONFLICT: https://www.mercadobtown.com/happy-hour read today as Mon-Thu 5-6pm with no Saturday; an older copy said Mon-Thu 4-6 and Sat 1-4. What does the live page show?",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "House Salsas & Chips $5",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "Queso $8 small, $12 large",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Chips & Guac $9",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "Brisket Nachos $14",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "Pork Riblets $14",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "French Fries $5",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "Girl Dinner $21",
+       "price": 21
+      },
+      {
+       "type": "food",
+       "desc": "Tacos two for $10, or three for $14",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Smoked Brisket Sandwich with fries $12",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "Burger with fries $12",
+       "price": 12
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita de Casa $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Paloma de Casa $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Gin & Tonic $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Daiquiri $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Dirty Martini $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Old-Fashioned $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Select Cerveza $5",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Pitcher of Cerveza $20",
+       "price": 20
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita or Paloma Carafe $33",
+       "price": 33
+      }
+     ],
+     "index": 0
+    },
+    {
+     "kind": "happy_hour",
+     "days": [
+      "SAT"
+     ],
+     "start": "13:00",
+     "end": "16:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "House Salsas & Chips $5",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "Queso $8 small, $12 large",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Chips & Guac $9",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "Brisket Nachos $14",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "Pork Riblets $14",
+       "price": 14
+      },
+      {
+       "type": "food",
+       "desc": "French Fries $5",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "Girl Dinner $21",
+       "price": 21
+      },
+      {
+       "type": "food",
+       "desc": "Tacos two for $10, or three for $14",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Smoked Brisket Sandwich with fries $12",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "Burger with fries $12",
+       "price": 12
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita de Casa $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Paloma de Casa $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Gin & Tonic $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Daiquiri $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Dirty Martini $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Old-Fashioned $8",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "Select Cerveza $5",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass $6",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "Pitcher of Cerveza $20",
+       "price": 20
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita or Paloma Carafe $33",
+       "price": 33
+      }
+     ],
+     "index": 1,
+     "tried": [
+      {
+       "url": "https://www.mercadobtown.com/happy-hour",
+       "what": "no Saturday or Friday mention"
+      },
+      {
+       "url": "https://www.mercadobtown.com/ramones",
+       "what": "hours only; no happy hour detail"
+      },
+      {
+       "url": "WebSearch for socials",
+       "what": "only an older extract of the venue page showing Sat 1-4"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

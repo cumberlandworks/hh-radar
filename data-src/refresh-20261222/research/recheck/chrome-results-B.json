@@ -1,0 +1,713 @@
+{
+ "ik-9315": {
+  "name": "Kayne Prime",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://www.kayneprimenashville.com/events",
+    "quote": "$12 classic cocktails, $10 wines by the glass and a complimentary snack.",
+    "new": {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "17:00",
+     "end": "18:00",
+     "area": "bar & lounge seating only",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Social Hour classic cocktails (Blueberry Sour, Bacon Old Fashioned, Spritz)",
+       "price": "$12"
+      },
+      {
+       "type": "drink",
+       "desc": "Wines by the glass (Prosecco, Pinot Noir, Chardonnay, Cabernet)",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Complimentary snack",
+       "price": null
+      }
+     ]
+    },
+    "what_changed": "Days, times and area unchanged. Cocktails $11 -> $12; wine now $10 by the glass; menu lists Blueberry Sour, Bacon Old Fashioned, Spritz (no Martini or Manhattan).",
+    "venue_source": "https://www.kayneprimenashville.com/events",
+    "tried": [
+     {
+      "url": "https://www.kayneprimenashville.com/menus/happy-hour",
+      "what": "menu shows $12 cocktails, $10 wines"
+     }
+    ]
+   },
+   {
+    "index": 1,
+    "result": "changed",
+    "source_opened": "https://www.kayneprimenashville.com/events",
+    "quote": "$12 classic cocktails, $10 wines by the glass and a complimentary snack.",
+    "new": {
+     "days": [
+      "FRI"
+     ],
+     "start": "16:30",
+     "end": "18:00",
+     "area": "bar & lounge seating only",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Social Hour classic cocktails (Blueberry Sour, Bacon Old Fashioned, Spritz)",
+       "price": "$12"
+      },
+      {
+       "type": "drink",
+       "desc": "Wines by the glass (Prosecco, Pinot Noir, Chardonnay, Cabernet)",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Complimentary snack",
+       "price": null
+      }
+     ]
+    },
+    "what_changed": "Days, times and area unchanged. Cocktails $11 -> $12; wine now $10 by the glass; menu lists Blueberry Sour, Bacon Old Fashioned, Spritz (no Martini or Manhattan).",
+    "venue_source": "https://www.kayneprimenashville.com/events",
+    "tried": [
+     {
+      "url": "https://www.kayneprimenashville.com/menus/happy-hour",
+      "what": "menu shows $12 cocktails, $10 wines"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "5PM-10PM",
+   "TUE": "5PM-10PM",
+   "WED": "5PM-10PM",
+   "THU": "5PM-10PM",
+   "FRI": "4:30PM-11PM",
+   "SAT": "4:30PM-11PM",
+   "SUN": "4PM-9PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "https://www.kayneprimenashville.com/contact : 'Christmas Eve: Closed', 'Christmas Day: Closed', \"New Year's Eve: 5:00 pm - 11:00 pm\", \"New Year's Day: 4:30 pm - 11:00 pm\"."
+ },
+ "ik-9316": {
+  "name": "Moto",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://www.motonashville.com/events",
+    "quote": "Tuesday through Saturday, 5 to 6 PM. $9 Select Wines & Cocktails, 40% Off ALL Bottles Under $100",
+    "new": {
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "17:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Select wines",
+       "price": "$9"
+      },
+      {
+       "type": "drink",
+       "desc": "Select cocktails",
+       "price": "$9"
+      },
+      {
+       "type": "drink",
+       "desc": "40% off all bottles under $100",
+       "price": null
+      }
+     ]
+    },
+    "what_changed": "Days now Tue-Sat (radar had Wed-Fri). Times and deals unchanged.",
+    "venue_source": "https://www.motonashville.com/events",
+    "tried": [
+     {
+      "url": "https://www.motonashville.com/menus/happy-hour",
+      "what": "$9 wines and cocktails listed; 40% off wine bottles under $100"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "Closed",
+   "TUE": "5PM-10PM",
+   "WED": "5PM-10PM",
+   "THU": "5PM-10PM",
+   "FRI": "5PM-11PM",
+   "SAT": "5PM-11PM",
+   "SUN": "Closed"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "https://www.motonashville.com/menus/happy-hour footer: 'Christmas Eve: Closed', 'Christmas Day: Closed', \"New Year's Eve: 5:00 pm - 10:00 pm\", \"New Year's Day: 5:00 pm - 11:00 pm\". The events page also lists a 'Tuscan Tuesday' 5-10 PM with the same $9 and 40% deals (Tuesdays)."
+ },
+ "ik-9314": {
+  "name": "Saint Anejo",
+  "windows": [],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-10PM",
+   "TUE": "11AM-10PM",
+   "WED": "11AM-10PM",
+   "THU": "11AM-10PM",
+   "FRI": "11AM-10PM",
+   "SAT": "10AM-10PM",
+   "SUN": "10AM-9PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "https://www.saintanejonashville.com/contact : 'Christmas Eve: Closed', 'Christmas Day: Closed', \"New Year's Eve: 11:00 am - 10:00 pm\", \"New Year's Day: 11:00 am - 10:00 pm\"."
+ },
+ "ik-9318": {
+  "name": "Virago",
+  "windows": [],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "4:30PM-10PM",
+   "TUE": "5PM-10PM",
+   "WED": "5PM-10PM",
+   "THU": "5PM-10PM",
+   "FRI": "4:30PM-11PM",
+   "SAT": "4:30PM-11PM",
+   "SUN": "5PM-10PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "https://www.viragonashville.com/contact : 'Christmas Eve: Closed', 'Christmas Day: Closed', \"New Year's Eve: 5:00 pm - 11:00 pm\", \"New Year's Day: 4:30 pm - 11:00 pm\"."
+ },
+ "ik-15771": {
+  "name": "Nacho Daddy - Nashville",
+  "windows": [],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-11PM",
+   "TUE": "11AM-11PM",
+   "WED": "11AM-11PM",
+   "THU": "11AM-12AM",
+   "FRI": "11AM-3AM",
+   "SAT": "10:30AM-3AM",
+   "SUN": "10:30AM-11PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "Source https://nachodaddy.com/nashville 'Hours of Operation'. No holiday hours seen posted."
+ },
+ "nv-sedona-taphouse-1120": {
+  "name": "Sedona Taphouse",
+  "windows": [],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-10PM",
+   "TUE": "11AM-10PM",
+   "WED": "11AM-10PM",
+   "THU": "11AM-10PM",
+   "FRI": "11AM-11PM",
+   "SAT": "11AM-11PM",
+   "SUN": "11AM-9:30PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "https://sedonataphouse.com/locations/nashville-tn/ : 'Christmas Eve, Thursday, December 24 11am - 6:30pm'; 'Christmas Day, Friday, December 25 Closed'. Page also posts 'Happier Hours Monday - Friday 3pm - 6:30pm' (not one of this item's windows)."
+ },
+ "ik-6336": {
+  "name": "True Food Kitchen - Nashville",
+  "windows": [],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-9PM",
+   "TUE": "11AM-9PM",
+   "WED": "11AM-9PM",
+   "THU": "11AM-9PM",
+   "FRI": "11AM-10PM",
+   "SAT": "10AM-10PM",
+   "SUN": "10AM-9PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "Source https://www.truefoodkitchen.com/locations/nashville/ 'Hours & Location'. No holiday hours seen posted."
+ },
+ "ik-2613": {
+  "name": "The Hampton Social - Nashville",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.thehamptonsocial.com/events/weekday-happy-hour",
+    "quote": "Monday - Friday from 3-6 PM. Sip $9 Specialty Cocktails ... $6 select beers, and $9 select wines.",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://www.thehamptonsocial.com/events/weekday-happy-hour",
+    "tried": [
+     {
+      "url": "https://www.thehamptonsocial.com/nashville-happenings",
+      "what": "lists Weekday Happy Hour, weekdays 3-6 pm"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-10PM",
+   "TUE": "11AM-10PM",
+   "WED": "11AM-10PM",
+   "THU": "11AM-10PM",
+   "FRI": "10AM-11PM",
+   "SAT": "9AM-11PM",
+   "SUN": "9AM-9PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "Hours from https://www.thehamptonsocial.com/nashville (Thu now closes 10PM, Sun 9PM). Page says '*available at select areas of the restaurant'. No Dec 24-25 / New Year hours seen."
+ },
+ "ik-12668": {
+  "name": "The Mockingbird",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.mockingbirdnashville.com/menus/happy-hour-ordering",
+    "quote": "FOOD- HAPPY HOUR DAILY 4PM-6PM",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://www.mockingbirdnashville.com/menus/happy-hour-ordering",
+    "tried": []
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-2:30PM, 4PM-9PM",
+   "TUE": "11AM-2:30PM, 4PM-9PM",
+   "WED": "11AM-2:30PM, 4PM-9PM",
+   "THU": "11AM-2:30PM, 4PM-9PM",
+   "FRI": "11AM-2:30PM, 4PM-10PM",
+   "SAT": "10:30AM-2:30PM, 4PM-10PM",
+   "SUN": "10:30AM-2:30PM, 4PM-9PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "All 19 deals and prices match. Hours from https://www.mockingbirdnashville.com/ footer. No holiday hours seen posted."
+ },
+ "nv-mojos-tacos-230": {
+  "name": "Mojo's Tacos",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://mojostacos.com/drink-menu",
+    "quote": "House Margarita Lime $6.00 ... All Draft Beer $5.00 ... Beer Pitcher $20.00",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://mojostacos.com/drink-menu",
+    "tried": [
+     {
+      "url": "https://mojostacos.com/",
+      "what": "'JOIN US FOR HAPPY HOUR Monday - Friday 3-6 PM', lists Franklin Road, 230 Franklin Rd"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": "Deals read from the 'happy hour specials' tab of the drink menu; that page names no location. Days/times from the home page. No holiday hours seen."
+ },
+ "nv-cheba-hut-donelson-329": {
+  "name": "Cheba Hut Donelson",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.chebahut.com/locations/nashville-donelson",
+    "quote": "Happy Hour: 3 - 6PM Monday through Friday",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://www.chebahut.com/locations/nashville-donelson",
+    "tried": []
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-10PM",
+   "TUE": "11AM-10PM",
+   "WED": "11AM-10PM",
+   "THU": "11AM-10PM",
+   "FRI": "11AM-11PM",
+   "SAT": "11AM-11PM",
+   "SUN": "11AM-9PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "Normal weekly hours are from the page's structured data (openingHoursSpecification). https://www.chebahut.com/locations/nashville-donelson this week shows 'Thu 11AM - 6PM' and 'Fri Closed', matching its special hours for 2026-12-24 (11:00-18:00) and 2026-12-25 (closed). Page lists no happy hour deals."
+ },
+ "ik-14558": {
+  "name": "Chauhan Ale & Masala House",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://www.chauhannashville.com/",
+    "quote": "Sunday - Thursday: 11:00 am - 2:00 pm, 4:30 pm - 9:00 pm, Happy Hour: 4:30-5:30 pm",
+    "new": {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "SUN"
+     ],
+     "start": "16:30",
+     "end": "17:30",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": []
+    },
+    "what_changed": "Happy hour is current with the same days and times, but the site now states no price and no bar-only area; the $6 drinks could not be confirmed (not shown to have changed).",
+    "venue_source": "https://www.chauhannashville.com/",
+    "tried": [
+     {
+      "url": "https://www.chauhannashville.com/menus/happy-hour/",
+      "what": "redirects to /brunch; no happy hour menu"
+     },
+     {
+      "url": "https://www.chauhannashville.com/menu",
+      "what": "no 'happy' text found"
+     },
+     {
+      "url": "https://www.chauhannashville.com/events",
+      "what": "No upcoming events"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-2PM, 4:30PM-9PM",
+   "TUE": "11AM-2PM, 4:30PM-9PM",
+   "WED": "11AM-2PM, 4:30PM-9PM",
+   "THU": "11AM-2PM, 4:30PM-9PM",
+   "FRI": "11AM-2PM, 4:30PM-10PM",
+   "SAT": "11AM-2PM, 4:30PM-10PM",
+   "SUN": "11AM-2PM, 4:30PM-9PM"
+  },
+  "no_hh": null,
+  "answer": "Yes, happy hour is current: the home page hours block posts 'Happy Hour: 4:30-5:30 pm' under Sunday-Thursday.",
+  "notes": "No Dec 24-25 / New Year hours seen on the home page."
+ },
+ "ik-14947": {
+  "name": "JoJo's Fish House",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.jojosfishhouse.com/__l5e/assets-v1/fbc857c0-d2df-4f49-8b8f-2961fe4b7d72/bar-seating.jpeg",
+    "quote": "HAPPY Hour 2 for 1 Beer bottles & draft 2pm-5pm (chalkboard in site photo)",
+    "new": null,
+    "what_changed": "Caveat: the only statement found is an undated chalkboard in a photo on the venue's current site; it names no days.",
+    "venue_source": "https://www.jojosfishhouse.com/__l5e/assets-v1/fbc857c0-d2df-4f49-8b8f-2961fe4b7d72/bar-seating.jpeg",
+    "tried": [
+     {
+      "url": "https://www.jojosfishhouse.com/murfreesboro-middle-tennessee-jojo-s-fish-house-happy-hours-specials",
+      "what": "old URL now lands on the home page; no dated entries"
+     },
+     {
+      "url": "https://www.jojosfishhouse.com/events",
+      "what": "'No events at this time. Check back soon!'"
+     },
+     {
+      "url": "https://www.instagram.com/jojosfishhouse/",
+      "what": "posts visible, dated Dec 2026; no happy hour seen in the image alt text checked; captions not opened"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-9PM",
+   "TUE": "11AM-9PM",
+   "WED": "11AM-9PM",
+   "THU": "11AM-9PM",
+   "FRI": "11AM-11PM",
+   "SAT": "11AM-11PM",
+   "SUN": "11AM-8PM"
+  },
+  "no_hh": null,
+  "answer": "No current-week dated happy hour entries: the site has been redesigned and the old page is no longer there. Times 2-5 and 2-for-1 beer come from a chalkboard photo.",
+  "notes": "Hours from https://www.jojosfishhouse.com/hours. No holiday hours seen."
+ },
+ "ik-18632": {
+  "name": "Single Tree BBQ",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.singletreebbq.com/menu",
+    "quote": "LUNCH. Servered 11 am-2pm. Dine in ONLY",
+    "new": null,
+    "what_changed": "Times, dine-in only, items and $6.99 match. The menu states no days, so Tue-Fri could not be confirmed or refuted.",
+    "venue_source": "https://www.singletreebbq.com/menu",
+    "tried": []
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "11AM-8PM",
+   "TUE": "11AM-8PM",
+   "WED": "11AM-8PM",
+   "THU": "11AM-8PM",
+   "FRI": "11AM-8PM",
+   "SAT": "11AM-8PM",
+   "SUN": "11AM-3PM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "Hours from https://www.singletreebbq.com/ . No holiday hours seen posted."
+ },
+ "ik-14440": {
+  "name": "JBJ's Nashville",
+  "windows": [
+   {
+    "index": 3,
+    "result": "gone",
+    "source_opened": "https://www.jbjsnash.com/full-menu/brunch-menu",
+    "quote": "BRUNCH MENU ... ENTREES, SIDES (no Bottoms Up Brunch or $55 offer)",
+    "new": null,
+    "what_changed": "Venue brunch menu and OpenTable page show no Bottoms Up Brunch.",
+    "venue_source": "https://www.jbjsnash.com/full-menu/brunch-menu",
+    "tried": [
+     {
+      "url": "https://www.opentable.com/r/jbjs-nashville",
+      "what": "loads; no Bottoms Up Brunch or experience found"
+     },
+     {
+      "url": "https://www.instagram.com/jbjsnash/",
+      "what": "profile loads; no brunch/bottoms mention in the image alt text checked; captions not opened"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Not posted now on the venue site or OpenTable.",
+  "notes": "The brunch menu itself is still posted. Socials check was limited to image alt text."
+ },
+ "nv-ramones-oyster-bar-and-citrus-club-625": {
+  "name": "Ramone's Oyster Bar & Citrus Club",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://www.mercadobtown.com/happy-hour",
+    "quote": "Enjoy the same specials on our 4th Floor rooftop, Ramone's ... Closed Mondays... Monday - Thursday | 5:00 pm - 6:00 pm",
+    "new": {
+     "days": [
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "17:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Blue Point oysters (listed in page highlights)",
+       "price": "$2"
+      },
+      {
+       "type": "food",
+       "desc": "House Salsas & Chips $5",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Queso $8 small, $12 large",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Chips & Guac $9",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Brisket Nachos $14",
+       "price": "$14"
+      },
+      {
+       "type": "food",
+       "desc": "Pork Riblets $14",
+       "price": "$14"
+      },
+      {
+       "type": "food",
+       "desc": "French Fries $5",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Girl Dinner $21",
+       "price": "$21"
+      },
+      {
+       "type": "food",
+       "desc": "Tacos two for $10, or three for $14",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Smoked Brisket Sandwich with fries $12",
+       "price": "$12"
+      },
+      {
+       "type": "food",
+       "desc": "Burger with fries $12",
+       "price": "$12"
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita de Casa $6",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Paloma de Casa $6",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Gin & Tonic $8",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Daiquiri $8",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Dirty Martini $8",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Old-Fashioned $8",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Select Cerveza $5",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass $6",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Pitcher of Cerveza $20",
+       "price": "$20"
+      },
+      {
+       "type": "drink",
+       "desc": "Margarita or Paloma Carafe $33",
+       "price": "$33"
+      }
+     ]
+    },
+    "what_changed": "Start is now 5pm (radar 4pm). 'Closed Mondays' on this page is read as Ramone's, so Monday is dropped. Food and drink lists match; page highlights add $2 Blue Point oysters (highlights also say $5 Carne Asada Tacos, list says two for $10).",
+    "venue_source": "https://www.mercadobtown.com/happy-hour",
+    "tried": [
+     {
+      "url": "https://www.mercadobtown.com/ramones",
+      "what": "'Mon-Sat 4pm-10pm'; conflicts with 'Closed Mondays'; no happy hour detail"
+     }
+    ]
+   },
+   {
+    "index": 1,
+    "result": "gone",
+    "source_opened": "https://www.mercadobtown.com/happy-hour",
+    "quote": "Times Monday - Thursday | 5:00 pm - 6:00 pm",
+    "new": null,
+    "what_changed": "No Saturday happy hour posted.",
+    "venue_source": "https://www.mercadobtown.com/happy-hour",
+    "tried": [
+     {
+      "url": "https://www.mercadobtown.com/ramones",
+      "what": "hours only"
+     },
+     {
+      "url": "https://www.instagram.com/mercadobybutchertown/",
+      "what": "no happy/saturday/Ramone's mention in image alt text checked; captions not opened"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Live page: Mon-Thu 5:00-6:00 pm only, no Saturday. 'Closed Mondays' (rooftop) conflicts with /ramones 'Mon-Sat 4pm-10pm'.",
+  "notes": "No holiday hours seen."
+ },
+ "red-robin-murfreesboro": {
+  "name": "Red Robin Murfreesboro",
+  "windows": [],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "The location page posts no happy hour (no days, times or deals; the phrase does not appear on the page). Address 1986 Medical Center Pkwy, Murfreesboro, TN 37129 (from the page's embedded map card). No hours shown. Quote of what it does post: 'NEW BIG YUMMM DEALS STARTING AT $9.99'. URL https://www.redrobin.com/locations/tn/murfreesboro/murfreesboro-702",
+  "notes": "No Dec 24-25 / New Year hours on the page. Page also posts 'KIDS EAT FREE EVERY WEDNESDAY' (dine-in, all day)."
+ },
+ "red-robin-mt-juliet": {
+  "name": "Red Robin Mt Juliet",
+  "windows": [],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "The location page posts no happy hour (no days, times or deals; the phrase does not appear on the page). Address 401 S Mt Juliet Rd #135, Mt. Juliet, TN 37122 (from the page's embedded map card). No hours shown. Quote of what it does post: 'NEW BIG YUMMM DEALS STARTING AT $9.99'. URL https://www.redrobin.com/locations/tn/mtjuliet/mt-juliet-703",
+  "notes": "No Dec 24-25 / New Year hours on the page. Page also posts 'KIDS EAT FREE EVERY WEDNESDAY' (dine-in, all day)."
+ }
+}

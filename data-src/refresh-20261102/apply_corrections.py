@@ -34,7 +34,7 @@ sys.path.insert(0, HERE)
 from merge_v2zone import norm_window, helper  # noqa: E402
 
 SETTABLE = {'deals', 'notes', 'research_notes', 'confidence', 'days', 'start', 'end', 'area', 'kind', 'sources',
-            'last_verified', 'corroborated', 'posted_week', 'verify_reason'}
+            'last_verified', 'corroborated', 'posted_week', 'verify_reason', 'paused'}  # fix41: paused = [{date, source, note?}]
 VENUE_SETTABLE = {'official_site', 'inkind_url', 'inkind_app_only', 'notes', 'hours', 'hours_source', 'hours_confidence', 'hours_notes',
                   'verified_no_hh'}  # fix37: an inKind venue whose last happy hour went (or that gained one)
 import re  # noqa: E402

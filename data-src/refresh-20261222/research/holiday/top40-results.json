@@ -1,0 +1,849 @@
+{
+ "Noble's Kitchen & Beer Hall (East)": {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "listing_status": "open",
+  "panel_title": "Noble's East Nashville",
+  "panel_address": "974 Main St, Nashville, TN 37206",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Noble's Kitchen & Beer Hall (East) 974 Main Street Nashville TN",
+  "note": "Query used business name without '(East)'. Dec 24/25 rows 11AM-2AM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "51 North Taproom": {
+  "id": "ik-13929",
+  "listing_status": "Permanently closed",
+  "panel_title": "51 North Taproom",
+  "panel_address": "704 51st Ave N, Nashville, TN 37209",
+  "banner": "Permanently closed",
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": false,
+  "query": "51 North Taproom 704 51st Avenue North Nashville TN",
+  "note": ""
+ },
+ "Cajun Steamer - Franklin": {
+  "id": "ik-13452",
+  "listing_status": "open",
+  "panel_title": "Cajun Steamer Bar & Grill",
+  "panel_address": "1175 Meridian Blvd #108, Franklin, TN 37067",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Cajun Steamer - Franklin 1175 Meridian Blvd #108 Franklin TN",
+  "note": "Dec 24/25 rows 11AM-9PM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Jonathan's Grille": {
+  "id": "nv-jonathans-grille-7135",
+  "listing_status": "open",
+  "panel_title": "Jonathan's Grille",
+  "panel_address": "7135 S Springs Dr, Franklin, TN 37067",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-7 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM–7 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Jonathan's Grille 7135 S Springs Dr Franklin TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "Jonathan's Grille Gallatin": {
+  "id": "nv-jonathans-grille-gallatin-224",
+  "listing_status": "open",
+  "panel_title": "Jonathan's Grille",
+  "panel_address": "224 Maharris Dr, Gallatin, TN 37066",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-7 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM–7 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Jonathan's Grille Gallatin 224 Maharris Drive Gallatin TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "Jonathan's Grille Hendersonville": {
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "listing_status": "open",
+  "panel_title": "Jonathan's Grille",
+  "panel_address": "307 Indian Lake Blvd, Hendersonville, TN 37075",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-7 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM–7 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Jonathan's Grille Hendersonville 307 Indian Lake Boulevard Hendersonville TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "Jonathan's Grille Mt. Juliet": {
+  "id": "nv-jonathans-grille-mt-juliet-613",
+  "listing_status": "open",
+  "panel_title": "Jonathan's Grille",
+  "panel_address": "613 S Mt Juliet Rd, Mt. Juliet, TN 37122",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-7 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM–7 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Jonathan's Grille Mt. Juliet 613 S Mt. Juliet Rd Mt. Juliet TN",
+  "note": "Happy hours sub-hours for Dec 24/25 show 3-7 PM 'Hours might differ' (not a posted change). Dec 31/Jan 1 not visible."
+ },
+ "Jonathan's Grille Murfreesboro": {
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "listing_status": "open",
+  "panel_title": "Jonathan's Grille",
+  "panel_address": "2911 Medical Center Pkwy, Murfreesboro, TN 37129",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-7 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM–7 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Jonathan's Grille Murfreesboro 2911 Medical Center Pkwy Murfreesboro TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "Jonathan's Grille Smyrna": {
+  "id": "nv-jonathans-grille-smyrna-160",
+  "listing_status": "open",
+  "panel_title": "Jonathan's Grille",
+  "panel_address": "160 W Sam Ridley Pkwy, Smyrna, TN 37167",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-7 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM–7 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Jonathan's Grille Smyrna 160 W Sam Ridley Parkway Smyrna TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "Otto's Bar": {
+  "id": "nv-ottos-bar-4210",
+  "listing_status": "open",
+  "panel_title": "Otto's Bar",
+  "panel_address": "4210 Charlotte Ave, Nashville, TN 37209",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Otto's Bar 4210 Charlotte Ave Nashville TN",
+  "note": "Dec 24 4PM-12AM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "312 Pizza Company": {
+  "id": "ik-7491",
+  "listing_status": "open",
+  "panel_title": "312 Pizza Company",
+  "panel_address": "371 Monroe St, Nashville, TN 37208",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "312 Pizza Company 371 Monroe Street Nashville TN",
+  "note": "Dec 24 11AM-9PM, Dec 25 11AM-10PM, both 'Hours might differ'. Listing shows Tuesday Closed. Dec 31/Jan 1 not visible."
+ },
+ "Beyond The Edge": {
+  "id": "nv-beyond-the-edge-112",
+  "listing_status": "open",
+  "panel_title": "Beyond The Edge",
+  "panel_address": "112 S 11th St, Nashville, TN 37206",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-3 AM",
+    "quote": "Thursday (Christmas Eve) 11 AM–3 AM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "11 AM-3 AM",
+    "quote": "Friday (Christmas) 11 AM–3 AM Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Beyond The Edge 112 S 11th St Nashville TN",
+  "note": "Holiday hours match regular span. Happy hours rows for Dec 24/25 are 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Bungalow 10 Dining": {
+  "id": "ik-19204",
+  "listing_status": "open",
+  "panel_title": "Bungalow 10 Dining",
+  "panel_address": "1910 Belcourt Ave, Nashville, TN 37212",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "6 PM-2 AM",
+    "quote": "Friday (Christmas) 6 PM–2 AM Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Bungalow 10 Dining 1910 Belcourt Avenue Nashville TN",
+  "note": "Dinner sub-hours for Dec 24/25 still show hours with 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Cinco De Mayo Mexican Restaurant (Smyrna)": {
+  "id": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820",
+  "listing_status": "open",
+  "panel_title": "Cinco De Mayo Mexican Restaurant -Smyrna",
+  "panel_address": "820 Expo Dr, Smyrna, TN 37167",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Cinco De Mayo Mexican Restaurant (Smyrna) 820 Expo Dr Smyrna TN",
+  "note": "Dec 24 11AM-10PM, Dec 25 11AM-11PM, 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Fat Bottom Brewing": {
+  "id": "nv-fat-bottom-brewing-800",
+  "listing_status": "open",
+  "panel_title": "Fat Bottom Brewing Co.",
+  "panel_address": "800 44th Ave N, Nashville, TN 37209",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Fat Bottom Brewing 800 44th Ave N Nashville TN",
+  "note": "Dec 24 3-10PM, Dec 25 11AM-10PM, 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Hops + Crafts": {
+  "id": "nv-hops-crafts-319",
+  "listing_status": "open",
+  "panel_title": "Hops & Crafts",
+  "panel_address": "319 12th Ave S, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "7 PM-1 AM",
+    "quote": "Thursday (Christmas Eve) 7 PM–1 AM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Hops + Crafts 319 12th Ave S Nashville TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "Up-Down Arcade Bar - Nashville": {
+  "id": "ik-22400",
+  "listing_status": "open",
+  "panel_title": "Up-Down Nashville",
+  "panel_address": "927 Woodland St, Nashville, TN 37206",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Up-Down Arcade Bar - Nashville 927 Woodland St Nashville TN",
+  "note": "Dec 24/25 3PM-3AM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Bag Lady's Fry Joint": {
+  "id": "ik-18202",
+  "listing_status": "open",
+  "panel_title": "Bag Lady's Fry Joint",
+  "panel_address": "1402 Buchanan St, Nashville, TN 37208",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Bag Lady's Fry Joint 1402 Buchanan St Nashville TN",
+  "note": "Dec 24 11AM-8PM, Dec 25 11AM-10PM, 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "JBJ's Nashville": {
+  "id": "ik-14440",
+  "listing_status": "open",
+  "panel_title": "JBJ's Nashville",
+  "panel_address": "405 Broadway, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "12-6 PM",
+    "quote": "Thursday (Christmas Eve) 12–6 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "3-11 PM",
+    "quote": "Friday (Christmas) 3–11 PM Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "JBJ's Nashville 405 Broadway Nashville TN",
+  "note": "Brunch sub-hours Dec 25 10AM-1PM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Mellow Mushroom Franklin": {
+  "id": "nv-mellow-mushroom-franklin-317",
+  "listing_status": "open",
+  "panel_title": "Mellow Mushroom Franklin",
+  "panel_address": "317 Main St ... (truncated on page)",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Mellow Mushroom Franklin 317 Main St Ste 100 Franklin TN",
+  "note": "Dec 24 11AM-10PM, Dec 25 11AM-11PM, 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Nicky's Coal Fired Pizza": {
+  "id": "ik-5323",
+  "listing_status": "open",
+  "panel_title": "Nicky's Coal Fired",
+  "panel_address": "5026 Centennial Blvd, Nashville, TN 37209",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Nicky's Coal Fired Pizza 5026 Centennial Blvd Nashville TN",
+  "note": "Dec 24 4-8:30PM, Dec 25 4-9PM, 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Brugada Kitchen & Bar": {
+  "id": "ik-9475",
+  "listing_status": "open",
+  "panel_title": "Brugada Kitchen & Bar",
+  "panel_address": "204 Commerce St, Nashville, TN 37201",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "3-7:30 PM",
+    "quote": "Thursday (Christmas Eve) 3–7:30 PM Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Brugada Kitchen & Bar 204 Commerce St Nashville TN",
+  "note": "Dec 25 10AM-2AM 'Hours might differ'; happy hours rows for both days 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Craig's": {
+  "id": "nv-craigs-611",
+  "listing_status": "open",
+  "panel_title": "Craig's Nashville",
+  "panel_address": "611 9th Ave S, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Craig's 611 9th Ave S Nashville TN",
+  "note": "Dec 24 5-10PM 'Hours might differ'. Takeout sub-hours still show 5-9PM 'might differ' for Dec 25. Dec 31/Jan 1 not visible."
+ },
+ "Earls Kitchen + Bar": {
+  "id": "nv-earls-kitchen-bar-26",
+  "listing_status": "open",
+  "panel_title": "Earls Nashville Yards",
+  "panel_address": "26 Platform Way South, Nashville ... (truncated on page)",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-4 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM–4 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Earls Kitchen + Bar 26 Platform Way South Nashville TN",
+  "note": "Happy hours sub-rows: Dec 24 3-6PM and 10PM-1AM, Dec 25 10PM-2AM, all 'Hours might differ' (conflicts with main holiday hours; not a posted change). Dec 31/Jan 1 not visible."
+ },
+ "Germantown Cafe": {
+  "id": "ik-13246",
+  "listing_status": "open",
+  "panel_title": "Germantown Café",
+  "panel_address": "1200 5th Ave N, Nashville, TN 37208",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Germantown Cafe 1200 5th Avenue North Nashville TN",
+  "note": "Happy hours sub-rows for Dec 24/25 still 3:30-6:30PM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Halls Catch": {
+  "id": "nv-halls-catch-1600",
+  "listing_status": "open",
+  "panel_title": "Halls Catch Nashville",
+  "panel_address": "1600 West End Avenue, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "12-8 PM",
+    "quote": "Thursday (Christmas Eve) 12–8 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Halls Catch 1600 West End Avenue Nashville TN",
+  "note": "Lunch sub-rows 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Love & Exile": {
+  "id": "ik-12246",
+  "listing_status": "open",
+  "panel_title": "Love and Exile Bar",
+  "panel_address": "715 Main St A, Nashville, TN 37206",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Love & Exile 715 Main St A Nashville TN",
+  "note": "Happy hours sub-rows for Dec 24/25 still 4-6PM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "M.L. Rose Gallatin": {
+  "id": "nv-m-l-rose-gallatin-2145",
+  "listing_status": "open",
+  "panel_title": "M.L.Rose Neighborhood Pub - Gallatin",
+  "panel_address": "2145 Nashville Pike Ste 100, Gallatin, TN 37066",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "5-10 PM",
+    "quote": "Friday (Christmas) 5–10 PM Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "M.L. Rose Gallatin 2145 Nashville Pike Gallatin TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "M.L. Rose Mt. Juliet": {
+  "id": "nv-m-l-rose-mt-juliet-401",
+  "listing_status": "open",
+  "panel_title": "M.L.Rose Neighborhood Pub - Providence",
+  "panel_address": "401 S Mt Juliet Rd #130, Mt. Juliet, TN 37122",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "5-10 PM",
+    "quote": "Friday (Christmas) 5–10 PM Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "M.L. Rose Mt. Juliet 401 S Mt. Juliet Road Mt. Juliet TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "M.L. Rose Neighborhood Pub - Melrose": {
+  "id": "nv-m-l-rose-neighborhood-pub-melrose-2535",
+  "listing_status": "open",
+  "panel_title": "M.L.Rose Neighborhood Pub - Melrose",
+  "panel_address": "2535 8th Ave S #107, Nashville, TN 37204",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "5-10 PM",
+    "quote": "Friday (Christmas) 5–10 PM Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "M.L. Rose Neighborhood Pub - Melrose 2535 8th Ave S Nashville TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "Melrose Billiard Parlor": {
+  "id": "nv-melrose-billiard-parlor-2600",
+  "listing_status": "open",
+  "panel_title": "Melrose Billiard Parlor",
+  "panel_address": "2600 8th Ave S #108, Nashville, TN 37204",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Melrose Billiard Parlor 2600 8th Ave S #109 Nashville TN",
+  "note": "Dec 24/25 4PM-2AM 'Hours might differ'. Panel says suite #108, list says #109. Dec 31/Jan 1 not visible."
+ },
+ "Plane Jane": {
+  "id": "nv-plane-jane-1315",
+  "listing_status": "open",
+  "panel_title": "plane jane",
+  "panel_address": "1315 Dickerson Pike, Nashville, TN 37207",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Plane Jane 1315 Dickerson Pike Nashville TN",
+  "note": "Dec 24 5-11PM, Dec 25 5PM-1AM, 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Playdate": {
+  "id": "ik-14442",
+  "listing_status": "Temporarily closed",
+  "panel_title": "PLAYDATE FUNBAR",
+  "panel_address": "2405 12th Ave S, Nashville, TN 37204",
+  "banner": "Temporarily closed",
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": false,
+  "query": "Playdate 2405 12th Avenue South Nashville TN",
+  "note": "No hours table in panel; no reopening date seen."
+ },
+ "Rock'n Dough Pizza & Brewery": {
+  "id": "nv-rockn-dough-pizza-and-brewery-2145",
+  "listing_status": "open",
+  "panel_title": "Rock’n Dough Pizza & Brewery",
+  "panel_address": "2145 Nashville Pike Ste 104, Gallatin, TN 37066",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Rock'n Dough Pizza & Brewery 2145 Nashville Pike Gallatin TN",
+  "note": "Dec 24 11AM-9PM, Dec 25 11AM-10PM, 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Saint Anejo": {
+  "id": "ik-9314",
+  "listing_status": "open",
+  "panel_title": "Saint Añejo",
+  "panel_address": "1120 McGavock St, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Saint Anejo 1120 McGavock Street Nashville TN",
+  "note": "Dec 31/Jan 1 not visible."
+ },
+ "The Slider House": {
+  "id": "nv-the-slider-house-1907",
+  "listing_status": "open",
+  "panel_title": "The Slider House",
+  "panel_address": "1907 Division St, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "The Slider House 1907 Division Street Nashville TN",
+  "note": "Dec 24/25 11AM-10PM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "1799 Kitchen & Bar Room": {
+  "id": "nv-1799-kitchen-and-bar-room-130",
+  "listing_status": "open",
+  "panel_title": "1799 Kitchen & Bar Room",
+  "panel_address": "130 2nd Ave N, Franklin, TN 37064",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "1799 Kitchen & Bar Room 130 2nd Ave N Franklin TN",
+  "note": "Dec 24 5-9PM, Dec 25 5-10PM, 'Hours might differ'. Happy hours row 'Friday (Christmas) Closed' has no 'Holiday hours' marker, so not counted as a posted change. Dec 31/Jan 1 not visible."
+ },
+ "Acme Feed & Seed": {
+  "id": "ik-16087",
+  "listing_status": "open",
+  "panel_title": "Acme Feed & Seed",
+  "panel_address": "101 Broadway, Nashville, TN 37201",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Acme Feed & Seed 101 Broadway Nashville TN",
+  "note": "Kitchen sub-hours for Dec 24/25 still show hours 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Bakersfield - Nashville": {
+  "id": "ik-2562",
+  "listing_status": "open",
+  "panel_title": "Bakersfield Nashville",
+  "panel_address": "201 3rd Ave S, Nashville, TN 37201",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Bakersfield - Nashville 201 3rd Ave Nashville TN",
+  "note": "Happy hours sub-rows for Dec 24/25 still 4-6PM 'Hours might differ'. Dec 31/Jan 1 not visible."
+ },
+ "Barrel Proof": {
+  "id": "nv-barrel-proof-1010",
+  "listing_status": "open",
+  "panel_title": "Barrel Proof",
+  "panel_address": "1010 4th Ave N, Nashville, TN 37219",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-1 AM",
+    "quote": "Thursday (Christmas Eve) 11 AM–1 AM Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Barrel Proof 1010 4th Ave N Nashville TN",
+  "note": "Dec 25 11AM-2AM 'Hours might differ'. Dec 24 holiday hours match regular span. Dec 31/Jan 1 not visible."
+ },
+ "Kokomo Trading Company": {
+  "id": null,
+  "listing_status": "Temporarily closed",
+  "panel_title": "Kokomo Trading Company",
+  "panel_address": "158 Front St #100, Franklin, TN 37064",
+  "banner": "Temporarily closed",
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": false,
+  "query": "Kokomo Trading Company 158 Front St #100 Franklin TN",
+  "note": "No reopening date seen."
+ },
+ "Granite City Food & Brewery": {
+  "id": null,
+  "listing_status": "Temporarily closed",
+  "panel_title": "Granite City Food & Brewery",
+  "panel_address": "1864 W McEwen Dr, Franklin, TN 37067",
+  "banner": "Temporarily closed",
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": false,
+  "query": "Granite City Food & Brewery Franklin TN",
+  "note": "Reopening date January 31, 2027 is not on the banner: search AI Overview cites Yelp ('tentative reopening date of January 31, 2027'). July 2025 fire."
+ },
+ "Curio Brewing Company": {
+  "id": null,
+  "listing_status": "Temporarily closed",
+  "panel_title": "Curio Brewing Company",
+  "panel_address": "216 Noah Dr #140, Franklin, TN 37064",
+  "banner": "Temporarily closed",
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": false,
+  "query": "Curio Brewing Company 216 Noah Dr #140 Franklin TN",
+  "note": "No reopening date seen. Search AI Overview: taproom closed July 29, 2026, move to a new location planned."
+ }
+}

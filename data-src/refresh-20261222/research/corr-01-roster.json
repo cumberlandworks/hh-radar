@@ -1,0 +1,16 @@
+[
+ {
+  "id": "ik-13929",
+  "remove": true,
+  "reason": "closed for good on Dec 13, 2026, and off the inKind roster",
+  "url": "https://www.newschannel5.com/news/state/tennessee/davidson-county/a-nashville-craft-beer-pioneer-is-closing-51-north-taproom-ending-decades-of-neighborhood-beer-and-food",
+  "why": "fix41 C1: gone from the 2026-12-22 roster; Google's listing says \"Permanently closed\"."
+ },
+ {
+  "id": "nv-turkey-and-the-wolf-icehouse-800",
+  "venue_set": {
+   "official_site": "https://www.turkeyandthewolficehouse.com/"
+  },
+  "why": "fix41 C4: official_site was the New Orleans shop's; this is the Nashville Icehouse's own site."
+ }
+]

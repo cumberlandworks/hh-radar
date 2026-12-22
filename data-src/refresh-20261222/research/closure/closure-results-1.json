@@ -1,0 +1,582 @@
+{
+ "1799 Kitchen & Bar Room": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.1799franklin.com/",
+    "date": "2026-10-31",
+    "quote": "Reservations for Saturday, October 31 are open now!"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own site lists Sep 27 and Oct 31 events (year read from the weekdays). MapQuest tags it 'Closed' with no date."
+ },
+ "888": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://888nashville.com",
+    "date": "2026-12-04",
+    "quote": "888_Menu_Beverages_12.4.26.pdf"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own site links menus dated 9.3.26 and 12.4.26 in their filenames."
+ },
+ "Aladdin's Hookah Lounge & Bar": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/aladdins",
+    "date": "2026-10-27",
+    "quote": "Happy hours last confirmed on 10/27/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Nashville Guru entry confirmed in late October."
+ },
+ "Alligator Bar": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/life-at-the-lodge-at-alligator-bar",
+    "date": "2026-11-20",
+    "quote": "Life at the Lodge: holiday pop-up, Nov 20 - Dec 30, 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Holiday pop-up running now; the quote is a summary of the listing."
+ },
+ "Amerigo": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/amerigo",
+    "date": "2026-10-21",
+    "quote": "Happy hours last confirmed on 10/21/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own site still lists 1920 West End."
+ },
+ "answer.": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Searched closure and 2026 activity; neither found. Own site is undated, Nashville Guru has no confirm date, MapQuest shows an undated 'Closed' tag."
+ },
+ "Antler Bar at Gathre": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/gathre",
+    "date": "2026-11-13",
+    "quote": "Happy hours last confirmed on 11/13/26"
+   }
+  ],
+  "note": "Gathre at 1810 Broadway is active (happy hour confirmed). No page opened uses the name 'Antler Bar'; it appears to be the lobby bar under the antler sculpture. No closure source."
+ },
+ "Barcelona Wine Bar": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/barcelona-wine-bar",
+    "date": "2026-10-27",
+    "quote": "Happy hours last confirmed on 10/27/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. MapQuest shows an undated 'Closed' tag."
+ },
+ "Barrel House Restaurant and Bar": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://barrelhousemj.com/events",
+    "date": "2026-12-31",
+    "quote": "New Year's Eve: Thursday, December 31st"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Events page lists upcoming dates; no year printed, but the weekdays fit 2026-27."
+ },
+ "Barrel Proof": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/holiday-staycation-at-barrel-proof",
+    "date": "2026-12-01",
+    "quote": "Holiday Staycation, Dec 1 - Dec 24, 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Holiday pop-up running now; the quote is a summary of the listing."
+ },
+ "bartaco": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://bartaco.com/location/nashville-tn/",
+    "date": "2026-10-06",
+    "quote": "christmas eve 11am-9pm"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Location page has 2026 holiday hours and a menu file dated 2026_10_06.",
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "early close",
+    "detail": "11am-9pm",
+    "url": "https://bartaco.com/location/nashville-tn/",
+    "quote": "christmas eve 11am-9pm"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed Christmas Day",
+    "url": "https://bartaco.com/location/nashville-tn/",
+    "quote": "christmas day closed"
+   }
+  ]
+ },
+ "Bastion": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.visitmusiccity.com/media/press-release/2026/sallys-stay-awhile-introduces-andy-little-chef",
+    "date": "2026",
+    "quote": "lists Habiger as Bastion's chef and co-owner"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. A 2026 press release names Bastion as current (quote is a summary); own site shows regular hours."
+ },
+ "Bavarian Bierhaus": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://book.toasttab.com/r/bavarian-bierhaus",
+    "date": "2026-05-01",
+    "quote": "beer tasting event for May 1, 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. MapQuest shows an undated 'Closed' tag."
+ },
+ "Beyond The Edge": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Searched closure and 2026 activity. Own site has only recurring hours and a 2026 copyright; event calendar is empty. No closure source; MapQuest shows an undated 'Closed' tag."
+ },
+ "Black Rabbit": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.ca/r/black-rabbit-nashville",
+    "date": "2026-08-28",
+    "quote": "visited on August 28, 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Latest dated activity is a diner review (search summary). MapQuest shows an undated 'Closed' tag."
+ },
+ "Bonefish Grill Cool Springs": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.com/r/bonefish-grill-cool-springs-franklin",
+    "date": "2026-11-19",
+    "quote": "Friendsgiving wine pairing dinner, November 19, 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Event seen in a search summary (page itself did not load). MapQuest has an ambiguous Jan 2026 review and a 'Closed' tag; chain page is live.",
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Inferred: this week's hours table shows Friday closed; no date printed",
+    "url": "https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane",
+    "quote": "Friday: Closed"
+   }
+  ]
+ },
+ "Boqueria Fifth + Broadway": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.ie/r/boqueria-nashville",
+    "date": "2026-11-10",
+    "quote": "restaurant replies dated November 10, 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Recent reviews answered by the restaurant (search summary)."
+ },
+ "Boro Bourbon & Brews": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.bandsintown.com/e/107936540",
+    "date": "2026-11-27",
+    "quote": "Friday, November 27, 2026 show at Boro Bourbon & Brews"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Show listing seen in a search summary. The 2025 'Boro Bar and Grill' closure is a different business. MapQuest shows an undated 'Closed' tag."
+ },
+ "Bottle Cap": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/bottle-cap",
+    "date": "2026-06-09",
+    "quote": "happy hours last confirmed on 06/09/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. MapQuest shows an undated 'Closed' tag."
+ },
+ "Brown's Diner": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.wsmv.com/video/2026/11/11/browns-diner-shares-new-menu-recipe/",
+    "date": "2026-11-11",
+    "quote": "Brown's Diner shares new menu, recipe"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. New menu covered in November."
+ },
+ "Burger Up Franklin": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "The 2026 Burger Up closure is the 12 South restaurant (Aug 1), not Franklin. No closure source for Cool Springs, but no solid dated 2026 activity: events page is being updated; only undated or aggregator listings (Yelp 'updated November 2026'; MapQuest shows both Open and Closed)."
+ },
+ "Butchertown Hall": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/butchertown-hall",
+    "date": "2026-10-20",
+    "quote": "Happy hours last confirmed on 10/20/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. MapQuest shows an undated 'Closed' tag."
+ },
+ "Cafe Roze": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.com.au/r/cafe-roze-nashville",
+    "date": "2026-07-29",
+    "quote": "Dined on 29 July 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Latest dated activity is a diner review (search summary)."
+ },
+ "Carrabba's Italian Grill": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd",
+    "date": "2026-12-15",
+    "quote": "Next Wine Dinner menu named for December 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Location page links a December 2026 wine dinner (quote is a summary).",
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Inferred: this week's hours table shows Friday closed; no date printed",
+    "url": "https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd",
+    "quote": "Friday: Closed"
+   }
+  ]
+ },
+ "Cedar Glade Brews": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.cedargladebrews.com",
+    "date": "2026-12",
+    "quote": "Brainiac Trivia: Dec. 6, 13, 20, 27"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own calendar runs through Jan 1, 2027. MapQuest shows an undated 'Closed' tag."
+ },
+ "Champy's Murfreesboro": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.doordash.com/store/champys-famous-fried-chicken-murfreesboro-236279/",
+    "date": "2026-08-02",
+    "quote": "DoorDash review dated 8/2/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Official page lists 1290 NW Broad with regular hours. Latest dated activity is a delivery review (search summary)."
+ },
+ "Champy's Smyrna": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://champyschicken.com/locations/smyrna-tn",
+    "date": "2026-08-12",
+    "quote": "champys-menu-smyrna-2026-08-12.pdf"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Official location page links a menu dated August 2026."
+ },
+ "Char": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.opentable.com/r/char-nashville",
+    "date": "2026-11-16",
+    "quote": "One review is dated November 16, 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. MapQuest shows an undated 'Closed' tag."
+ },
+ "Cheba Hut Donelson": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.franchising.com/news/20260807_cheba_hut_touches_down_in_clarksville_with_a_fresh_new_joint.html",
+    "date": "2026-08-07",
+    "quote": "second restaurant, following its Nashville-Donelson location"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. August release refers to the Donelson shop as current (quote is a summary)."
+ },
+ "Cherries": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/cherries",
+    "date": "2026-10-19",
+    "quote": "Happy hours last confirmed on 10/19/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Two MapQuest listings disagree (Open and Closed)."
+ },
+ "Chili's Hendersonville": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source; chain location page is live. No citable dated 2026 activity (only a search summary mentioning May and September reviews).",
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Standing line on the live location page; not a dated post",
+    "url": "https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville",
+    "quote": "Closed Christmas Day"
+   }
+  ]
+ },
+ "Chili's Opry Mills": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.mapquest.com/us/tennessee/chilis-290371958",
+    "date": "2026-01",
+    "quote": "recent customer reviews, including one from January 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Chain page is live; activity found is thin (January review, search summary). MapQuest shows an undated 'Closed' tag.",
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Standing line on the live location page; not a dated post",
+    "url": "https://www.chilis.com/locations/us/tennessee/nashville/opry-mills",
+    "quote": "Closed Christmas Day"
+   }
+  ]
+ },
+ "Cilantro Mexican Grill": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.cilantronashville.com/",
+    "date": "2026",
+    "quote": "FIFA World Cup 2026 ... at The Gulch and 8th Ave"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own site posts 2026 World Cup specials for 8th Ave. Aggregator 'Closed' tags are undated."
+ },
+ "Cinco De Mayo Mexican Restaurant (Smyrna)": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "Searched closure and 2026 activity; neither found. Own site footer stops at 2024; listings for 820 Expo Dr are undated. A Murfreesboro namesake marked closed is a different location."
+ },
+ "Coal Town Public House": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.coaltownpublichouse.com",
+    "date": "2026",
+    "quote": "NYE 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own site has 'NYE 2026' and 'Holiday Features' menu links (their pages were not readable). MapQuest shows an undated 'Closed' tag."
+ },
+ "Commons Club": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/commons-club",
+    "date": "2026-10-27",
+    "quote": "Happy hours last confirmed on 10/27/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Hotel page refused the fetch."
+ },
+ "Condado Tacos": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://capitolviewnashville.com/events",
+    "date": "2026-12",
+    "quote": "Condado Tacos Happy Hour"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Capitol View's December 2026 calendar lists its happy hour on weekdays."
+ },
+ "Connors Steak & Seafood": {
+  "status": "unclear",
+  "evidence": [],
+  "note": "No closure source. Own page is live but undated apart from a 2026 copyright; only aggregator signs otherwise (Yelp 'updated December 2026' shows open; MapQuest shows 'Closed')."
+ },
+ "Craig's": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/craigs",
+    "date": "2026-10-28",
+    "quote": "Happy hours last confirmed on 10/28/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Nashville Guru entry confirmed in late October."
+ },
+ "Crazy Gnome Brewery": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/crazy-gnome-brewery",
+    "date": "2026-10-28",
+    "quote": "Happy hours last confirmed on 10/28/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. The Cyanide Cider taproom on Woodbine closed and moved into this brewery; not a closure of this venue."
+ },
+ "Culinary Dropout": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.culinarydropout.com/locations/franklin-tn/",
+    "date": "2026",
+    "quote": "Christmas Day CLOSED"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Location page shows special holiday hours and an NYE popup; footer 2026.",
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Special Hours on location page (no year printed)",
+    "url": "https://www.culinarydropout.com/locations/franklin-tn/",
+    "quote": "Christmas Day CLOSED"
+   }
+  ]
+ },
+ "Dave & Buster's": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/194658/dave-busters-grand-reopening-in-nashville",
+    "date": "2026-05-22",
+    "quote": "Grand Reopening on Friday, May 22, 2026"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Reopened after a remodel in May. The 108-worker WARN layoff seen in search dates to 2020."
+ },
+ "Del Frisco's Grille": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+    "date": "2026-12-24",
+    "quote": "Thu, Dec 24, 2026: 12:00 PM - 9:00 PM"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own page posts this year's holiday hours.",
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "holiday hours",
+    "detail": "12:00 PM - 9:00 PM",
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+    "quote": "Thu, Dec 24, 2026: 12:00 PM - 9:00 PM"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "holiday hours",
+    "detail": "12:00 PM - 8:00 PM",
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+    "quote": "Fri, Dec 25, 2026: 12:00 PM - 8:00 PM"
+   },
+   {
+    "date": "2026-12-31",
+    "what": "holiday hours",
+    "detail": "11:00 AM - 11:00 PM",
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+    "quote": "Thu, Dec 31, 2026: 11:00 AM - 11:00 PM"
+   },
+   {
+    "date": "2027-01-01",
+    "what": "holiday hours",
+    "detail": "11:00 AM - 9:00 PM",
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+    "quote": "Fri, Jan 1, 2027: 11:00 AM - 9:00 PM"
+   }
+  ]
+ },
+ "Del Frisco’s Grille": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+    "date": "2026-12-24",
+    "quote": "Thu, Dec 24, 2026: 12:00 PM - 9:00 PM"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own page posts this year's holiday hours.",
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "holiday hours",
+    "detail": "12:00 PM - 9:00 PM",
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+    "quote": "Thu, Dec 24, 2026: 12:00 PM - 9:00 PM"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "holiday hours",
+    "detail": "12:00 PM - 8:00 PM",
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+    "quote": "Fri, Dec 25, 2026: 12:00 PM - 8:00 PM"
+   },
+   {
+    "date": "2026-12-31",
+    "what": "holiday hours",
+    "detail": "11:00 AM - 11:00 PM",
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+    "quote": "Thu, Dec 31, 2026: 11:00 AM - 11:00 PM"
+   },
+   {
+    "date": "2027-01-01",
+    "what": "holiday hours",
+    "detail": "11:00 AM - 9:00 PM",
+    "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+    "quote": "Fri, Jan 1, 2027: 11:00 AM - 9:00 PM"
+   }
+  ]
+ },
+ "Dos Santos": {
+  "status": "open",
+  "evidence": [
+   {
+    "url": "https://nashvilleguru.com/businesses/dos-santos",
+    "date": "2026-10-15",
+    "quote": "Happy hours last confirmed on 10/15/26"
+   }
+  ],
+  "note": "Name and address searches showed no closure source. Own site lists 475 Gray St."
+ }
+}

@@ -1,0 +1,3597 @@
+{
+ "group": "f6",
+ "venues": [
+  {
+   "id": "ik-12065",
+   "name": "Punk Wok",
+   "inkind": true,
+   "address": "4101 Charlotte Ave",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.punkwok.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "Google business listing, checked 2026-10-25",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://www.punkwok.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.punkwok.com/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "whole restaurant (dine-in only)",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Half-priced sushi",
+       "price": "50% off"
+      },
+      {
+       "type": "drink",
+       "desc": "Domestic beers",
+       "price": "$2.50"
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Site body: \"3-6pm every day. Half-priced sushi & $2.50 domestics. dine in only.\" Tuesday removed because the site says the restaurant is closed Tuesdays (day list is uncertain, see hours notes). Nashville Scene \"Best Happy Hour\" and Yelp sources from the earlier pass were not re-checked today."
+    },
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://www.punkwok.com/menus",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.punkwok.com/menus",
+     "guide_only": false,
+     "kind": "lunch",
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "11:00",
+     "end": "14:00",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Bento box lunch: chef's choice entree, sushi roll, salad, edamame",
+       "price": null
+      }
+     ],
+     "confidence": "low",
+     "last_verified": "2026-12-08",
+     "notes": "Changes daily. Price not posted."
+    }
+   ]
+  },
+  {
+   "id": "nv-sportsmans-grille-5405",
+   "name": "Sportsman's Grille",
+   "inkind": false,
+   "address": "5405 Harding Pike",
+   "city": "Nashville",
+   "zip": "37205",
+   "official_site": "https://sportsmansgrilletn.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "20:00"
+     ]
+    ]
+   },
+   "hours_source": "Google listing 2026-11-04",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://sportsmansgrilletn.com/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://sportsmansgrilletn.com/wp-content/uploads/2025/05/SG-MENU-5-25.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://sportsmansgrilletn.com/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half-off well and liquor drinks",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Half-off draft beer",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Half-off house wines",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Daily 2-6pm at the Belle Meade location."
+    }
+   ]
+  },
+  {
+   "id": "ik-17961",
+   "name": "Tantisimo",
+   "inkind": true,
+   "address": "306 46th Avenue North",
+   "city": "Nashville",
+   "zip": "37209",
+   "official_site": "https://www.tantisimo.com/menus",
+   "hours": {
+    "TUE": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "Google business listing, checked 2026-10-25",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://static1.squarespace.com/static/6508ca797db40562b8b4ddee/t/6a97325f1c91876b08f08131/1788293727865/Bev9.26.pdf",
+       "kind": "venue?"
+      },
+      {
+       "url": "https://www.tantisimo.com/menus",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://static1.squarespace.com/static/6508ca797db40562b8b4ddee/t/6a97325f1c91876b08f08131/1788293727865/Bev9.26.pdf",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Chips y salsa (lard-fried tortilla chips, salsa mesa)",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Churrasco skewers (picanha, charred onion glaze)",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Empanadas de pollo",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Dos tacos (daily selection)",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "House white / red wine",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Barena or Quilmes lager",
+       "price": "$3"
+      },
+      {
+       "type": "drink",
+       "desc": "Margaret / Rested Pomelo / Much Fashioned cocktails",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "Pitchers: Margaret $30, Margarita del día $38",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Grilled piña colada (HH only; N/A $7)",
+       "price": "$8"
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Official beverage menu PDF (Bev9.26.pdf) fetched today says 'Daily, 4pm-6pm' and lists the Grilled Pina Colada $8 as 'ONLY AVAILABLE DURING HAPPY HOUR'; it shows no other happy hour prices. The food and other drink deals in this record come from the 2026-09-05 read of /menus, which could not be re-fetched. Restaurant appears closed Mondays, so MON not added. last_verified unchanged."
+    }
+   ]
+  },
+  {
+   "id": "nv-1799-kitchen-and-bar-room-130",
+   "name": "1799 Kitchen & Bar Room",
+   "inkind": false,
+   "address": "130 2nd Ave N",
+   "city": "Franklin",
+   "zip": "37064",
+   "official_site": "https://www.1799franklin.com/",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.1799franklin.com/",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://www.1799franklin.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.1799franklin.com/",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "WED"
+     ],
+     "start": "18:00",
+     "end": "22:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Burger with a featured bourbon pour $30",
+       "price": 30
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Whiskey Flights and the Barrel Aged Old Fashioned are also discounted (amounts not posted)."
+    }
+   ]
+  },
+  {
+   "id": "ik-8589",
+   "name": "Blue Sushi - McEwen Northside",
+   "inkind": true,
+   "address": "5001 Aspen Grove Dr STE 142",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://www.bluesushisakegrill.com/locations/mcewen-northside",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+   "recheck_hours_from": "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.bluesushisakegrill.com/locations/mcewen-northside",
+       "kind": "venue"
+      },
+      {
+       "url": "https://bluesushisakegrill.com/happy-hour-t2",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "11:00",
+     "end": "18:30",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Steamed or charred edamame",
+       "price": "$5.25"
+      },
+      {
+       "type": "food",
+       "desc": "Mango Crab Rangoon",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Crispy Brussels Sprouts",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Specialty nigiri: Blue Kani $6.75, Itchy Salmon $7.50, Cherry Bomb $8.75",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Not-raw maki: Crunchy Blue, Crunchy L.A., Cali Roll, Shrimp Tempura Maki",
+       "price": "$7.25-$7.75"
+      },
+      {
+       "type": "food",
+       "desc": "Raw maki: Sake, Tekka, Philadelphia, Cabo Roll, Hot Popper",
+       "price": "$8.50-$9.50"
+      },
+      {
+       "type": "food",
+       "desc": "Vegan maki: Veggie, Thai Hippie, Cowgirl, Crunchy Cabbage",
+       "price": "$7.50-$8"
+      },
+      {
+       "type": "food",
+       "desc": "Miso soup $4.25, house salad $4.75, cucumber sunomono $4",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Select beers, house wines, select cocktails and sake (chain HH menu)",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Location page today: \"Happy Hours Mon-Sat: Open-6:30pm\". Start set to 11:00 (opening time). Deals now itemized from the chain HH menu page (bluesushisakegrill.com/happy-hour-t2), which says it is \"Available Monday through Saturday open to 6:30pm, and all day Sunday\"; it is not location-specific and does not label HH vs regular price. Its drink list is tagged Naperville-only (Sundays), so drinks are given generically. Prior pass cited ConcertHotels.com for corroboration, not re-checked."
+    },
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.bluesushisakegrill.com/locations/mcewen-northside",
+       "kind": "venue"
+      },
+      {
+       "url": "https://bluesushisakegrill.com/happy-hour-t2",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "21:00",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Steamed or charred edamame",
+       "price": "$5.25"
+      },
+      {
+       "type": "food",
+       "desc": "Mango Crab Rangoon",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Crispy Brussels Sprouts",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Specialty nigiri: Blue Kani $6.75, Itchy Salmon $7.50, Cherry Bomb $8.75",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Not-raw maki: Crunchy Blue, Crunchy L.A., Cali Roll, Shrimp Tempura Maki",
+       "price": "$7.25-$7.75"
+      },
+      {
+       "type": "food",
+       "desc": "Raw maki: Sake, Tekka, Philadelphia, Cabo Roll, Hot Popper",
+       "price": "$8.50-$9.50"
+      },
+      {
+       "type": "food",
+       "desc": "Vegan maki: Veggie, Thai Hippie, Cowgirl, Crunchy Cabbage",
+       "price": "$7.50-$8"
+      },
+      {
+       "type": "food",
+       "desc": "Miso soup $4.25, house salad $4.75, cucumber sunomono $4",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Select beers, house wines, select cocktails and sake (chain HH menu)",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Location page today: \"Sun: All Day\". Sun hours 12:00-21:00."
+    }
+   ]
+  },
+  {
+   "id": "nv-bonefish-grill-cool-springs-3010",
+   "name": "Bonefish Grill Cool Springs",
+   "inkind": false,
+   "address": "3010 A Mallory Ln",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane",
+   "recheck_hours_from": "https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://bonefishgrill-d8cba7f0a6b8gwd7.a02.azurefd.net/menu/BSH-1-TN_0626.pdf",
+       "kind": "venue"
+      },
+      {
+       "url": "https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://bonefishgrill-d8cba7f0a6b8gwd7.a02.azurefd.net/menu/BSH-1-TN_0626.pdf",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:30",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$9 ahi tuna wonton crisps",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "$9 shrimp toast",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "$7 pickle chips, Bang Bang chicken bites or crispy cauliflower",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$7 cocktails: mango bourbon sour, lemon drop, margarita and more",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$6 house wine, 6 oz",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$7 select spirits (single-liquor mixed drinks)",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$1 off draft beer",
+       "price": null
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Social Hour, every day. Chain-wide Tennessee pricing."
+    }
+   ]
+  },
+  {
+   "id": "nv-burger-up-franklin-401",
+   "name": "Burger Up Franklin",
+   "inkind": false,
+   "address": "401 Cool Springs Blvd Suite B",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://burgerupfranklin.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://burgerupfranklin.com/",
+   "recheck_hours_from": "https://burgerupfranklin.com/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-drink-menu",
+       "kind": "venue"
+      },
+      {
+       "url": "https://burgerupfranklin.com/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-happy-hours-specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-drink-menu",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "17:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$6 well drinks: vodka, tequila or whiskey with a mixer",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off all drafts",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$6.50 select wines (house red or house white)",
+       "price": 6.5
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "At the bar."
+    }
+   ]
+  },
+  {
+   "id": "ik-13452",
+   "name": "Cajun Steamer - Franklin",
+   "inkind": true,
+   "address": "1175 Meridian Blvd #108",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://cajunsteamer.com/location/franklin-tn/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): https://cajunsteamer.com/location/franklin-tn/",
+   "recheck_hours_from": "https://cajunsteamer.com/location/franklin-tn/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://cajunsteamer.com/menus/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://cajunsteamer.com/menus/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$1 off all beer and wine",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Bud Light, Coors Light and Miller Lite bottles",
+       "price": "$3"
+      },
+      {
+       "type": "food",
+       "desc": "$2 off select appetizers",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Chain-wide menus page today (covers Hoover, Trussville, Huntsville, Franklin): \"3-6PM Monday through Friday, plus all day on Tuesdays\", $1 off beer and wine, $3 domestic bottles, $2 off select appetizers. Specific appetizer prices ($7 fried pickles, tuna dip; $9 spinach dip, sliders) from the earlier pass came from the 2025-06 bar menu PDF, which the fetch tool cannot open (robots), so they are dropped here and listed under disagreements."
+    },
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://cajunsteamer.com/menus/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://cajunsteamer.com/menus/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "21:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$1 off all beer and wine",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Bud Light, Coors Light and Miller Lite bottles",
+       "price": "$3"
+      },
+      {
+       "type": "food",
+       "desc": "$2 off select appetizers",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "\"Fat Tuesday\": happy hour pricing 11AM to 9PM per the menus page today."
+    },
+    {
+     "index": 2,
+     "sources": [
+      {
+       "url": "https://cajunsteamer.com/menus/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://cajunsteamer.com/menus/",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "MON"
+     ],
+     "start": "11:00",
+     "end": "21:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Margarita Monday: $5 house margaritas and $5 Cuervo Gold",
+       "price": "$5"
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Earlier record said $2 off all margaritas (PDF); menus page today says $5 House Margaritas and $5 Cuervo Gold."
+    },
+    {
+     "index": 3,
+     "sources": [
+      {
+       "url": "https://cajunsteamer.com/menus/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://cajunsteamer.com/location/franklin-tn/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://cajunsteamer.com/menus/",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "WED"
+     ],
+     "start": "11:00",
+     "end": "21:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Whiskey Wednesday: $2 off NOLA Fashioned, $2 off Maker's Mule, $5 Jack Daniel's",
+       "price": "$5"
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Menus page and Franklin location Instagram embed agree."
+    },
+    {
+     "index": 4,
+     "sources": [
+      {
+       "url": "https://cajunsteamer.com/menus/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://cajunsteamer.com/location/franklin-tn/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://cajunsteamer.com/menus/",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "21:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Tito's Thursday: $2 off Bayou Bellini, $2 off Bourbon Street Bloody Mary, $5 Tito's",
+       "price": "$5"
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Menus page and Franklin location Instagram embed agree."
+    },
+    {
+     "index": 5,
+     "sources": [
+      {
+       "url": "https://cajunsteamer.com/menus/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://cajunsteamer.com/menus/",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "FRI"
+     ],
+     "start": "11:00",
+     "end": "21:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "French Quarter Friday: $2 off Cat 5 Hurricane, $2 off CS French 75, $5 house hurricanes",
+       "price": "$5"
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Earlier record had $2 off Hurricane and French 75 only; menus page today adds $5 House Hurricanes."
+    },
+    {
+     "index": 6,
+     "sources": [
+      {
+       "url": "https://cajunsteamer.com/menus/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://cajunsteamer.com/menus/",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Everyday: $5 well drinks",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Everyday: $7 house hurricanes, house Bloody Marys, house margaritas",
+       "price": "$7"
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Listed as \"Every day\" specials on the menus page today."
+    }
+   ]
+  },
+  {
+   "id": "nv-carrabbas-italian-grill-533",
+   "name": "Carrabba's Italian Grill",
+   "inkind": false,
+   "address": "533 Cool Springs Blvd",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd",
+   "recheck_hours_from": "https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://CarrabbasProd-esdja5eaccfgfnc7.a02.azurefd.net/assets/menus/HH-4-7-TN_0926.pdf",
+       "kind": "venue"
+      },
+      {
+       "url": "https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://CarrabbasProd-esdja5eaccfgfnc7.a02.azurefd.net/assets/menus/HH-4-7-TN_0926.pdf",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "19:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$5 spinach arancini or zucchini fritte",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "$7 lasagne dip, mezzaluna fritte or shrimp focaccia bites",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$9 calamari, meatball sliders or Calabrian wings",
+       "price": 9
+      },
+      {
+       "type": "drink",
+       "desc": "$5 classic red sangria or blood orange margarita",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$7 rose sangria, pomegranate martini, limoncello spritz or Italian buck",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$9 blackberry sangria, espresso martini or Italian old fashioned",
+       "price": 9
+      },
+      {
+       "type": "drink",
+       "desc": "Wines 6 oz: $5 Bonizio Rosso/Bianco; $7 Chloe Pinot Grigio, Mark West Pinot Noir; $9 Coppola Cabernet, Kendall-Jackson Chardonnay",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$3 drafts: Michelob Ultra, Peroni",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$7 spirits: Absolut, Bacardi, Lunazul, Jack Daniel's, Crown Royal, Dewar's, New Amsterdam gin",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$5 spirit-free: Amalfi Cooler, Prickly Pear Punch",
+       "price": 5
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "In the bar area. Chain-wide Tennessee pricing."
+    }
+   ]
+  },
+  {
+   "id": "nv-coal-town-public-house-187",
+   "name": "Coal Town Public House",
+   "inkind": false,
+   "address": "187 Front St Suite 103",
+   "city": "Franklin",
+   "zip": "37064",
+   "official_site": "https://www.coaltownpublichouse.com",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.coaltownpublichouse.com",
+   "recheck_hours_from": "https://www.coaltownpublichouse.com",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://www.coaltownpublichouse.com/happy-hour",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.coaltownpublichouse.com/happy-hour",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$8 Aperol Spritz, Hugo Spritz, PH Margarita, Vodka Martini, Gin Martini, Old Fashioned",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "$6 spirits, 5 oz pour",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$5 wine by the glass",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$4 drafts: Bud Light, Michelob ULTRA, Buena Cerveza Mexican Lager",
+       "price": 4
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Ask your server for the current PH Selects list. Venue lists suite 103; lead had 103B."
+    }
+   ]
+  },
+  {
+   "id": "nv-connors-steak-and-seafood-1916",
+   "name": "Connors Steak & Seafood",
+   "inkind": false,
+   "address": "1916 Galleria Blvd",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+   "recheck_hours_from": "https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.connorsrestaurant.com/pdf/cool-springs-social-hour.pdf",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.connorsrestaurant.com/pdf/cool-springs-bar-bites.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:30",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$9 Tito's martinis",
+       "price": 9
+      },
+      {
+       "type": "drink",
+       "desc": "$10 craft cocktails",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "Half-off draft beer, house wine and well liquor",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$3 off all other glasses of wine and cocktails",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Bar bites: oven roasted meatballs $10.5",
+       "price": 10.5
+      },
+      {
+       "type": "food",
+       "desc": "Bar bites: ahi tuna tacos $10.5",
+       "price": 10.5
+      },
+      {
+       "type": "food",
+       "desc": "Bar bites: rattlesnake cheeseburger $10.5",
+       "price": 10.5
+      },
+      {
+       "type": "food",
+       "desc": "Bar bites: crispy truffle fries $7.5",
+       "price": 7.5
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Exclusive to the bar and lounge. Bar bites served Mon-Fri only."
+    },
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.connorsrestaurant.com/pdf/cool-springs-social-hour.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "SAT",
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "18:30",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$9 Tito's martinis",
+       "price": 9
+      },
+      {
+       "type": "drink",
+       "desc": "$10 craft cocktails",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "Half-off draft beer, house wine and well liquor",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$3 off all other glasses of wine and cocktails",
+       "price": null
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Exclusive to the bar and lounge."
+    }
+   ]
+  },
+  {
+   "id": "nv-culinary-dropout-4020",
+   "name": "Culinary Dropout",
+   "inkind": false,
+   "address": "4020 Aspen Grove Dr",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://www.culinarydropout.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.culinarydropout.com/locations/franklin-tn/",
+   "recheck_hours_from": "https://www.culinarydropout.com/locations/franklin-tn/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://www.culinarydropout.com/locations/franklin-tn/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.culinarydropout.com/menus/?location=franklin-tn",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.culinarydropout.com/locations/franklin-tn/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "deals": [],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Deals not posted."
+    }
+   ]
+  },
+  {
+   "id": "nv-del-friscos-grille-207",
+   "name": "Del Frisco's Grille",
+   "inkind": false,
+   "address": "207 Franklin Rd",
+   "city": "Brentwood",
+   "zip": "37027",
+   "official_site": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+   "hours": {
+    "SUN": [
+     [
+      "11:00",
+      "21:15"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "21:15"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:15"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:15"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+   "recheck_hours_from": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$10 bites: cheesesteak eggrolls, buffalo wings, ahi tacos, flatbread, cheese curds, spinach artichoke dip",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 cocktails: Moscow Mule, The VIP, Grille Margarita, Old Fashioned",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 wine by the glass",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 spirits",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$5 select bottle and draft beer",
+       "price": 5
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Bar only. Sunday through Friday 3-6 PM."
+    },
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "SAT"
+     ],
+     "start": "14:00",
+     "end": "17:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$10 bites: cheesesteak eggrolls, buffalo wings, ahi tacos, flatbread, cheese curds, spinach artichoke dip",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 cocktails: Moscow Mule, The VIP, Grille Margarita, Old Fashioned",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 wine by the glass",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$10 spirits",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$5 select bottle and draft beer",
+       "price": 5
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Bar only. Saturday hours are 2-5 PM."
+    }
+   ]
+  },
+  {
+   "id": "ik-15988",
+   "name": "Dog Haus - Franklin (Biergarten)",
+   "inkind": true,
+   "address": "755 Crescent Centre Dr. Ste 104",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "17:00",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$1 off any 3-pack of sliders",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off draft beer and wine",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$2 off shareables",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$3 off Haus cocktails",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$3 off wings",
+       "price": null
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Location page says Sunday 12 PM to 5 PM. Earlier record had Sunday 12-7pm, copied from East Nashville."
+    }
+   ]
+  },
+  {
+   "id": "nv-drakes-cool-springs-553",
+   "name": "Drake's Cool Springs",
+   "inkind": false,
+   "address": "553 Cool Springs Blvd",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://drakescomeplay.com/nashville/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://drakescomeplay.com/nashville/",
+   "recheck_hours_from": "https://drakescomeplay.com/nashville/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://drakescomeplay.com/event/happy-hour-5/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://drakescomeplay.com/nashville/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://drakescomeplay.com/event/happy-hour-5/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 Mini Cheeseburger (limit 10)",
+       "price": 2
+      },
+      {
+       "type": "food",
+       "desc": "$5 Chips & Queso",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "$6 Fried Pickles",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$7 Half Order BLT Tots",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$10 Southwest Eggrolls",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$2 Busch Light",
+       "price": 2
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Drake's All American Lager (16oz)",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 House Wine",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Tito's or Jack Daniel's",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Pixy Stix Martini",
+       "price": 6
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Chain-wide pricing at participating locations; the page names Cool Springs (Franklin)."
+    },
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://drakescomeplay.com/event/happy-hour-5/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://drakescomeplay.com/nashville/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://drakescomeplay.com/event/happy-hour-5/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "21:00",
+     "end": "23:00",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 Mini Cheeseburger (limit 10)",
+       "price": 2
+      },
+      {
+       "type": "food",
+       "desc": "$5 Chips & Queso",
+       "price": 5
+      },
+      {
+       "type": "food",
+       "desc": "$6 Fried Pickles",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$7 Half Order BLT Tots",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$10 Southwest Eggrolls",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$2 Busch Light",
+       "price": 2
+      },
+      {
+       "type": "drink",
+       "desc": "$3 Drake's All American Lager (16oz)",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$4 House Wine",
+       "price": 4
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Tito's or Jack Daniel's",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$6 Pixy Stix Martini",
+       "price": 6
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Chain-wide pricing at participating locations; the page names Cool Springs (Franklin)."
+    }
+   ]
+  },
+  {
+   "id": "nv-etch-franklin-230",
+   "name": "etch Franklin",
+   "inkind": false,
+   "address": "230 Franklin Rd Ste 1300",
+   "city": "Franklin",
+   "zip": "37064",
+   "official_site": "https://etchrestaurant.com/franklin/",
+   "hours": {
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://etchrestaurant.com/franklin/menu/",
+   "recheck_hours_from": "https://etchrestaurant.com/franklin/menu/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://etchrestaurant.com/franklin/menu/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://etchrestaurant.com/franklin/menu/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Cheese plate $17",
+       "price": 17
+      },
+      {
+       "type": "food",
+       "desc": "Roasted cauliflower $10",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "Tempura mushrooms $8",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "Bread & butter $6",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "Fried Brussels sprouts $8",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "Seasoned fries $4",
+       "price": 4
+      },
+      {
+       "type": "food",
+       "desc": "Add chicken $7 or shrimp $8 to any item",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$5 draft beer",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$7 featured wine",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$9 featured cocktails (bartender's selection and well spirits)",
+       "price": 9
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "At the bar. Franklin location only; closed Mondays."
+    }
+   ]
+  },
+  {
+   "id": "nv-firebirds-wood-fired-grill-700",
+   "name": "Firebirds Wood Fired Grill",
+   "inkind": false,
+   "address": "700 Old Hickory Blvd",
+   "city": "Brentwood",
+   "zip": "37027",
+   "official_site": "https://firebirdsrestaurants.com/brentwood",
+   "hours": {
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://firebirdsrestaurants.com/brentwood",
+   "recheck_hours_from": "https://firebirdsrestaurants.com/brentwood",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://firebirdsrestaurants.com/brentwood/menu/firebar",
+       "kind": "venue"
+      },
+      {
+       "url": "https://firebirdsrestaurants.com/brentwood",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://firebirdsrestaurants.com/brentwood/menu/firebar",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Prime Rib Sliders $9.60",
+       "price": 9.6
+      },
+      {
+       "type": "food",
+       "desc": "Crispy Cauliflower $6.10",
+       "price": 6.1
+      },
+      {
+       "type": "food",
+       "desc": "Roasted Garlic Parmesan Fries $6.10",
+       "price": 6.1
+      },
+      {
+       "type": "food",
+       "desc": "Chicken Chile Nachos $6.88",
+       "price": 6.88
+      },
+      {
+       "type": "food",
+       "desc": "Fired Up Shrimp $7.38",
+       "price": 7.38
+      },
+      {
+       "type": "food",
+       "desc": "Beef Sliders $7.13",
+       "price": 7.13
+      },
+      {
+       "type": "drink",
+       "desc": "Double Black Diamond Martini $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "Cherry Old Fashioned $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "Charred Orange Margarita $6.85",
+       "price": 6.85
+      },
+      {
+       "type": "drink",
+       "desc": "Lemonade Drop $6.15",
+       "price": 6.15
+      },
+      {
+       "type": "drink",
+       "desc": "Dirty Bird $7.25",
+       "price": 7.25
+      },
+      {
+       "type": "drink",
+       "desc": "Siesta Sangria $6.95",
+       "price": 6.95
+      },
+      {
+       "type": "drink",
+       "desc": "Firebirds Perfect Margarita $7.10 (upgrade to Milagro Reposado +$1.00)",
+       "price": 7.1
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "In the FIREBAR and on the patio. Bar bites are available only there."
+    }
+   ]
+  },
+  {
+   "id": "nv-jeffersons-214",
+   "name": "Jefferson's",
+   "inkind": false,
+   "address": "214 Ward Circle",
+   "city": "Brentwood",
+   "zip": "37027",
+   "official_site": "https://jeffersons.com/all-locations/brentwood",
+   "hours": {
+    "MON": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:30",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://jeffersons.com/all-locations/brentwood",
+   "recheck_hours_from": "https://jeffersons.com/all-locations/brentwood",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://jeffersons.com/all-locations/brentwood",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://jeffersons.com/all-locations/brentwood",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "17:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$3 domestic pints",
+       "price": 3
+      },
+      {
+       "type": "drink",
+       "desc": "$3 domestic bottles",
+       "price": 3
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "nv-jjs-wine-bar-206",
+   "name": "JJs Wine Bar",
+   "inkind": false,
+   "address": "206 E Main St",
+   "city": "Franklin",
+   "zip": "37064",
+   "official_site": "https://www.jjswinebar.com/",
+   "hours": {
+    "TUE": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "23:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://www.jjswinebar.com/",
+   "recheck_hours_from": "https://www.jjswinebar.com/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://www.jjswinebar.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://www.jjswinebar.com/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "All wines in the wine-dispensing machines 25% off",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Sunday and Monday are private events only."
+    }
+   ]
+  },
+  {
+   "id": "ik-13244",
+   "name": "Karrington Rowe",
+   "inkind": true,
+   "address": "330 Franklin Road, #913D",
+   "city": "Brentwood",
+   "zip": "37027",
+   "official_site": "https://karringtonrowe.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-10-23 (high confidence): https://karringtonrowe.com/",
+   "recheck_hours_from": "https://karringtonrowe.com/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://karringtonrowe.com/brentwood-brentwood-karrington-rowe-happy-hour",
+       "kind": "venue"
+      },
+      {
+       "url": "https://karringtonrowe.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://karringtonrowe.com/brentwood-brentwood-karrington-rowe-happy-hour",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "bar only",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Cocktails: Espresso Martini, Hot & Dirty, Aperol Spritz, KR Old Fashioned, KR Margarita",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine: red, white, rose, bubbles, sangria",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Beer: Jackalope Snowman Stout, Little Harpeth Chicken Scratch, Hippies and Cowboys, New Heights Red Lasso, Tailgate TennGold",
+       "price": "$5"
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "HH page: \"Monday - Saturday | 3 - 6 pm | Bar Area\"; homepage: \"Happy Hour: Mon - Sat 3-6 PM | Bar Area\". Both are the venue's own site, so not counted as independent. No food items on the HH menu. Search for a second source (Guru, Yelp, press) found nothing."
+    }
+   ]
+  },
+  {
+   "id": "nv-m-l-rose-3084",
+   "name": "M.L.Rose",
+   "inkind": false,
+   "address": "3084 Columbia Ave",
+   "city": "Franklin",
+   "zip": "37064",
+   "official_site": "https://mlrose.com/franklin",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): https://mlrose.com/franklin",
+   "recheck_hours_from": null,
+   "windows": [
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://mlrose.com/franklin",
+       "kind": "venue"
+      },
+      {
+       "url": "https://mlrose.com/specials/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mlrose.com/franklin",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "THU"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 on select drinks, all day",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "All day Thursday: from the 11:00 opening."
+    }
+   ]
+  },
+  {
+   "id": "nv-mccrearys-irish-pub-and-eatery-414",
+   "name": "McCreary's Irish Pub & Eatery",
+   "inkind": false,
+   "address": "414 Main St",
+   "city": "Franklin",
+   "zip": "37064",
+   "official_site": "https://mccrearyspub.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "09:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://mccrearyspub.com/",
+   "recheck_hours_from": "https://mccrearyspub.com/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://mccrearyspub.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mccrearyspub.com/specials",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2 for 1 draft beers",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off glasses of wine",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "$2 off select appetizers",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off well liquor",
+       "price": null
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Mon-Sat 3-6 PM."
+    },
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://mccrearyspub.com/specials",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mccrearyspub.com/specials",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "15:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2 for 1 draft beers",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off glasses of wine",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off well liquor",
+       "price": null
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Sunday happy hour 12-3 PM."
+    }
+   ]
+  },
+  {
+   "id": "nv-mellow-mushroom-franklin-317",
+   "name": "Mellow Mushroom Franklin",
+   "inkind": false,
+   "address": "317 Main St Ste 100",
+   "city": "Franklin",
+   "zip": "37064",
+   "official_site": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (med confidence): https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+   "recheck_hours_from": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half-price select draft beers",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Half-price cheese bread & hummus",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08"
+    },
+    {
+     "index": 1,
+     "sources": [
+      {
+       "url": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "TUE"
+     ],
+     "start": "11:00",
+     "end": "15:00",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$4.20 small cheese pizza",
+       "price": 4.2
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08"
+    },
+    {
+     "index": 2,
+     "sources": [
+      {
+       "url": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "SAT"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$1 off canned and bottled beer",
+       "price": null
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "All day: from the 11:00 opening."
+    },
+    {
+     "index": 3,
+     "sources": [
+      {
+       "url": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+     "guide_only": false,
+     "kind": "special",
+     "days": [
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "close",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$5 Bloody Marys & mimosas",
+       "price": 5
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "All day: from the 11:00 opening."
+    }
+   ]
+  },
+  {
+   "id": "nv-mere-bulles-5201",
+   "name": "Mere Bulles",
+   "inkind": false,
+   "address": "5201 Maryland Way",
+   "city": "Brentwood",
+   "zip": "37027",
+   "official_site": "https://merebulles.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "21:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:30",
+      "20:30"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://merebulles.com/",
+   "recheck_hours_from": "https://merebulles.com/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://merebulles.com/food-menu?menu_id=212830",
+       "kind": "venue"
+      },
+      {
+       "url": "https://merebulles.com/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://merebulles.com/food-menu?menu_id=212830",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "18:00",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$6 small bites: salads, truffle fries, tacos, desserts",
+       "price": 6
+      },
+      {
+       "type": "food",
+       "desc": "$9 small bites: she-crab bisque, bruschetta, cheeseburger and more",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "$12 crab cake, shrimp cocktail or Angus rib rolls",
+       "price": 12
+      },
+      {
+       "type": "drink",
+       "desc": "$10 cocktails: bramble mule, spritz, tiny tinis and more",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$6 wine (red, white, bubbles)",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$5 beer",
+       "price": 5
+      }
+     ],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Dine-in only."
+    }
+   ]
+  },
+  {
+   "id": "nv-north-italia-4041",
+   "name": "North Italia",
+   "inkind": false,
+   "address": "4041 Aspen Grove Dr",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://www.northitalia.com/locations/franklin-tn/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://www.northitalia.com/locations/franklin-tn/",
+   "recheck_hours_from": "https://www.northitalia.com/locations/franklin-tn/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "http://www.northitalia.com/locations/franklin-tn/?menu=happy-hour#menus",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.northitalia.com/locations/franklin-tn/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://www.northitalia.com/locations/franklin-tn/menus/happy-hour-menu/",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "http://www.northitalia.com/locations/franklin-tn/?menu=happy-hour#menus",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$10 bites: zucca chips, arancini, meatballs, flatbreads and more",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$12 bites: White Truffle Garlic Bread, Smoked Salmon Avocado Toast, Fritto Misto, Prosciutto di Parma, Baked Burrata alla Diavola",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "Spritz & Snacks: a spritz with zucca chips, campari-glazed nuts and marinated olives, $15",
+       "price": 15
+      },
+      {
+       "type": "drink",
+       "desc": "Sangria Social: margherita or pepperoni flatbread plus a pitcher of red sangria, $30",
+       "price": 30
+      },
+      {
+       "type": "drink",
+       "desc": "$10 wine by the glass ($35 bottle)",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$12 craft cocktails",
+       "price": 12
+      },
+      {
+       "type": "drink",
+       "desc": "$10 spritzes",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$8 zero-proof drinks",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "$5.50 beer",
+       "price": 5.5
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Served in the bar."
+    }
+   ]
+  },
+  {
+   "id": "nv-otaku-ramen-230",
+   "name": "Otaku Ramen",
+   "inkind": false,
+   "address": "230 Franklin Rd Ste 11-T",
+   "city": "Franklin",
+   "zip": "37064",
+   "official_site": "https://otakuramen.com/locations/franklin",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "15:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-11-04 (high confidence): https://otakuramen.com/locations/franklin",
+   "recheck_hours_from": "https://otakuramen.com/locations/franklin",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://otakuramen.com/locations/franklin",
+       "kind": "venue"
+      },
+      {
+       "url": "https://factoryatfranklin.com/?p=1218",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://otakuramen.com/locations/franklin",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "19:00",
+     "deals": [],
+     "confidence": "med",
+     "last_verified": "2026-12-08",
+     "notes": "Happy hour drinks: sake, batch cocktails, beer, frozen drinks and boba. Prices not posted."
+    }
+   ]
+  },
+  {
+   "id": "nv-perrys-steakhouse-and-grille-cool-springs-5028",
+   "name": "Perry's Steakhouse & Grille - Cool Springs",
+   "inkind": false,
+   "address": "5028 Aspen Grove Dr",
+   "city": "Franklin",
+   "zip": "37067",
+   "official_site": "https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-08 (med confidence): https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+   "recheck_hours_from": "https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+   "windows": [
+    {
+     "index": 0,
+     "sources": [
+      {
+       "url": "https://perryssteakhouse.com/specials/social-hour-79-at-perrys-bar-79/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+       "kind": "venue"
+      },
+      {
+       "url": "https://perryssteakhouse.com/wp-content/uploads/2026/09/26PER05-024-Social-Hour-Insert_Main-1.pdf",
+       "kind": "venue"
+      }
+     ],
+     "open_first": "https://perryssteakhouse.com/specials/social-hour-79-at-perrys-bar-79/",
+     "guide_only": false,
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "18:30",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$9 bar bites: pork chop bites, filet lettuce wraps, filet sliders and more",
+       "price": 9
+      },
+      {
+       "type": "drink",
+       "desc": "$9 mixology cocktails (7 choices)",
+       "price": 9
+      },
+      {
+       "type": "drink",
+       "desc": "$9 wine, 5 oz pour (7 choices)",
+       "price": 9
+      }
+     ],
+     "confidence": "high",
+     "last_verified": "2026-12-08",
+     "notes": "Social Hour in Bar 79 only, not in the main dining room."
+    }
+   ]
+  }
+ ]
+}

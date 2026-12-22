@@ -1,0 +1,809 @@
+{
+ "group": "s1-sample",
+ "checked_at": "2026-12-22",
+ "venues": [
+  {
+   "id": "ik-19204",
+   "name": "Bungalow 10 Dining",
+   "windows": [
+    {
+     "index": 3,
+     "result": "same",
+     "source_opened": "https://www.thelocalround.com/venue/bungalow-10",
+     "quote": "Friday: $10 bites until 6 PM; $6 reposado until 6 PM; $7 reposado from 6-8 PM. Tuesday to Sunday, 5-8 PM",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://bungalow10dining.com/daily-specials",
+       "what": "specials are a poster image; no readable text"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Third-party (The Local Round) settled it. Venue homepage says happy hour daily 5pm-8pm but posts no readable deals, so no venue_source."
+  },
+  {
+   "id": "nv-craigs-611",
+   "name": "Craig's",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://craigsnash.com/menu",
+     "quote": "Sunday - Monday: 5:00 PM - Close",
+     "new": {
+      "days": [
+       "MON",
+       "SUN"
+      ],
+      "start": "17:00",
+      "end": "close",
+      "area": "bar",
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "$5 beers",
+        "price": "$5"
+       },
+       {
+        "type": "drink",
+        "desc": "$4 off wines by the glass",
+        "price": "$4 off"
+       },
+       {
+        "type": "drink",
+        "desc": "$4 off specialty cocktails",
+        "price": "$4 off"
+       },
+       {
+        "type": "drink",
+        "desc": "$12 well cocktails",
+        "price": "$12"
+       },
+       {
+        "type": "food",
+        "desc": "Special happy hour food menu",
+        "price": null
+       }
+      ]
+     },
+     "what_changed": "end 21:00 -> close (Sun-Mon); deals unchanged per Nashville Guru",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://craigsnash.com",
+    "new_hours": null,
+    "quote": "Dinner Sunday 5-9 PM, Monday-Saturday 5-10 PM; Brunch Saturday-Sunday 10 AM-2 PM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Venue homepage contradicts itself: nav says 5 PM-Close, 'Meet us at Craig's' section says 5-9 PM for Sun-Mon. Venue menu page and Guru (confirmed 10/28/26) both say close. Deals are only priced on Guru (third-party); venue names categories with no prices. Homepage also lists Mon-Fri 12-2 lunch to-go, not in radar hours."
+  },
+  {
+   "id": "nv-del-friscos-grille-1201",
+   "name": "Del Frisco’s Grille",
+   "windows": [
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+     "quote": "SUN - FRI | 3 - 6 PM SAT | 2 - 5 PM. Only available at the bar.",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+    "new_hours": null,
+    "quote": "SUN - WED: 11:00 AM - 9:15 PM; THU - SAT: 11:00 AM - 10:00 PM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [
+    {
+     "date": "2026-12-24",
+     "what": "early_close",
+     "detail": "open 12pm-9pm",
+     "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+     "quote": "Thu, Dec 24, 2026: 12:00 PM - 9:00 PM"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "early_close",
+     "detail": "open Christmas Day, 12pm-8pm",
+     "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+     "quote": "Fri, Dec 25, 2026: 12:00 PM - 8:00 PM"
+    },
+    {
+     "date": "2026-12-31",
+     "what": "other",
+     "detail": "open 11am-11pm (later than usual)",
+     "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+     "quote": "Thu, Dec 31, 2026: 11:00 AM - 11:00 PM"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "early_close",
+     "detail": "open 11am-9pm",
+     "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+     "quote": "Fri, Jan 1, 2027: 11:00 AM - 9:00 PM"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "nv-hops-crafts-319",
+   "name": "Hops + Crafts",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.hopscrafts.com/",
+     "quote": "Monday Night Trivia: $5 Pints from our Featured Brewery (Happy Hour 5pm to 8pm)",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.hopscrafts.com/",
+    "new_hours": null,
+    "quote": "Monday to Thursday 11am-12am; Friday and Saturday 11am-2am; Sunday 11am-12am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Contact section has a typo for Sunday ('11pm - 12am'); header says 11am-12am."
+  },
+  {
+   "id": "ik-20463",
+   "name": "Pins Mechanical Co. - Nashville",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.pinsbar.com/locations/nashville/menu",
+     "quote": "Happy Hour 4-7pm, weekdays: $4 off specialty cocktails / $2 off draft beer",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.pinsbar.com/locations/nashville",
+    "new_hours": null,
+    "quote": "Mon-Thu 4PM-11:30PM; Fri 4PM-2:30AM; Sat 11AM-2:30AM; Sun 11AM-11:30PM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": ""
+  },
+  {
+   "id": "nv-puesto-991",
+   "name": "Puesto",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.eatpuesto.com/nashville-menus/",
+     "quote": "Happy Hour: Daily | 3 - 5 pm",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.eatpuesto.com/nashville/",
+    "new_hours": null,
+    "quote": "Sunday - Thursday 11 am - 10pm; Friday - Saturday 11 am - 12 am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": ""
+  },
+  {
+   "id": "nv-1799-kitchen-and-bar-room-130",
+   "name": "1799 Kitchen & Bar Room",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://www.1799franklin.com/menu?location=1799+Kitchen+%26+Bar+Room&menu=happy-hour",
+     "quote": "Served Sunday-Thursday 3pm-5pm. All Draft Beers $6; 6oz Glass Pours $9; Cocktail Specials $9",
+     "new": {
+      "days": [
+       "MON",
+       "TUE",
+       "WED",
+       "THU",
+       "SUN"
+      ],
+      "start": "15:00",
+      "end": "17:00",
+      "area": "bar",
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "drink",
+        "desc": "All draft beers",
+        "price": "$6"
+       },
+       {
+        "type": "drink",
+        "desc": "6oz glass pours of wine",
+        "price": "$9"
+       },
+       {
+        "type": "drink",
+        "desc": "Cocktail specials",
+        "price": "$9"
+       },
+       {
+        "type": "food",
+        "desc": "Discounted bar bites",
+        "price": null
+       }
+      ]
+     },
+     "what_changed": "wines by the glass $6 -> $9 (6oz); select drafts -> all drafts $6; signature cocktails -> cocktail specials $9; food now 'discounted bar bites' with no items named",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.1799franklin.com/",
+    "new_hours": null,
+    "quote": "MON-THU 3PM-10PM; FRI 3PM-11PM; SAT 11AM-11PM; SUN 10AM-10PM"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Area 'bar' from the homepage, which lists happy hour under 'Bar Room Hours'."
+  },
+  {
+   "id": "ik-15988",
+   "name": "Dog Haus - Franklin (Biergarten)",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104",
+     "quote": "Monday - Saturday: 3PM - 7PM",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "couldnt_load",
+    "source": "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104",
+    "new_hours": null,
+    "quote": "Thursday 11:00 AM - 5:00 PM; Friday Closed"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [
+    {
+     "date": "2026-12-24",
+     "what": "early_close",
+     "detail": "closes 5pm; inferred: page's weekly table shows Thursday 11-5 with no date label",
+     "url": "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104",
+     "quote": "Thursday 11:00 AM - 5:00 PM"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "closed",
+     "detail": "inferred: page's weekly table shows Friday closed with no date label",
+     "url": "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104",
+     "quote": "Friday Closed"
+    }
+   ],
+   "notes": "Page also lists 'Sunday: 12PM - 5PM' happy hour (same deals block), which the radar note did not mention; check whether a Sunday window should be added. Hours: Sun-Wed 11-22 and Sat 11-00 match; Thu/Fri show what looks like this week's holiday hours, so regular Thu/Fri hours could not be confirmed."
+  },
+  {
+   "id": "nv-hop-house-tennessee-taps-117",
+   "name": "Hop House Tennessee Taps",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.hophousetntaps.com",
+     "quote": "HAPPY HOUR M - TH FROM 2PM - 5PM",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": ""
+  },
+  {
+   "id": "nv-m-l-rose-3084",
+   "name": "M.L.Rose",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://mlrose.com/specials/",
+     "quote": "Monday - Wednesday 3pm - 6pm. 2-for-1 beer, wine, and wells; 1/2 price classic cheeseburgers",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://mlrose.com/franklin",
+    "new_hours": null,
+    "quote": "Mon - Wed: 11am - 9pm; Thu & Fri: 11am - 10pm; Saturday: 10am - 10pm; Sunday: 10am - 9pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Franklin page confirms Neighbor Hour Mon-Wed 3-6pm; specials page (deals) does not name locations."
+  },
+  {
+   "id": "ik-2562",
+   "name": "Bakersfield - Nashville",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://do615.com/events/weekly/tue/happy-ho",
+     "quote": "Every Tuesday | 11 am - 11 pm ... $3 SHOT - ALTON PLATA",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://www.bakersfieldtacos.com/",
+       "what": "no specials listed"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Third-party (do615) only; venue site shows nothing to confirm or deny."
+  },
+  {
+   "id": "nv-etch-303",
+   "name": "Etch",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://etchrestaurant.com/nashville/menu/",
+     "quote": "Featured Cocktails $9: Silver Lining, Last Light, and The Long Goodnight",
+     "new": {
+      "days": [
+       "MON",
+       "TUE",
+       "WED",
+       "THU",
+       "FRI"
+      ],
+      "start": "16:00",
+      "end": "18:30",
+      "area": "bar",
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "food",
+        "desc": "Fried Brussels Sprouts",
+        "price": "$8"
+       },
+       {
+        "type": "food",
+        "desc": "Tempura Mushrooms",
+        "price": "$8"
+       },
+       {
+        "type": "food",
+        "desc": "Bread & Butter",
+        "price": "$5"
+       },
+       {
+        "type": "food",
+        "desc": "Chips & Dip",
+        "price": "$4"
+       },
+       {
+        "type": "food",
+        "desc": "Roasted Cauliflower",
+        "price": "$10"
+       },
+       {
+        "type": "drink",
+        "desc": "Draft beer (rotating local selections)",
+        "price": "$5"
+       },
+       {
+        "type": "drink",
+        "desc": "Featured wines (rotating)",
+        "price": "$7"
+       },
+       {
+        "type": "drink",
+        "desc": "Featured cocktails (silver lining, last light, the long goodnight)",
+        "price": "$9"
+       }
+      ]
+     },
+     "what_changed": "featured cocktail names changed (black manhattan, new style, water lily -> silver lining, last light, the long goodnight); days, times, prices unchanged",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://etchrestaurant.com/nashville/menu/",
+    "new_hours": null,
+    "quote": "Lunch 11am-2pm Mon-Fri; dinner 4:30-10pm Mon-Thu, 4:30-10:30pm Fri-Sat; Sunday closed"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [
+    {
+     "date": "2026-12-24",
+     "what": "closed",
+     "detail": "listed under special hours; no year shown",
+     "url": "https://etchrestaurant.com/nashville/menu/",
+     "quote": "christmas eve closed"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "closed",
+     "detail": "listed under special hours; no year shown",
+     "url": "https://etchrestaurant.com/nashville/menu/",
+     "quote": "christmas day closed"
+    }
+   ],
+   "notes": "Page also lists a Saturday 4-5:30pm happy hour; this window is Mon-Fri, so check whether the radar has a Saturday window."
+  },
+  {
+   "id": "nv-harpers-steakhouse-2",
+   "name": "Harper's Steakhouse",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.harpersnashville.com/menu/",
+     "quote": "Bar Top Happy Hour, Monday to Friday, 4pm to 6pm",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.harpersnashville.com/location/harpers-nashville/",
+    "new_hours": null,
+    "quote": "Monday - Thursday 4pm - 10pm; Friday 4pm - 11pm; Saturday 10am - 11pm; Sunday 10am - 10pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [
+    {
+     "date": "2026-12-24",
+     "what": "other",
+     "detail": "special hours; location page says 12pm-8pm, menu page says 3pm-9pm",
+     "url": "https://www.harpersnashville.com/location/harpers-nashville/",
+     "quote": "Christmas Eve: 12pm - 8pm"
+    },
+    {
+     "date": "2026-12-25",
+     "what": "closed",
+     "detail": "standing holiday listing",
+     "url": "https://www.harpersnashville.com/location/harpers-nashville/",
+     "quote": "Christmas: Closed"
+    },
+    {
+     "date": "2026-12-31",
+     "what": "other",
+     "detail": "4pm-11pm",
+     "url": "https://www.harpersnashville.com/location/harpers-nashville/",
+     "quote": "New Year's Eve: 4pm - 11pm"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "other",
+     "detail": "4pm-11pm",
+     "url": "https://www.harpersnashville.com/location/harpers-nashville/",
+     "quote": "New Year's Day: 4pm - 11pm"
+    }
+   ],
+   "notes": "Christmas Eve hours conflict between venue pages (menu page quotes 'special hours of 3pm - 9pm on Thursday, December 24')."
+  },
+  {
+   "id": "nv-the-hitchcock-530",
+   "name": "The Hitchcock",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://nashvilleguru.com/businesses/the-hitchcock",
+     "quote": "Happy hour from 5:00pm to 7:00pm includes $5 martinis and $10 cocktails.",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "http://www.hitchcocknashville.com/",
+       "what": "no happy hour"
+      },
+      {
+       "url": "http://www.hitchcocknashville.com/menus",
+       "what": "no happy hour"
+      },
+      {
+       "url": "http://www.hitchcocknashville.com/hours",
+       "what": "hours only, no happy hour"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Third-party (Nashville Guru, last confirmed 08/07/26) only; venue site has no happy hour mention."
+  },
+  {
+   "id": "ik-12246",
+   "name": "Love & Exile",
+   "windows": [
+    {
+     "index": 2,
+     "result": "same",
+     "source_opened": "https://do615.com/events/weekly/wed/happy-hour-at-love-and-exile-1753390204",
+     "quote": "ALL WEEKEND (saturday & sunday): margarita/paloma $7, reposado $8, beers $3, wells $5, wines $5",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://www.loveandexile.bar/menu",
+       "what": "banner only; menus are images"
+      },
+      {
+       "url": "https://www.loveandexile.bar/",
+       "what": "banner only, no weekend item prices"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.loveandexile.bar/menu",
+    "new_hours": null,
+    "quote": "Mon 4-10pm; Tue-Thu 4pm-12am; Fri 4pm-1am; Sat 12pm-1am; Sun 12-10pm"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "DOUBTFUL, needs browser check of venue menu images/Instagram: third-party (do615) settled it, but the venue's own banner now advertises only '2 for 1 mimosas ALL DAY SATURDAY & SUNDAY' for weekends, not the listed weekend items."
+  },
+  {
+   "id": "nv-reunion-105",
+   "name": "Reunion",
+   "windows": [
+    {
+     "index": 0,
+     "result": "same",
+     "source_opened": "https://www.reunionnashville.com/bar",
+     "quote": "Happy Hour: Every Monday through Friday, 2 p.m. to 7 p.m.",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.reunionnashville.com/bar",
+    "new_hours": null,
+    "quote": "Monday-Friday 2 p.m.-2 a.m.; Saturday and Sunday 11 a.m.-2 a.m."
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": ""
+  },
+  {
+   "id": "ik-17673",
+   "name": "Two Ten Jack",
+   "windows": [
+    {
+     "index": 0,
+     "result": "changed",
+     "source_opened": "https://www.nashvillescene.com/food_drink/features/happiest-hours-a-roundup-of-swell-local-early-evening-deals/article_2682ea16-8ea7-11ec-a5c5-8774dee761ac.html",
+     "quote": "from 4 to 6 p.m. Monday through Thursday",
+     "new": {
+      "days": [
+       "MON",
+       "TUE",
+       "WED",
+       "THU"
+      ],
+      "start": "16:00",
+      "end": "18:00",
+      "area": null,
+      "kind": "happy_hour",
+      "deals": [
+       {
+        "type": "food",
+        "desc": "Steamed edamame",
+        "price": "$3"
+       },
+       {
+        "type": "food",
+        "desc": "Tuna on crispy rice tots",
+        "price": "$5"
+       },
+       {
+        "type": "drink",
+        "desc": "Shochu (Yokaichi Mugi)",
+        "price": "$5"
+       }
+      ]
+     },
+     "what_changed": "not new drift: beer 2-for-1, $5 house wine and $5 Jack Juice appear in neither guide (carried from a prior record); days/times and food prices match",
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [
+      {
+       "url": "https://www.twotenjack.com/",
+       "what": "title only (JS)"
+      },
+      {
+       "url": "https://do615.com/events/weekly/wed/happy-hour-at-two-ten-jack-1572637049",
+       "what": "Mon-Thu 4-6, no deals or prices"
+      }
+     ],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "skipped",
+    "source": null,
+    "new_hours": null,
+    "quote": ""
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Third-party only, and old (Scene published 2022-02-17; first fetch 429, retry loaded). No current confirmation from the venue; needs browser/social check."
+  },
+  {
+   "id": "nv-barrel-proof-1010",
+   "name": "Barrel Proof",
+   "windows": [
+    {
+     "index": 1,
+     "result": "same",
+     "source_opened": "https://www.barrelproofnash.com/menu",
+     "quote": "MONDAY - ALL DAY HAPPY HOUR; $7 MINI FROZEN MARGS, DAIQUIRIS, OLD FASHIONEDS, scotch highballs",
+     "new": null,
+     "what_changed": null,
+     "posted_week_now": null,
+     "venue_source": null,
+     "tried": [],
+     "gone_evidence": null
+    }
+   ],
+   "hours": {
+    "result": "same",
+    "source": "https://www.barrelproofnash.com/menu",
+    "new_hours": null,
+    "quote": "Sun-thurs 11am - 1am; fri & sat 11am-2am"
+   },
+   "no_hh": null,
+   "watch_answer": null,
+   "closure_sign": null,
+   "holiday": [],
+   "notes": "Also lists a daily 4-6pm happy hour with the same $7 items."
+  }
+ ]
+}

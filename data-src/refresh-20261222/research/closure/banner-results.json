@@ -1,0 +1,434 @@
+{
+ "answer.": {
+  "id": "nv-answer-132",
+  "listing_status": "open",
+  "panel_title": "answer. restaurant",
+  "panel_address": "132 46th Ave N, Nashville, TN 37209",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "answer. 132 46th Avenue North Nashville TN",
+  "note": ""
+ },
+ "Burger Up Franklin": {
+  "id": "nv-burger-up-franklin-401",
+  "listing_status": "open",
+  "panel_title": "Burger Up Franklin",
+  "panel_address": "401 Cool Springs Blvd # B, Franklin, TN 37067",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Burger Up Franklin 401 Cool Springs Blvd Suite B Franklin TN",
+  "note": ""
+ },
+ "Chili's Hendersonville": {
+  "id": "nv-chilis-hendersonville-218",
+  "listing_status": "open",
+  "panel_title": "Chili's Grill & Bar",
+  "panel_address": "218 Indian Lake Blvd, Hendersonville, TN 37075",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-4 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM-4 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Chili's Hendersonville 218 Indian Lake Blvd Hendersonville TN",
+  "note": ""
+ },
+ "Connors Steak & Seafood": {
+  "id": "nv-connors-steak-and-seafood-1916",
+  "listing_status": "open",
+  "panel_title": "Connors Steak & Seafood",
+  "panel_address": "1916 Galleria Blvd, Franklin, TN 37067",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Connors Steak & Seafood 1916 Galleria Blvd Franklin TN",
+  "note": ""
+ },
+ "Jefferson's": {
+  "id": "nv-jeffersons-214",
+  "listing_status": "open",
+  "panel_title": "Jefferson's",
+  "panel_address": "214 Ward Cir Ste 1200, Brentwood, TN 37027",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "10:30 AM-6 PM",
+    "quote": "Thursday (Christmas Eve) 10:30 AM-6 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Jefferson's 214 Ward Circle Brentwood TN",
+  "note": "No closure banner; panel shows Open, Closes 10 PM, with confirmed holiday hours. No closure, reopening or new address seen in the visible results; the official-site result (jeffersons.com/brentwood, undated) shows regular hours and a Mon-Fri 2-5 PM happy hour."
+ },
+ "M.L.Rose": {
+  "id": "nv-m-l-rose-3084",
+  "listing_status": "open",
+  "panel_title": "M.L.Rose Neighborhood Pub - Franklin",
+  "panel_address": "3084 Columbia Ave, Franklin, TN 37064",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "5-10 PM",
+    "quote": "Friday (Christmas) 5-10 PM Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "M.L.Rose 3084 Columbia Ave Franklin TN",
+  "note": ""
+ },
+ "Mojo's Tacos": {
+  "id": "nv-mojos-tacos-230",
+  "listing_status": "open",
+  "panel_title": "Mojo's Tacos - Franklin",
+  "panel_address": "230 Franklin Rd, Franklin, TN 37064",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Mojo's Tacos 230 Franklin Rd Franklin TN",
+  "note": ""
+ },
+ "Otaku Ramen [1104 Division St]": {
+  "id": "nv-otaku-ramen-1104",
+  "listing_status": "open",
+  "panel_title": "Otaku Ramen",
+  "panel_address": "1104 Division St, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Otaku Ramen 1104 Division St Nashville TN",
+  "note": "Dec 24 row is regular hours marked 'Hours might differ'."
+ },
+ "Otaku Ramen [230 Franklin Rd Ste 11-T]": {
+  "id": "nv-otaku-ramen-230",
+  "listing_status": "open",
+  "panel_title": "Otaku Ramen",
+  "panel_address": "230 Franklin Rd, Franklin, TN 37064",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "Otaku Ramen 230 Franklin Rd Ste 11-T Franklin TN",
+  "note": "Dec 24 row is regular hours marked 'Hours might differ'."
+ },
+ "P.F. Chang's": {
+  "id": "nv-p-f-changs-439",
+  "listing_status": "open",
+  "panel_title": "P.F. Chang's",
+  "panel_address": "439 Cool Springs Blvd, Franklin, TN 37067",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-10 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM-10 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "2-9 PM",
+    "quote": "Friday (Christmas) 2-9 PM Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "P.F. Chang's 439 Cool Springs Blvd Franklin TN",
+  "note": ""
+ },
+ "Reunion": {
+  "id": "nv-reunion-105",
+  "listing_status": "open",
+  "panel_title": "Reunion",
+  "panel_address": "105 S 11th St, Nashville, TN 37206",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Reunion Nashville TN",
+  "note": "First query showed a Places list (Reunion, Open); panel read from the 'Reunion Nashville TN' query."
+ },
+ "Sedona Taphouse": {
+  "id": "nv-sedona-taphouse-1120",
+  "listing_status": "open",
+  "panel_title": "Sedona Taphouse",
+  "panel_address": "1120 3rd Ave N, Nashville, TN 37208",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "11 AM-6:30 PM",
+    "quote": "Thursday (Christmas Eve) 11 AM-6:30 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Sedona Taphouse 1120 3rd Avenue North Nashville TN",
+  "note": ""
+ },
+ "Sportsman's Grille [5405 Harding Pike]": {
+  "id": "nv-sportsmans-grille-5405",
+  "listing_status": "open",
+  "panel_title": "Sportsman's Grille",
+  "panel_address": "5405 Harding Pike, Nashville, TN 37205",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Sportsman's Grille 5405 Harding Pike Nashville TN",
+  "note": ""
+ },
+ "STK Nashville": {
+  "id": "nv-stk-nashville-700",
+  "listing_status": "open",
+  "panel_title": "STK Steakhouse",
+  "panel_address": "700 12th Ave S, Nashville, TN 37203",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "special_hours",
+    "detail": "10 AM-10 PM",
+    "quote": "Thursday (Christmas Eve) 10 AM-10 PM Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "special_hours",
+    "detail": "10 AM-10 PM",
+    "quote": "Friday (Christmas) 10 AM-10 PM Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "STK Nashville 700 12th Ave S Nashville TN",
+  "note": ""
+ },
+ "The Cheesecake Factory": {
+  "id": "nv-the-cheesecake-factory-1800",
+  "listing_status": "open",
+  "panel_title": "The Cheesecake Factory",
+  "panel_address": "1800 Galleria Blvd #1166, Franklin, TN 37067",
+  "banner": null,
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "The Cheesecake Factory 1800 Galleria Blvd #1166 Franklin TN",
+  "note": "Dec 24 row is regular hours marked 'Hours might differ'."
+ },
+ "WeHo Provisions Co": {
+  "id": "nv-weho-provisions-co-601",
+  "listing_status": "Temporarily closed",
+  "panel_title": "WeHo Provisions Co",
+  "panel_address": "601 Merritt Ave, Nashville, TN 37203",
+  "banner": "Temporarily closed",
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": false,
+  "query": "WeHo Provisions Co 601 Merritt Ave Nashville TN",
+  "note": "Banner expanded: 'WeHo Provisions Co is temporarily closed.' No reopening date or new address seen. Visible results (no dates shown): AI Overview says status is mixed, some social posts mark it temporarily closed while Nashville Guru lists 'Location Permanently Closed'; a result reads 'Wedgewood-Houston's Bodega & Sammie Shop Temporarily Closed'. No hours shown in the panel."
+ },
+ "615chuTNey": {
+  "id": "ik-14555",
+  "listing_status": "Permanently closed",
+  "panel_title": "615chuTNey - A Very Indian Affair",
+  "panel_address": "7075 Hwy 70 S, Nashville, TN 37221",
+  "banner": "Permanently closed",
+  "hours": null,
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": false,
+  "query": "615chuTNey 7075 Highway 70 South Nashville TN",
+  "note": "AI Overview (unverified) says reported closed on Yelp and Uber Eats since September 2026."
+ },
+ "The Cupcake Collection - Hendersonville": {
+  "id": "ik-23041",
+  "listing_status": "open",
+  "panel_title": "The Cupcake Collection",
+  "panel_address": "235 E Main St Ste 110, Hendersonville, TN 37075",
+  "banner": null,
+  "hours": {
+   "MON": "9:30 AM-7 PM",
+   "TUE": "9:30 AM-7 PM",
+   "WED": "9:30 AM-7 PM",
+   "THU": "9:30 AM-7 PM",
+   "FRI": "",
+   "SAT": "Closed",
+   "SUN": "11 AM-4 PM"
+  },
+  "happy_hours": null,
+  "holiday": [
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": true,
+  "query": "The Cupcake Collection - Hendersonville 235 E Main St Ste 110 Hendersonville TN",
+  "note": "No Happy hours sub-hours. FRI normal hours left empty: the only Friday row shown is the Christmas one. Dec 24 row is marked 'Hours might differ'."
+ },
+ "The Cupcake Collection - Nashville": {
+  "id": "ik-23042",
+  "listing_status": "open",
+  "panel_title": "The Cupcake Collection",
+  "panel_address": "1213 6th Ave N, Nashville, TN 37208",
+  "banner": null,
+  "hours": {
+   "MON": "9:30 AM-6 PM",
+   "TUE": "9:30 AM-6 PM",
+   "WED": "9:30 AM-6 PM",
+   "THU": "9:30 AM-6 PM",
+   "FRI": "9:30 AM-6 PM",
+   "SAT": "Closed",
+   "SUN": "11 AM-4 PM"
+  },
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "The Cupcake Collection - Nashville 1213 6th Ave N Nashville TN",
+  "note": "No Happy hours sub-hours. THU and FRI values come from the holiday-week rows marked 'Hours might differ' (same as other weekdays)."
+ },
+ "Ingrassia & Sons Italian Deli": {
+  "id": "ik-23424",
+  "listing_status": "open",
+  "panel_title": "Ingrassia & Sons Italian Deli",
+  "panel_address": "461 Humphreys St, Nashville, TN 37203",
+  "banner": null,
+  "hours": {
+   "MON": "10:30 AM-3 PM",
+   "TUE": "10:30 AM-3 PM",
+   "WED": "10:30 AM-3 PM",
+   "THU": "10:30 AM-3 PM",
+   "FRI": "10:30 AM-8 PM",
+   "SAT": "10:30 AM-8 PM",
+   "SUN": "10:30 AM-3 PM"
+  },
+  "happy_hours": null,
+  "holiday": [],
+  "might_differ": true,
+  "query": "Ingrassia & Sons Italian Deli 461 Humphreys St Nashville TN",
+  "note": "No Happy hours sub-hours. Google's regular-hours summary: 'Sun-Thu: 10:30 AM-3:00 PM, Fri-Sat: 10:30 AM-8:00 PM'."
+ },
+ "Pooky Janes Kitchen & Pub": {
+  "id": null,
+  "listing_status": "open",
+  "panel_title": "Pooky Jane's Kitchen and Pub",
+  "panel_address": "4957 Lebanon Pike, Old Hickory, TN 37138",
+  "banner": null,
+  "hours": {
+   "MON": "Closed",
+   "TUE": "11 AM-10 PM",
+   "WED": "11 AM-10 PM",
+   "THU": "11 AM-10 PM",
+   "FRI": "11 AM-12 AM",
+   "SAT": "11 AM-12 AM",
+   "SUN": "11 AM-9 PM"
+  },
+  "happy_hours": {
+   "MON": "Closed",
+   "TUE": "11 AM-10 PM",
+   "WED": "3-7 PM",
+   "THU": "3-7 PM",
+   "FRI": "3-7 PM",
+   "SAT": "Closed",
+   "SUN": "Closed"
+  },
+  "holiday": [
+   {
+    "date": "2026-12-24",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Thursday (Christmas Eve) Closed Holiday hours"
+   },
+   {
+    "date": "2026-12-25",
+    "what": "closed",
+    "detail": "Closed",
+    "quote": "Friday (Christmas) Closed Holiday hours"
+   }
+  ],
+  "might_differ": false,
+  "query": "Pooky Janes Kitchen & Pub Old Hickory TN",
+  "note": "Own site. Happy hour (pookyjanes.com/specials): 'Happy Hour! $1 off beer, house wine, and well liquors every Wednesday-Friday from 3-7pm!' (listed 03:00 PM - 07:00 PM). Other recurring special: 'Two for one Tuesdays EVERY WEEK on all bar drinks! Valid all day 11am -10pm. (In alignment with TN responsible service guidelines, management reserves the right to limit service. Max 3 rounds per customer.)' The specials page shows only Tue Dec 22 - Fri Dec 25, and lists the happy hour on Dec 24 and 25 although Google marks both days Closed (holiday hours). Address (own site footer): Pooky Jane's Kitchen and Pub, 4957 Lebanon Pike, Old Hickory, TN 37138; phone (615)-891-2029. Own site posts no opening hours: its HOURS block reads only '21 + after 11pm please'. Home page banner: New Year's Eve, 'Free champagne toast at midnight and extended hours (open til 1 am)!', music 7:30-Midnight (not on Google's visible week). Google also lists Kitchen, Lunch and Online service sub-hours (today 11 AM-9 PM, 11 AM-4 PM, 11 AM-9 PM). Google Happy hours THU/FRI rows are marked 'Hours might differ'. THU/FRI normal hours are from Google's regular-hours summary ('Tue-Thu: 11:00 AM-10:00 PM, Fri-Sat: 11:00 AM-12:00 AM')."
+ }
+}

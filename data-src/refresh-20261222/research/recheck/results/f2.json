@@ -1,0 +1,159 @@
+{ "group": "f2", "checked_at": "2026-12-22", "venues": [
+{"id":"nv-maiz-de-la-vida-606","name":"Maíz de la Vida","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/maiz-de-la-vida","quote":"Monday through Friday, 5:00 to 6:00 pm, bar and chef's counter only","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://maizdelavida.com","what":"no happy hour on page"},{"url":"https://maizdelavida.com/our-hours-location","what":"no happy hour on page"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://maizdelavida.com/our-hours-location","new_hours":null,"quote":"Lunch Mon-Sun 11am-3pm; dinner Mon-Sat 5-10pm, Sunday 5-9pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Window settled only by a third-party page (Nashville Guru, last confirmed 11/18/26); the venue site shows no happy hour."},
+{"id":"nv-nelsons-green-brier-distillery-1414","name":"Nelson's Green Brier Distillery","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.greenbrierdistillery.com/restaurant","quote":"Monday through Friday, 3:00 PM to 5:00 PM: $7 Old Fashioned","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"changed","source":"https://www.greenbrierdistillery.com/visit/","new_hours":{"MON":[["11:00","17:00"]],"TUE":[["11:00","17:00"]],"WED":[["11:00","17:00"]],"THU":[["11:00","17:00"]],"FRI":[["11:00","18:00"]],"SAT":[["11:00","18:00"]],"SUN":[["11:00","18:00"]]},"quote":"Distillery Bar: Mon-Thu 11am-5pm | Fri-Sun 11am-6pm"},
+ "watch_answer":null,"closure_sign":{"url":"https://www.greenbrierdistillery.com/restaurant","quote":"Please check back in early 2027","detail":"Restaurant only is closed for the holidays; the Distillery Bar hours are listed separately."},
+ "holiday":[
+  {"date":"2026-12-24","what":"other","detail":"restaurant closed for the holidays (no dates given); bar hours listed separately","url":"https://www.greenbrierdistillery.com/visit/","quote":"Closed for the holidays"},
+  {"date":"2026-12-25","what":"other","detail":"restaurant closed for the holidays (no dates given); bar hours listed separately","url":"https://www.greenbrierdistillery.com/visit/","quote":"Closed for the holidays"},
+  {"date":"2026-12-31","what":"other","detail":"restaurant closed for the holidays (no dates given); bar hours listed separately","url":"https://www.greenbrierdistillery.com/visit/","quote":"Closed for the holidays"},
+  {"date":"2027-01-01","what":"other","detail":"restaurant closed for the holidays (no dates given); bar hours listed separately","url":"https://www.greenbrierdistillery.com/visit/","quote":"Closed for the holidays"}],
+ "notes":"Hours change is Sunday only: the radar's Sunday close 17:00 matches the Tour & Tasting hours, while the window note says hours are the distillery bar's (Sunday to 18:00)."},
+{"id":"ik-19205","name":"NoWhere Special","windows":[
+ {"index":0,"result":"couldnt_load","source_opened":"http://www.nowherespecialnash.com/happy-hour","quote":"Supper Club Happy Hour Menu","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"http://www.nowherespecialnash.com/happy-hour","what":"menu is an image; no text"},{"url":"http://www.nowherespecialnash.com/","what":"no happy hour text"},{"url":"https://nashvilleguru.com/businesses/nowhere-special","what":"no happy hour listed"},{"url":"https://www.visitmusiccity.com/media/press-release/2026/nowhere-special-launches-daily-happy-hour-and-late-night-specials","what":"press release dated 2026-09-08 shows a different, older schedule"}],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Browser agent needed to read the menu image. Third-party-hosted press release (2026-09-08) gives daily 4-7pm plus Thu-Sun 10pm-close late night; not used as current."},
+{"id":"ik-9130","name":"Ocean Prime - Nashville","windows":[
+ {"index":0,"result":"same","source_opened":"https://ocean-prime.com/locations-menus/nashville/","quote":"Monday–Friday, 4–6 PM, in the Lounge; $5 off Lounge Menu and Specialty Cocktails; $12 Selected Wine","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://ocean-prime.com/locations-menus/nashville/","quote":"Lunch Prix Fixe $32 per person; weekday lunch 11:30 AM–4 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://ocean-prime.com/locations-menus/nashville/","new_hours":null,"quote":"Lunch Mon–Fri 11:30–4; dinner Mon–Thu 4–10, Fri & Sat 4–11, Sun 4–9"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[
+  {"date":"2026-12-24","what":"closed","detail":"closed (listed under 2026 holiday hours)","url":"https://ocean-prime.com/locations-menus/nashville/","quote":"December 24 – Closed"},
+  {"date":"2026-12-25","what":"closed","detail":"closed","url":"https://ocean-prime.com/locations-menus/nashville/","quote":"December 25 – Closed"},
+  {"date":"2026-12-31","what":"other","detail":"open 11:30am to late","url":"https://ocean-prime.com/locations-menus/nashville/","quote":"December 31 – Open 11:30 AM – late"},
+  {"date":"2027-01-01","what":"closed","detail":"closed","url":"https://ocean-prime.com/locations-menus/nashville/","quote":"January 1 – Closed"}],
+ "notes":"Page mentions Sat/Sun brunch without times."},
+{"id":"nv-otaku-ramen-1104","name":"Otaku Ramen","windows":[
+ {"index":0,"result":"same","source_opened":"https://otakuramen.com/","quote":"The Gulch, 4–7pm daily: $7 Hot Chicken Bun with a Sapporo draft; $2 off draft cocktails and frozen sake slushies","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://otakuramen.com/","new_hours":null,"quote":"Mon–Fri 11am–3pm and 4pm–9pm; Sat–Sun 11am–9pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-prime-proper-1000","name":"Prime + Proper","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/prime-proper","quote":"every day, Monday through Sunday, starting at 4:00pm and lasting until close","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://primeandproperrestaurants.com/nashville/","what":"no happy hour on page"},{"url":"https://primeandproperrestaurants.com/menu/nashville-menus/","what":"no happy hour on page"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://primeandproperrestaurants.com/nashville/","new_hours":null,"quote":"Bar opens at 4pm daily; Sun–Thu 5–10pm, Fri–Sat 4:30–11pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Window settled only by a third-party page (Nashville Guru, last confirmed 10/27/26)."},
+{"id":"nv-puesto-991","name":"Puesto","windows":[
+ {"index":1,"result":"same","source_opened":"https://www.eatpuesto.com/nashville-menus/","quote":"Late-Night Happy Hour (Wednesday-Monday, 9 PM until late, bar lounge, dine-in only)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-16483","name":"Puttshack - Nashville","windows":[
+ {"index":0,"result":"same","source_opened":"https://puttshack.com/food-and-drink/nashville/","quote":"Happy hour runs Monday through Friday, 3-6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://puttshack.com/promotions/","quote":"Saturdays after 9pm nationwide, and Thursdays through Saturdays after 9pm at select venues","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"changed","source":"https://puttshack.com/locations/nashville/","new_hours":{"MON":[["11:00","23:00"]],"TUE":[["11:00","23:00"]],"WED":[["11:00","23:00"]],"THU":[["11:00","23:00"]],"FRI":[["11:00","01:00"]],"SAT":[["11:00","01:00"]],"SUN":[["11:00","22:00"]]},"quote":"Friday–Saturday 11:00 am – 1:00 am"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[
+  {"date":"2026-12-24","what":"early_close","detail":"10am-5pm","url":"https://puttshack.com/locations/nashville/","quote":"Dec 24 10:00 am – 5:00 pm"},
+  {"date":"2026-12-25","what":"closed","detail":"closed","url":"https://puttshack.com/locations/nashville/","quote":"Dec 25 Closed"},
+  {"date":"2026-12-31","what":"other","detail":"10am-11pm","url":"https://puttshack.com/locations/nashville/","quote":"Dec 31 10:00 am – 11:00 pm"}],
+ "notes":""},
+{"id":"nv-sadies-1200","name":"Sadie's","windows":[
+ {"index":0,"result":"same","source_opened":"http://www.sadiesnashville.com/","quote":"Happy Hour (Monday–Thursday, 4pm–6pm): $10 cocktails, $6 glasses of wine, $4 ciders","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"http://www.sadiesnashville.com/","new_hours":null,"quote":"Mon–Thu 11–2 and 4–9; Fri 11–3 and 4–10; Sat 10–3 and 4–10; Sun 10–3 and 4–9"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-stk-nashville-700","name":"STK Nashville","windows":[
+ {"index":0,"result":"same","source_opened":"https://stksteakhouse.com/venues/nashville/","quote":"Mon–Fri: 2:30 pm to 6:30 pm; $3, $6, and $9 Happy Hour pricing","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://stksteakhouse.com/venues/nashville/","quote":"Sat–Sun: 2:30 pm to 5:30 pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://stksteakhouse.com/venues/nashville/","new_hours":null,"quote":"Mon–Thu 2:30–11pm; Fri 2:30–midnight; Sat 11am–midnight; Sun 11am–11pm"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[
+  {"date":"2026-12-24","what":"other","detail":"10am-10pm; no year stated on page","url":"https://stksteakhouse.com/venues/nashville/","quote":"Christmas Eve: 10am – 10pm"},
+  {"date":"2026-12-25","what":"other","detail":"10am-10pm; no year stated on page","url":"https://stksteakhouse.com/venues/nashville/","quote":"Christmas Day: 10am – 10pm"},
+  {"date":"2026-12-31","what":"other","detail":"11am-1am; no year stated on page","url":"https://stksteakhouse.com/venues/nashville/","quote":"NYE: 11am – 1am"}],
+ "notes":"Clearly missing windows: late-night happy hour. Main page: Mon–Thu and Sun 9–11pm, Fri–Sat 10pm–midnight; happy-hour page says Sun–Thu 10pm–close. The two pages conflict."},
+{"id":"ik-13100","name":"The Detroit Cowboy","windows":[
+ {"index":0,"result":"same","source_opened":"https://thedetroitcowboy.com/events","quote":"Monday through Saturday, 4:00 to 6:00 pm; 50% off liquor, beer, and wine under $25","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://thedetroitcowboy.com/nashville-the-detroit-cowboy-food-menu","what":"Golden Hour menu is a linked PDF; no text"}],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://thedetroitcowboy.com/events","quote":"Sunday is listed as 3:00 to 6:00 pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://thedetroitcowboy.com/","new_hours":null,"quote":"Mon–Thu 3–10; Fri 3–11:30; Sat 4–11:30; Sun 10–9"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[
+  {"date":"2026-12-24","what":"early_close","detail":"3pm-8pm","url":"https://thedetroitcowboy.com/","quote":"Christmas Eve (December 24): 3 PM to 8 PM"},
+  {"date":"2026-12-31","what":"other","detail":"3pm-11pm","url":"https://thedetroitcowboy.com/","quote":"New Year's Eve (December 31): 3 PM to 11 PM"}],
+ "notes":"Food item names were not re-seen (PDF only; events page says appetizer specials); no food prices are claimed. Events page calendar shows Sunday 4–6pm, against its own 3–6pm text. Clearly missing windows: Late Night Fri–Sat 9–11:30pm (half-off Golden Hour drinks) and Monday Industry Night 9–11:30pm ($8 cocktails)."},
+{"id":"nv-the-finch-111","name":"The Finch","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.thefinchnashville.com/menus/","quote":"Happy hour: Monday to Friday, 3 p.m. to 6 p.m.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.thefinchnashville.com/location/the-finch-nashville/","new_hours":null,"quote":"Mon–Thu 11–10; Fri 11–11; Sat 10–11; Sun 10–10"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[
+  {"date":"2026-12-24","what":"early_close","detail":"11am-8pm; no year stated","url":"https://www.thefinchnashville.com/location/the-finch-nashville/","quote":"Christmas Eve: 11 am–8 pm"},
+  {"date":"2026-12-25","what":"closed","detail":"closed; no year stated","url":"https://www.thefinchnashville.com/location/the-finch-nashville/","quote":"Christmas: Closed"},
+  {"date":"2026-12-31","what":"other","detail":"11am-11pm; no year stated","url":"https://www.thefinchnashville.com/location/the-finch-nashville/","quote":"New Year's Eve: 11 am–11 pm"},
+  {"date":"2027-01-01","what":"other","detail":"brunch 10am-3pm, dinner 3pm-10pm; no year stated","url":"https://www.thefinchnashville.com/location/the-finch-nashville/","quote":"New Year's Day: Brunch 10 am–3 pm, dinner 3 pm–10 pm"}],
+ "notes":""},
+{"id":"nv-the-gumbo-bros-505","name":"The Gumbo Bros","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.thegumbobros.com/menu-2-1-1","quote":"Monday through Friday, 3–6 PM, plus all day Tuesday","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://www.thegumbobros.com/menu-2-1-1","quote":"Tuesday (Fat Tuesday): All-day happy hour","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.thegumbobros.com/menu/","new_hours":null,"quote":"Sunday through Thursday 11 AM to 9 PM; Friday and Saturday 11 AM to 10 PM"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Page's Tuesday all-day happy hour also covers the $5 and $10 bites; the radar's Tuesday window lists drinks only."},
+{"id":"nv-the-iberian-pig-607","name":"The Iberian Pig","windows":[
+ {"index":0,"result":"changed","source_opened":"https://www.iberianpig.com/nashville","quote":"$5 sangria, red and white wine","new":{"days":["MON","TUE","WED","THU","FRI","SAT","SUN"],"start":"16:00","end":"18:00","area":null,"kind":"happy_hour","deals":[{"type":"food","desc":"Jamón Happy Hour charcuterie and tapas specials","price":null},{"type":"drink","desc":"$5 sangria","price":"$5"},{"type":"drink","desc":"$5 red and white wine","price":"$5"}]},"what_changed":"red and white wine specials now priced at $5","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.iberianpig.com/nashville","new_hours":null,"quote":"Mon–Thu 4–10; Fri–Sat 4–11; Sun 4–9"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-the-slider-house-1907","name":"The Slider House","windows":[
+ {"index":0,"result":"same","source_opened":"https://sliderhousensh.com","quote":"daily, 11am–7pm: $1 off well drinks, Painkillers, Blood Orange Mimosas, wine by the glass","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://sliderhousensh.com","quote":"Mon–Fri, 2pm–6pm: 30% off appetizers","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://sliderhousensh.com","quote":"Mon–Fri, 11am–2pm: 1 slider and side $10.99, 2 sliders and side $15.99","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://sliderhousensh.com","new_hours":null,"quote":"Open daily, 11am–10pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-thistle-and-rye-1620","name":"Thistle & Rye","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/thistle-rye","quote":"Monday through Saturday, 4:00 to 6:00 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.thistleandrye.com/","what":"shows daily 4-6pm, no deals"}],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://www.thistleandrye.com/","quote":"Happy hour: Daily, 4:00 pm to 6:00 pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.thistleandrye.com/","new_hours":null,"quote":"Sunday through Thursday 4–10; Friday and Saturday 4–11"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Window 0 deals and prices settled only by a third-party page (Nashville Guru, confirmed 10/26/26); venue site confirms the times."},
+{"id":"nv-twenty-first-1602","name":"Twenty First","windows":[
+ {"index":0,"result":"same","source_opened":"https://twentyfirstnashville.com/happy-hours","quote":"Tuesday through Friday, 3 to 5 PM, on the patio or bar top","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://twentyfirstnashville.com/happy-hours","quote":"Bar top only, starting at 7 PM and running until close, including weekends","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-4949","name":"Two Hands - Nashville","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.twohandshospitality.com/location/two-hands-nashville/","quote":"every day from 4 to 6 p.m.: $10 Snacky Smash Burger, $10 Signature Cocktails, $5 select beer","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://www.twohandshospitality.com/location/two-hands-nashville/","quote":"Mimosa carafe: $39","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.twohandshospitality.com/location/two-hands-nashville/","new_hours":null,"quote":"Sunday through Thursday 8–9; Friday and Saturday 8–10"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-13144","name":"V Modern Italian - Nashville","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/v-modern-italian","quote":"happy hour from 4:00pm to 6:00pm: Monday, Tuesday, Wednesday, Sunday; $10 V Cocktails, $20 and $26 boards","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://v.restaurant/nashville","what":"timed out"},{"url":"https://v.restaurant/nashville/","what":"loads; no aperitivo hour text in fetched page"},{"url":"https://v.restaurant/nashville/menu/","what":"no aperitivo hour times or prices"}],"gone_evidence":null}],
+ "hours":{"result":"changed","source":"https://v.restaurant/nashville/","new_hours":{"MON":[["16:00","21:00"]],"TUE":[["16:00","21:00"]],"WED":[["16:00","21:00"]],"THU":[["16:00","22:00"]],"FRI":[["16:00","23:00"]],"SAT":[["15:00","23:00"]],"SUN":[["15:00","21:00"]]},"quote":"4:00 PM - 9:00 PM MONDAY – WEDNESDAY; 4:00 PM - 10:00 PM THURSDAY; 3:00 PM - 9:00 PM SUNDAY"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Window settled only by a third-party page (Nashville Guru, confirmed 10/27/26). The venue page no longer showed its 'Sunday through Wednesday 4-6 PM' line in fetched text; worth a browser look."},
+{"id":"ik-11236","name":"Verna Café & Bar","windows":[
+ {"index":0,"result":"changed","source_opened":"https://www.vernanashville.com/menus","quote":"Happy Hour: Thursday through Monday, 3pm-6pm","new":{"days":["MON","THU","FRI","SAT","SUN"],"start":"15:00","end":"18:00","area":"cafe","kind":"happy_hour","deals":[{"type":"drink","desc":"Tiny Tini (classic, dirty or espresso)","price":"$5"},{"type":"drink","desc":"Spritz, Negroni Frappé, Togarashi Paloma, Red-Eye Old Fashioned, Dirty Martini Highball","price":"$8"},{"type":"drink","desc":"N/A cocktails (dirty martini, frappé or spritz)","price":"$7"},{"type":"drink","desc":"Lager","price":"$3"},{"type":"drink","desc":"Wine","price":"$10"},{"type":"food","desc":"French fries","price":"$3"},{"type":"food","desc":"Warm olives","price":"$5"},{"type":"food","desc":"Karaage (fried chicken or tofu)","price":"$8"},{"type":"food","desc":"Happy Meal (burger and fries)","price":"$8"},{"type":"food","desc":"Snack Pack (tiny tini and fries)","price":"$8"}]},"what_changed":"wine $7 → $10; Montucky $3 now 'Lager' $3; new $8 cocktail list; added $7 N/A, $3 fries, $5 olives, $8 karaage, Happy Meal, Snack Pack","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"gone","source_opened":"https://www.vernanashville.com/","quote":"Happy Hour Thursday to Monday 3pm-6pm; Evening Hours Thursday to Monday 5pm-12am","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.vernanashville.com/evening-menu","what":"404 (twice), though the homepage links it"},{"url":"https://www.vernanashville.com/","what":"no 5-7pm happy hour"},{"url":"https://www.vernanashville.com/menus","what":"only the 3-6pm happy hour"},{"url":"https://www.vernanashville.com/s/BackbarSummer.pdf","what":"404"},{"url":"https://www.vernanashville.com/backbar","what":"404"},{"url":"web search","what":"no source for 5-7pm"}],"gone_evidence":"Homepage hours block, which previously listed a Backbar 5-7pm happy hour, now lists only the 3-6pm one; evening menu page is 404."}],
+ "hours":{"result":"same","source":"https://www.vernanashville.com/","new_hours":null,"quote":"Mon–Fri 7am–3pm, Sat–Sun 8am–3pm; evenings Thursday to Monday 5pm-12am"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Nashville Guru (confirmed 10/28/26) still shows the old 3-6pm deals, daily; the venue's own menus page was used. The homepage links /evening-menu, so a browser check of window 1 is worthwhile."},
+{"id":"nv-zaytinya-nashville-300","name":"Zaytinya Nashville","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/zaytinya-nashville","quote":"Monday through Sunday, 3:00pm to 6:00pm; $10-$13 cocktails, $8 wines, $5 beers","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"http://www.zaytinya.com/location/nashville/","what":"no happy hour details"},{"url":"https://www.zaytinya.com/nashville/","what":"no happy hour details"},{"url":"https://www.zaytinya.com/news-item/mezze-ora/","what":"names Nashville, no days or times"}],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Window settled only by a third-party page (Nashville Guru, confirmed 10/27/26)."},
+{"id":"ik-16087","name":"Acme Feed & Seed","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.acmefeedandseed.com/floor-2-happy-hour","quote":"Happy Hour (Monday–Thursday, 4:30–6:30 PM, first and second floors)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://www.acmefeedandseed.com/floor-2-happy-hour","quote":"All-Day Specials (every day, \"Happy Days\"): Busch Light $3","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-2562","name":"Bakersfield - Nashville","windows":[
+ {"index":1,"result":"same","source_opened":"https://www.bakersfieldtacos.com/menu","quote":"Monday through Friday, 4pm to 6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-black-rabbit-218","name":"Black Rabbit","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/black-rabbit","quote":"Monday through Friday: 4:00pm to 6:00pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.blackrabbittn.com/","what":"no happy hour on page"}],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://nashvilleguru.com/businesses/black-rabbit","quote":"Saturday: 10:00am to 6:00pm. Food specials run only from 4:00pm to 6:00pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.blackrabbittn.com/","what":"no happy hour on page"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.blackrabbittn.com/","new_hours":null,"quote":"Mon–Thu 4–10; Fri 4pm–12am; Sat 10am–12am; Sunday closed"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Both windows settled only by a third-party page (Nashville Guru, confirmed 10/19/26). The venue homepage links a Holiday Hours PDF that was not read."},
+{"id":"ik-8588","name":"Blue Sushi - 5th & Broadway","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/blue-sushi-sake-grill","quote":"Monday through Saturday: 11:00am to 6:30pm; House wines: $7","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://nashvilleguru.com/businesses/blue-sushi-sake-grill","quote":"Sunday: Happy hour all day, but only food deals are listed","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://bluesushisakegrill.com/locations-home/nashville-fifth-and-broadway","new_hours":null,"quote":"Monday–Saturday: 11am–10pm; Sunday: 12pm–9pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Days and times confirmed on the venue page; deals and prices for both windows settled only by a third-party page (Nashville Guru, confirmed 10/27/26)."},
+{"id":"nv-boqueria-fifth-broadway-5005","name":"Boqueria Fifth + Broadway","windows":[
+ {"index":0,"result":"same","source_opened":"https://boqueriarestaurant.com/tapas-bar-nashville-fifth-and-broadway/","quote":"Happy Hour: Mon–Fri 3–6 PM · Sat–Sun 4–6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://boqueriarestaurant.com/tapas-bar-nashville-fifth-and-broadway/","quote":"Happy Hour: Mon–Fri 3–6 PM · Sat–Sun 4–6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://boqueriarestaurant.com/tapas-bar-nashville-fifth-and-broadway/","new_hours":null,"quote":"Monday through Thursday and Sunday, 11 AM to 10 PM. Friday and Saturday, 11 AM to 11 PM"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":"The page conflicts with itself on Friday: its hours section says 'Mon – Thu 3 – 6 PM · Fri – Sun 4 – 6 PM'; the menu section matches the radar."},
+{"id":"ik-3389","name":"City Winery - Nashville","windows":[
+ {"index":0,"result":"couldnt_load","source_opened":"https://citywinery.com/pages/nashville-restaurant-and-winery","quote":"Monday through Friday, 4-6 PM. $10 Harvest cocktails, select wine pours, and half-priced wings","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://citywinery.com/pages/nashville-restaurant-and-winery","what":"days, times, $10 and wings confirmed; no half-price tap wine line"},{"url":"https://citywinery.com/nashville/restaurant-and-winery","what":"no happy hour text"},{"url":"https://citywinery.com/nashville/wine-series/nsh-happy-hour","what":"no happy hour text in fetched page"},{"url":"https://citywinery.com/pages/locations/nashville","what":"no happy hour text"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://citywinery.com/pages/nashville-restaurant-and-winery","new_hours":null,"quote":"Monday through Friday 4pm-10pm; Saturday and Sunday 10am-10pm"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[{"date":"2027-01-01","what":"other","detail":"brunch offered New Year's Day","url":"https://citywinery.com/pages/nashville-restaurant-and-winery","quote":"Brunch is also offered on New Year's Day, Friday, January 1"}],
+ "notes":"Only the half-price tap wine deal is unconfirmed: a search snippet of citywinery.com pages still shows 50% off wine on tap Mon-Fri 4-6, but no fetched page did. Needs a browser check."}
+]}

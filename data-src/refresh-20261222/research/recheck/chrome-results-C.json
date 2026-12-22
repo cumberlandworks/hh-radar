@@ -1,0 +1,903 @@
+{
+ "ik-14147": {
+  "name": "Bar Mar - Nashville",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://www.thebazaar.com/location/bar-mar-nashville/",
+    "quote": "Coastal Hour ... Fried Shrimp $12.00 ... Estrella Damm Lager $5.00 (bottle)",
+    "new": {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "SUN"
+     ],
+     "start": "17:00",
+     "end": "19:00",
+     "area": "bar, lounge or patio",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Coastal Hour cocktails (Peach Sangria, La Barceloneta, Feria de Sevilla)",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass (sparkling, rose, white, or red)",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "Estrella Damm Lager (bottle)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Gurutzeta Sagardoa Basque Cider (served tableside)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Fried Shrimp, tempura, tartar sauce",
+       "price": "$12"
+      },
+      {
+       "type": "food",
+       "desc": "Patatas Bravas, Spanish fried potato, spicy brava sauce, alioli, pimenton",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Smashed Txule-burger, dry-aged patties, American cheese, piparra peppers, brioche bun",
+       "price": "$18"
+      },
+      {
+       "type": "food",
+       "desc": "Ora King Salmon Causa, potato causa, jicama, yuzu-mayo",
+       "price": "$15"
+      },
+      {
+       "type": "food",
+       "desc": "Snapper Classic Ceviche, leche de tigre, sweet potato, red onion, corn nuts, cilantro",
+       "price": "$16"
+      },
+      {
+       "type": "food",
+       "desc": "Fried Snapper in Adobo, marinated European sea bass, tartare sauce, lemon",
+       "price": "$17"
+      }
+     ]
+    },
+    "what_changed": "Days, times and all items/prices match. Only the area differs: the W Nashville (Marriott) event page says bar, lounge, or patio, not bar only.",
+    "venue_source": "https://www.eventbrite.com/e/coastal-hour-at-bar-mar-tickets-1997978968880",
+    "tried": [
+     {
+      "url": "https://www.thebazaar.com/location/bar-mar-nashville/",
+      "what": "Coastal Hour tab: every item and price matches; no days/times/area on this page"
+     },
+     {
+      "url": "https://www.eventbrite.com/e/coastal-hour-at-bar-mar-tickets-1997978968880",
+      "what": "José Andrés Group at W Nashville listing: 'Sunday–Thursday | 5–7PM'; no area stated"
+     },
+     {
+      "url": "https://event.marriott.com/bnawn-w-nashville/events/nashville/coastal-hour-at-bar-mar",
+      "what": "'bar, lounge, or patio', Sun-Thu 5-7; event dated Jul 8 - Sep 27, 2026"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": "Days/times are from the operator's Eventbrite listing, not thebazaar.com. The area change rests only on the Marriott W Nashville event page, whose date range ended Sep 27, 2026 (Nashville Guru snippet agrees: bar/lounge/patio). Treat the area change as lower confidence."
+ },
+ "nv-commons-club-1": {
+  "name": "Commons Club",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://virginhotels.com/media/v0hbew4l/new-cc-happy-hour-august-26.pdf",
+    "quote": "Happy Hour | Daily | 3pm - 6pm ... OYSTERS | 2 EA ... DRAFT BEER | 5 ... HOUSE WINE | 8",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://virginhotels.com/media/v0hbew4l/new-cc-happy-hour-august-26.pdf",
+    "tried": [
+     {
+      "url": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+      "what": "'Happy Hour Daily | 3pm - 6pm'"
+     },
+     {
+      "url": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+      "what": "$2 oysters, $8 wine, $5 drafts, $10 cocktails"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": "Virgin's pages load in Chrome. Holiday hours posted on https://virginhotels.com/nashville/eat-drink/commons-club/: Christmas Eve 7am-10pm; Christmas Day 7am-11am; New Year's Eve 7am-3pm (ticketed Midnight Masquerade at 9pm); New Year's Day 7am-3pm."
+ },
+ "ik-12245": {
+  "name": "Live Oak",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://liveoaknashville.com/menu",
+    "quote": "Happy Hour MONDAY- FRIDAY UNTIL 6PM ... $6 Tito's Vodka ... $5 32oz Draft Beer",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://liveoaknashville.com/menu",
+    "tried": [
+     {
+      "url": "https://liveoaknashville.com/menu",
+      "what": "loads now; Drink Menu image has the Happy Hour block"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "Closed",
+   "TUE": "Closed",
+   "WED": "11AM-12AM",
+   "THU": "11AM-12AM",
+   "FRI": "11AM-1AM",
+   "SAT": "11AM-1AM",
+   "SUN": "11AM-12AM"
+  },
+  "no_hh": null,
+  "answer": null,
+  "notes": "Flyer says Monday-Friday until 6PM; the site footer shows Mon-Tue closed, so Wed-Fri 11:00-18:00 stands. Footer: opens 10AM Sat/Sun during college and NFL regular season. Instagram not needed. Drink menu also lists weekly deals outside this window (Wed 6-close $1.25 wings; Thu 6-close $1 off snack wraps; Fri-Sun 12-4 endless mimosas)."
+ },
+ "ik-18919": {
+  "name": "The Herban Perk & Pantry",
+  "windows": [
+   {
+    "index": 0,
+    "result": "couldnt_load",
+    "source_opened": "https://www.facebook.com/theherbanunderground",
+    "quote": "I swear we have the best coffee, come try for yourself",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://www.facebook.com/theherbanunderground",
+      "what": "logged-out view shows a few posts (Jan-Jul 2026); none mentions a Friday 15% off"
+     },
+     {
+      "url": "https://www.instagram.com/the.herban.underground/",
+      "what": "'Restricted profile' login wall"
+     },
+     {
+      "url": "https://www.instagram.com/theherbanunderground/",
+      "what": "the handle linked from Facebook: 'Profile isn't available'"
+     }
+    ]
+   }
+  ],
+  "listing_status": "open",
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": "Google panel on https://www.google.com/search?q=The+Herban+Perk+%26+Pantry+512+Rep.+John+Lewis+Way+South+Nashville shows Open, closes 6:30 PM, no closure banner. Friday 15% off could not be confirmed or ruled out."
+ },
+ "ik-12498": {
+  "name": "Dog Haus - East Nashville (Biergarten)",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+    "quote": "$2 OFF Draft Beer & Wine ... $3 OFF Wings ... Monday - Saturday: 3PM - 7PM Sunday: 12PM - 7PM",
+    "new": {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$1 off any 3-pack of sliders",
+       "price": "$1 off"
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off draft beer and wine",
+       "price": "$2 off"
+      },
+      {
+       "type": "food",
+       "desc": "$2 off shareables",
+       "price": "$2 off"
+      },
+      {
+       "type": "drink",
+       "desc": "$3 off Haus cocktails",
+       "price": "$3 off"
+      },
+      {
+       "type": "food",
+       "desc": "$3 off wings",
+       "price": "$3 off"
+      }
+     ]
+    },
+    "what_changed": "Days and times match; deals are now dollar-off ($1/$2/$3), not 50% off. Page states no area.",
+    "venue_source": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+    "tried": []
+   },
+   {
+    "index": 1,
+    "result": "changed",
+    "source_opened": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+    "quote": "$2 OFF Draft Beer & Wine ... $3 OFF Wings ... Monday - Saturday: 3PM - 7PM Sunday: 12PM - 7PM",
+    "new": {
+     "days": [
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "19:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$1 off any 3-pack of sliders",
+       "price": "$1 off"
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off draft beer and wine",
+       "price": "$2 off"
+      },
+      {
+       "type": "food",
+       "desc": "$2 off shareables",
+       "price": "$2 off"
+      },
+      {
+       "type": "drink",
+       "desc": "$3 off Haus cocktails",
+       "price": "$3 off"
+      },
+      {
+       "type": "food",
+       "desc": "$3 off wings",
+       "price": "$3 off"
+      }
+     ]
+    },
+    "what_changed": "Days and times match; deals are now dollar-off ($1/$2/$3), not 50% off. Page states no area.",
+    "venue_source": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+    "tried": []
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "The official location page shows dollar-off deals for both windows: $1 off 3-pack sliders, $2 off draft beer & wine and shareables, $3 off Haus cocktails and wings. No 50% off anywhere on it.",
+  "notes": "Posted hours table on https://locations.doghaus.com/locations/tn/nashville/908-main-st (not labeled as holiday hours; viewed Tue Dec 22): Thursday 11:00 AM - 4:00 PM; Friday Closed. These appear to reflect Dec 24-25; do not treat as normal weekly hours."
+ },
+ "nv-hearts-2701": {
+  "name": "Hearts",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://heartsnashville.com/menu",
+    "quote": "Happy Hour $10 spritz or glass of wine ... $4 chicken salt fries ... DAILY 2PM - CLOSE",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://heartsnashville.com/menu",
+    "tried": [
+     {
+      "url": "https://heartsnashville.com/menu",
+      "what": "happy hour flyer image (shown in the page popup) read by screenshot"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": ""
+ },
+ "nv-postino-12-south-2317": {
+  "name": "Postino 12 South",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://nashvilleguru.com/businesses/postino-winecafe",
+    "quote": "Happy hour until 5:00pm includes $6 select glasses of wine and $6 pitchers of beer.",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://www.postino.com/locations/postino-12-south",
+      "what": "'Happy hour until 5pm'; $6 wine and beer pitchers appear only in the brunch blurb; no Board + Bottle"
+     },
+     {
+      "url": "https://www.postino.com/",
+      "what": "no happy hour or Board + Bottle text"
+     },
+     {
+      "url": "https://assets.ctfassets.net/wguhd2dxl74h/27uuWo6swM8eyWVZAodV76/119e4fa9e7781bb01832fecd75df8e54/P10_TN_Bev_11.19.26.pdf",
+      "what": "12 South beverage menu 11.19.26: regular prices only (pitcher $12)"
+     },
+     {
+      "url": "https://assets.ctfassets.net/wguhd2dxl74h/29K7LOpwZ7cZhsJr5LDGu3/ff45f2fc3829a617cf18b62464b6029d/P10_TN_Culinary_11.19.26.pdf",
+      "what": "food menu: no Board + Bottle seen on the parts viewed"
+     }
+    ]
+   },
+   {
+    "index": 1,
+    "result": "same",
+    "source_opened": "https://nashvilleguru.com/businesses/postino-winecafe",
+    "quote": "Monday specials after 8:00pm include a $25 \"Board & Bottle\"",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://www.postino.com/locations/postino-12-south",
+      "what": "'Happy hour until 5pm'; $6 wine and beer pitchers appear only in the brunch blurb; no Board + Bottle"
+     },
+     {
+      "url": "https://www.postino.com/",
+      "what": "no happy hour or Board + Bottle text"
+     },
+     {
+      "url": "https://assets.ctfassets.net/wguhd2dxl74h/27uuWo6swM8eyWVZAodV76/119e4fa9e7781bb01832fecd75df8e54/P10_TN_Bev_11.19.26.pdf",
+      "what": "12 South beverage menu 11.19.26: regular prices only (pitcher $12)"
+     },
+     {
+      "url": "https://assets.ctfassets.net/wguhd2dxl74h/29K7LOpwZ7cZhsJr5LDGu3/ff45f2fc3829a617cf18b62464b6029d/P10_TN_Culinary_11.19.26.pdf",
+      "what": "food menu: no Board + Bottle seen on the parts viewed"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": "THIRD-PARTY: the $6 happy hour pricing (as a happy hour deal) and the whole $25 Mon/Tue after-8pm Board + Bottle are settled by Nashville Guru (happy hours last confirmed 10/27/26); the official page only shows 'Happy hour until 5pm' and $6 wine/pitchers under brunch. Postino's socials were not checked."
+ },
+ "nv-maggies-place-905": {
+  "name": "Maggie's Place",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.maggiesplacenashville.com/specials",
+    "quote": "HAPPY HOUR MON, WED-FRI 3-7PM ... $2 OFF ALL DRAFTS ... 5 FOR $8 MINI TACOS",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://www.maggiesplacenashville.com/specials",
+    "tried": [
+     {
+      "url": "https://www.maggiesplacenashville.com/specials",
+      "what": "flyer image read by screenshot; all deals and prices match"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": ""
+ },
+ "ik-5323": {
+  "name": "Nicky's Coal Fired Pizza",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://www.instagram.com/stories/highlights/17933110116070597/",
+    "quote": "$5 & $10 HAPPY HOUR MONDAY-FRIDAY 5:00-6:00",
+    "new": {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "17:00",
+     "end": "18:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$5: marinated olives, garlic bread, focaccia meatball slider",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "$5: Italian spritz (your pick), Chicago handshake",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "$10: antipasto, margherita or pepperoni pizza",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "$10: Negroni, martini (vodka or gin), frozen espresso martini",
+       "price": "$10"
+      }
+     ]
+    },
+    "what_changed": "Posted as Monday-Friday, not daily; itemised $5 and $10 lists. Highlight is about 32 weeks old; the venue says happy hour is paused for December and resumes in January.",
+    "venue_source": "https://www.instagram.com/stories/highlights/17933110116070597/",
+    "tried": [
+     {
+      "url": "https://nickysnashville.com",
+      "what": "mentions a happy hour; no days or times"
+     }
+    ]
+   },
+   {
+    "index": 3,
+    "result": "same",
+    "source_opened": "https://www.instagram.com/stories/highlights/18082124179925928/",
+    "quote": "THURSDAY Date Night! Join us for a $30pp pre-fixe dinner for two!",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://www.instagram.com/stories/highlights/18082124179925928/",
+    "tried": [
+     {
+      "url": "https://nickysnashville.com",
+      "what": "no date night"
+     },
+     {
+      "url": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+      "what": "no date night text seen"
+     },
+     {
+      "url": "https://www.opentable.com/r/nickys-coal-fired-nashville",
+      "what": "diner review (dined Sep 10, 2026): 'Thursday night date night deal... $30 a person'"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Window 0: yes, the venue posts days and times (Instagram 'Happy Hour' highlight: Mon-Fri 5-6). Window 3: not gone; the venue's December post says date night resumes in January.",
+  "notes": "Both windows are PAUSED now: post on https://www.instagram.com/nickysnashville/ says 'NO SPECIALS DURING ST. NICKYS SEASON. Happy hour, $10 tuesday, family night and date night will resume in January!'. Date night highlight is about 50 weeks old and states no time: 17:00-close was not seen on a venue page (a third-party search snippet, Nashville Go, gives 5:00-8:30pm). Holiday hours post on https://www.instagram.com/nickysnashville/ (Dec 21-27): Mon-Wed open 3:00; Thu Dec 24 and Fri Dec 25 closed; Sat and Sun open 3:00 (Sun last day of St. Nicky's). Not normal weekly hours. OpenTable banner: walk-in only for the holiday season; reservations resume December 26."
+ },
+ "nv-the-cheesecake-factory-1800": {
+  "name": "The Cheesecake Factory",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://menu.thecheesecakefactory.com/tn/franklin-182/happy-hour/",
+    "quote": "Monday – Friday 4:00 p.m. – 6:00 p.m. in Our Bar",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://menu.thecheesecakefactory.com/tn/franklin-182/happy-hour/",
+    "tried": [
+     {
+      "url": "https://menu.thecheesecakefactory.com/tn/franklin-182/happy-hour/",
+      "what": "renders in Chrome: appetizers $10.95, small plates $9.95, cocktails/well/wine $8.50, draft $4.95, bottled $3.95"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": ""
+ },
+ "ik-11236": {
+  "name": "Verna Café & Bar",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://www.vernanashville.com/menu",
+    "quote": "HAPPY HOUR (3-6pm) ... Tiny Tini $5 ... Lager $3 ... Wine $10 ... French Fries $3",
+    "new": {
+     "days": [
+      "MON",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "cafe",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Tiny Tini (classic, dirty, or espresso)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Spritz, Negroni Frappé, Togarashi Paloma, Red-Eye Old Fashioned, Dirty Martini Highball",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "N/A cocktails: dirty martini, frappé, or spritz",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Lager",
+       "price": "$3"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "French fries",
+       "price": "$3"
+      },
+      {
+       "type": "food",
+       "desc": "Warm olives",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Happy Meal (burger & fries); karaage chicken or tofu; snack pack (tiny tini & fries)",
+       "price": "$8"
+      }
+     ]
+    },
+    "what_changed": "Wine is $10 (radar $7); beer is listed as 'Lager $3' (no Montucky name); adds N/A cocktails $7, fries $3, olives $5 and named $8 items.",
+    "venue_source": "https://www.vernanashville.com/menu",
+    "tried": [
+     {
+      "url": "https://www.vernanashville.com/menu",
+      "what": "HAPPY HOUR tab read"
+     },
+     {
+      "url": "https://www.vernanashville.com/",
+      "what": "'Happy Hour Thursday to Monday 3pm-6pm'"
+     }
+    ]
+   },
+   {
+    "index": 1,
+    "result": "gone",
+    "source_opened": "https://www.vernanashville.com/",
+    "quote": "Happy Hour Thursday to Monday 3pm-6pm ... Evening Hours Thursday to Monday 5pm-12am",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://www.vernanashville.com/",
+      "what": "no 5-7pm happy hour; 'The Backbar' link points to /s/BackbarSummer.pdf"
+     },
+     {
+      "url": "https://www.vernanashville.com/s/BackbarSummer.pdf",
+      "what": "page not found"
+     },
+     {
+      "url": "https://www.vernanashville.com/menu",
+      "what": "only the 3-6pm happy hour; Evening Cocktails are $12-13"
+     },
+     {
+      "url": "https://www.instagram.com/verna_nashville/",
+      "what": "happy hour graphic: THURSDAY-MONDAY 3PM-6PM; no Backbar happy hour seen in recent posts"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Window 1: the Backbar 5-7pm happy hour is not on the home page, menus page or Instagram.",
+  "notes": "Area 'cafe' is kept from the radar (the site lists this happy hour under 'Verna Café'). Holiday hours graphic on https://www.instagram.com/verna_nashville/: Christmas Eve 7am-3pm; Christmas Day closed; New Year's Eve 7am-5pm; New Year's Day 9am-12am. Not normal weekly hours."
+ },
+ "ik-19205": {
+  "name": "NoWhere Special",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://www.nowherespecialnash.com/happy-hour",
+    "quote": "Friday Happy Hour EVERY FRIDAY | 5PM - 9PM ... 2-4-1 DON JULIO REPOSADO",
+    "new": null,
+    "what_changed": null,
+    "venue_source": "https://www.nowherespecialnash.com/happy-hour",
+    "tried": [
+     {
+      "url": "https://www.nowherespecialnash.com/happy-hour",
+      "what": "flyer image read by screenshot; all items and prices match, incl. 1/2 off premium shishas"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": null,
+  "notes": ""
+ },
+ "ik-3389": {
+  "name": "City Winery - Nashville",
+  "windows": [
+   {
+    "index": 0,
+    "result": "changed",
+    "source_opened": "https://citywinery.com/pages/nashville-restaurant-and-winery",
+    "quote": "$10 Harvest cocktails and select wine pours, and food specials like half priced wings.",
+    "new": {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "whole restaurant",
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$10 Harvest cocktails and select wine pours",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Half priced wings",
+       "price": "half price"
+      }
+     ]
+    },
+    "what_changed": "No venue page seen posts half-price tap wine; days, times, $10 and wings match.",
+    "venue_source": "https://citywinery.com/pages/nashville-restaurant-and-winery",
+    "tried": [
+     {
+      "url": "https://citywinery.com/pages/nashville-restaurant-and-winery",
+      "what": "Happy Hour Mondays - Fridays 4-6 PM; no tap wine line"
+     },
+     {
+      "url": "https://citywinery.com/nashville/wine-series/nsh-happy-hour",
+      "what": "redirects to the events page"
+     },
+     {
+      "url": "https://citywinery.com/pages/barrel-room-dinner-menu-nashville",
+      "what": "no happy hour or half-price tap wine in the text read (first 5,700 of 13,900 characters)"
+     },
+     {
+      "url": "https://nashvilleguru.com/businesses/city-winery",
+      "what": "no happy hour listed"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Half-price tap wine is not posted on the venue pages read.",
+  "notes": "Lower confidence: the page says 'food specials like half priced wings', so its list may not be complete, and a Google AI summary (third party) still reports half-price tap wine. Area is kept from the radar; the page states none. Instagram profile loaded but no posts were read for this."
+ },
+ "ik-13144": {
+  "name": "V Modern Italian - Nashville",
+  "windows": [
+   {
+    "index": 0,
+    "result": "same",
+    "source_opened": "https://nashvilleguru.com/businesses/v-modern-italian",
+    "quote": "Happy hour from 4:00pm to 6:00pm includes $10 V Cocktails, $20 small aperitivo boards, and $26 large aperitivo boards.",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://v.restaurant/nashville/",
+      "what": "loads; no aperitivo hour times in the text"
+     },
+     {
+      "url": "https://v.restaurant/nashville/menu/",
+      "what": "Fall 2026 menu; no aperitivo hour or prices"
+     },
+     {
+      "url": "https://www.instagram.com/v_modernitalian_usa/",
+      "what": "profile shows an 'Aperitivo Hour now in Tampa' reel; no Nashville one seen"
+     },
+     {
+      "url": "https://www.instagram.com/p/Dc8x5M7g67f/",
+      "what": "login wall (age-restricted)"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": {
+   "MON": "4:00 PM - 9:00 PM",
+   "TUE": "4:00 PM - 9:00 PM",
+   "WED": "4:00 PM - 9:00 PM",
+   "THU": "4:00 PM - 10:00 PM",
+   "FRI": "4:00 PM - 11:00 PM",
+   "SAT": "3:00 PM - 11:00 PM",
+   "SUN": "3:00 PM - 9:00 PM"
+  },
+  "no_hh": null,
+  "answer": "The venue website posts no aperitivo hour. A Google snippet of the venue's Sep 6, 2026 Instagram post reads 'Aperitivo hour, the V way. Join us Sunday through Wednesday', but the post itself was behind a login wall.",
+  "notes": "THIRD-PARTY: every time and price (4-6pm, $10, $20, $26, Monday $10 well martinis, Tuesday $45 dinner) is settled only by Nashville Guru (last confirmed 10/27/26). Hours are from https://v.restaurant/nashville/."
+ },
+ "ik-13100": {
+  "name": "The Detroit Cowboy",
+  "windows": [],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Both are posted on https://thedetroitcowboy.com/events. (1) Late Night: Fridays and Saturdays, 9-11:30pm; 'Specially priced Detroit-inspired favorites, half-off Golden Hour drinks, and live music'; no food prices listed. Quote: 'From 9–11:30pm Specially priced Detroit-inspired favorites, half-off Golden Hour drinks'. (2) Industry Night: every Monday, 9-11:30pm; $8 cocktails and specially priced plates (Detroit Style Cheesesteak Tacos, Hunter House Burger and more; no plate prices). Quote: 'Monday nights are made for you! Kick back and let us serve you $8 cocktails'.",
+  "notes": "Same page shows Golden Hour Mon-Sat 4-6pm and Sun 3-6pm: appetizer specials and 50% off liquor, beer, wines under $25. Holiday hours popup on https://thedetroitcowboy.com/: Christmas Eve Dec 24 3PM-8PM; New Year's Eve Dec 31 3PM-11PM. Not normal weekly hours."
+ },
+ "ik-8589": {
+  "name": "Blue Sushi - McEwen Northside",
+  "windows": [
+   {
+    "index": 1,
+    "result": "changed",
+    "source_opened": "https://bluesushisakegrill.com/happy-hour-t2",
+    "quote": "Happy Hour drinks are only available on Sundays at our Naperville, Illinois location",
+    "new": {
+     "days": [
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "21:00",
+     "area": null,
+     "kind": "happy_hour",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Steamed or charred edamame",
+       "price": "$5.25"
+      },
+      {
+       "type": "food",
+       "desc": "Mango Crab Rangoon",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Crispy Brussels Sprouts",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Specialty nigiri: Blue Kani $6.75, Itchy Salmon $7.50, Cherry Bomb $8.75",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Not-raw maki: Crunchy Blue, Crunchy L.A., Cali Roll, Shrimp Tempura Maki",
+       "price": "$7.25-$7.75"
+      },
+      {
+       "type": "food",
+       "desc": "Raw maki: Sake, Tekka, Philadelphia, Cabo Roll, Hot Popper",
+       "price": "$8.50-$9.50"
+      },
+      {
+       "type": "food",
+       "desc": "Vegan maki: Veggie, Thai Hippie, Cowgirl, Crunchy Cabbage",
+       "price": "$7.50-$8"
+      },
+      {
+       "type": "food",
+       "desc": "Miso soup $4.25, house salad $4.75, cucumber sunomono $4",
+       "price": null
+      }
+     ]
+    },
+    "what_changed": "Sunday happy hour at Franklin has no drinks: remove the drink deal. Food prices checked match.",
+    "venue_source": "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+    "tried": [
+     {
+      "url": "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+      "what": "'Sun: All Day'; hours Sun 12pm-9pm; 'View Happy Hour Menu' links to /happy-hour-t2"
+     },
+     {
+      "url": "https://bluesushisakegrill.com/happy-hour-t2",
+      "what": "soups, share plates, nigiri, maki, vegan prices checked"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "Food only on Sunday at McEwen Northside. The line: 'Happy Hour drinks are only available on Sundays at our Naperville, Illinois location'.",
+  "notes": "Menu page header says 'Monday through Saturday open to 6:30pm, and all day Sunday'. The radar URL /locations/mcewen-northside now 404s; the live page is https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside."
+ },
+ "ik-19427": {
+  "name": "ZuZu",
+  "windows": [
+   {
+    "index": 0,
+    "result": "couldnt_load",
+    "source_opened": "https://experiencezuzu.com/nashville/",
+    "quote": "HAPPY HOUR Tuesday – Friday : 5pm-7pm",
+    "new": null,
+    "what_changed": null,
+    "venue_source": null,
+    "tried": [
+     {
+      "url": "https://experiencezuzu.com/nashville/",
+      "what": "days and time confirmed; no deals or prices"
+     },
+     {
+      "url": "https://experiencezuzu.com/wp-content/uploads/2026/10/ZuZu_Menu-09.8.2026_No_Prices.pdf",
+      "what": "Nashville menu, no-prices version; page 1 has no happy hour"
+     },
+     {
+      "url": "https://www.instagram.com/experiencezuzunashville/",
+      "what": "profile loads; Happy Hour highlight is behind a sign-up wall"
+     },
+     {
+      "url": "https://www.opentable.com/r/experience-zuzu-nashville",
+      "what": "FAQ mentions a weekday happy hour; no prices"
+     }
+    ]
+   }
+  ],
+  "listing_status": null,
+  "banner": null,
+  "hours": null,
+  "no_hh": null,
+  "answer": "The venue website posts days and time only. Google snippets of older posts by the venue's Instagram account mention '$9 signature cocktails' and '$10 sushi rolls' for Tue-Fri 5-7; the posts themselves were not opened.",
+  "notes": "Days, time (Tue-Fri 5-7) confirmed on the venue site. Of the radar deals, only the $9 signature cocktails appears, and only in a search snippet (about a year old); $28 Sake Sword Ski, $42 Martini Tower and $8 house drinks were not seen. Posted regular hours: Sun, Tue-Thu 5-10pm; Fri-Sat 5-11pm; Mon closed."
+ }
+}

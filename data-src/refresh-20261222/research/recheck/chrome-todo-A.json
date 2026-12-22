@@ -1,0 +1,1088 @@
+{
+ "items": [
+  {
+   "id": "nv-bavarian-bierhaus-121",
+   "name": "Bavarian Bierhaus",
+   "address": "121 Opry Mills Drive",
+   "city": "Nashville",
+   "official_site": "https://bavarianbierhaus.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ]
+   },
+   "tasks": "Read the venue specials page (script-rendered) https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "14:00",
+     "end": "17:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off bier, wine and cocktails",
+       "price": null
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials",
+       "what": "only placeholder 'We are updating our specials' rendered"
+      },
+      {
+       "url": "https://bavarianbierhaus.com/",
+       "what": "loads; no happy hour text"
+      },
+      {
+       "url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714",
+       "what": "307 redirect, no body"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-the-cheesecake-factory-opry-mills-253",
+   "name": "The Cheesecake Factory Opry Mills",
+   "address": "253 Opry Mills Dr.",
+   "city": "Nashville",
+   "official_site": "https://locations.thecheesecakefactory.com/tn/nashville-220.html",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Read the script-built menu https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour/ and compare every price",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$10.95 appetizers: sliders, avocado or Tex Mex eggrolls, pot stickers, calamari, nachos and more, or the Happy Hour Burger",
+       "price": 10.95
+      },
+      {
+       "type": "food",
+       "desc": "$9.95 small plates: street corn, taquitos, stuffed mushrooms, crab bites and more",
+       "price": 9.95
+      },
+      {
+       "type": "drink",
+       "desc": "$8.50 specialty cocktails: mojito, Long Island, margarita and more",
+       "price": 8.5
+      },
+      {
+       "type": "drink",
+       "desc": "$8.50 select well drinks and wines by the glass",
+       "price": 8.5
+      },
+      {
+       "type": "drink",
+       "desc": "$4.95 select draft beers",
+       "price": 4.95
+      },
+      {
+       "type": "drink",
+       "desc": "$3.95 select bottled beers",
+       "price": 3.95
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour/",
+       "what": "redirect, then navigation only with no menu items"
+      },
+      {
+       "url": "https://www.thecheesecakefactory.com/happy-hour",
+       "what": "404"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-13114",
+   "name": "360 Bistro",
+   "address": "6000 Tennessee 100, Suite 100",
+   "city": "Nashville",
+   "official_site": "https://www.360bistro.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "Site refuses fetches. HOURS too, from the venue site.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:30",
+     "end": "17:30",
+     "area": "bar only",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Wines by the glass: Yves Duport Chardonnay, Arndorfer Zweigelt Rose, Palacio de Canedo Mencia",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Featured cocktails: \"Still\" Rich and Sexy, The Lumberjack",
+       "price": "$12"
+      },
+      {
+       "type": "drink",
+       "desc": "Well drinks: vodka, gin, bourbon, rum, tequila",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "$2 off all bottles or cans of beer",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "HH Smashburger: American cheese, caramelized onions, special sauce",
+       "price": "$19"
+      },
+      {
+       "type": "food",
+       "desc": "HH French Fries (add truffle $4)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Artisan Cheese Board: house jam, Marcona almonds, lavash",
+       "price": "$19"
+      },
+      {
+       "type": "food",
+       "desc": "Pimento Cheese Croquettes: fried pimento cheese, sweet chili sauce",
+       "price": "$10"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.360bistro.com/menus/happy-hour",
+       "what": "403"
+      },
+      {
+       "url": "https://www.360bistro.com/",
+       "what": "403"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-p-f-changs-439",
+   "name": "P.F. Chang's",
+   "address": "439 Cool Springs Blvd",
+   "city": "Franklin",
+   "official_site": "https://locations.pfchangs.com/us/tn/franklin/439-cool-springs-blvd/9914-cool-springs.html",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Days and times for the Cool Springs location: https://locations.pfchangs.com/us/tn/franklin/439-cool-springs-blvd/9914-cool-springs.html . HOURS too.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$6 beer and wine",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$9 cocktails and sake",
+       "price": 9
+      },
+      {
+       "type": "food",
+       "desc": "$12 appetizers",
+       "price": 12
+      },
+      {
+       "type": "drink",
+       "desc": "$12 Japanese whiskey",
+       "price": 12
+      },
+      {
+       "type": "food",
+       "desc": "$15 sushi and sips",
+       "price": 15
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://locations.pfchangs.com/us/tn/franklin/439-cool-springs-blvd/9914-cool-springs.html",
+       "what": "no happy hour days or times rendered"
+      },
+      {
+       "url": "https://locations.pfchangs.com/tn/franklin/439-cool-springs-blvd/9914",
+       "what": "location search page, no hours"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-9475",
+   "name": "Brugada Kitchen & Bar",
+   "address": "204 Commerce St",
+   "city": "Nashville",
+   "official_site": "https://brugadabar.com/",
+   "hours": {
+    "MON": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "02:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "The source is the Google listing's \"Happy hours\" rows: search Google for the venue and read them for each normal day (Dec 24-25 rows are holiday rows). Also open https://www.opentable.com/r/brugada-kitchen-and-bar-nashville and report any happy hour there in `answer`.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+       "what": "Google error page, no listing"
+      },
+      {
+       "url": "https://www.opentable.com/r/brugada-kitchen-and-bar-nashville",
+       "what": "timed out twice"
+      }
+     ]
+    },
+    {
+     "kind": "happy_hour",
+     "days": [
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "17:00",
+     "area": null,
+     "deals": [],
+     "index": 1,
+     "tried": [
+      {
+       "url": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+       "what": "Google error page, no listing"
+      },
+      {
+       "url": "https://www.opentable.com/r/brugada-kitchen-and-bar-nashville",
+       "what": "timed out twice"
+      }
+     ]
+    },
+    {
+     "kind": "happy_hour",
+     "days": [
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [],
+     "index": 2,
+     "tried": [
+      {
+       "url": "https://www.google.com/search?q=Brugada+Kitchen+%26+Bar+204+Commerce+St+Nashville",
+       "what": "Google error page, no listing"
+      },
+      {
+       "url": "https://www.opentable.com/r/brugada-kitchen-and-bar-nashville",
+       "what": "timed out twice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-13745",
+   "name": "Vintage Vine 100",
+   "address": "4051 Aspen Grove Drive",
+   "city": "Franklin",
+   "official_site": "https://www.vintagevine100.com/",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "12:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "12:00",
+      "20:00"
+     ]
+    ]
+   },
+   "tasks": "GONE CHECK: the happy-hour page was a placeholder. Look at the live site (home, happy hour, menu, drinks) and its Instagram/Facebook for a current happy hour. gone only if a real current menu/page shows none; else couldnt_load.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "House wines",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Cocktails",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine flights (discounted)",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Discounted small plates",
+       "price": null
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://vintagevine100.com/happy-hour",
+       "what": "placeholder, no happy hour"
+      },
+      {
+       "url": "https://www.vintagevine100.com/menu",
+       "what": "only a footer link to Happy Hour"
+      },
+      {
+       "url": "https://www.vintagevine100.com/drink-menu",
+       "what": "404"
+      },
+      {
+       "url": "https://www.vintagevine100.com/contact-us",
+       "what": "404"
+      },
+      {
+       "url": "https://www.vintagevine100.com/story",
+       "what": "404"
+      },
+      {
+       "url": "WebSearch limited to instagram.com/facebook.com",
+       "what": "no social posts found"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-17673",
+   "name": "Two Ten Jack",
+   "address": "1900 Eastland Avenue #105",
+   "city": "Nashville",
+   "official_site": "https://www.twotenjack.com/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "14:00"
+     ],
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Only a 2022 article supports it. Read twotenjack.com (script-rendered; Nashville menus, happy hour).",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 Asahi, Kirin, and PBR",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "House red and white wine",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Jack Juice (sake punch)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Infused shochu (rotating selection)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Steamed edamame",
+       "price": "$3"
+      },
+      {
+       "type": "food",
+       "desc": "Crispy rice spicy tuna",
+       "price": "$5"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.twotenjack.com/",
+       "what": "title only (JS)"
+      },
+      {
+       "url": "https://do615.com/events/weekly/wed/happy-hour-at-two-ten-jack-1572637049",
+       "what": "Mon-Thu 4-6, no deals or prices"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-12246",
+   "name": "Love & Exile",
+   "address": "715 Main St A",
+   "city": "Nashville",
+   "official_site": "https://www.loveandexile.bar/",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "12:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "12:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "CONFLICT: the home banner advertises only 2-for-1 mimosas on weekends. Read the venue's menus/specials (images too) for each window listed.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Half off wine by the glass",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Half off draft beer",
+       "price": null
+      }
+     ],
+     "index": 0
+    },
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON"
+     ],
+     "start": "16:00",
+     "end": "22:00",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "2-for-1 mimosas",
+       "price": null
+      }
+     ],
+     "index": 1
+    },
+    {
+     "kind": "happy_hour",
+     "days": [
+      "SAT",
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "close",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Campo Bravo blanco margarita or paloma",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Campo Bravo reposado margarita or paloma",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Select beers (Montucky, Busch Light, Bud Light)",
+       "price": "$3"
+      },
+      {
+       "type": "drink",
+       "desc": "Well drinks",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Wines",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Vermouths",
+       "price": "$6"
+      },
+      {
+       "type": "food",
+       "desc": "Bruschetta",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Chips & queso",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Chips & French onion dip",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Chips & salsa",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Trio: chips with queso, onion dip and salsa",
+       "price": "$14"
+      }
+     ],
+     "index": 2,
+     "tried": [
+      {
+       "url": "https://www.loveandexile.bar/menu",
+       "what": "banner only; menus are images"
+      },
+      {
+       "url": "https://www.loveandexile.bar/",
+       "what": "banner only, no weekend item prices"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-12184",
+   "name": "Black Tap Craft Burgers & Beer - Nashville",
+   "address": "140 3rd Avenue North",
+   "city": "Nashville",
+   "official_site": "https://blacktap.com/location/nashville/",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ]
+   },
+   "tasks": "Open https://blacktap.com/best-happy-hour/east-nashville-tn/ and the Nashville location page: which days/times/deals does the venue post for Nashville?",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU"
+     ],
+     "start": "16:00",
+     "end": "19:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "All beer",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Well cocktails / house spirits",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Frozen Cosmo",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Black Tap Bushwacker",
+       "price": "$12"
+      },
+      {
+       "type": "food",
+       "desc": "Nachos (chili con carne, queso, pico de gallo, avocado crema, lime)",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "BT Hot Chicken Skins",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "NYC Chopped Cheese",
+       "price": "$12"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://blacktap.com/location/nashville/",
+       "what": "no happy hour text"
+      },
+      {
+       "url": "https://blacktap.com/restaurant-menu/nashville/",
+       "what": "no happy hour section"
+      },
+      {
+       "url": "https://blacktap.com/best-happy-hour/east-nashville-tn/",
+       "what": "fetch shows no happy hour days or times"
+      },
+      {
+       "url": "https://blacktap.com/best-happy-hour/downtown-nashville-tn/",
+       "what": "fetch shows no happy hour text"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

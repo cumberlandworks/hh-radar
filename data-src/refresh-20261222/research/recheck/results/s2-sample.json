@@ -1,0 +1,239 @@
+{
+ "group": "s2-sample",
+ "checked_at": "2026-12-22",
+ "venues": [
+  {
+   "id": "ik-13246",
+   "name": "Germantown Cafe",
+   "windows": [
+    {"index": 0, "result": "changed", "source_opened": "https://germantowncafe.com/happy-hour", "quote": "Tuesday–Friday: 3:30–6:30 pm (bar only); GTC Wings $10; HH Burger $16",
+     "new": {"days": ["TUE", "WED", "THU", "FRI"], "start": "15:30", "end": "18:30", "area": "bar only", "kind": "happy_hour",
+      "deals": [
+       {"type": "drink", "desc": "$7 cocktails: GTC Old Fashioned, espresso martini, French 75, GTC margarita, TN lemonade", "price": "$7"},
+       {"type": "drink", "desc": "$7 happy hour wines by the glass: red, white, bubbles, rosé bubbles", "price": "$7"},
+       {"type": "drink", "desc": "$4 beers: TN Gold, Yazoo Gerst, Michelob Ultra, beer of the month", "price": "$4"},
+       {"type": "food", "desc": "HH burger $16", "price": "$16"},
+       {"type": "food", "desc": "French dip $14", "price": "$14"},
+       {"type": "food", "desc": "Shrimp ceviche $12", "price": "$12"},
+       {"type": "food", "desc": "GTC wings, five for $10", "price": "$10"},
+       {"type": "food", "desc": "Veal ricotta meatballs $9 ($12 with a sub and fries)", "price": "$9"},
+       {"type": "food", "desc": "Savory monkey bread $8", "price": "$8"},
+       {"type": "food", "desc": "Hummus $8 (add veggies $4 or guacamole $7)", "price": "$8"},
+       {"type": "food", "desc": "Parmesan fries $7", "price": "$7"}
+      ]},
+     "what_changed": "bar food range $7-$25 → $7-$16 for Tue-Fri (the $25 Burger & Bottle is Monday only); drinks, days and times unchanged", "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://germantowncafe.com/", "new_hours": null, "quote": "Mon–Fri 11am–9pm; Sat 9am–3pm and 5pm–9pm; Sun 9am–3pm"},
+   "watch_answer": null, "closure_sign": null,
+   "holiday": [
+    {"date": "2026-12-24", "what": "closed", "detail": "standing policy: closed Christmas Eve", "url": "https://germantowncafe.com/", "quote": "Closed: ... Christmas Eve, Christmas Day, the morning after Christmas"},
+    {"date": "2026-12-25", "what": "closed", "detail": "standing policy: closed Christmas Day", "url": "https://germantowncafe.com/", "quote": "Closed: ... Christmas Eve, Christmas Day"},
+    {"date": "2027-01-01", "what": "closed", "detail": "standing policy: closed New Year's Day", "url": "https://germantowncafe.com/", "quote": "Closed: New Year's Day"}
+   ],
+   "notes": "The venue's own happy-hour page also shows Monday 3:30-9pm and Saturday 7:30-9pm windows (the home-page footer says Mon-Fri 3:30-6:30). Those are outside this Tue-Fri window."
+  },
+  {
+   "id": "nv-neighbors-germantown-313",
+   "name": "Neighbors (Germantown)",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://nashvilleguru.com/businesses/neighbors-germantown", "quote": "Monday through Friday, 3:00pm to 7:00pm; half off bottles, pints, pitchers, wells, seltzers, house wines", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null,
+     "tried": [{"url": "https://neighborsnashville.com/german-town/", "what": "only the page title rendered"}, {"url": "https://neighborsnashville.com/german-town/happy-hour/", "what": "404"}, {"url": "https://neighborsnashville.com/", "what": "no happy hour text rendered"}], "gone_evidence": null}
+   ],
+   "hours": {"result": "skipped", "source": null, "new_hours": null, "quote": ""},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "Settled by a third-party page (Nashville Guru, confirmed 10/23/26). The venue's own site would not show text; a browser check may find a venue source."
+  },
+  {
+   "id": "ik-13929",
+   "name": "51 North Taproom",
+   "windows": [
+    {"index": 1, "result": "gone", "source_opened": "https://nashvilleguru.com/businesses/51-north-taproom", "quote": "Location Permanently Closed (closed Sunday, December 13, 2026)", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null,
+     "tried": [{"url": "https://51northtaproom.com/specials", "what": "loads; only 'We are updating our specials'"}, {"url": "https://51northtaproom.com/", "what": "no specials or hours"}, {"url": "WebSearch for venue socials and Taco Tuesday", "what": "no current post found"}],
+     "gone_evidence": "Venue closed permanently on Dec 13, 2026 (Nashville Guru and NewsChannel 5); specials page no longer lists any special."}
+   ],
+   "hours": {"result": "couldnt_load", "source": "https://51northtaproom.com/", "new_hours": null, "quote": "Home page lists no opening hours; venue reported closed."},
+   "watch_answer": null,
+   "closure_sign": {"url": "https://www.newschannel5.com/news/state/tennessee/davidson-county/a-nashville-craft-beer-pioneer-is-closing-51-north-taproom-ending-decades-of-neighborhood-beer-and-food", "quote": "December 13 is the final day for 51 North Taproom; owner: \"It's just not sustainable.\" Nashville Guru: 'Location Permanently Closed'."},
+   "holiday": [],
+   "notes": "Closed for good Dec 13, 2026: the whole venue should come off. The closure was settled by third-party pages; the venue home page still promotes New Year's Eve."
+  },
+  {
+   "id": "nv-fat-bottom-brewing-800",
+   "name": "Fat Bottom Brewing",
+   "windows": [
+    {"index": 3, "result": "same", "source_opened": "https://fatbottombrewing.com/taproom", "quote": "Survey Slam @ 6:30 pm with $15 Light Beer Pitchers & Bravazzi Pitchers during Survey Slam", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://fatbottombrewing.com/", "new_hours": null, "quote": "Mon-Wed 3-9 PM; Thu 3-10; Fri 11-10; Sat 10-10; Sun 10-7"},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "The page gives no end time for Survey Slam."
+  },
+  {
+   "id": "nv-miel-restaurant-343",
+   "name": "Miel Restaurant",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://www.mielrestaurant.com/thebar", "quote": "Happy Hour: Tuesday through Friday, 4:30 to 6:00 PM", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://www.mielrestaurant.com/", "new_hours": null, "quote": "Tuesday–Thursday 5:30 pm to 9 pm; Friday–Saturday 5:30 pm to 10 pm"},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "The posted hours are dinner hours (5:30 start). The radar's 16:30 Tue-Fri opening matches only the bar happy hour start, and its Sat 17:30 matches dinner."
+  },
+  {
+   "id": "nv-ottos-bar-4210",
+   "name": "Otto's Bar",
+   "windows": [
+    {"index": 3, "result": "same", "source_opened": "https://ottosnashville.com", "quote": "Taco Tuesday: 2 tacos for $5, dine-in only; half-price margaritas", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://ottosnashville.com", "new_hours": null, "quote": "Mon–Thu 4pm–12am; Fri 4pm–late; Sat 3pm–late; Sun 3–11pm"},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "Fri and Sat close is posted as 'late', so the radar's 02:00 is not confirmed or contradicted."
+  },
+  {
+   "id": "nv-bastion-434",
+   "name": "Bastion",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://www.bastionnashville.com/bigbar", "quote": "Happy Hour: Monday through Friday, 5pm–7pm", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://www.bastionnashville.com/bigbar", "new_hours": null, "quote": "Sunday–Thursday 5pm–12am; Friday & Saturday 5pm–1am"},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "No deals posted."
+  },
+  {
+   "id": "nv-dos-santos-475",
+   "name": "Dos Santos",
+   "windows": [
+    {"index": 1, "result": "same", "source_opened": "http://dossantostacos.com", "quote": "Seven dollar house margs, house lager, basil limeade, poke bites and tinga chips. Three to six every day", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "http://dossantostacos.com", "new_hours": null, "quote": "Nashville: Sun 7am–9pm; Mon–Sat 7am–10pm"},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "The venue's /menu/happy-hour page lists $7 margaritas, lagers, tinga chips and poke bites but not basil limeade; the home page still includes it."
+  },
+  {
+   "id": "nv-doughbird-4031",
+   "name": "Doughbird",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://nashvilleguru.com/businesses/doughbird", "quote": "Monday through Friday, 3:00 to 6:00 pm; $8 cocktails, $6 sangria, $18 pitchers, $5 drafts", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null,
+     "tried": [{"url": "https://www.eatdoughbird.com/menus/", "what": "menu did not load; no happy hour deals"}], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://www.eatdoughbird.com/locations/nashville-tn/", "new_hours": null, "quote": "Sunday through Thursday 11am to 9pm; Friday and Saturday 11am to 10pm"},
+   "watch_answer": null, "closure_sign": null,
+   "holiday": [
+    {"date": "2026-12-24", "what": "early_close", "detail": "11am-8pm (Special Hours block, no year stated)", "url": "https://www.eatdoughbird.com/locations/nashville-tn/", "quote": "Christmas Eve 11am - 8pm"},
+    {"date": "2026-12-25", "what": "closed", "detail": "Special Hours block, no year stated", "url": "https://www.eatdoughbird.com/locations/nashville-tn/", "quote": "Christmas Day CLOSED"}
+   ],
+   "notes": "Days and times confirmed on the venue page ('Happy Hour at the Bar, Mon - Fri 3pm - 6pm'). Deals and prices were settled by a third-party page (Nashville Guru, confirmed 10/23/26)."
+  },
+  {
+   "id": "nv-emmy-squared-pizza-3821",
+   "name": "Emmy Squared Pizza",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://emmysquaredpizza.com/green-hills-menus", "quote": "Monday through Friday, 3 PM to 6 PM; select beer $5, house wine $7, well cocktails $9", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://emmysquaredpizza.com/news-item/green-hills/", "new_hours": null, "quote": "Mon-Thu 11-9; Fri and Sat 11-11; Sun 11-9"},
+   "watch_answer": null, "closure_sign": null, "holiday": [], "notes": ""
+  },
+  {
+   "id": "nv-chilis-hendersonville-218",
+   "name": "Chili's Hendersonville",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville", "quote": "Happy Hour Monday–Friday, 3 PM–6 PM; $3, $4, $5, $6 and $7 drink tiers", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville", "new_hours": null, "quote": "Sunday–Thursday 11-10; Friday & Saturday 11-11"},
+   "watch_answer": null, "closure_sign": null,
+   "holiday": [{"date": "2026-12-25", "what": "closed", "detail": "standing: closed Christmas Day", "url": "https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville", "quote": "Closed Christmas Day"}],
+   "notes": ""
+  },
+  {
+   "id": "nv-jonathans-grille-gallatin-224",
+   "name": "Jonathan's Grille Gallatin",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://www.jonathansgrille.com/daily-specials", "quote": "2-for-1 beers and double pour house wine and single liquor drinks, 3 PM to 7 PM (TN)", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null},
+    {"index": 3, "result": "same", "source_opened": "https://www.jonathansgrille.com/daily-specials", "quote": "Wednesday: $8 select wine and martinis, 4-7 PM; $8 chicken tacos, flatbread, pickles, quesadillas, 4-7 PM", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null},
+    {"index": 4, "result": "same", "source_opened": "https://www.jonathansgrille.com/daily-specials", "quote": "Sunday: Half-price select bottles of wine, until 10 PM", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://www.jonathansgrille.com/locations", "new_hours": null, "quote": "Sunday–Thursday 11 AM to 12 AM; Friday–Saturday 11 AM to 1 AM"},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "Hours and specials are chain-wide pages, not specific to this location."
+  },
+  {
+   "id": "nv-m-l-rose-gallatin-2145",
+   "name": "M.L. Rose Gallatin",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://mlrose.com/specials/", "quote": "Neighbor Hour Monday through Wednesday, 3pm to 6pm; 2-for-1 beer, wine, wells; half-price cheeseburgers, tenders", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://mlrose.com/gallatin/", "new_hours": null, "quote": "Mon–Wed 11-10; Thu & Fri 11-11; Sat 10am-11pm; Sun 10am-9pm"},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "The Gallatin page confirms Neighbor Hour Mon-Wed 3-6; the deals are on the chain specials page."
+  },
+  {
+   "id": "nv-jonathans-grille-mt-juliet-613",
+   "name": "Jonathan's Grille Mt. Juliet",
+   "windows": [
+    {"index": 0, "result": "same", "source_opened": "https://www.jonathansgrille.com/daily-specials", "quote": "2-for-1 beers and double pour house wine and single liquor drinks, 3 PM to 7 PM (TN)", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null},
+    {"index": 1, "result": "same", "source_opened": "https://www.jonathansgrille.com/daily-specials", "quote": "$8 select appetizers, 3 PM to 6 PM (Monday, Wednesday, Thursday, Friday)", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null},
+    {"index": 4, "result": "same", "source_opened": "https://www.jonathansgrille.com/daily-specials", "quote": "Sunday: Half-price select bottles of wine, until 10 PM", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null},
+    {"index": 5, "result": "same", "source_opened": "https://www.jonathansgrille.com/daily-specials", "quote": "Late Night Happy Hour (every day, 10 PM to close): 2-for-1 beers, $8 apps, $8 pizza", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://www.jonathansgrille.com/locations", "new_hours": null, "quote": "Sunday–Thursday 11 AM to 12 AM; Friday–Saturday 11 AM to 1 AM"},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "Hours and specials are chain-wide pages, not specific to this location."
+  },
+  {
+   "id": "nv-bavarian-bierhaus-121",
+   "name": "Bavarian Bierhaus",
+   "windows": [
+    {"index": 0, "result": "couldnt_load", "source_opened": "https://nashvilleguru.com/businesses/bavarian-bierhaus", "quote": "Monday through Friday, 2:00pm to 5:00pm, the bar; $2 off beer, wine, and cocktails", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null,
+     "tried": [{"url": "https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials", "what": "only placeholder 'We are updating our specials' rendered"}, {"url": "https://bavarianbierhaus.com/", "what": "loads; no happy hour text"}, {"url": "https://www.simon.com/mall/opry-mills/stores/management-office/stream/discover-happy-hour-at-opry-mills-6288714", "what": "307 redirect, no body"}], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://bavarianbierhaus.com/", "new_hours": null, "quote": "Mon-Thu 11-9; Fri 11-10; Sat 10-10; Sun 10-8"},
+   "watch_answer": null, "closure_sign": null,
+   "holiday": [
+    {"date": "2026-12-24", "what": "early_close", "detail": "closes 5pm (no year stated)", "url": "https://bavarianbierhaus.com/", "quote": "closes at 5:00 PM on Christmas Eve"},
+    {"date": "2026-12-25", "what": "closed", "detail": "closed all day (no year stated)", "url": "https://bavarianbierhaus.com/", "quote": "closed all day on Christmas"}
+   ],
+   "notes": "Venue specials page shows no text (likely script-rendered); needs a browser. A third-party page (Nashville Guru, confirmed 10/27/26) still shows the same window, so this is not evidence it is gone."
+  },
+  {
+   "id": "nv-dave-and-busters-540",
+   "name": "Dave & Buster's",
+   "windows": [
+    {"index": 0, "result": "changed", "source_opened": "https://www.daveandbusters.com/us/en/about/locations/nashville", "quote": "$5 beverages including 22 oz. select domestic draft beer, glass of wine, Backwoods Blueberry Lemonade",
+     "new": {"days": ["MON", "TUE", "WED", "THU", "FRI"], "start": "16:00", "end": "19:00", "area": null, "kind": "happy_hour",
+      "deals": [
+       {"type": "drink", "desc": "$5 22 oz. select domestic draft beer", "price": "$5"},
+       {"type": "drink", "desc": "$5 glass of wine", "price": "$5"},
+       {"type": "drink", "desc": "$5 Backwoods Blueberry Lemonade, Tres Tequila Rita, D&B Long Island Tea", "price": "$5"},
+       {"type": "drink", "desc": "$6 Watermelon Rita", "price": "$6"},
+       {"type": "drink", "desc": "$7 Moonshine LIT, Dangerous Waters Island Punch", "price": "$7"},
+       {"type": "drink", "desc": "$8 Henny Strawberry Nirvana", "price": "$8"}
+      ]},
+     "what_changed": "page lists more drinks than the $5 draft: $5 wine and three $5 cocktails, plus $6-$8 cocktails 'in select locations'", "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null},
+    {"index": 1, "result": "changed", "source_opened": "https://www.daveandbusters.com/us/en/about/locations/nashville", "quote": "Available Mon–Fri from 4–7PM & Sun–Thu from 10PM–close.",
+     "new": {"days": ["MON", "TUE", "WED", "THU", "SUN"], "start": "22:00", "end": "close", "area": null, "kind": "happy_hour",
+      "deals": [
+       {"type": "drink", "desc": "$5 22 oz. select domestic draft beer", "price": "$5"},
+       {"type": "drink", "desc": "$5 glass of wine", "price": "$5"},
+       {"type": "drink", "desc": "$5 Backwoods Blueberry Lemonade, Tres Tequila Rita, D&B Long Island Tea", "price": "$5"},
+       {"type": "drink", "desc": "$6 Watermelon Rita", "price": "$6"},
+       {"type": "drink", "desc": "$7 Moonshine LIT, Dangerous Waters Island Punch", "price": "$7"},
+       {"type": "drink", "desc": "$8 Henny Strawberry Nirvana", "price": "$8"}
+      ]},
+     "what_changed": "page lists more drinks than the $5 draft: $5 wine and three $5 cocktails, plus $6-$8 cocktails 'in select locations'", "posted_week_now": null, "venue_source": null, "tried": [], "gone_evidence": null}
+   ],
+   "hours": {"result": "skipped", "source": null, "new_hours": null, "quote": ""},
+   "watch_answer": null, "closure_sign": null, "holiday": [],
+   "notes": "Days and times are unchanged. The page's two footnotes conflict on wine ($5 glass in one, $7 glass in the promotional one) and both say offers vary by location, so the extra drinks are not certain for Nashville. Review before applying. A holiday banner is image-only."
+  },
+  {
+   "id": "nv-the-cheesecake-factory-opry-mills-253",
+   "name": "The Cheesecake Factory Opry Mills",
+   "windows": [
+    {"index": 0, "result": "couldnt_load", "source_opened": "https://locations.thecheesecakefactory.com/tn/nashville-220.html", "quote": "Happy Hour: Monday through Friday, 4:00 to 6:00 PM, in the bar area", "new": null, "what_changed": null, "posted_week_now": null, "venue_source": null,
+     "tried": [{"url": "https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour/", "what": "redirect, then navigation only with no menu items"}, {"url": "https://www.thecheesecakefactory.com/happy-hour", "what": "404"}], "gone_evidence": null}
+   ],
+   "hours": {"result": "same", "source": "https://locations.thecheesecakefactory.com/tn/nashville-220.html", "new_hours": null, "quote": "Mon-Thu 11-10; Fri and Sat 11-11; Sun 10-10"},
+   "watch_answer": null, "closure_sign": null,
+   "holiday": [{"date": "2026-12-25", "what": "closed", "detail": "standing chain policy: 'most' restaurants close Christmas Day; open Christmas Eve, New Year's Eve and Day", "url": "https://locations.thecheesecakefactory.com/tn/nashville-220.html", "quote": "Most Cheesecake Factory restaurants close on Thanksgiving and Christmas Day"}],
+   "notes": "Days, times and bar area confirmed on the venue page; only the deals and prices could not be read."
+  }
+ ]
+}

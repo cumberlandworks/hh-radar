@@ -18,3 +18,7 @@
 ## Map seam warnings: added, but the point is outside its zone polygon (1)
 Settle each before the tests: a MAP_SEAM_EXCEPTIONS line in tests/windows.test.js, or a corrected point.
 - nv-avo-4 (`AVO`), 4 City Blvd #104: West End / gulch; the point is inside: west
+
+## Removed after the merge (correction files)
+Added by an earlier zone run, then taken out by a later `-corr` file (apply_corrections.py).
+- 51 North Taproom (`ik-13929`) = closed for good on Dec 13, 2026, and off the inKind roster, removed 2026-12-22. fix41 C1: gone from the 2026-12-22 roster; Google's listing says "Permanently closed". — https://www.newschannel5.com/news/state/tennessee/davidson-county/a-nashville-craft-beer-pioneer-is-closing-51-north-taproom-ending-decades-of-neighborhood-beer-and-food

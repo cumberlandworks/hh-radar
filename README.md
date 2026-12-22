@@ -50,30 +50,29 @@ its coverage line, Surprise me, the empty state, the feedback context line) read
 inKind cards keep their badge and inKind button; non-inKind cards have neither, and their grid row's K column is
 blank. The footer's venue and window counts are the whole file.
 
-**Status** (v2.12.1, 2026-12-10): **all 11 research zones are done**: the 7 core zones and the four town zones (fix39
-ran Murfreesboro & Smyrna; fix40 ran the other three in one run, then added two Jonathan's Grille locations to
-Murfreesboro & Smyrna), so the Day Grid's "so far" line is gone. 180 non-inKind venues with a happy hour sit next to 180
-inKind ones (360 venues, 440 windows in all). The December
-re-check (fix37) re-opened every window's source, ran the closure check on every non-inKind venue and pulled inKind's
-roster again; the zone table below is as of v2.6.
+**Status** (v2.13, 2026-12-22): **all 11 research zones are done**: the 7 core zones and the four town zones, so the Day
+Grid's "so far" line is gone. 180 non-inKind venues with a happy hour sit next to 187 inKind ones (367 venues, 433
+windows in all). fix41 re-opened every window's source again two weeks after the December re-check (a 60-window sample
+had drifted 13%), ran the closure check on every non-inKind venue, pulled inKind's roster and recorded the holiday
+closures and pauses the venues have posted; the "now" columns below are as of v2.13.
 
-**inKind as of v2.9** (roster pulled 2026-12-08): 180 partners in the metro (one left, 22 joined, two of them already
-listed as non-inKind venues). **139 windows** (101 happy hour, 34 special, 4 lunch). **70** have a happy hour, **103**
-were checked and have none, **7** have only a special or lunch window.
+**inKind as of v2.13** (roster pulled 2026-12-22): 187 partners in the metro (one closed for good, 8 joined, one of them
+already listed as a non-inKind venue). **133 windows** (101 happy hour, 28 special, 4 lunch). **70** have a happy hour
+and **110** have no window at all.
 
 | Zone run | Block run | Added in the run | Non-inKind in the zone now | Their happy-hour windows |
 |---|---|---|---|---|
 | Downtown | fix27 (v2.0); Rare Bird addendum in fix28 | 25 + 1 | 22 | 28 |
-| Gulch & Midtown | fix28 (v2.1) | 32 | 38 | 56 |
-| East | fix29 (v2.2) | 19 | 14 | 27 |
-| Germantown & North | fix30 (v2.3) | 14 | 17 | 23 |
-| South | fix31 (v2.4) | 20 | 20 | 25 |
+| Gulch & Midtown | fix28 (v2.1) | 32 | 35 | 53 |
+| East | fix29 (v2.2) | 19 | 13 | 22 |
+| Germantown & North | fix30 (v2.3) | 14 | 16 | 22 |
+| South | fix31 (v2.4) | 20 | 20 | 24 |
 | West | fix32 (v2.5) | 11 | 10 | 13 |
-| Franklin & Brentwood | fix33 (v2.6) | 33 | 33 | 40 |
+| Franklin & Brentwood | fix33 (v2.6) | 33 | 32 | 38 |
 | Murfreesboro & Smyrna | fix39 (v2.11); 2 more in the fix40 addendum (v2.12.1) | 15 + 2 | 17 | 25 |
 | Mt. Juliet & Lebanon | fix40 (v2.12) | 3 | 3 | 6 |
 | Hendersonville & Gallatin | fix40 (v2.12) | 5 | 5 | 11 |
-| Antioch, Hermitage & Donelson | fix40 (v2.12) | 6 | 6 | 7 |
+| Antioch, Hermitage & Donelson | fix40 (v2.12); 1 more in fix41 (v2.13) | 6 + 1 | 7 | 8 |
 
 "Added in the run" is each zone file's own count (`not-added-<zone>.md`, first line); "now" counts venues by the
 zone their own point puts them in, so a venue a run added but placed in a neighbouring zone (AVO, West → Gulch;
@@ -97,8 +96,8 @@ address names, then the Antioch/Hermitage/Donelson ZIPs; Old Hickory files under
 was researched in fix39 (its files: `data-src/refresh-20261205/venues-20261210-08-rutherford.json`,
 `not-added-rutherford.md`, `research/rutherford/`). The other three ran together in fix40
 (`venues-20261210-09-wilson.json`, `-10-sumner.json`, `-11-southeast.json`, a `not-added-<zone>.md` each, and
-`research/fix40/` with `research/<zone>/`). Lebanon, Antioch and Hermitage still have no happy hour on the radar: every
-lead there was "no happy hour found" or closed.
+`research/fix40/` with `research/<zone>/`). Hermitage got its first in fix41 (Pooky Jane's); Lebanon and Antioch still have
+none: every lead there was "no happy hour found" or closed.
 Outer suburbs (Dickson, Lewisburg) stays inKind only.
 
 **Schema additions** (`schema_version` stays 2; the file is a superset):
@@ -271,7 +270,9 @@ window: {
   corroborated: bool, confidence: "high"|"med"|"low", notes: str,
   research_notes?: str,                                // optional (v1.12); see Semantics
   verify_reason?: str,                                 // optional (v2.7); the "Verify" line, reader text
-  posted_week?: { from: "YYYY-MM-DD", to: "YYYY-MM-DD" } }  // optional (v2.7); a week-specific post
+  posted_week?: { from: "YYYY-MM-DD", to: "YYYY-MM-DD" },   // optional (v2.7); a week-specific post
+  paused?: [ { date: "YYYY-MM-DD", source: url, note?: str } ] }  // optional (v2.13); dates this window does not run,
+                                                       // unique; the venue is open (closed = temp_closed)
 ```
 
 What changed from v1 (the validator, `validateVenues` in `logic.js`, enforces exactly this):
@@ -363,6 +364,14 @@ YYYY-MM-DD`. (In v1 the hours always came from inKind; inKind stopped publishing
   stay in the data. A range in the past never matches. With no posted reopening date (v2.7),
   `to` is left out and the hours line reads "Temporarily closed", with no date. Since v2.7 the
   grid note's count and the Where button leave a venue out on its closed dates.
+- **Paused dates** (v2.13, the window's `paused`). The venue is open that date but this window does not run (a posted
+  early close, "no specials on holidays"). On that date the window is not live, not starting soon, not on the map and not
+  in Surprise me, exactly like a closed date but for one window; a Day Grid row with nothing left says "No happy hour
+  this date". The card names coming closures and pauses in one line ("Closed Dec 25", "No happy hour Dec 24"); past
+  dates never show. A posted early close pauses a window when it leaves half or less of it.
+- **Holiday note** (v2.13, `holidayNote`). From 2026-12-23 through 2027-01-02 on the page's clock, NOW and the Day Grid
+  open with "Holiday weeks: many happy hours pause Dec 24–25 and Dec 31–Jan 1. Check before you go." It turns itself off;
+  change the dates in `HOLIDAY_NOTE` (`logic.js`) for the next holiday.
 - **Outside posted hours** (v1.12, `outsideHoursDays`). A window interval on a day the venue
   IS open that is not wholly inside one of the merged open stretches `hoursStatus` uses
   (early start, a deal in a lunch–dinner gap, a close after the venue's) is never hidden.
@@ -476,11 +485,11 @@ research batches, the merge script, the hood script and the merge report).
    named `MAP_SEAM_EXCEPTIONS` list in `tests/windows.test.js`, with a reason, rather than a
    redrawn polygon. A hood chip only appears once one of its venues has a happy hour
    (computed at load); there is no list of hidden hoods to maintain.
-5. Cadence: monthly. The December re-check (fix37, 2026-12-08) is the worked example of a re-check of everything
-   already listed: `data-src/refresh-20261205/` (`BRIEF-recheck.md` for the six zone agents, `BRIEF-retry-chrome.md`
-   for what the fetch tools couldn't read, `BRIEF-banner-chrome.md` for the closure check's Google banners,
-   `BRIEF-spotcheck.md` for the spot check, and the scripts that build the `-corr` chain). Next due around
-   **2027-01-08**. Still by hand; automate nothing yet.
+5. Cadence: monthly. fix41 (2026-12-22) is the newest worked example of a re-check: `data-src/refresh-20261222/`, whose
+   `build_chain.sh` rebuilds venues.json from the research files in one command. It starts with a seeded 60-window sample
+   and widens to every window when 7 or more drifted. fix37 (`data-src/refresh-20261205/`) has the original briefs. Next
+   due around **2027-01-22**, or in the first days of January for the menus that turn over at New Year (see the
+   watchlist). Still by hand; automate nothing yet.
 
 ## Development
 

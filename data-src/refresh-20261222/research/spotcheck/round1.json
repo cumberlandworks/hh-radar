@@ -1,0 +1,1028 @@
+{
+ "items": [
+  {
+   "key": "ik-8589#1",
+   "venue": "Blue Sushi - McEwen Northside",
+   "address": "5001 Aspen Grove Dr STE 142, Franklin",
+   "official_site": "https://www.bluesushisakegrill.com/locations/mcewen-northside",
+   "days": [
+    "SUN"
+   ],
+   "start": "12:00",
+   "end": "21:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "Steamed or charred edamame",
+     "price": "$5.25"
+    },
+    {
+     "type": "food",
+     "desc": "Mango Crab Rangoon",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Crispy Brussels Sprouts",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "Specialty nigiri: Blue Kani $6.75, Itchy Salmon $7.50, Cherry Bomb $8.75",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Not-raw maki: Crunchy Blue, Crunchy L.A., Cali Roll, Shrimp Tempura Maki",
+     "price": "$7.25-$7.75"
+    },
+    {
+     "type": "food",
+     "desc": "Raw maki: Sake, Tekka, Philadelphia, Cabo Roll, Hot Popper",
+     "price": "$8.50-$9.50"
+    },
+    {
+     "type": "food",
+     "desc": "Vegan maki: Veggie, Thai Hippie, Cowgirl, Crunchy Cabbage",
+     "price": "$7.50-$8"
+    },
+    {
+     "type": "food",
+     "desc": "Miso soup $4.25, house salad $4.75, cucumber sunomono $4",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://bluesushisakegrill.com/happy-hour-t2",
+    "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+    "https://www.bluesushisakegrill.com/locations/mcewen-northside"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-20004#1",
+   "venue": "Pearl Diver",
+   "address": "1008 Gallatin Ave, Nashville",
+   "official_site": "https://pearldivernashville.com/",
+   "days": [
+    "WED"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "special",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "Wing Wednesday: wings, six-wing minimum",
+     "price": "$0.75 each"
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://pearldivernashville.com/specials"
+   ],
+   "confidence": "med",
+   "verify_reason": "Posted for one Wednesday only; it may not repeat weekly."
+  },
+  {
+   "key": "ik-13452#5",
+   "venue": "Cajun Steamer - Franklin",
+   "address": "1175 Meridian Blvd #108, Franklin",
+   "official_site": "https://cajunsteamer.com/location/franklin-tn/",
+   "days": [
+    "FRI"
+   ],
+   "start": "11:00",
+   "end": "21:00",
+   "area": null,
+   "kind": "special",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "French Quarter Friday: $2 off all Hurricanes",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://cajunsteamer.com/menus/"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-13452#1",
+   "venue": "Cajun Steamer - Franklin",
+   "address": "1175 Meridian Blvd #108, Franklin",
+   "official_site": "https://cajunsteamer.com/location/franklin-tn/",
+   "days": [
+    "TUE"
+   ],
+   "start": "11:00",
+   "end": "21:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$1 off all beer and wine",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$3 Bud Light, Coors Light and Miller Lite bottles",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "$5 Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$2 off select appetizers",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://cajunsteamer.com/menus/"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "nv-yolan-403#0",
+   "venue": "Yolan",
+   "address": "403 4th Avenue South, Nashville",
+   "official_site": "https://www.yolannashville.com/",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Seasonal spritzes, highballs, and a signature Old Fashioned",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Focaccia with spreads, fried Castelvetrano olives, roasted squash, seasonal mushrooms",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.yolannashville.com/menus"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "nv-pooky-janes-kitchen-and-pub-4957#1",
+   "venue": "Pooky Jane's Kitchen & Pub",
+   "address": "4957 Lebanon Pike, Old Hickory",
+   "official_site": "https://pookyjanes.com/",
+   "days": [
+    "TUE"
+   ],
+   "start": "11:00",
+   "end": "22:00",
+   "area": null,
+   "kind": "special",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Two-for-one on all bar drinks (max 3 rounds per customer)",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": [
+    {
+     "from": "2026-12-24",
+     "to": "2026-12-25",
+     "note": "Closed Dec 24–25 (posted holiday hours)",
+     "source": "https://www.google.com/search?q=Pooky+Janes+Kitchen+%26+Pub+4957+Lebanon+Pike",
+     "seen": "2026-12-22"
+    }
+   ],
+   "sources": [
+    "https://pookyjanes.com/specials"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-17564#0",
+   "venue": "Middleman",
+   "address": "521 Houston Street, Nashville",
+   "official_site": "https://www.middlemannashville.com/",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": "lounge",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Martini: vodka, gin, vesper or manhattan",
+     "price": "$12"
+    },
+    {
+     "type": "drink",
+     "desc": "Wine: red, white or rosé",
+     "price": "$9"
+    },
+    {
+     "type": "drink",
+     "desc": "Beer: rotating selection",
+     "price": "$6"
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.middlemannashville.com/",
+    "https://cdn.prod.website-files.com/6a186d169db7bb536356aec4/6b04c29c7e888412a136605e_MID-Middleman-Food-Menu-Website-HH-NOV-26.pdf"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "nv-pooky-janes-kitchen-and-pub-4957#0",
+   "venue": "Pooky Jane's Kitchen & Pub",
+   "address": "4957 Lebanon Pike, Old Hickory",
+   "official_site": "https://pookyjanes.com/",
+   "days": [
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "19:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$1 off beer, house wine and well liquors",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": [
+    {
+     "from": "2026-12-24",
+     "to": "2026-12-25",
+     "note": "Closed Dec 24–25 (posted holiday hours)",
+     "source": "https://www.google.com/search?q=Pooky+Janes+Kitchen+%26+Pub+4957+Lebanon+Pike",
+     "seen": "2026-12-22"
+    }
+   ],
+   "sources": [
+    "https://pookyjanes.com/specials"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-14558#0",
+   "venue": "Chauhan Ale & Masala House",
+   "address": "123 12th Avenue North, Nashville",
+   "official_site": "https://www.chauhannashville.com/",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "SUN"
+   ],
+   "start": "16:30",
+   "end": "17:30",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.chauhannashville.com/",
+    "https://www.yelp.com/biz/chauhan-ale-and-masala-house-nashville"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "nv-pucketts-restaurant-500#0",
+   "venue": "Puckett's Restaurant",
+   "address": "500 Church St., Nashville",
+   "official_site": "https://www.puckettsrestaurant.com/nashville",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$2 off all draft and bottle beers",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$7 A. Marshall Family Wines",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$2 off all other wines and Puckett's Cocktails",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "$8 bar bites: Fried Pickles, Half Order of Nachos, 1/2 Dozen Cherrywood-Smoked Wings",
+     "price": 8
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.puckettsrestaurant.com/nashville"
+   ],
+   "confidence": "high",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-11236#0",
+   "venue": "Verna Café & Bar",
+   "address": "210 Louise Avenue, Nashville",
+   "official_site": "https://www.vernanashville.com/",
+   "days": [
+    "MON",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "area": "cafe",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Tiny Tini (classic, dirty, or espresso)",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Spritz, Negroni Frappé, Togarashi Paloma, Red-Eye Old Fashioned, Dirty Martini Highball",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "N/A cocktails: dirty martini, frappé, or spritz",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "Lager",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "Wine",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "French fries",
+     "price": "$3"
+    },
+    {
+     "type": "food",
+     "desc": "Warm olives",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "Happy Meal (burger & fries); karaage chicken or tofu; snack pack (tiny tini & fries)",
+     "price": "$8"
+    }
+   ],
+   "paused": [
+    {
+     "date": "2026-12-24",
+     "source": "https://www.instagram.com/verna_nashville/",
+     "note": "Posted hours that day: 7 AM-3 PM"
+    }
+   ],
+   "temp_closed": [
+    {
+     "from": "2026-12-25",
+     "to": "2026-12-25",
+     "note": "Closed Dec 25 (posted holiday hours)",
+     "source": "https://www.instagram.com/verna_nashville/",
+     "seen": "2026-12-22"
+    }
+   ],
+   "sources": [
+    "https://www.vernanashville.com/menu",
+    "https://www.vernanashville.com/",
+    "https://nashvilleguru.com/businesses/verna-cafe-bar"
+   ],
+   "confidence": "high",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-14440#2",
+   "venue": "JBJ's Nashville",
+   "address": "405 Broadway, Nashville",
+   "official_site": "https://www.jbjsnash.com/",
+   "days": [
+    "SAT",
+    "SUN"
+   ],
+   "start": "10:00",
+   "end": "21:00",
+   "area": "4th floor",
+   "kind": "special",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$8 drinks during college football and NFL games",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "$10 food menu during games",
+     "price": "$10"
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.visitmusiccity.com/nashville-events/saturday-and-sunday-football-specials/b4f98acfc69211f1a7f2",
+    "https://www.opentable.com/r/jbjs-nashville"
+   ],
+   "confidence": "low",
+   "verify_reason": "Only Visit Music City's listing shows this; the venue's site doesn't"
+  },
+  {
+   "key": "nv-the-iberian-pig-607#0",
+   "venue": "The Iberian Pig",
+   "address": "607 Overton Street, Nashville",
+   "official_site": "https://www.iberianpig.com/nashville",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "Jamón Happy Hour charcuterie and tapas specials",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$5 sangria",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "$5 red and white wine",
+     "price": 5
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.iberianpig.com/nashville"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-9315#1",
+   "venue": "Kayne Prime",
+   "address": "1103 McGavock Street, Nashville",
+   "official_site": "https://kayneprimenashville.com/",
+   "days": [
+    "FRI"
+   ],
+   "start": "16:30",
+   "end": "18:00",
+   "area": "bar & lounge seating only",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Social Hour classic cocktails (Blueberry Sour, Bacon Old Fashioned, Spritz)",
+     "price": "$12"
+    },
+    {
+     "type": "drink",
+     "desc": "Wines by the glass (Prosecco, Pinot Noir, Chardonnay, Cabernet)",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "Complimentary snack",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": [
+    {
+     "from": "2026-12-24",
+     "to": "2026-12-25",
+     "note": "Closed Dec 24–25 (posted holiday hours)",
+     "source": "https://www.kayneprimenashville.com/contact",
+     "seen": "2026-12-22"
+    }
+   ],
+   "sources": [
+    "https://www.kayneprimenashville.com/events",
+    "https://kayneprimenashville.com/events"
+   ],
+   "confidence": "high",
+   "verify_reason": null
+  },
+  {
+   "key": "nv-craigs-611#0",
+   "venue": "Craig's",
+   "address": "611 9th Ave S, Nashville",
+   "official_site": "https://craigsnash.com",
+   "days": [
+    "MON",
+    "SUN"
+   ],
+   "start": "17:00",
+   "end": "close",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$5 beers",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "$4 off wines by the glass",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$4 off specialty cocktails",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$12 well cocktails",
+     "price": 12
+    },
+    {
+     "type": "food",
+     "desc": "Special happy hour food menu",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": [
+    {
+     "from": "2026-12-25",
+     "to": "2026-12-25",
+     "note": "Closed Dec 25 (posted holiday hours)",
+     "source": "https://www.google.com/search?q=Craig%27s+611+9th+Ave+S+Nashville+TN",
+     "seen": "2026-12-22"
+    }
+   ],
+   "sources": [
+    "https://craigsnash.com/menu",
+    "https://craigsnash.com",
+    "https://nashvilleguru.com/businesses/craigs"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "nv-scouts-pub-158#0",
+   "venue": "Scout's Pub",
+   "address": "158 Front St #120, Franklin",
+   "official_site": "https://www.scoutspub.com/",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$6 Well Drinks",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "$8 Scout's Sangria",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "$2 off Puckett's Brew & featured beer",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$7 A. Marshall Wines",
+     "price": 7
+    },
+    {
+     "type": "food",
+     "desc": "$8 each Bar Bites: Gringo Tacos, Korean Meatballs, Small Margherita or Pepperoni Pizza, Loaded Tots",
+     "price": 8
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.scoutspub.com/bar-menu",
+    "https://www.scoutspub.com/"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-12498#0",
+   "venue": "Dog Haus - East Nashville (Biergarten)",
+   "address": "908 Main St., Nashville",
+   "official_site": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT"
+   ],
+   "start": "15:00",
+   "end": "19:00",
+   "area": "whole restaurant",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "$1 off any 3-pack of sliders",
+     "price": "$1 off"
+    },
+    {
+     "type": "drink",
+     "desc": "$2 off draft beer and wine",
+     "price": "$2 off"
+    },
+    {
+     "type": "food",
+     "desc": "$2 off shareables",
+     "price": "$2 off"
+    },
+    {
+     "type": "drink",
+     "desc": "$3 off Haus cocktails",
+     "price": "$3 off"
+    },
+    {
+     "type": "food",
+     "desc": "$3 off wings",
+     "price": "$3 off"
+    }
+   ],
+   "paused": null,
+   "temp_closed": [
+    {
+     "from": "2026-12-25",
+     "to": "2026-12-25",
+     "note": "Closed Dec 25 (posted holiday hours)",
+     "source": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+     "seen": "2026-12-22"
+    }
+   ],
+   "sources": [
+    "https://locations.doghaus.com/locations/tn/nashville/908-main-st"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "nv-1799-kitchen-and-bar-room-130#0",
+   "venue": "1799 Kitchen & Bar Room",
+   "address": "130 2nd Ave N, Franklin",
+   "official_site": "https://www.1799franklin.com/",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "SUN"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "All draft beers",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "6oz glass pours of wine",
+     "price": 9
+    },
+    {
+     "type": "drink",
+     "desc": "Cocktail specials",
+     "price": 9
+    },
+    {
+     "type": "food",
+     "desc": "Discounted bar bites",
+     "price": null
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.1799franklin.com/menu?location=1799+Kitchen+%26+Bar+Room&menu=happy-hour",
+    "https://www.1799franklin.com/"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "ik-5323#0",
+   "venue": "Nicky's Coal Fired Pizza",
+   "address": "5026 Centennial Blvd, Nashville",
+   "official_site": "https://nickysnashville.com",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "$5: marinated olives, garlic bread, focaccia meatball slider",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "$5: Italian spritz (your pick), Chicago handshake",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$10: antipasto, margherita or pepperoni pizza",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "$10: Negroni, martini (vodka or gin), frozen espresso martini",
+     "price": "$10"
+    }
+   ],
+   "paused": [
+    {
+     "date": "2026-12-22",
+     "source": "https://www.instagram.com/nickysnashville/",
+     "note": "The venue's post: no specials in December, back in January"
+    },
+    {
+     "date": "2026-12-23",
+     "source": "https://www.instagram.com/nickysnashville/",
+     "note": "The venue's post: no specials in December, back in January"
+    },
+    {
+     "date": "2026-12-28",
+     "source": "https://www.instagram.com/nickysnashville/",
+     "note": "The venue's post: no specials in December, back in January"
+    },
+    {
+     "date": "2026-12-29",
+     "source": "https://www.instagram.com/nickysnashville/",
+     "note": "The venue's post: no specials in December, back in January"
+    },
+    {
+     "date": "2026-12-30",
+     "source": "https://www.instagram.com/nickysnashville/",
+     "note": "The venue's post: no specials in December, back in January"
+    },
+    {
+     "date": "2026-12-31",
+     "source": "https://www.instagram.com/nickysnashville/",
+     "note": "The venue's post: no specials in December, back in January"
+    }
+   ],
+   "temp_closed": [
+    {
+     "from": "2026-12-24",
+     "to": "2026-12-25",
+     "note": "Closed Dec 24–25 (posted holiday hours)",
+     "source": "https://www.instagram.com/nickysnashville/",
+     "seen": "2026-12-22"
+    }
+   ],
+   "sources": [
+    "https://www.instagram.com/stories/highlights/17933110116070597/",
+    "https://nickysnashville.com",
+    "https://nashvilleguru.com/businesses/nickys-coal-fired",
+    "https://www.yelp.com/biz/nickys-coal-fired-nashville"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  {
+   "key": "nv-ramones-oyster-bar-and-citrus-club-625#0",
+   "venue": "Ramone's Oyster Bar & Citrus Club",
+   "address": "625 Hamilton Ave, Nashville",
+   "official_site": "https://www.mercadobtown.com/ramones",
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU"
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "$2 Blue Point oysters (in the page highlights only)",
+     "price": 2
+    },
+    {
+     "type": "food",
+     "desc": "House Salsas & Chips $5",
+     "price": 5
+    },
+    {
+     "type": "food",
+     "desc": "Queso $8 small, $12 large",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Chips & Guac $9",
+     "price": 9
+    },
+    {
+     "type": "food",
+     "desc": "Brisket Nachos $14",
+     "price": 14
+    },
+    {
+     "type": "food",
+     "desc": "Pork Riblets $14",
+     "price": 14
+    },
+    {
+     "type": "food",
+     "desc": "French Fries $5",
+     "price": 5
+    },
+    {
+     "type": "food",
+     "desc": "Girl Dinner $21",
+     "price": 21
+    },
+    {
+     "type": "food",
+     "desc": "Tacos two for $10, or three for $14",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Smoked Brisket Sandwich with fries $12",
+     "price": 12
+    },
+    {
+     "type": "food",
+     "desc": "Burger with fries $12",
+     "price": 12
+    },
+    {
+     "type": "drink",
+     "desc": "Margarita de Casa $6",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "Paloma de Casa $6",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "Gin & Tonic $8",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Daiquiri $8",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Dirty Martini $8",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Old-Fashioned $8",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Select Cerveza $5",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "Wine by the glass $6",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "Pitcher of Cerveza $20",
+     "price": 20
+    },
+    {
+     "type": "drink",
+     "desc": "Margarita or Paloma Carafe $33",
+     "price": 33
+    }
+   ],
+   "paused": null,
+   "temp_closed": null,
+   "sources": [
+    "https://www.mercadobtown.com/happy-hour"
+   ],
+   "confidence": "low",
+   "verify_reason": "The page lists Mon–Thu but also says \"Closed Mondays\""
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{"group":"f7","checked_at":"2026-12-22","venues":[
+{"id":"nv-pucketts-restaurant-120","name":"Puckett's Restaurant",
+"windows":[{"index":0,"result":"same","source_opened":"https://www.puckettsrestaurant.com/franklin","quote":"MONDAY- FRIDAY FROM 3-6PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.puckettsrestaurant.com/franklin","new_hours":null,"quote":"Sunday through Thursday: 7am to 9pm; Friday and Saturday: 7am to 10pm"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Page advertises Dec 31 shows (6:30 and 10 pm) and a Jan 1 performance; no holiday hours change posted."},
+
+{"id":"ik-16088","name":"Saffire Restaurant",
+"windows":[
+{"index":0,"result":"same","source_opened":"https://www.saffirerestaurant.com/menu-happy-hour","quote":"All Happy Hour Deals Are $7.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://franklinis.com/events/saffire-wine-down-wednesday-2026-12-16/","quote":"Wine Down Wednesday at Saffire offers half price wine by the bottle all day!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.saffirerestaurant.com/","what":"names Wine Down Wednesday (live music paused for winter) but no half-price wording in text"},{"url":"https://www.saffirerestaurant.com/home","what":"same as homepage; no half-price wording in text"},{"url":"https://factoryatfranklin.com/event/saffire-wine-down-wednesday/2026-04-08/","what":"WebFetch domain safety check rate-limited; not opened"}],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.saffirerestaurant.com/","new_hours":null,"quote":"Monday 5-9 PM; Tuesday-Friday 11 AM-9 PM; Saturday-Sunday 10 AM-9 PM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Window 1 price is settled only by a third-party page (FranklinIs event listing, 11 am-9 pm, lists Dec 23 and Dec 30 dates); the venue's own site shows only the Wine Down Wednesday name."},
+
+{"id":"nv-scouts-pub-158","name":"Scout's Pub",
+"windows":[{"index":0,"result":"changed","source_opened":"https://www.scoutspub.com/bar-menu","quote":"$6 Well Drinks ... $2 off Puckett's Brew & featured beer","new":{"days":["MON","TUE","WED","THU","FRI"],"start":"15:00","end":"18:00","area":null,"kind":"happy_hour","deals":[
+{"type":"drink","desc":"$6 Well Drinks","price":"$6"},
+{"type":"drink","desc":"$8 Scout's Sangria","price":"$8"},
+{"type":"drink","desc":"$2 off Puckett's Brew & featured beer","price":null},
+{"type":"drink","desc":"$7 A. Marshall Wines","price":"$7"},
+{"type":"food","desc":"$8 each Bar Bites: Gringo Tacos, Korean Meatballs, Small Margherita or Pepperoni Pizza, Loaded Tots","price":"$8"}]},
+"what_changed":"Added $6 well drinks; Puckett's Brew & featured beer $5 → $2 off; bites now Gringo Tacos, Korean Meatballs, small pizza, Loaded Tots (cheese curds and house chips no longer listed).","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.scoutspub.com/visit","new_hours":null,"quote":"Mon - Sat 11am-9pm; Sunday 10am-9pm"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-serratos-steakhouse-3046","name":"Serrato's Steakhouse",
+"windows":[{"index":0,"result":"same","source_opened":"https://serratossteakhouse.com/serratos-steakhouse-franklin-tn/happy-hour-menu/","quote":"Happy Hour only available at the bar and on the patio.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://serratossteakhouse.com/","new_hours":null,"quote":"Sunday-Thursday 11 a.m. to 9 p.m.; Friday-Saturday 11 a.m. to 10 p.m."},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Page shows Monday-Friday 3:30-5:30 pm; area is bar and patio."},
+
+{"id":"nv-the-cheesecake-factory-1800","name":"The Cheesecake Factory",
+"windows":[{"index":0,"result":"couldnt_load","source_opened":"https://locations.thecheesecakefactory.com/tn/franklin-182.html","quote":"served in our bar area","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://locations.thecheesecakefactory.com/tn/franklin-182.html","what":"shows Mon-Fri 4-6 pm in the bar, but no deals or prices"},{"url":"http://menu.thecheesecakefactory.com/tn/franklin-182/happy-hour","what":"only header and footer text; no items"}],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://locations.thecheesecakefactory.com/tn/franklin-182.html","new_hours":null,"quote":"Monday-Thursday 11-10; Friday-Saturday 11-11; Sunday 10-10"},
+"watch_answer":null,"closure_sign":null,"holiday":[{"date":"2026-12-25","what":"closed","detail":"chain-wide standing statement: most restaurants close on Christmas Day (not confirmed for this location)","url":"https://locations.thecheesecakefactory.com/tn/franklin-182.html","quote":"Most of our restaurants close on Thanksgiving and Christmas Day."}],"notes":"Days, time and bar area confirmed; only deals and prices need a browser. Page says all restaurants are open Dec 24, Dec 31 and Jan 1."},
+
+{"id":"nv-the-skylight-230","name":"The Skylight",
+"windows":[{"index":0,"result":"same","source_opened":"https://theskylight.com/event/happy-hour-2/2026-11-05/","quote":"Happy Hour every Monday-Friday 1-6 p.m. ... $1 off all Draft Beer & $2 off all Wine","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://theskylight.com/","new_hours":null,"quote":"Monday-Thursday noon-9; Friday noon-10; Saturday 11-10; Sunday 11-9"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Daily themes in the window note were not shown on the pages opened. Event listing still shows Happy Hour on Dec 24 and Dec 25."},
+
+{"id":"nv-the-white-alligator-230","name":"The White Alligator",
+"windows":[{"index":0,"result":"same","source_opened":"https://thewhitealligator.com/franklin-the-white-alligator-happy-hours-specials","quote":"Monday through Friday, 2 PM to 6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://thewhitealligator.com/","new_hours":null,"quote":"Monday-Thursday 11-8; Friday-Saturday 11-9; Sunday 11-4"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Cocktail names have rotated within the same $9-$14 range. A New Year's Eve event is advertised; no hours change posted."},
+
+{"id":"nv-tonys-eat-and-drink-1000","name":"Tony's Eat and Drink",
+"windows":[{"index":0,"result":"same","source_opened":"https://tonyseatanddrink.com/","quote":"2pm – 7pm Every Day!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://tonyseatanddrink.com/","new_hours":null,"quote":"Bar: Monday through Sunday, 11 a.m. to 1 a.m."},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"New Year's Eve ticketed event posted; no hours change."},
+
+{"id":"ik-8946","name":"Two Hands - Franklin",
+"windows":[{"index":0,"result":"same","source_opened":"https://www.twohandshospitality.com/location/two-hands-franklin/","quote":"$10 Snacky Smash Burger; $10 Signature Cocktails; $5 Select Beer; $3 off glasses of wine","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.twohandshospitality.com/location/two-hands-franklin/","new_hours":null,"quote":"Sunday-Thursday 8 a.m. to 9 p.m.; Friday-Saturday 8 a.m. to 10 p.m."},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Page shows Snacky Hour every day 4-6 pm."},
+
+{"id":"nv-champys-murfreesboro-1290","name":"Champy's Murfreesboro",
+"windows":[{"index":0,"result":"same","source_opened":"https://champyschicken.com/locations/murfreesboro-tn","quote":"Mon-Fri 3pm-6pm ... Ask your server about beer and drink specials!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://champyschicken.com/locations/murfreesboro-tn","new_hours":null,"quote":"Mon-Thu 10:30-10; Fri 10:30-11; Sat 10-11; Sun 10-10"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-champys-smyrna-835","name":"Champy's Smyrna",
+"windows":[{"index":0,"result":"same","source_opened":"https://champyschicken.com/locations/smyrna-tn","quote":"Happy Hour Mon-Fri 3pm-6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://champyschicken.com/locations/smyrna-tn","new_hours":null,"quote":"Mon-Thu 10:30-10; Fri 10:30-11; Sat 10-11; Sun 10-10"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-drakes-murfreesboro-2614","name":"Drake's Murfreesboro",
+"windows":[
+{"index":0,"result":"same","source_opened":"https://drakescomeplay.com/event/happy-hour-6/","quote":"Mon-fri 2pm-5pm & 9pm-close","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://drakescomeplay.com/event/happy-hour-6/","quote":"Mon-fri 2pm-5pm & 9pm-close","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://drakescomeplay.com/locations/drakes-murfreesboro-tn/","new_hours":null,"quote":"Sun-Thurs: 11am-11pm; Fri-Sat: 11am-12am"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"A 2026 holiday pop-up image is on the event page but its content is not readable as text. No Dec 24-25 hours posted in text."},
+
+{"id":"nv-firebirds-wood-fired-grill-2532","name":"Firebirds Wood Fired Grill",
+"windows":[{"index":0,"result":"same","source_opened":"https://firebirdsrestaurants.com/murfreesboro/menu/happy-hour","quote":"2PM - 6PM Every Monday thru Friday in the FIREBAR® and on the Patio!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://firebirdsrestaurants.com/murfreesboro","new_hours":null,"quote":"Sun 10-10; Mon-Thu 11-10; Fri 11-11; Sat 10-11"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-jonathans-grille-murfreesboro-2911","name":"Jonathan's Grille Murfreesboro",
+"windows":[
+{"index":0,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"2-FOR-1 BEERS & DOUBLE POUR HOUSE WINE & SINGLE LIQUOR DRINKS from 3pm to 7pm(*TN LOCATIONS)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"3PM to 6PM: $8 SELECT APPETIZERS","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Tuesday: HAPPY HOUR ALL DAY ... until 10pm(*TN LOCATIONS); BUY 1 MEDIUM PIZZA, GET 1 FREE","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":3,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"$8 SELECT WINE & MARTINIS from 4pm to 7pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":4,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"1/2 PRICE SELECT BOTTLES OF WINE UNTIL 10PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":5,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Late Night Happy Hour (every day, 10 PM to close)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.jonathansgrille.com/locations","new_hours":null,"quote":"Sunday - Thursday: 11AM - 12AM; Friday - Saturday: 11AM - 1AM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Locations page gives one set of hours for all locations. The specials page also shows $7 mimosas and Bloody Marys Saturday and Sunday (check whether a window is missing)."},
+
+{"id":"nv-jonathans-grille-smyrna-160","name":"Jonathan's Grille Smyrna",
+"windows":[
+{"index":0,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"2-FOR-1 BEERS & DOUBLE POUR HOUSE WINE & SINGLE LIQUOR DRINKS from 3pm to 7pm(*TN LOCATIONS)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"3PM to 6PM: $8 SELECT APPETIZERS","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Tuesday: HAPPY HOUR ALL DAY ... until 10pm(*TN LOCATIONS); BUY 1 MEDIUM PIZZA, GET 1 FREE","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":3,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"$8 SELECT WINE & MARTINIS from 4pm to 7pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":4,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"1/2 PRICE SELECT BOTTLES OF WINE UNTIL 10PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":5,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Late Night Happy Hour (every day, 10 PM to close)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.jonathansgrille.com/locations","new_hours":null,"quote":"Sunday - Thursday: 11AM - 12AM; Friday - Saturday: 11AM - 1AM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Chain-wide hours. $7 weekend mimosas and Bloody Marys on the specials page are not among the windows."},
+
+{"id":"nv-m-l-rose-neighborhood-pub-murfreesboro-2108","name":"M.L. Rose Neighborhood Pub (Murfreesboro)",
+"windows":[
+{"index":0,"result":"same","source_opened":"https://mlrose.com/specials/","quote":"2-for-1 beer, wine, and wells","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://mlrose.com/murfreesboro/","quote":"2-for-1 drinks: Select drinks, all day on Thursdays.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://mlrose.com/murfreesboro/","new_hours":null,"quote":"Mon 11-9; Tue-Thu 11-10; Fri 11-11; Sat 10-11; Sun 10-9"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Weekend brunch until 2pm (2-for-1 mimosas and Bloody Marys) is on the site but not among this venue's listed windows."},
+
+{"id":"nv-pucketts-grocery-and-restaurant-murfreesboro-114","name":"Puckett's Grocery & Restaurant (Murfreesboro)",
+"windows":[{"index":0,"result":"changed","source_opened":"https://www.puckettsrestaurant.com/murfreesboro","quote":"HAPPY HOUR BAR BITES $8: Fried Pickles, Half Order of Nachos, ½ Dozen Cherrywood-Smoked Wings","new":{"days":["MON","TUE","WED","THU","FRI"],"start":"15:00","end":"18:00","area":null,"kind":"happy_hour","deals":[
+{"type":"drink","desc":"$2 off all draft and bottle beers","price":null},
+{"type":"drink","desc":"$7 A. Marshall Family Wines","price":"$7"},
+{"type":"drink","desc":"$2 off all other wines and Puckett's Cocktails","price":null},
+{"type":"food","desc":"$8 bites: fried pickles, half order of nachos, half dozen wings","price":"$8"}]},
+"what_changed":"Bites now fried pickles, half order of nachos, wings; fried green beans and smoked sliders dropped from the web page.","posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.puckettsrestaurant.com/s/071326-Murfreesboro-Bar-Menu.pdf","what":"loaded; still lists fried green beans and sliders, not nachos (file name suggests a 07/13/26 version)"}],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.puckettsrestaurant.com/murfreesboro","new_hours":null,"quote":"Sunday through Thursday: 7 AM to 9 PM; Friday and Saturday: 7 AM to 10 PM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"The venue's two sources disagree on the bites; the live page was used over the dated bar menu PDF. Page lists Dec 31 and Jan 1 live shows; no hours change."},
+
+{"id":"nv-jonathans-grille-mt-juliet-613","name":"Jonathan's Grille Mt. Juliet",
+"windows":[
+{"index":2,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Tuesday: HAPPY HOUR ALL DAY ... until 10pm(*TN LOCATIONS); BUY 1 MEDIUM PIZZA, GET 1 FREE","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":3,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"$8 SELECT WINE & MARTINIS from 4pm to 7pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-m-l-rose-mt-juliet-401","name":"M.L. Rose Mt. Juliet",
+"windows":[
+{"index":0,"result":"same","source_opened":"https://mlrose.com/specials/","quote":"2-for-1 beer, wine, and wells","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://mlrose.com/specials/","quote":"All day, every Thursday, it’s 2‑for‑1 on select drinks!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://mlrose.com/specials/","quote":"Every Saturday and Sunday until 2pm, M.L.Rose serves up 2-for-1 mimosas and Bloody Marys","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://mlrose.com/mt-juliet/","new_hours":null,"quote":"Mon-Wed 11-9; Thu-Fri 11-10; Sat 10-10; Sun 10-9"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-jonathans-grille-gallatin-224","name":"Jonathan's Grille Gallatin",
+"windows":[
+{"index":1,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"3PM to 6PM: $8 SELECT APPETIZERS","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Tuesday: HAPPY HOUR ALL DAY ... until 10pm(*TN LOCATIONS); BUY 1 MEDIUM PIZZA, GET 1 FREE","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":5,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Late Night Happy Hour (every day, 10 PM to close)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-jonathans-grille-hendersonville-307","name":"Jonathan's Grille Hendersonville",
+"windows":[
+{"index":0,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"2-FOR-1 BEERS & DOUBLE POUR HOUSE WINE & SINGLE LIQUOR DRINKS from 3pm to 7pm(*TN LOCATIONS)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"3PM to 6PM: $8 SELECT APPETIZERS","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Tuesday: HAPPY HOUR ALL DAY ... until 10pm(*TN LOCATIONS); BUY 1 MEDIUM PIZZA, GET 1 FREE","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":3,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"$8 SELECT WINE & MARTINIS from 4pm to 7pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":4,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"1/2 PRICE SELECT BOTTLES OF WINE UNTIL 10PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":5,"result":"same","source_opened":"https://www.jonathansgrille.com/daily-specials","quote":"Late Night Happy Hour (every day, 10 PM to close)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.jonathansgrille.com/locations","new_hours":null,"quote":"Sunday - Thursday: 11AM - 12AM; Friday - Saturday: 11AM - 1AM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Chain-wide hours. $7 weekend mimosas and Bloody Marys on the specials page are not among the windows."},
+
+{"id":"nv-m-l-rose-gallatin-2145","name":"M.L. Rose Gallatin",
+"windows":[
+{"index":1,"result":"same","source_opened":"https://mlrose.com/specials/","quote":"All day, every Thursday, it’s 2‑for‑1 on select drinks!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://mlrose.com/specials/","quote":"Every Saturday and Sunday until 2pm, M.L.Rose serves up 2-for-1 mimosas and Bloody Marys","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-rockn-dough-pizza-and-brewery-2145","name":"Rock'n Dough Pizza & Brewery",
+"windows":[
+{"index":0,"result":"same","source_opened":"https://www.rockndough.com/locations/gallatin/","quote":"Happy Hour (Monday to Friday, 2–6 PM): Draft beer is $2 off, wine $1 off, well drinks $1 off","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.rockndough.com/locations/gallatin/","quote":"Half off select whiskeys every Wednesday.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://www.rockndough.com/locations/gallatin/","quote":"All day every Thursday, you get $3 off all pours.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.rockndough.com/locations/gallatin/","new_hours":null,"quote":"Monday-Thursday 11-9; Friday-Saturday 11-10; Sunday 11-9"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-chilis-opry-mills-451","name":"Chili's Opry Mills",
+"windows":[{"index":0,"result":"same","source_opened":"https://www.chilis.com/locations/us/tennessee/nashville/opry-mills","quote":"Happy Hour (Monday to Friday, 3 PM to 6 PM)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.chilis.com/locations/us/tennessee/nashville/opry-mills","new_hours":null,"quote":"Sunday 11-7; Monday-Thursday 10:30-8:30; Friday-Saturday 11-8"},
+"watch_answer":null,"closure_sign":null,"holiday":[{"date":"2026-12-25","what":"closed","detail":"location page states it is closed Christmas Day","url":"https://www.chilis.com/locations/us/tennessee/nashville/opry-mills","quote":"Closed Christmas Day"}],"notes":""}
+]}

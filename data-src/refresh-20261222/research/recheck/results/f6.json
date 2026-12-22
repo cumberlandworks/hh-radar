@@ -1,0 +1,190 @@
+{"group":"f6","checked_at":"2026-12-22","venues":[
+{"id":"ik-12065","name":"Punk Wok","windows":[
+{"index":0,"result":"same","source_opened":"https://www.punkwok.com/","quote":"3-6pm every day. Half-priced sushi & $2.50 domestics. dine in only.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.punkwok.com/menus","quote":"M-F 11am-2pm ... (changes daily, lunchtime only)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Site says 'Closed Tuesdays and most major holidays' (no specific date named), but the radar's stored hours show Tuesday open. Weekend dim sum cart service Sat-Sun 11-3 (not a discount)."},
+{"id":"nv-sportsmans-grille-5405","name":"Sportsman's Grille","windows":[
+{"index":0,"result":"same","source_opened":"https://sportsmansgrilletn.com/","quote":"Happy Hour (2-6 PM daily)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Home page hours show 11-9 on two days (days not clear from fetch) and 11-8 otherwise; hours not rechecked per input."},
+{"id":"ik-17961","name":"Tantisimo","windows":[
+{"index":0,"result":"same","source_opened":"https://static1.squarespace.com/static/6508ca797db40562b8b4ddee/t/6a97325f1c91876b08f08131/1788293727865/Bev9.26.pdf","quote":"daily from 4pm-6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"PDF read in full: all food and drink prices match. /menus still links it ('HAPPY HOUR 4PM-6PM')."},
+{"id":"nv-1799-kitchen-and-bar-room-130","name":"1799 Kitchen & Bar Room","windows":[
+{"index":1,"result":"same","source_opened":"https://www.1799franklin.com/","quote":"Every Wednesday, 6-10 p.m. ... burger ... featured bourbon pour for $30","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Home page also shows a Bar Room happy hour Sunday-Thursday 3-5 p.m. (not in this input's windows)."},
+{"id":"ik-8589","name":"Blue Sushi - McEwen Northside","windows":[
+{"index":0,"result":"changed","source_opened":"https://bluesushisakegrill.com/happy-hour-t2","quote":"Available Monday through Saturday open to 6:30pm, and all day Sunday","new":{"days":["MON","TUE","WED","THU","FRI","SAT"],"start":"11:00","end":"18:30","area":null,"kind":"happy_hour","deals":[
+{"type":"food","desc":"Edamame $5.25, Mango Crab Rangoon $8, Shishito Peppers $9, Crispy Brussels Sprouts $9","price":null},
+{"type":"food","desc":"Ceviche $9.75, Calamari $13.75, Crispy Rice Cake $12.75, Lettuce Wraps $15.50","price":null},
+{"type":"food","desc":"Nigiri: Blue Kani $6.75, Itchy Salmon $7.50, Cherry Bomb $8.75; sashimi: Truffle Salmon $10.25, Yellowtail Serrano $12.50","price":null},
+{"type":"food","desc":"Not-raw maki (Crunchy Blue/L.A./Red, Cali, Shrimp Tempura, Hotel Cali, Hawaiian, Tidal Wave, Super Asparagus)","price":"$7.25-$11"},
+{"type":"food","desc":"Raw maki (Sake, Tekka, Philadelphia, Cabo, Hot Popper, Lion King, Roja, Salmon Skin)","price":"$8.50-$11"},
+{"type":"food","desc":"Vegan maki (Veggie, Thai Hippie, Cowgirl, Crunchy Cabbage, Hot Popper, Philadelphia, Spicy Kaluna, Eden)","price":"$7.50-$10.25"},
+{"type":"food","desc":"Miso soup $4.25, kombu miso $4, house salad $4.75, cucumber sunomono $4","price":null},
+{"type":"drink","desc":"Michelob Ultra draft $4.75, Kirin sake bomb $4.25, Kirin draft $5.50/$11, Suntory lemon seltzer $6","price":null},
+{"type":"drink","desc":"House wines","price":"$7"},
+{"type":"drink","desc":"Hot sake 8oz $7, nigori 4oz $5.50, Night Swim $8","price":null},
+{"type":"drink","desc":"Cocktails: lime margarita $8.25 to passion paloma and cucumber jalapeno margarita $10.50","price":"$8.25-$10.50"}]},
+"what_changed":"Days and times unchanged and listed prices match; page also shows more share plates, sashimi and rolls, and prices the drinks.","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"changed","source_opened":"https://bluesushisakegrill.com/happy-hour-t2","quote":"Happy Hour drinks are only available on Sundays at our Naperville, Illinois location","new":{"days":["SUN"],"start":"12:00","end":"21:00","area":null,"kind":"happy_hour","deals":[
+{"type":"food","desc":"Edamame $5.25, Mango Crab Rangoon $8, Shishito Peppers $9, Crispy Brussels Sprouts $9","price":null},
+{"type":"food","desc":"Ceviche $9.75, Calamari $13.75, Crispy Rice Cake $12.75, Lettuce Wraps $15.50","price":null},
+{"type":"food","desc":"Nigiri: Blue Kani $6.75, Itchy Salmon $7.50, Cherry Bomb $8.75; sashimi: Truffle Salmon $10.25, Yellowtail Serrano $12.50","price":null},
+{"type":"food","desc":"Not-raw maki (Crunchy Blue/L.A./Red, Cali, Shrimp Tempura, Hotel Cali, Hawaiian, Tidal Wave, Super Asparagus)","price":"$7.25-$11"},
+{"type":"food","desc":"Raw maki (Sake, Tekka, Philadelphia, Cabo, Hot Popper, Lion King, Roja, Salmon Skin)","price":"$8.50-$11"},
+{"type":"food","desc":"Vegan maki (Veggie, Thai Hippie, Cowgirl, Crunchy Cabbage, Hot Popper, Philadelphia, Spicy Kaluna, Eden)","price":"$7.50-$10.25"},
+{"type":"food","desc":"Miso soup $4.25, kombu miso $4, house salad $4.75, cucumber sunomono $4","price":null}]},
+"what_changed":"Drinks removed on Sunday (page says Sunday happy hour drinks are Naperville only); more food items listed.","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside","new_hours":null,"quote":"11am-9:30pm Mon-Thu; 11am-10pm Fri-Sat; 12pm-9pm Sun"},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"HH times on location page: 'Mon-Sat: Open-6:30pm', 'Sun: All Day'. The HH menu page is chain-wide. Extra items may not be new since 12-08 (the radar list looks curated)."},
+{"id":"nv-bonefish-grill-cool-springs-3010","name":"Bonefish Grill Cool Springs","windows":[
+{"index":0,"result":"changed","source_opened":"https://bonefishgrill-d8cba7f0a6b8gwd7.a02.azurefd.net/menu/BSH-1-TN_0626.pdf","quote":"3:00PM – 6:30PM | EVERY. SINGLE. DAY.","new":{"days":["MON","TUE","WED","THU","FRI","SAT","SUN"],"start":"15:00","end":"18:30","area":null,"kind":"happy_hour","deals":[
+{"type":"food","desc":"$9 ahi tuna wonton crisps","price":"$9"},
+{"type":"food","desc":"$9 shrimp toast","price":"$9"},
+{"type":"food","desc":"$7 pickle chips, Bang Bang chicken bites or crispy cauliflower","price":"$7"},
+{"type":"drink","desc":"$7 cocktails: mango bourbon sour, blueberry lemon drop, coconut crush, fresh margarita","price":"$7"},
+{"type":"drink","desc":"$6 house wine, 6 oz ($9 for 9 oz)","price":"$6"},
+{"type":"drink","desc":"Premium wines 6 oz $9, 9 oz $13 (Kim Crawford, Meiomi)","price":"$9"},
+{"type":"drink","desc":"$7 select spirits (single-liquor mixed drinks)","price":"$7"},
+{"type":"drink","desc":"$1 off draft beer","price":null},
+{"type":"drink","desc":"Mini martini flight or Jefferson's Ocean old fashioned","price":"$15"}]},
+"what_changed":"Times unchanged; added premium wines $9/$13 and a $15 martini flight / old fashioned (also 9 oz house wine $9).","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane","new_hours":null,"quote":"Mon-Wed 3-10 PM; Thu 3-9 PM; Fri Closed; Sat 11-11; Sun 11-9"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-24","what":"early_close","detail":"closes 9pm (read from the current-week table, Thu; table has no dates)","url":"https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane","quote":"Thursday | 3:00 PM - 9:00 PM"},
+{"date":"2026-12-25","what":"closed","detail":"current-week table shows Friday closed (no dates on table)","url":"https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane","quote":"Friday | Closed"}],
+"notes":"Thu/Fri hours differences treated as holiday week, not a standing change. Page FAQ has a generic 'Happy hour starts at 4pm daily. Times may vary', which conflicts with the TN menu PDF's 3pm."},
+{"id":"nv-burger-up-franklin-401","name":"Burger Up Franklin","windows":[
+{"index":0,"result":"same","source_opened":"https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-drink-menu","quote":"Happy Hour at the bar Monday through Friday 3pm-5pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://burgerupfranklin.com/","new_hours":null,"quote":"Open daily 11 AM - 9 PM"},"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-13452","name":"Cajun Steamer - Franklin","windows":[
+{"index":0,"result":"changed","source_opened":"https://cajunsteamer.com/menus/","quote":"3-6PM Monday-Friday ... $5 Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball","new":{"days":["MON","WED","THU","FRI"],"start":"15:00","end":"18:00","area":null,"kind":"happy_hour","deals":[
+{"type":"drink","desc":"$1 off all beer and wine","price":null},
+{"type":"drink","desc":"$3 Bud Light, Coors Light and Miller Lite bottles","price":"$3"},
+{"type":"drink","desc":"$5 Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball","price":"$5"},
+{"type":"food","desc":"$2 off select appetizers","price":null}]},
+"what_changed":"added $5 shots (Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball)","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"changed","source_opened":"https://cajunsteamer.com/menus/","quote":"Fat Tuesday | Happy Hour 11AM to 9PM","new":{"days":["TUE"],"start":"11:00","end":"21:00","area":null,"kind":"happy_hour","deals":[
+{"type":"drink","desc":"$1 off all beer and wine","price":null},
+{"type":"drink","desc":"$3 Bud Light, Coors Light and Miller Lite bottles","price":"$3"},
+{"type":"drink","desc":"$5 Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball","price":"$5"},
+{"type":"food","desc":"$2 off select appetizers","price":null}]},
+"what_changed":"added $5 shots (Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball)","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"changed","source_opened":"https://cajunsteamer.com/menus/","quote":"Margarita Monday | $2 off ALL margaritas, $5 Espolon Blanco","new":{"days":["MON"],"start":"11:00","end":"21:00","area":null,"kind":"special","deals":[
+{"type":"drink","desc":"Margarita Monday: $2 off all margaritas","price":null},
+{"type":"drink","desc":"$5 Espolon Blanco","price":"$5"}]},
+"what_changed":"$5 house margaritas and $5 Cuervo Gold → $2 off all margaritas and $5 Espolon Blanco","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":3,"result":"changed","source_opened":"https://cajunsteamer.com/menus/","quote":"Whiskey Wednesday | $2 off NOLA Fashioned, $5 Jack Daniel's","new":{"days":["WED"],"start":"11:00","end":"21:00","area":null,"kind":"special","deals":[
+{"type":"drink","desc":"Whiskey Wednesday: $2 off NOLA Fashioned","price":null},
+{"type":"drink","desc":"$5 Jack Daniel's","price":"$5"}]},
+"what_changed":"removed $2 off Maker's Mule","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":4,"result":"changed","source_opened":"https://cajunsteamer.com/menus/","quote":"Tito's Thursday | $2 off Bayou Bellini, $5 Tito's","new":{"days":["THU"],"start":"11:00","end":"21:00","area":null,"kind":"special","deals":[
+{"type":"drink","desc":"Tito's Thursday: $2 off Bayou Bellini","price":null},
+{"type":"drink","desc":"$5 Tito's","price":"$5"}]},
+"what_changed":"removed $2 off Bourbon Street Bloody Mary","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":5,"result":"changed","source_opened":"https://cajunsteamer.com/menus/","quote":"French Quarter Friday | $2 off ALL Hurricanes","new":{"days":["FRI"],"start":"11:00","end":"21:00","area":null,"kind":"special","deals":[
+{"type":"drink","desc":"French Quarter Friday: $2 off all Hurricanes","price":null}]},
+"what_changed":"now $2 off all Hurricanes; removed $2 off CS French 75 and the $5 house hurricanes","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":6,"result":"same","source_opened":"https://cajunsteamer.com/menus/","quote":"$5 Well Drinks | ALL DAY. EVERYDAY.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://cajunsteamer.com/location/franklin-tn/","new_hours":null,"quote":"Monday-Sunday: 11am-9pm"},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Menus page is chain-wide and appears updated (links a CS-Cocktail-Menu-2027 PDF). Daily special text read twice (same cached page) through the fetch summarizer."},
+{"id":"nv-carrabbas-italian-grill-533","name":"Carrabba's Italian Grill","windows":[
+{"index":0,"result":"same","source_opened":"https://carrabbasprod-esdja5eaccfgfnc7.a02.azurefd.net/assets/menus/HH-4-7-TN_0926.pdf","quote":"ENJOY IN THE BAR AREA 4-7PM DAILY","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd","new_hours":null,"quote":"Mon-Thu 11-10; Fri Closed; Sat 11-11; Sun 11-9"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-25","what":"closed","detail":"current-week table shows Friday closed (no dates on table)","url":"https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd","quote":"Friday | Closed"}],
+"notes":"PDF also lists Rosemary Parmesan Wings as a $1 upgrade variant. Friday closure treated as Christmas, not a standing change."},
+{"id":"nv-coal-town-public-house-187","name":"Coal Town Public House","windows":[
+{"index":0,"result":"same","source_opened":"https://www.coaltownpublichouse.com/happy-hour","quote":"Monday through Friday, 3pm to 6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.coaltownpublichouse.com","new_hours":null,"quote":"Sunday 11am - 3PM brunch 3pm - 9pm dinner"},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Generic 'HOURS ARE SUBJECT TO HOLIDAY CLOSURES'; no dates posted."},
+{"id":"nv-connors-steak-and-seafood-1916","name":"Connors Steak & Seafood","windows":[
+{"index":0,"result":"same","source_opened":"https://www.connorsrestaurant.com/pdf/cool-springs-social-hour.pdf","quote":"Mon - Fri 3pm-6:30pm, Sat & Sun 11am-6:30pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.connorsrestaurant.com/pdf/cool-springs-social-hour.pdf","quote":"Mon - Fri 3pm-6:30pm, Sat & Sun 11am-6:30pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.connorsrestaurant.com/franklin-tn-steakhouse","new_hours":null,"quote":"Sun-Thurs 11am-9pm; Fri-Sat 11am-10pm"},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Bar bites PDF (cool-springs-bar-bites.pdf) also read: all four prices match."},
+{"id":"nv-culinary-dropout-4020","name":"Culinary Dropout","windows":[
+{"index":0,"result":"same","source_opened":"https://www.culinarydropout.com/locations/franklin-tn/","quote":"Monday through Friday, 3PM to 6PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.culinarydropout.com/locations/franklin-tn/","new_hours":null,"quote":"Mon-Thu 11-11; Fri 11-12AM; Sat 10-12AM; Sun 10-10"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-25","what":"closed","detail":"Christmas Day listed as closed","url":"https://www.culinarydropout.com/locations/franklin-tn/","quote":"Christmas Day: Closed"}],
+"notes":"Location page lists no deals; menus page fetch showed none either (truncated)."},
+{"id":"nv-del-friscos-grille-207","name":"Del Frisco's Grille","windows":[
+{"index":0,"result":"same","source_opened":"https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/","quote":"SUN - FRI | 3 - 6 PM SAT | 2 - 5 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/","quote":"SUN - FRI | 3 - 6 PM SAT | 2 - 5 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/","new_hours":null,"quote":"Sun-Wed 11:00-9:15; Thu-Sat 11:00-10:00"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-24","what":"early_close","detail":"12pm-9pm","url":"https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/","quote":"Thu, Dec 24, 2026: 12:00 PM to 9:00 PM"},
+{"date":"2026-12-25","what":"early_close","detail":"12pm-8pm","url":"https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/","quote":"Fri, Dec 25, 2026: 12:00 PM to 8:00 PM"},
+{"date":"2026-12-31","what":"other","detail":"11am-11pm (later than usual)","url":"https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/","quote":"Thu, Dec 31, 2026: 11:00 AM to 11:00 PM"},
+{"date":"2027-01-01","what":"early_close","detail":"11am-9pm","url":"https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/","quote":"Fri, Jan 1, 2027: 11:00 AM to 9:00 PM"}],
+"notes":""},
+{"id":"ik-15988","name":"Dog Haus - Franklin (Biergarten)","windows":[
+{"index":1,"result":"same","source_opened":"https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104","quote":"Sunday: 12PM - 5PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Page also shows Monday-Saturday 3-7 PM (not in this input's windows)."},
+{"id":"nv-drakes-cool-springs-553","name":"Drake's Cool Springs","windows":[
+{"index":0,"result":"same","source_opened":"https://drakescomeplay.com/event/happy-hour-5/","quote":"Mon-Fri, 3-6pm & 9-11pm: ... Cool Springs (Franklin), TN","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://drakescomeplay.com/nashville/","quote":"Available Mon-Fri from 3-6pm & 9-11pm.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://drakescomeplay.com/nashville/","new_hours":null,"quote":"Sun-Thu 11am-11pm; Fri-Sat 11am-12am"},"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-etch-franklin-230","name":"etch Franklin","windows":[
+{"index":0,"result":"same","source_opened":"https://etchrestaurant.com/franklin/menu/","quote":"Happy Hour (Tuesday–Sunday, 2–6pm, at the bar)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://etchrestaurant.com/franklin/menu/","new_hours":null,"quote":"Tue-Thu 11am-9pm; Fri-Sat 11am-10pm; Sun 10am-9pm"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-24","what":"closed","detail":"Christmas Eve closed","url":"https://etchrestaurant.com/franklin/menu/","quote":"Christmas Eve: Closed"},
+{"date":"2026-12-25","what":"closed","detail":"Christmas Day closed","url":"https://etchrestaurant.com/franklin/menu/","quote":"Christmas Day: Closed"}],
+"notes":""},
+{"id":"nv-firebirds-wood-fired-grill-700","name":"Firebirds Wood Fired Grill","windows":[
+{"index":0,"result":"same","source_opened":"https://firebirdsrestaurants.com/brentwood/menu/firebar","quote":"Half-Price Happy Hour Mon-Fri from 2-6PM in the FIREBAR or on the Patio!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://firebirdsrestaurants.com/brentwood","new_hours":null,"quote":"SUN 10-10; MON-THURS 11-10; FRI 11-11; SAT 10-11"},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Page also lists cocktails with no happy hour price; not treated as deals."},
+{"id":"nv-jeffersons-214","name":"Jefferson's","windows":[
+{"index":0,"result":"same","source_opened":"https://jeffersons.com/all-locations/brentwood","quote":"Monday-Friday: 2:00-5:00 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://jeffersons.com/all-locations/brentwood","new_hours":null,"quote":"Mon-Sat 10:30 AM-10:00 PM; Sun 11:00 AM-10:00 PM"},"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-jjs-wine-bar-206","name":"JJs Wine Bar","windows":[
+{"index":0,"result":"same","source_opened":"https://www.jjswinebar.com/","quote":"Tuesday-Friday, 4-6 ... All wines in machines are 25% off!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.jjswinebar.com/","new_hours":null,"quote":"Tue-Thu 4-10 PM; Fri-Sat 4-11 PM"},"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"ik-13244","name":"Karrington Rowe","windows":[
+{"index":0,"result":"same","source_opened":"https://karringtonrowe.com/brentwood-brentwood-karrington-rowe-happy-hour","quote":"Monday - Saturday | 3 - 6 pm | Bar Area","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://karringtonrowe.com/","new_hours":null,"quote":"Mon - Fri: 11-9; Sat: 10-9; Sun: 10-3"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-24","what":"closed","detail":"standing policy: closed Christmas Eve","url":"https://karringtonrowe.com/","quote":"closed on New Year's Day, ... Christmas Eve, and Christmas Day"},
+{"date":"2026-12-25","what":"closed","detail":"standing policy: closed Christmas Day","url":"https://karringtonrowe.com/","quote":"closed on ... Christmas Eve, and Christmas Day"},
+{"date":"2027-01-01","what":"closed","detail":"standing policy: closed New Year's Day","url":"https://karringtonrowe.com/","quote":"closed on New Year's Day"}],
+"notes":""},
+{"id":"nv-m-l-rose-3084","name":"M.L.Rose","windows":[
+{"index":1,"result":"same","source_opened":"https://mlrose.com/franklin","quote":"Two-for-one deals on select drinks, all day.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Page also shows Neighbor Hour Mon-Wed 3-6 PM (not in this input's windows)."},
+{"id":"nv-mccrearys-irish-pub-and-eatery-414","name":"McCreary's Irish Pub & Eatery","windows":[
+{"index":0,"result":"same","source_opened":"https://mccrearyspub.com/specials","quote":"Monday through Saturday, 3:00-6:00 PM ... 2 FOR 1 DRAFTS & $2 OFF GLASSES OF WINE","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://mccrearyspub.com/specials","quote":"Sunday happy hour (12:00-3:00 PM)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://mccrearyspub.com/","new_hours":null,"quote":"Mon-Wed 11-9; Thu-Fri 11-10; Sat 9-10; Sun 9-3"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-25","what":"closed","detail":"both locations closed","url":"https://mccrearyspub.com/","quote":"BOTH LOCATIONS CLOSED"},
+{"date":"2027-01-01","what":"closed","detail":"both locations closed","url":"https://mccrearyspub.com/","quote":"BOTH LOCATIONS CLOSED"}],
+"notes":""},
+{"id":"nv-mellow-mushroom-franklin-317","name":"Mellow Mushroom Franklin","windows":[
+{"index":0,"result":"same","source_opened":"https://mellowmushroom.com/locations/tn/franklin/317-main-st","quote":"Half-price select draft beers and half-price cheese bread & hummus, 3–6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://mellowmushroom.com/locations/tn/franklin/317-main-st","quote":"$4.20 small cheese pizza, 11 AM–3 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://mellowmushroom.com/locations/tn/franklin/317-main-st","quote":"Saturday: $1 off all canned and bottled beer, all day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":3,"result":"same","source_opened":"https://mellowmushroom.com/locations/tn/franklin/317-main-st","quote":"Sunday: $5 Bloody Marys and mimosas, all day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://mellowmushroom.com/locations/tn/franklin/317-main-st","new_hours":null,"quote":"Mon-Thu 11-10; Fri-Sat 11-11; Sun 11-10"},"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-mere-bulles-5201","name":"Mere Bulles","windows":[
+{"index":0,"result":"same","source_opened":"https://merebulles.com/food-menu?menu_id=212830","quote":"Monday - Friday 2:00 - 6:00 pm | Dine-in ONLY","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://merebulles.com/","new_hours":null,"quote":"Mon-Thu 11-8:30; Fri 11-9:30; Sat 4:30-9:30; Sun 4:30-8:30"},"watch_answer":null,"closure_sign":null,"holiday":[],
+"notes":"Christmas Eve and New Year's Eve menus are offered; no hours change posted."},
+{"id":"nv-north-italia-4041","name":"North Italia","windows":[
+{"index":0,"result":"same","source_opened":"http://www.northitalia.com/locations/franklin-tn/?menu=happy-hour#menus","quote":"Monday - Friday 3 P.M. - 6 P.M. ... Served in the Bar","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.northitalia.com/locations/franklin-tn/","new_hours":null,"quote":"Mon-Thu to 10pm; Fri to 11pm; Sat 10am-11pm; Sun 10am-10pm"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-25","what":"closed","detail":"Christmas closed","url":"https://www.northitalia.com/locations/franklin-tn/","quote":"Christmas Closed"}],
+"notes":"$10 bite item names include garlic knot sliders and mortadella skewers; prices unchanged."},
+{"id":"nv-otaku-ramen-230","name":"Otaku Ramen","windows":[
+{"index":0,"result":"same","source_opened":"https://otakuramen.com/locations/franklin","quote":"Happy Hour Everyday 4-7PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://otakuramen.com/locations/franklin","new_hours":null,"quote":"Mon-Fri 11am-3pm and 4pm-9pm; Sat-Sun 11am-9pm"},"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-perrys-steakhouse-and-grille-cool-springs-5028","name":"Perry's Steakhouse & Grille - Cool Springs","windows":[
+{"index":0,"result":"same","source_opened":"https://perryssteakhouse.com/specials/social-hour-79-at-perrys-bar-79/","quote":"Sunday through Friday, 4:00 to 6:30 PM ... AVAILABLE ONLY IN BAR 79","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://perryssteakhouse.com/locations/tn/nashville/cool-springs/","new_hours":null,"quote":"Mon-Thu 4-10; Fri 11-10; Sat 4-10; Sun 4-9"},"watch_answer":null,"closure_sign":null,
+"holiday":[{"date":"2026-12-24","what":"other","detail":"3pm-10pm (opens early)","url":"https://perryssteakhouse.com/locations/tn/nashville/cool-springs/","quote":"Christmas Eve: 3 PM – 10 PM"},
+{"date":"2026-12-25","what":"closed","detail":"Christmas Day closed","url":"https://perryssteakhouse.com/locations/tn/nashville/cool-springs/","quote":"Christmas Day: CLOSED"},
+{"date":"2026-12-31","what":"other","detail":"4pm-11pm","url":"https://perryssteakhouse.com/locations/tn/nashville/cool-springs/","quote":"New Year's Eve: 4 PM – 11 PM"},
+{"date":"2027-01-01","what":"other","detail":"11am-10pm","url":"https://perryssteakhouse.com/locations/tn/nashville/cool-springs/","quote":"New Year's Day: 11 AM – 10 PM"}],
+"notes":""}
+]}

@@ -1,0 +1,1954 @@
+{
+ "items": [
+  {
+   "id": "ik-14147",
+   "name": "Bar Mar - Nashville",
+   "address": "300 12th Ave S",
+   "city": "Nashville",
+   "official_site": "https://www.thebazaar.com/location/bar-mar-nashville/",
+   "hours": {
+    "MON": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "Coastal Hour menu on https://www.thebazaar.com/location/bar-mar-nashville/ : compare every item and price.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "SUN"
+     ],
+     "start": "17:00",
+     "end": "19:00",
+     "area": "bar only",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Coastal Hour cocktails (Peach Sangria, La Barceloneta, Feria de Sevilla)",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass (sparkling, rose, white, or red)",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "Estrella Damm Lager (bottle)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Gurutzeta Sagardoa Basque Cider (served tableside)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Fried Shrimp, tempura, tartar sauce",
+       "price": "$12"
+      },
+      {
+       "type": "food",
+       "desc": "Patatas Bravas, Spanish fried potato, spicy brava sauce, alioli, pimenton",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Smashed Txule-burger, dry-aged patties, American cheese, piparra peppers, brioche bun",
+       "price": "$18"
+      },
+      {
+       "type": "food",
+       "desc": "Ora King Salmon Causa, potato causa, jicama, yuzu-mayo",
+       "price": "$15"
+      },
+      {
+       "type": "food",
+       "desc": "Snapper Classic Ceviche, leche de tigre, sweet potato, red onion, corn nuts, cilantro",
+       "price": "$16"
+      },
+      {
+       "type": "food",
+       "desc": "Fried Snapper in Adobo, marinated European sea bass, tartare sauce, lemon",
+       "price": "$17"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.thebazaar.com/location/bar-mar-nashville/",
+       "what": "loads, but no Coastal Hour days, times or menu in the text"
+      },
+      {
+       "url": "https://www.thebazaar.com/location/bar-mar-nashville/menu/",
+       "what": "404"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-commons-club-1",
+   "name": "Commons Club",
+   "address": "1 Music Square West",
+   "city": "Nashville",
+   "official_site": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "07:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "07:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Virgin Hotels pages refuse fetches.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$2 oysters",
+       "price": 2
+      },
+      {
+       "type": "drink",
+       "desc": "$8 wines",
+       "price": 8
+      },
+      {
+       "type": "drink",
+       "desc": "$5 drafts",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$10 classic cocktails",
+       "price": 10
+      },
+      {
+       "type": "food",
+       "desc": "$9 bites",
+       "price": 9
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+       "what": "403"
+      },
+      {
+       "url": "https://virginhotels.com/nashville/eat-drink/commons-club/",
+       "what": "403"
+      },
+      {
+       "url": "https://virginhotels.com/nashville/",
+       "what": "403"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-12245",
+   "name": "Live Oak",
+   "address": "1522 Demonbreun Street",
+   "city": "Nashville",
+   "official_site": "https://liveoaknashville.com/",
+   "hours": {
+    "WED": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ]
+   },
+   "tasks": "The site returned 500: https://liveoaknashville.com/menu . HOURS too, from the venue site or Google. Try its Instagram if the site is still down.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "11:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Tito's Vodka",
+       "price": "$6"
+      },
+      {
+       "type": "drink",
+       "desc": "Desnuda Tequila",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Domestic bottles",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Jell-O Shots",
+       "price": "$3"
+      },
+      {
+       "type": "drink",
+       "desc": "Busch Light cans",
+       "price": "$4"
+      },
+      {
+       "type": "drink",
+       "desc": "Fireball",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Rumple Minze",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Chica Chida",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "PBR cans",
+       "price": "$4"
+      },
+      {
+       "type": "drink",
+       "desc": "Espresso Tini Shots",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "32oz draft beer",
+       "price": "$5"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://liveoaknashville.com/menu",
+       "what": "500 (tried twice)"
+      },
+      {
+       "url": "https://liveoaknashville.com/",
+       "what": "500"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-18919",
+   "name": "The Herban Perk & Pantry",
+   "address": "512 Rep. John Lewis Way South",
+   "city": "Nashville",
+   "official_site": "https://theherbanunderground.com/",
+   "hours": {
+    "MON": [
+     [
+      "06:30",
+      "19:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "06:30",
+      "19:00"
+     ]
+    ],
+    "WED": [
+     [
+      "06:30",
+      "19:00"
+     ]
+    ],
+    "THU": [
+     [
+      "06:30",
+      "19:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "06:30",
+      "20:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "06:30",
+      "19:00"
+     ]
+    ]
+   },
+   "tasks": "Its own site is only \"Coming Soon\". Read its Google listing (CLOSURE SIGN) and its Facebook/Instagram for the Friday 15% off.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "15% off everything in the store, drinks (coffee, herbal beverages)",
+       "price": "15% off"
+      },
+      {
+       "type": "food",
+       "desc": "15% off everything in the store, food and snacks",
+       "price": "15% off"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.facebook.com/theherbanunderground",
+       "what": "truncated; mentions a happy hour post but no days, times or deals"
+      },
+      {
+       "url": "https://www.instagram.com/the.herban.underground/",
+       "what": "login wall / restricted profile"
+      },
+      {
+       "url": "https://www.yelp.com/biz/the-herban-underground-nashville",
+       "what": "403"
+      },
+      {
+       "url": "https://theherbanunderground.com/",
+       "what": "Coming Soon placeholder"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-12498",
+   "name": "Dog Haus - East Nashville (Biergarten)",
+   "address": "908 Main St.",
+   "city": "Nashville",
+   "official_site": "https://locations.doghaus.com/locations/tn/nashville/908-main-st",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "02:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "08:00",
+      "02:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "08:00",
+      "23:00"
+     ]
+    ]
+   },
+   "tasks": "CONFLICT: an earlier check this month read 50% off drinks and wings; today a fetch read $1/$2/$3 off. What does https://locations.doghaus.com/locations/tn/nashville/908-main-st show for each window? Also the posted hours for Thu Dec 24 and Fri Dec 25 (label them if the page does) in `notes`.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "50% off beer, wine and spirits",
+       "price": "$50% off"
+      },
+      {
+       "type": "food",
+       "desc": "50% off wings",
+       "price": "$50% off"
+      },
+      {
+       "type": "food",
+       "desc": "50% off onion strings",
+       "price": "$50% off"
+      },
+      {
+       "type": "food",
+       "desc": "50% off tenders",
+       "price": "$50% off"
+      },
+      {
+       "type": "food",
+       "desc": "50% off pickle chips",
+       "price": "$50% off"
+      }
+     ],
+     "index": 0,
+     "tried": []
+    },
+    {
+     "kind": "happy_hour",
+     "days": [
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "19:00",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "50% off beer, wine and spirits",
+       "price": "$50% off"
+      },
+      {
+       "type": "food",
+       "desc": "50% off wings",
+       "price": "$50% off"
+      },
+      {
+       "type": "food",
+       "desc": "50% off onion strings",
+       "price": "$50% off"
+      },
+      {
+       "type": "food",
+       "desc": "50% off tenders",
+       "price": "$50% off"
+      },
+      {
+       "type": "food",
+       "desc": "50% off pickle chips",
+       "price": "$50% off"
+      }
+     ],
+     "index": 1,
+     "tried": []
+    }
+   ]
+  },
+  {
+   "id": "nv-hearts-2701",
+   "name": "Hearts",
+   "address": "2701 12th Ave South",
+   "city": "Nashville",
+   "official_site": "https://heartsnashville.com",
+   "hours": {
+    "MON": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "WED": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "THU": [
+     [
+      "08:00",
+      "15:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "08:00",
+      "17:00"
+     ]
+    ]
+   },
+   "tasks": "The deals are an image on https://heartsnashville.com/locations or /menu : read it.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "14:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$10 spritz or glass of wine",
+       "price": 10
+      },
+      {
+       "type": "drink",
+       "desc": "$35 spritz pitcher or bottle of wine",
+       "price": 35
+      },
+      {
+       "type": "drink",
+       "desc": "$8 Narragansett and a shot of bourbon",
+       "price": 8
+      },
+      {
+       "type": "food",
+       "desc": "$7 Vegemite pimento cheese and toast",
+       "price": 7
+      },
+      {
+       "type": "food",
+       "desc": "$4 chicken salt fries",
+       "price": 4
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://heartsnashville.com/locations",
+       "what": "shows daily 2pm-close; no deals or prices"
+      },
+      {
+       "url": "https://heartsnashville.com/menu",
+       "what": "happy hour section is an image only (HappyHour_draft_website.jpg)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-postino-12-south-2317",
+   "name": "Postino 12 South",
+   "address": "2317 12th Ave South",
+   "city": "Nashville",
+   "official_site": "https://www.postino.com/locations/postino-12-south",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Script-rendered: happy hour and board-and-bottle offers for 12 South.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "11:00",
+     "end": "17:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$6 glasses of wine",
+       "price": 6
+      },
+      {
+       "type": "drink",
+       "desc": "$6 pitchers of beer",
+       "price": 6
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.postino.com/locations/postino-12-south",
+       "what": "fetched text shows 'Happy hour until 5pm' but no happy hour prices ($6 wine and beer pitchers appear only under brunch)"
+      },
+      {
+       "url": "https://www.postino.com/happy-hour/",
+       "what": "404"
+      },
+      {
+       "url": "https://www.postinowinecafe.com/locations/postino-12-south",
+       "what": "301 to the postino.com page"
+      }
+     ]
+    },
+    {
+     "kind": "special",
+     "days": [
+      "MON",
+      "TUE"
+     ],
+     "start": "20:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Bruschetta board and a bottle of wine for $25",
+       "price": 25
+      }
+     ],
+     "index": 1,
+     "tried": [
+      {
+       "url": "https://www.postino.com/locations/postino-12-south",
+       "what": "fetched text shows no Board + Bottle offer; search snippets say the official page has it, so it is probably not being rendered"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-maggies-place-905",
+   "name": "Maggie's Place",
+   "address": "905 51st Avenue North",
+   "city": "Nashville",
+   "official_site": "https://www.maggiesplacenashville.com",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Specials page is unreadable to fetches.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "15:00",
+     "end": "19:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$2 off all drafts",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "$5 Montucky 16oz",
+       "price": 5
+      },
+      {
+       "type": "drink",
+       "desc": "$7 house white and red wine by the glass",
+       "price": 7
+      },
+      {
+       "type": "drink",
+       "desc": "$20 32oz / $36 60oz margarita pitchers",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "5 mini tacos for $8",
+       "price": 8
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://www.maggiesplacenashville.com/specials",
+       "what": "no special text; happy hour appears to be an image"
+      },
+      {
+       "url": "https://www.maggiesplacenashville.com",
+       "what": "loads; specials content not included"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-5323",
+   "name": "Nicky's Coal Fired Pizza",
+   "address": "5026 Centennial Blvd",
+   "city": "Nashville",
+   "official_site": "https://nickysnashville.com",
+   "hours": {
+    "MON": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "17:00",
+      "20:30"
+     ]
+    ]
+   },
+   "tasks": "Window 0: does the venue post its happy hour days and times? Window 3 is a GONE CHECK: look at the venue site and https://nashvilleguru.com/businesses/nickys-coal-fired and its OpenTable page for a Thursday $30 date night.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "17:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Happy hour drinks (Peroni on tap, classic cocktails)",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Select bites / pizza at happy hour price",
+       "price": "$5-$10"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://nickysnashville.com",
+       "what": "promotes a happy hour with no days, times or prices"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+       "what": "loads; no happy hour in the fetched text"
+      },
+      {
+       "url": "https://www.yelp.com/biz/nickys-coal-fired-nashville",
+       "what": "403"
+      },
+      {
+       "url": "https://www.opentable.com/r/nickys-coal-fired-nashville",
+       "what": "timeout"
+      },
+      {
+       "url": "https://www.tiktok.com/@nickysnashville?lang=en",
+       "what": "no readable post text"
+      }
+     ]
+    },
+    {
+     "kind": "special",
+     "days": [
+      "THU"
+     ],
+     "start": "17:00",
+     "end": "close",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Date night dinner special",
+       "price": "$30/person"
+      }
+     ],
+     "index": 3,
+     "tried": [
+      {
+       "url": "https://nickysnashville.com",
+       "what": "no date night special"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/nickys-coal-fired",
+       "what": "loads; no Thursday or date night text"
+      },
+      {
+       "url": "https://nashvilleguru.com/20964/best-happy-hour-food-menus-nashville",
+       "what": "no Thursday special"
+      },
+      {
+       "url": "https://www.tiktok.com/@nickysnashville?lang=en",
+       "what": "no readable post text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nv-the-cheesecake-factory-1800",
+   "name": "The Cheesecake Factory",
+   "address": "1800 Galleria Blvd #1166",
+   "city": "Franklin",
+   "official_site": "https://locations.thecheesecakefactory.com/tn/franklin-182.html",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Script-built menu https://menu.thecheesecakefactory.com/tn/franklin-182/happy-hour/ : compare every price.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "food",
+       "desc": "$10.95 appetizers: sliders, avocado eggrolls, calamari, nachos and more",
+       "price": 10.95
+      },
+      {
+       "type": "food",
+       "desc": "$9.95 small plates: street corn, taquitos, crab bites and more",
+       "price": 9.95
+      },
+      {
+       "type": "drink",
+       "desc": "$8.50 specialty cocktails: mojito, margarita, Long Island and more",
+       "price": 8.5
+      },
+      {
+       "type": "drink",
+       "desc": "$8.50 select well drinks or wines by the glass",
+       "price": 8.5
+      },
+      {
+       "type": "drink",
+       "desc": "$4.95 select draft beers",
+       "price": 4.95
+      },
+      {
+       "type": "drink",
+       "desc": "$3.95 select bottled beers",
+       "price": 3.95
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://locations.thecheesecakefactory.com/tn/franklin-182.html",
+       "what": "shows Mon-Fri 4-6 pm in the bar, but no deals or prices"
+      },
+      {
+       "url": "http://menu.thecheesecakefactory.com/tn/franklin-182/happy-hour",
+       "what": "only header and footer text; no items"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-11236",
+   "name": "Verna Café & Bar",
+   "address": "210 Louise Avenue",
+   "city": "Nashville",
+   "official_site": "https://www.vernanashville.com/",
+   "hours": {
+    "MON": [
+     [
+      "07:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "15:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "07:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "08:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "08:00",
+      "15:00"
+     ],
+     [
+      "17:00",
+      "00:00"
+     ]
+    ]
+   },
+   "tasks": "Window 1 is a GONE CHECK: is the Backbar 5-7pm happy hour still on the home page, menus page or Instagram? Window 0: read the cafe happy hour and its prices.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "15:00",
+     "end": "18:00",
+     "area": "cafe",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Tiny Tinis (classic, dirty, espresso)",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Cocktails: espresso old-fashioned, negroni frappe, spritzes",
+       "price": "$8"
+      },
+      {
+       "type": "drink",
+       "desc": "Wine by the glass",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Montucky Cold Snack",
+       "price": "$3"
+      },
+      {
+       "type": "food",
+       "desc": "Select food options",
+       "price": "$8"
+      }
+     ],
+     "index": 0,
+     "tried": []
+    },
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "start": "17:00",
+     "end": "19:00",
+     "area": "evening bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Classic cocktails",
+       "price": "$10"
+      },
+      {
+       "type": "drink",
+       "desc": "N/A cocktails",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Montucky Cold Snack",
+       "price": "$3"
+      }
+     ],
+     "index": 1,
+     "tried": [
+      {
+       "url": "https://www.vernanashville.com/evening-menu",
+       "what": "404 (twice), though the homepage links it"
+      },
+      {
+       "url": "https://www.vernanashville.com/",
+       "what": "no 5-7pm happy hour"
+      },
+      {
+       "url": "https://www.vernanashville.com/menus",
+       "what": "only the 3-6pm happy hour"
+      },
+      {
+       "url": "https://www.vernanashville.com/s/BackbarSummer.pdf",
+       "what": "404"
+      },
+      {
+       "url": "https://www.vernanashville.com/backbar",
+       "what": "404"
+      },
+      {
+       "url": "web search",
+       "what": "no source for 5-7pm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-19205",
+   "name": "NoWhere Special",
+   "address": "2000 Belcourt Avenue",
+   "city": "Nashville",
+   "official_site": "http://www.nowherespecialnash.com/",
+   "hours": {
+    "TUE": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "01:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "03:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "03:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ]
+   },
+   "tasks": "The happy hour page is an image: read days, times and prices.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "FRI"
+     ],
+     "start": "17:00",
+     "end": "21:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Don Julio reposado 2-4-1",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Well shots",
+       "price": "$5"
+      },
+      {
+       "type": "drink",
+       "desc": "Wines",
+       "price": "$7"
+      },
+      {
+       "type": "drink",
+       "desc": "Select signature cocktails",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Cajun queso & chips",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Seasoned fries",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Mozzarella sticks",
+       "price": "$5"
+      },
+      {
+       "type": "food",
+       "desc": "Soul roll",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Philly cheesesteak egg roll",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Wings",
+       "price": "$7"
+      },
+      {
+       "type": "food",
+       "desc": "Mini Cajun pasta",
+       "price": "$11"
+      },
+      {
+       "type": "food",
+       "desc": "Smash burger tacos (2)",
+       "price": "$11"
+      },
+      {
+       "type": "drink",
+       "desc": "Premium shishas half off",
+       "price": null
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "http://www.nowherespecialnash.com/happy-hour",
+       "what": "menu is an image; no text"
+      },
+      {
+       "url": "http://www.nowherespecialnash.com/",
+       "what": "no happy hour text"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/nowhere-special",
+       "what": "no happy hour listed"
+      },
+      {
+       "url": "https://www.visitmusiccity.com/media/press-release/2026/nowhere-special-launches-daily-happy-hour-and-late-night-specials",
+       "what": "press release dated 2026-09-08 shows a different, older schedule"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-3389",
+   "name": "City Winery - Nashville",
+   "address": "609 Lafayette St",
+   "city": "Nashville",
+   "official_site": "https://citywinery.com/pages/nashville-restaurant-and-winery",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Is half-price tap wine still part of the Nashville happy hour? Also https://citywinery.com/nashville pages.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": "whole restaurant",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "$10 Harvest cocktails and select wine pours",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Half priced wings",
+       "price": "half price"
+      },
+      {
+       "type": "drink",
+       "desc": "Half-price tap wine",
+       "price": "half price"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://citywinery.com/pages/nashville-restaurant-and-winery",
+       "what": "days, times, $10 and wings confirmed; no half-price tap wine line"
+      },
+      {
+       "url": "https://citywinery.com/nashville/restaurant-and-winery",
+       "what": "no happy hour text"
+      },
+      {
+       "url": "https://citywinery.com/nashville/wine-series/nsh-happy-hour",
+       "what": "no happy hour text in fetched page"
+      },
+      {
+       "url": "https://citywinery.com/pages/locations/nashville",
+       "what": "no happy hour text"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-13144",
+   "name": "V Modern Italian - Nashville",
+   "address": "820 Division Street",
+   "city": "Nashville",
+   "official_site": "https://v.restaurant/nashville",
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "00:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "15:00",
+      "00:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ]
+   },
+   "tasks": "Does https://v.restaurant/nashville/ (or its menu) post an aperitivo hour with days and times? HOURS too, normal week, from the venue page.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "SUN"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "V Cocktails",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Small aperitivo board",
+       "price": "$20"
+      },
+      {
+       "type": "food",
+       "desc": "Large aperitivo board",
+       "price": "$26"
+      },
+      {
+       "type": "drink",
+       "desc": "Monday only: well martinis",
+       "price": "$10"
+      },
+      {
+       "type": "food",
+       "desc": "Tuesday only: Ciao Bella Girl Dinner for two",
+       "price": "$45"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://v.restaurant/nashville",
+       "what": "timed out"
+      },
+      {
+       "url": "https://v.restaurant/nashville/",
+       "what": "loads; no aperitivo hour text in fetched page"
+      },
+      {
+       "url": "https://v.restaurant/nashville/menu/",
+       "what": "no aperitivo hour times or prices"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ik-13100",
+   "name": "The Detroit Cowboy",
+   "address": "500 11th Avenue North",
+   "city": "Nashville",
+   "official_site": "https://thedetroitcowboy.com/",
+   "hours": {
+    "MON": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "15:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "15:00",
+      "23:30"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:00",
+      "23:30"
+     ]
+    ],
+    "SUN": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "ANSWER: does the venue events/happy hour page post a Late Night Fri-Sat 9-11:30pm (half-off Golden Hour drinks) and a Monday Industry Night 9-11:30pm ($8 cocktails)? Give for each the exact days, times, deals and prices, the URL and a quote in `answer`.",
+   "windows": []
+  },
+  {
+   "id": "ik-8589",
+   "name": "Blue Sushi - McEwen Northside",
+   "address": "5001 Aspen Grove Dr STE 142",
+   "city": "Franklin",
+   "official_site": "https://www.bluesushisakegrill.com/locations/mcewen-northside",
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "21:30"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "12:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "Read https://bluesushisakegrill.com/happy-hour-t2 for the Franklin McEwen Northside location: does the SUNDAY happy hour include drinks here, or only at Naperville? Quote the line.",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "SUN"
+     ],
+     "start": "12:00",
+     "end": "21:00",
+     "area": null,
+     "deals": [
+      {
+       "type": "food",
+       "desc": "Steamed or charred edamame",
+       "price": "$5.25"
+      },
+      {
+       "type": "food",
+       "desc": "Mango Crab Rangoon",
+       "price": "$8"
+      },
+      {
+       "type": "food",
+       "desc": "Crispy Brussels Sprouts",
+       "price": "$9"
+      },
+      {
+       "type": "food",
+       "desc": "Specialty nigiri: Blue Kani $6.75, Itchy Salmon $7.50, Cherry Bomb $8.75",
+       "price": null
+      },
+      {
+       "type": "food",
+       "desc": "Not-raw maki: Crunchy Blue, Crunchy L.A., Cali Roll, Shrimp Tempura Maki",
+       "price": "$7.25-$7.75"
+      },
+      {
+       "type": "food",
+       "desc": "Raw maki: Sake, Tekka, Philadelphia, Cabo Roll, Hot Popper",
+       "price": "$8.50-$9.50"
+      },
+      {
+       "type": "food",
+       "desc": "Vegan maki: Veggie, Thai Hippie, Cowgirl, Crunchy Cabbage",
+       "price": "$7.50-$8"
+      },
+      {
+       "type": "food",
+       "desc": "Miso soup $4.25, house salad $4.75, cucumber sunomono $4",
+       "price": null
+      },
+      {
+       "type": "drink",
+       "desc": "Select beers, house wines, select cocktails and sake (chain HH menu)",
+       "price": null
+      }
+     ],
+     "index": 1,
+     "tried": []
+    }
+   ]
+  },
+  {
+   "id": "ik-19427",
+   "name": "ZuZu",
+   "address": "215 1st Avenue South",
+   "city": "Nashville",
+   "official_site": "https://experiencezuzu.com/nashville/",
+   "hours": {
+    "TUE": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "17:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "17:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "17:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "17:00",
+      "21:00"
+     ]
+    ]
+   },
+   "tasks": "Are any happy hour deals or prices posted by the venue (happy hour menu, images, Instagram)?",
+   "windows": [
+    {
+     "kind": "happy_hour",
+     "days": [
+      "TUE",
+      "WED",
+      "THU",
+      "FRI"
+     ],
+     "start": "17:00",
+     "end": "19:00",
+     "area": "bar",
+     "deals": [
+      {
+       "type": "drink",
+       "desc": "Sparkling Sake Sword Ski",
+       "price": "$28"
+      },
+      {
+       "type": "drink",
+       "desc": "Martini Tower, serves up to 5",
+       "price": "$42"
+      },
+      {
+       "type": "drink",
+       "desc": "Signature cocktails",
+       "price": "$9"
+      },
+      {
+       "type": "drink",
+       "desc": "House drinks (item name cut off in listing)",
+       "price": "$8"
+      }
+     ],
+     "index": 0,
+     "tried": [
+      {
+       "url": "https://nashvilleguru.com/?p=161879",
+       "what": "loads; no happy hour details"
+      },
+      {
+       "url": "https://nashvilleguru.com/businesses/zuzu",
+       "what": "loads; no happy hour details"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

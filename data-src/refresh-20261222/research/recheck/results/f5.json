@@ -1,0 +1,180 @@
+{ "group": "f5", "checked_at": "2026-12-22", "venues": [
+{"id":"nv-char-3988","name":"Char","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashville.charrestaurant.com/happy-hour/","quote":"Sunday through Thursday, 3–6 PM, in the lounge.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://nashville.charrestaurant.com/","new_hours":null,"quote":"Monday to Saturday 11:00 AM to 10:00 PM; Sunday 10:00 AM to 9:00 PM"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[{"date":"2026-12-24","what":"early_close","detail":"11am-3pm, so the 3pm happy hour would not run","url":"https://nashville.charrestaurant.com/","quote":"Christmas Eve: 11:00 AM to 3:00 PM"},
+            {"date":"2026-12-25","what":"closed","detail":"Christmas Day","url":"https://nashville.charrestaurant.com/","quote":"Christmas Day: Closed"}],
+ "notes":"Quotes are as returned by the page fetch."},
+
+{"id":"nv-cilantro-mexican-grill-2330","name":"Cilantro Mexican Grill","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.cilantronashville.com/","quote":"3–6 PM, Monday through Thursday, with specials on margaritas and draft beer.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"The 2-6pm daily happy hour on the same page is the Gulch location, not 8th Ave. The page also shows World Cup match deals."},
+
+{"id":"ik-9590","name":"Common Ground - Berry Hill","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.cgnashville.com/menus/","quote":"Common Hour, Monday–Friday: 3pm–6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.cgnashville.com/common-ground-berry-hill/","new_hours":null,"quote":"Mon–Thu 11am–9pm; Fri 11am–10pm; Sat 10am–10pm; Sun 10am–2pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Deals and prices from the menus page; days and times from https://www.cgnashville.com/common-ground-berry-hill/."},
+
+{"id":"nv-dos-santos-475","name":"Dos Santos","windows":[
+ {"index":0,"result":"same","source_opened":"http://dossantostacos.com","quote":"Happy hour 3 to 6 every day, and all day Monday.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Clearly missing window: daily 3-6pm happy hour (same deals). Basil limeade price: homepage says 'Seven dollar house margs, house lager, basil limeade, poke bites and tinga chips'; the menu page's $7 line (https://www.dossantostacos.com/menu/happy-hour) names only margaritas, lagers, tinga chips and poke bites."},
+
+{"id":"nv-embers-ski-lodge-2410","name":"Embers Ski Lodge","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/embers-ski-lodge","quote":"Happy Hour (daily, 3:00pm to 7:00pm)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.embersskilodge.com/","what":"certificate has expired"},{"url":"https://www.instagram.com/embersskilodge/","what":"loads; no happy hour text, visible posts are from 2019"}],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Settled by a third-party page only (Nashville Guru, confirmed 10/27/26). Clearly missing window: Monday $5 mules all day until 10pm (Guru)."},
+
+{"id":"nv-etc-3790","name":"etc.","windows":[
+ {"index":0,"result":"same","source_opened":"https://etc.restaurant/menus/","quote":"Monday through Saturday, 4pm to 6:30pm, at the bar.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://etc.restaurant/","new_hours":null,"quote":"Mon–Thu 11am to 9pm; Fri 11am to 10pm; Sat 5pm to 10pm; Sunday closed"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[{"date":"2026-12-24","what":"closed","detail":"Christmas Eve closed","url":"https://etc.restaurant/","quote":"Christmas Eve: Closed"},
+            {"date":"2026-12-25","what":"closed","detail":"Christmas Day closed","url":"https://etc.restaurant/","quote":"Christmas Day: Closed"}],
+ "notes":""},
+
+{"id":"nv-gordos-taqueria-515","name":"Gordo's Taqueria","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/gordos-taqueria","quote":"daily happy hour from 3:00 pm to 6:00 pm, every day of the week","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"http://www.gordosnashville.com/","what":"loads; no happy hour mentioned"},{"url":"http://www.gordosnashville.com/gordos-menu-burritos-tacos-more-nashville","what":"loads; no happy hour mentioned"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"http://www.gordosnashville.com/","new_hours":null,"quote":"Mon–Sat 11:00 am – 9:00 pm; Sun 12:00 pm – 8:00 pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Settled by a third-party page only (Nashville Guru, confirmed 10/27/26). The venue menu lists can beers at $3 as a regular price."},
+
+{"id":"nv-hearts-2701","name":"Hearts","windows":[
+ {"index":0,"result":"couldnt_load","source_opened":"https://heartsnashville.com/locations","quote":"Happy hour: Daily, starting at 2 PM and running until close.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://heartsnashville.com/locations","what":"shows daily 2pm-close; no deals or prices"},{"url":"https://heartsnashville.com/menu","what":"happy hour section is an image only (HappyHour_draft_website.jpg)"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://heartsnashville.com/locations","new_hours":null,"quote":"Monday–Thursday 8 AM–3 PM; Friday–Sunday 8 AM–5 PM"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Days and times confirmed; only the deals and prices are unread."},
+
+{"id":"nv-m-l-rose-neighborhood-pub-melrose-2535","name":"M.L. Rose Neighborhood Pub - Melrose","windows":[
+ {"index":0,"result":"same","source_opened":"https://mlrose.com/specials","quote":"Neighbor Hour: Monday through Wednesday, 3pm to 6pm.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://mlrose.com/specials","quote":"All day, every Thursday, it's 2‑for‑1 on select drinks!","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://mlrose.com/specials","quote":"Every Saturday and Sunday until 2pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://mlrose.com/locations/melrose","new_hours":null,"quote":"Mon–Wed 11am to 11pm; Thu–Sat 11am to 12am; Sun 11am to 10pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-melrose-billiard-parlor-2600","name":"Melrose Billiard Parlor","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.dirtymelrose.com/","quote":"444 happy hour 4pm – 8pm EVERYDAY","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://www.dirtymelrose.com/","quote":"CHEAP ASS WEDNESDAY HAPPY HOUR ALL DAY*","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://www.dirtymelrose.com/","quote":"MELROSE MONDAY 8pm – close","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.dirtymelrose.com/","new_hours":null,"quote":"Open daily from 4 p.m. to 2 a.m."},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"A 'Service Industry Sunday' special (proof of employment) is also on the page."},
+
+{"id":"ik-17564","name":"Middleman","windows":[
+ {"index":0,"result":"changed","source_opened":"https://www.middlemannashville.com/","quote":"Sunday through Thursday, 4 PM–6 PM in the lounge","new":{"days":["MON","TUE","WED","THU","SUN"],"start":"16:00","end":"18:00","area":"lounge","kind":"happy_hour","deals":[{"type":"drink","desc":"Martini: vodka, gin, vesper or manhattan","price":"$12"},{"type":"drink","desc":"Wine: red, white or rosé","price":"$9"},{"type":"drink","desc":"Beer: rotating selection","price":"$6"}]},"what_changed":"area added: lounge (homepage); days, times and prices unchanged","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.middlemannashville.com/","new_hours":null,"quote":"Mon–Wed 4 PM–11 PM; Thu–Sat 4 PM–12 AM; Sun 4 PM–10 PM"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Prices and times read from the HH PDF (https://cdn.prod.website-files.com/6a186d169db7bb536356aec4/6b04c29c7e888412a136605e_MID-Middleman-Food-Menu-Website-HH-NOV-26.pdf). The area is on the homepage only. PDF page 1 is a separate 'Bites' menu (4-9pm Sun-Thu, 4-7pm Fri-Sat), not labeled happy hour."},
+
+{"id":"ik-17565","name":"Momotaro - Nashville","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.momotaronashville.com/","quote":"Sunday–Thursday, 4:30pm–6:30pm, with nigiri, sashimi, and crafted cocktails.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.momotaronashville.com/","new_hours":null,"quote":"Monday–Saturday 4:30pm–10pm; Sunday 4:30pm–9pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"The page advertises New Year's Eve specials but no changed hours."},
+
+{"id":"nv-never-never-413","name":"Never Never","windows":[
+ {"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/never-never","quote":"Monday through Friday, from 4:00pm to 8:00pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"http://nevernevernashville.com/","what":"loads; hours only, no happy hour"}],"gone_evidence":null}],
+ "hours":{"result":"same","source":"http://nevernevernashville.com/","new_hours":null,"quote":"Mon–Thu 4 PM to 2 AM; Fri 4 PM to 3 AM; Sat 12 PM to 3 AM; Sun 2 PM to 2 AM"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Settled by a third-party page only (Nashville Guru, confirmed 10/16/26)."},
+
+{"id":"nv-north-italia-2159","name":"North Italia","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.northitalia.com/wp-content/uploads/2025/08/NOR-Fall-2026-HH-Menu-V1.pdf","quote":"Happy Hour MONDAY - FRIDAY 3 P.M. - 6 P.M. ... SERVED IN THE BAR","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.northitalia.com/locations/nashville-tn/","new_hours":null,"quote":"Lunch Mon–Fri 11am; Dinner Sun–Thu to 10pm, Fri–Sat to 11pm; Brunch Sat–Sun 10am"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[{"date":"2026-12-25","what":"closed","detail":"location page says closed on Christmas","url":"https://www.northitalia.com/locations/nashville-tn/","quote":"Closed on Christmas."}],
+ "notes":"The radar note about half-off wine bottles on Monday is not on the HH PDF."},
+
+{"id":"nv-postino-12-south-2317","name":"Postino 12 South","windows":[
+ {"index":0,"result":"couldnt_load","source_opened":"https://www.postino.com/locations/postino-12-south","quote":"Happy hour until 5pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.postino.com/locations/postino-12-south","what":"fetched text shows 'Happy hour until 5pm' but no happy hour prices ($6 wine and beer pitchers appear only under brunch)"},{"url":"https://www.postino.com/happy-hour/","what":"404"},{"url":"https://www.postinowinecafe.com/locations/postino-12-south","what":"301 to the postino.com page"}],"gone_evidence":null},
+ {"index":1,"result":"couldnt_load","source_opened":"https://www.postino.com/locations/postino-12-south","quote":"Happy hour until 5pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.postino.com/locations/postino-12-south","what":"fetched text shows no Board + Bottle offer; search snippets say the official page has it, so it is probably not being rendered"}],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Third party only: Nashville Guru (https://nashvilleguru.com/businesses/postino-winecafe, confirmed 10/27/26) lists both windows unchanged ($6 wine, $6 pitchers until 5pm; $25 board and bottle Mon-Tue after 8pm). Needs a browser check."},
+
+{"id":"nv-santo-3998","name":"Santo","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.santonashville.com/menushappyhourcocktialwinebarnashville","quote":"Monday - Saturday 4-6p","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.santonashville.com/contact","new_hours":null,"quote":"Monday through Saturday, 4–9 p.m.; closed Sundays"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"nv-fat-bottom-brewing-800","name":"Fat Bottom Brewing","windows":[
+ {"index":0,"result":"same","source_opened":"https://fatbottombrewing.com/taproom","quote":"Monday: $4 Drafts","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://fatbottombrewing.com/taproom","quote":"Trivia @ 7 pm with $4 select beers during trivia","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://fatbottombrewing.com/taproom","quote":"Fat Bottom Fridays: 4-9 pm with select apps for $8","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":4,"result":"same","source_opened":"https://fatbottombrewing.com/taproom","quote":"Sunday: $5 Frozen Slushies","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Window 1's 9pm end is settled only by a third-party page (https://nashvilleguru.com/businesses/fat-bottom-brewing: Thursday 7-9pm, confirmed 10/15/26). Clearly missing window: Tuesday $15 light beer and Bravazzi pitchers during Survey Slam at 6:30pm."},
+
+{"id":"nv-five-points-pizza-west-nashville-4100","name":"Five Points Pizza (West Nashville)","windows":[
+ {"index":0,"result":"same","source_opened":"https://fivepointspizza.com/west-nashville","quote":"Happy Hour (weekdays only, 2:00 PM to 6:00 PM)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://fivepointspizza.com/west-nashville","new_hours":null,"quote":"Sunday through Thursday 11 a.m. to 10 p.m.; Friday and Saturday 11 a.m. to 11 p.m."},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+
+{"id":"ik-18627","name":"Fortuna Italian Steakhouse","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.fortunanashville.com/happyhour","quote":"Every day from 4:30 pm - 6:30 pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Page footer says open Tuesday - Sunday, so Monday is doubtful. The price table is jumbled (some items show two numbers); the radar's prices match the first number shown."},
+
+{"id":"nv-lions-share-tavern-4410","name":"Lions Share Tavern","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.lionssharetavern.com/menus/happy-hour.pdf","quote":"HAPPY HOUR daily in the bar, lounge & patio 4-6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.lionssharetavern.com","new_hours":null,"quote":"Tuesday through Thursday 4 pm to 9 pm; Friday and Saturday close at 10 pm; closed Sunday and Monday"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[{"date":"2026-12-31","what":"other","detail":"New Year's Eve three-course dinner, $165 per person; happy hour not addressed","url":"https://www.lionssharetavern.com","quote":"A three-course dinner on Thursday, December 31, for $165 per person"}],
+ "notes":"The venue's pages disagree: the homepage says '$2 oysters, half-price fish and chips', while the HH PDF shows $3 oysters and $18 fish & chips (the radar matches the PDF)."},
+
+{"id":"nv-lola-spanish-restaurant-and-bar-4401","name":"Lola Spanish Restaurant and Bar","windows":[
+ {"index":0,"result":"same","source_opened":"https://www.lolanashville.com/menu-","quote":"Social Hour: Daily, 4:00–6:00 PM.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.lolanashville.com","new_hours":null,"quote":"Dinner daily 4:00 to 9:00 PM (Friday and Saturday until 9:30 PM)"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Bar area is stated on the homepage (https://www.lolanashville.com)."},
+
+{"id":"nv-maggies-place-905","name":"Maggie's Place","windows":[
+ {"index":0,"result":"couldnt_load","source_opened":"https://www.maggiesplacenashville.com/specials","quote":"","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.maggiesplacenashville.com/specials","what":"no special text; happy hour appears to be an image"},{"url":"https://www.maggiesplacenashville.com","what":"loads; specials content not included"}],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://www.maggiesplacenashville.com","quote":"2-for-1 Tacos All Day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://www.maggiesplacenashville.com","new_hours":null,"quote":"Monday–Thursday 11–10; Friday–Saturday 11–midnight; Sunday 11–10"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"The Taco Tuesday line is an image caption on the homepage."},
+
+{"id":"ik-5323","name":"Nicky's Coal Fired Pizza","windows":[
+ {"index":0,"result":"couldnt_load","source_opened":"https://nickysnashville.com","quote":"Check us out for the best happy hour in the Nations.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://nickysnashville.com","what":"promotes a happy hour with no days, times or prices"},{"url":"https://nashvilleguru.com/businesses/nickys-coal-fired","what":"loads; no happy hour in the fetched text"},{"url":"https://www.yelp.com/biz/nickys-coal-fired-nashville","what":"403"},{"url":"https://www.opentable.com/r/nickys-coal-fired-nashville","what":"timeout"},{"url":"https://www.tiktok.com/@nickysnashville?lang=en","what":"no readable post text"}],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://nashvilleguru.com/20964/best-happy-hour-food-menus-nashville","quote":"Monday: all night and Tuesday: all night (dine-in only)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://nickysnashville.com","what":"no weekly specials shown"}],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://nashvilleguru.com/20964/best-happy-hour-food-menus-nashville","quote":"Monday: Kids 12 and under eat free","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://nickysnashville.com","what":"no weekly specials shown"}],"gone_evidence":null},
+ {"index":3,"result":"gone","source_opened":"https://nashvilleguru.com/businesses/nickys-coal-fired","quote":"","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://nickysnashville.com","what":"no date night special"},{"url":"https://nashvilleguru.com/businesses/nickys-coal-fired","what":"loads; no Thursday or date night text"},{"url":"https://nashvilleguru.com/20964/best-happy-hour-food-menus-nashville","what":"no Thursday special"},{"url":"https://www.tiktok.com/@nickysnashville?lang=en","what":"no readable post text"}],"gone_evidence":"The guide business page that was the only source no longer shows the Thursday $30 date night, and the venue site has none. A search summary mentions 'Thursday date deals' on OpenTable with no details."}],
+ "hours":{"result":"same","source":"https://nickysnashville.com","new_hours":null,"quote":"Sun-Thu 5:00-8:30 and Fri-Sat 5:00-9:00"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Windows 1 and 2 are settled only by a third-party page (Nashville Guru article; it says 'all night', no clock times). The venue's hours section conflicts with its 'WE ARE Open' block (mentions 4pm weekday and 3pm weekend opens). Window 3 'gone' is low confidence; worth a browser check of the Guru business page."},
+
+{"id":"nv-ottos-bar-4210","name":"Otto's Bar","windows":[
+ {"index":0,"result":"same","source_opened":"https://ottosnashville.com","quote":"happy hour mon–fri 4-6pm and sun 9-11pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://ottosnashville.com","quote":"happy hour mon–fri 4-6pm and sun 9-11pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":2,"result":"same","source_opened":"https://ottosnashville.com","quote":"Martini Monday: $7 teeny martinis, all day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":4,"result":"same","source_opened":"https://ottosnashville.com","quote":"Wine Wednesday: $5 house wines, all day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":5,"result":"same","source_opened":"https://ottosnashville.com","quote":"Thirsty Thursday: half-price alternators, all day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"skipped","source":null,"new_hours":null,"quote":""},
+ "watch_answer":null,"closure_sign":null,"holiday":[],
+ "notes":"Clearly missing window: Taco Tuesday, 2 for $5 tacos (dine-in only) plus half-price margaritas."},
+
+{"id":"ik-13245","name":"Park Cafe","windows":[
+ {"index":0,"result":"same","source_opened":"https://parkcafenashville.com/nashville-park-cafe-park-cafe-happy-hour","quote":"Monday through Friday, 4-6 PM, in the bar area seating.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://parkcafenashville.com/","quote":"Happy Hour Mon–Sat, 4–6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://parkcafenashville.com/","new_hours":null,"quote":"Dinner Mon–Sat 4–9pm; Sun 5–9pm; Lunch Wed–Fri 11am–3pm; Brunch Sat–Sun 10am–3pm"},
+ "watch_answer":null,"closure_sign":null,
+ "holiday":[{"date":"2026-12-24","what":"closed","detail":"standing holiday closure list: Christmas Eve","url":"https://parkcafenashville.com/","quote":"Christmas Eve"},
+            {"date":"2026-12-25","what":"closed","detail":"standing holiday closure list: Christmas Day","url":"https://parkcafenashville.com/","quote":"Christmas Day"},
+            {"date":"2027-01-01","what":"closed","detail":"standing holiday closure list: New Year's Day","url":"https://parkcafenashville.com/","quote":"New Year's Day"}],
+ "notes":"Saturday disagreement persists: homepage says Mon-Sat, the HH menu page says Monday-Friday; Saturday deals and prices are inferred from the weekday menu. The holiday list also includes the morning after Christmas."},
+
+{"id":"nv-pennepazze-3826","name":"PennePazze","windows":[
+ {"index":0,"result":"same","source_opened":"https://pennepazze.net/weekly-happenings/","quote":"(2:00 – 5:30 PM on Tuesday – Sunday)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+ {"index":1,"result":"same","source_opened":"https://pennepazze.net/weekly-happenings/","quote":"(11:00 AM-3:30 PM on Tuesday – Thursday)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+ "hours":{"result":"same","source":"https://pennepazze.net/contact-us/","new_hours":null,"quote":"Tuesday through Sunday, 11:00am to 9:30pm"},
+ "watch_answer":null,"closure_sign":null,"holiday":[],"notes":""}
+]}

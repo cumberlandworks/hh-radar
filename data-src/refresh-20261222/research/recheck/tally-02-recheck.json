@@ -1,0 +1,751 @@
+{
+ "same": 330,
+ "changed": 39,
+ "gone": 4,
+ "couldnt_load": 5,
+ "skipped": 55,
+ "guide_switch": 1,
+ "guide_same_kept_dates": 1,
+ "hours": {
+  "same": 182,
+  "couldnt_load": 18,
+  "skipped": 50,
+  "changed": 6
+ },
+ "no_hh": {},
+ "missing_windows": [],
+ "missing_venues": [
+  "ik-17561",
+  "ik-20519",
+  "ik-12961",
+  "ik-12500",
+  "ik-15989",
+  "ik-11576",
+  "ik-11586",
+  "ik-11580",
+  "ik-11587",
+  "ik-11585",
+  "ik-11583",
+  "ik-11588",
+  "ik-18503",
+  "ik-23266",
+  "ik-20518",
+  "ik-11920",
+  "ik-15723",
+  "ik-15731",
+  "ik-15741",
+  "ik-15734",
+  "ik-15727",
+  "ik-15740",
+  "ik-15742",
+  "ik-15743",
+  "ik-15735",
+  "ik-3346",
+  "ik-18504",
+  "ik-20756",
+  "ik-20757",
+  "ik-14096",
+  "ik-9972",
+  "ik-22248",
+  "ik-8922",
+  "ik-14441",
+  "ik-11286",
+  "ik-11292",
+  "ik-11297",
+  "ik-11302",
+  "ik-11311",
+  "ik-11289",
+  "ik-19432",
+  "ik-13852",
+  "ik-18917",
+  "ik-15711",
+  "ik-15712",
+  "ik-20892",
+  "ik-18153",
+  "ik-11136",
+  "ik-16195",
+  "ik-12722",
+  "ik-12723",
+  "ik-11987",
+  "ik-17392",
+  "ik-17389",
+  "ik-17390",
+  "ik-17393",
+  "ik-17394",
+  "ik-17391",
+  "ik-20960",
+  "ik-7263",
+  "ik-10983",
+  "ik-7261",
+  "ik-16090",
+  "ik-10292",
+  "ik-22446",
+  "ik-22449",
+  "ik-22450",
+  "ik-22448",
+  "ik-22447",
+  "ik-22891",
+  "ik-22889",
+  "ik-22892",
+  "ik-22896",
+  "ik-22895",
+  "ik-22894",
+  "ik-22890",
+  "ik-22893",
+  "ik-9525",
+  "ik-17387",
+  "ik-17388",
+  "ik-19232",
+  "ik-19234",
+  "ik-19233",
+  "ik-14528",
+  "ik-21257",
+  "ik-21258",
+  "ik-19633",
+  "ik-19634",
+  "ik-11677",
+  "ik-11678",
+  "ik-10736",
+  "ik-18918",
+  "ik-21369",
+  "ik-21493",
+  "ik-21448",
+  "ik-21469",
+  "ik-21351",
+  "ik-21489",
+  "ik-16747",
+  "ik-12587",
+  "ik-12534",
+  "ik-12588",
+  "ik-21259"
+ ],
+ "by_zone": {
+  "franklin": {
+   "same": 50,
+   "changed": 10,
+   "gone": 0,
+   "couldnt_load": 2
+  },
+  "north": {
+   "same": 33,
+   "changed": 1,
+   "gone": 0,
+   "couldnt_load": 0
+  },
+  "west": {
+   "same": 29,
+   "changed": 1,
+   "gone": 0,
+   "couldnt_load": 0
+  },
+  "gulch": {
+   "same": 66,
+   "changed": 8,
+   "gone": 1,
+   "couldnt_load": 0
+  },
+  "downtown": {
+   "same": 26,
+   "changed": 7,
+   "gone": 1,
+   "couldnt_load": 2
+  },
+  "wilson": {
+   "same": 10,
+   "changed": 0,
+   "gone": 0,
+   "couldnt_load": 0
+  },
+  "south": {
+   "same": 24,
+   "changed": 3,
+   "gone": 2,
+   "couldnt_load": 0
+  },
+  "southeast": {
+   "same": 6,
+   "changed": 0,
+   "gone": 0,
+   "couldnt_load": 1
+  },
+  "east": {
+   "same": 30,
+   "changed": 8,
+   "gone": 0,
+   "couldnt_load": 0
+  },
+  "rutherford": {
+   "same": 37,
+   "changed": 1,
+   "gone": 0,
+   "couldnt_load": 0
+  },
+  "sumner": {
+   "same": 19,
+   "changed": 0,
+   "gone": 0,
+   "couldnt_load": 0
+  }
+ },
+ "watch_couldnt": [
+  {
+   "id": "nv-bavarian-bierhaus-121",
+   "name": "Bavarian Bierhaus",
+   "zone": "southeast",
+   "index": 0,
+   "window": "MON,TUE,WED,THU,FRI 14:00-17:00",
+   "tried": [
+    {
+     "url": "https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials",
+     "what": "renders in browser but only the placeholder; no happy hour shown"
+    },
+    {
+     "url": "https://bavarianbierhaus.com/",
+     "what": "holiday banner and popup; no happy hour text"
+    },
+    {
+     "url": "https://www.facebook.com/bavarianbierhausnashville",
+     "what": "'This content isn't available right now' (login page)"
+    },
+    {
+     "url": "https://www.instagram.com/bierhausnashville/",
+     "what": "login/sign-up wall; no captions readable"
+    },
+    {
+     "url": "https://www.google.com/search?q=Bavarian+Bierhaus+121+Opry+Mills+Drive+Nashville+happy+hour",
+     "what": "search snippet of the venue's specials page still reads '$2 OFF Bier, Wine, & Cocktails in the Bar Monday-Friday 2-5pm' (cached snippet, not the live page)"
+    }
+   ]
+  },
+  {
+   "id": "ik-12184",
+   "name": "Black Tap Craft Burgers & Beer - Nashville",
+   "zone": "downtown",
+   "index": 0,
+   "window": "MON,TUE,WED,THU 16:00-19:00",
+   "tried": [
+    {
+     "url": "https://blacktap.com/best-happy-hour/east-nashville-tn/",
+     "what": "now redirects to /burger-restaurant/east-nashville-tn/; no happy hour"
+    },
+    {
+     "url": "https://blacktap.com/best-happy-hour/downtown-nashville-tn/",
+     "what": "redirects to a burger page; no happy hour"
+    },
+    {
+     "url": "https://blacktap.com/location/nashville/",
+     "what": "loads; no happy hour text"
+    },
+    {
+     "url": "https://blacktap.com/restaurant-menu/nashville/",
+     "what": "full Nashville menu loads; no happy hour section, no happy hour prices"
+    },
+    {
+     "url": "https://www.instagram.com/blacktapnash/",
+     "what": "'Profile isn't available' (guessed handle)"
+    },
+    {
+     "url": "https://www.facebook.com/blacktapnashville/",
+     "what": "login popup; only 2024 posts visible, none read about happy hour"
+    },
+    {
+     "url": "https://www.google.com/search?q=%22Black+Tap%22+Nashville+happy+hour",
+     "what": "third parties (Nashville Guru, joinpearl Nov 2026) list bar-only 3-6 PM Mon-Thu/Fri"
+    }
+   ]
+  },
+  {
+   "id": "nv-p-f-changs-439",
+   "name": "P.F. Chang's",
+   "zone": "franklin",
+   "index": 0,
+   "window": "MON,TUE,WED,THU,FRI 15:00-18:00",
+   "tried": [
+    {
+     "url": "https://locations.pfchangs.com/us/tn/franklin/439-cool-springs-blvd/9914-cool-springs.html",
+     "what": "redirects to the location locator"
+    },
+    {
+     "url": "https://locations.pfchangs.com/tn/franklin/439-cool-springs-blvd.html",
+     "what": "location page loads; 'Happy Hour' offer link but no days or times"
+    },
+    {
+     "url": "https://www.pfchangs.com/menu/happy-hour",
+     "what": "all price tiers match the radar; no times and no days read on the page; 'hours and offerings may vary by location'"
+    },
+    {
+     "url": "https://www.google.com/search?q=P.F.+Chang%27s+439+Cool+Springs+Blvd+Franklin+happy+hour+hours",
+     "what": "AI overview and third-party listings (happable) say Mon-Fri 3-6 PM; search snippet of the official page says 'Monday - Friday every week!'. Not venue-confirmed times"
+    }
+   ]
+  },
+  {
+   "id": "ik-18919",
+   "name": "The Herban Perk & Pantry",
+   "zone": "downtown",
+   "index": 0,
+   "window": "FRI 15:00-close",
+   "tried": [
+    {
+     "url": "https://www.facebook.com/theherbanunderground",
+     "what": "logged-out view shows a few posts (Jan-Jul 2026); none mentions a Friday 15% off"
+    },
+    {
+     "url": "https://www.instagram.com/the.herban.underground/",
+     "what": "'Restricted profile' login wall"
+    },
+    {
+     "url": "https://www.instagram.com/theherbanunderground/",
+     "what": "the handle linked from Facebook: 'Profile isn't available'"
+    }
+   ]
+  },
+  {
+   "id": "ik-13745",
+   "name": "Vintage Vine 100",
+   "zone": "franklin",
+   "index": 0,
+   "window": "TUE,WED,THU,FRI 15:00-18:00",
+   "tried": [
+    {
+     "url": "https://vintagevine100.com/",
+     "what": "home has no happy hour text; 'Happy Hour' link goes to the placeholder"
+    },
+    {
+     "url": "https://vintagevine100.com/happy-hour",
+     "what": "placeholder"
+    },
+    {
+     "url": "https://vintagevine100.com/menu",
+     "what": "current menu loads; no happy hour section or $7/$8 pricing seen in the text read"
+    },
+    {
+     "url": "https://www.instagram.com/vintagevine100/",
+     "what": "profile has a 'Happy Hour' highlight (needs login); no captions readable"
+    },
+    {
+     "url": "https://www.facebook.com/vintagevine100/",
+     "what": "login popup; only an Aug 2025 event post visible"
+    },
+    {
+     "url": "https://linktr.ee/GetCorked",
+     "what": "no happy hour link"
+    },
+    {
+     "url": "https://www.google.com/search?q=Vintage+Vine+100+4051+Aspen+Grove+Drive+Franklin+TN",
+     "what": "Google listing Happy hours rows: Mon-Fri 3-6 PM, Sat/Sun Closed"
+    }
+   ]
+  }
+ ],
+ "gone_list": [
+  {
+   "id": "ik-14440",
+   "name": "JBJ's Nashville",
+   "zone": "downtown",
+   "index": 3,
+   "window": "SAT,SUN 10:00-14:00 special",
+   "evidence": "Venue brunch menu and OpenTable page show no Bottoms Up Brunch.",
+   "source": "https://www.jbjsnash.com/full-menu/brunch-menu",
+   "tried": [
+    {
+     "url": "https://www.opentable.com/r/jbjs-nashville",
+     "what": "loads; no Bottoms Up Brunch or experience found"
+    },
+    {
+     "url": "https://www.instagram.com/jbjsnash/",
+     "what": "profile loads; no brunch/bottoms mention in the image alt text checked; captions not opened"
+    }
+   ]
+  },
+  {
+   "id": "ik-14442",
+   "name": "Playdate",
+   "zone": "south",
+   "index": 1,
+   "window": "THU 11:00-close special",
+   "evidence": "Specials page names only Saturday for $8 cocktails all day. Homepage still says 'home of the $8 drink menu' without days, so this is a judgment call.",
+   "source": "https://www.playdatenash.com/specialsandevents",
+   "tried": [
+    {
+     "url": "https://www.playdatenash.com/specialsandevents",
+     "what": "only Saturday $8 cocktails"
+    },
+    {
+     "url": "https://www.playdatenash.com/menu",
+     "what": "no $8 text (drink menus are images)"
+    },
+    {
+     "url": "https://www.playdatenash.com/",
+     "what": "'home of the $8 drink menu', no days"
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/playdate",
+     "what": "no specials listed; marked Temporarily Closed"
+    }
+   ]
+  },
+  {
+   "id": "nv-ramones-oyster-bar-and-citrus-club-625",
+   "name": "Ramone's Oyster Bar & Citrus Club",
+   "zone": "south",
+   "index": 1,
+   "window": "SAT 13:00-16:00 happy_hour",
+   "evidence": "No Saturday happy hour posted.",
+   "source": "https://www.mercadobtown.com/happy-hour",
+   "tried": [
+    {
+     "url": "https://www.mercadobtown.com/ramones",
+     "what": "hours only"
+    },
+    {
+     "url": "https://www.instagram.com/mercadobybutchertown/",
+     "what": "no happy/saturday/Ramone's mention in image alt text checked; captions not opened"
+    }
+   ]
+  },
+  {
+   "id": "ik-11236",
+   "name": "Verna Café & Bar",
+   "zone": "gulch",
+   "index": 1,
+   "window": "MON,THU,FRI,SAT,SUN 17:00-19:00 happy_hour",
+   "evidence": "the Backbar 5-7pm happy hour is off the home page, menus and Instagram",
+   "source": "https://www.vernanashville.com/",
+   "tried": [
+    {
+     "url": "https://www.vernanashville.com/",
+     "what": "no 5-7pm happy hour; 'The Backbar' link points to /s/BackbarSummer.pdf"
+    },
+    {
+     "url": "https://www.vernanashville.com/s/BackbarSummer.pdf",
+     "what": "page not found"
+    },
+    {
+     "url": "https://www.vernanashville.com/menu",
+     "what": "only the 3-6pm happy hour; Evening Cocktails are $12-13"
+    },
+    {
+     "url": "https://www.instagram.com/verna_nashville/",
+     "what": "happy hour graphic: THURSDAY-MONDAY 3PM-6PM; no Backbar happy hour seen in recent posts"
+    }
+   ]
+  }
+ ],
+ "changed_list": [
+  {
+   "id": "nv-1799-kitchen-and-bar-room-130",
+   "name": "1799 Kitchen & Bar Room",
+   "zone": "franklin",
+   "index": 0,
+   "what": "wines by the glass $6 -> $9 (6oz); select drafts -> all drafts $6; signature cocktails -> cocktail specials $9; food now 'discounted bar bites' with no items named",
+   "source": "https://www.1799franklin.com/menu?location=1799+Kitchen+%26+Bar+Room&menu=happy-hour"
+  },
+  {
+   "id": "ik-8589",
+   "name": "Blue Sushi - McEwen Northside",
+   "zone": "franklin",
+   "index": 1,
+   "what": "no happy-hour drinks on Sunday at this location (the chain page: Sunday drinks are Naperville only)",
+   "source": "https://bluesushisakegrill.com/happy-hour-t2"
+  },
+  {
+   "id": "nv-bonefish-grill-cool-springs-3010",
+   "name": "Bonefish Grill Cool Springs",
+   "zone": "franklin",
+   "index": 0,
+   "what": "Times unchanged; added premium wines $9/$13 and a $15 martini flight / old fashioned (also 9 oz house wine $9).",
+   "source": "https://bonefishgrill-d8cba7f0a6b8gwd7.a02.azurefd.net/menu/BSH-1-TN_0626.pdf"
+  },
+  {
+   "id": "nv-cafe-roze-1115",
+   "name": "Cafe Roze",
+   "zone": "east",
+   "index": 0,
+   "what": "added sparkling rosé at $7; other prices same",
+   "source": "https://www.caferoze.com/menus"
+  },
+  {
+   "id": "ik-13452",
+   "name": "Cajun Steamer - Franklin",
+   "zone": "franklin",
+   "index": 0,
+   "what": "added $5 shots (Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball)",
+   "source": "https://cajunsteamer.com/menus/"
+  },
+  {
+   "id": "ik-13452",
+   "name": "Cajun Steamer - Franklin",
+   "zone": "franklin",
+   "index": 1,
+   "what": "added $5 shots (Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball)",
+   "source": "https://cajunsteamer.com/menus/"
+  },
+  {
+   "id": "ik-13452",
+   "name": "Cajun Steamer - Franklin",
+   "zone": "franklin",
+   "index": 2,
+   "what": "$5 house margaritas and $5 Cuervo Gold → $2 off all margaritas and $5 Espolon Blanco",
+   "source": "https://cajunsteamer.com/menus/"
+  },
+  {
+   "id": "ik-13452",
+   "name": "Cajun Steamer - Franklin",
+   "zone": "franklin",
+   "index": 3,
+   "what": "removed $2 off Maker's Mule",
+   "source": "https://cajunsteamer.com/menus/"
+  },
+  {
+   "id": "ik-13452",
+   "name": "Cajun Steamer - Franklin",
+   "zone": "franklin",
+   "index": 4,
+   "what": "removed $2 off Bourbon Street Bloody Mary",
+   "source": "https://cajunsteamer.com/menus/"
+  },
+  {
+   "id": "ik-13452",
+   "name": "Cajun Steamer - Franklin",
+   "zone": "franklin",
+   "index": 5,
+   "what": "now $2 off all Hurricanes; removed $2 off CS French 75 and the $5 house hurricanes",
+   "source": "https://cajunsteamer.com/menus/"
+  },
+  {
+   "id": "ik-14558",
+   "name": "Chauhan Ale & Masala House",
+   "zone": "gulch",
+   "index": 0,
+   "what": "days and times confirmed on the venue's home page; it no longer posts a price or a bar-only limit",
+   "source": "https://www.chauhannashville.com/"
+  },
+  {
+   "id": "ik-3389",
+   "name": "City Winery - Nashville",
+   "zone": "downtown",
+   "index": 0,
+   "what": "half-price tap wine is no longer on the venue's page",
+   "source": "https://citywinery.com/pages/nashville-restaurant-and-winery"
+  },
+  {
+   "id": "nv-craigs-611",
+   "name": "Craig's",
+   "zone": "gulch",
+   "index": 0,
+   "what": "end 21:00 -> close (Sun-Mon); deals unchanged per Nashville Guru",
+   "source": "https://craigsnash.com/menu"
+  },
+  {
+   "id": "ik-12498",
+   "name": "Dog Haus - East Nashville (Biergarten)",
+   "zone": "east",
+   "index": 0,
+   "what": "deals are $1, $2 and $3 off, not 50% off",
+   "source": "https://locations.doghaus.com/locations/tn/nashville/908-main-st"
+  },
+  {
+   "id": "ik-12498",
+   "name": "Dog Haus - East Nashville (Biergarten)",
+   "zone": "east",
+   "index": 1,
+   "what": "deals are $1, $2 and $3 off, not 50% off",
+   "source": "https://locations.doghaus.com/locations/tn/nashville/908-main-st"
+  },
+  {
+   "id": "nv-etch-303",
+   "name": "Etch",
+   "zone": "downtown",
+   "index": 0,
+   "what": "featured cocktails rotated (same $9)",
+   "source": "https://etchrestaurant.com/nashville/menu/"
+  },
+  {
+   "id": "ik-13246",
+   "name": "Germantown Cafe",
+   "zone": "north",
+   "index": 0,
+   "what": "food is $7-$16 Tue-Fri; the $25 burger and bottle is Monday only",
+   "source": "https://germantowncafe.com/happy-hour"
+  },
+  {
+   "id": "ik-14440",
+   "name": "JBJ's Nashville",
+   "zone": "downtown",
+   "index": 2,
+   "what": "start 11:00 → 10:00; end close → 21:00",
+   "source": "https://www.visitmusiccity.com/nashville-events/saturday-and-sunday-football-specials/b4f98acfc69211f1a7f2"
+  },
+  {
+   "id": "nv-jwb-grill-425",
+   "name": "JWB Grill",
+   "zone": "downtown",
+   "index": 0,
+   "what": "start 17:00 -> 16:00; end 19:00 -> 18:00; deals unchanged (deals from Nashville Guru, not the venue page)",
+   "source": "https://www.margaritavilleresorts.com/margaritaville-hotel-nashville/eat-drink/jwb-grill"
+  },
+  {
+   "id": "ik-9315",
+   "name": "Kayne Prime",
+   "zone": "gulch",
+   "index": 0,
+   "what": "cocktails $11 -> $12; wine now $10 by the glass",
+   "source": "https://www.kayneprimenashville.com/events"
+  },
+  {
+   "id": "ik-9315",
+   "name": "Kayne Prime",
+   "zone": "gulch",
+   "index": 1,
+   "what": "cocktails $11 -> $12; wine now $10 by the glass",
+   "source": "https://www.kayneprimenashville.com/events"
+  },
+  {
+   "id": "ik-12246",
+   "name": "Love & Exile",
+   "zone": "east",
+   "index": 0,
+   "what": "half-off wine and drafts replaced by a $3-$9 list",
+   "source": "https://images.squarespace-cdn.com/content/v1/6484d02c8f362142f5141ed6/c1090b45-163f-4497-a014-db6fa012091c/new+cocktail+menu.PNG"
+  },
+  {
+   "id": "ik-12246",
+   "name": "Love & Exile",
+   "zone": "east",
+   "index": 1,
+   "what": "Monday carries the full happy hour list all day",
+   "source": "https://www.loveandexile.bar/menu"
+  },
+  {
+   "id": "ik-12246",
+   "name": "Love & Exile",
+   "zone": "east",
+   "index": 2,
+   "what": "the weekend list is gone from the menu; 2-for-1 mimosas are what it posts for Sat-Sun",
+   "source": "https://www.loveandexile.bar/menu"
+  },
+  {
+   "id": "ik-17564",
+   "name": "Middleman",
+   "zone": "south",
+   "index": 0,
+   "what": "in the lounge; days, times and prices unchanged",
+   "source": "https://www.middlemannashville.com/"
+  },
+  {
+   "id": "ik-9316",
+   "name": "Moto",
+   "zone": "gulch",
+   "index": 0,
+   "what": "now Tue-Sat, not Wed-Fri; same time and deals",
+   "source": "https://www.motonashville.com/events"
+  },
+  {
+   "id": "ik-5323",
+   "name": "Nicky's Coal Fired Pizza",
+   "zone": "west",
+   "index": 0,
+   "what": "Mon-Fri, not daily, with $5 and $10 lists (the venue's Instagram highlight); paused for December",
+   "source": "https://www.instagram.com/stories/highlights/17933110116070597/"
+  },
+  {
+   "id": "ik-20004",
+   "name": "Pearl Diver",
+   "zone": "east",
+   "index": 1,
+   "what": "the Dec 23 post ends it at 6pm",
+   "source": "https://pearldivernashville.com/specials"
+  },
+  {
+   "id": "ik-9357",
+   "name": "Philippe Chow - Nashville",
+   "zone": "gulch",
+   "index": 0,
+   "what": "chicken satay $13 → $11; beef satay $11 → $13; chicken lettuce wrap $9 → $11",
+   "source": "https://www.philippechow.com/nashville-menu/"
+  },
+  {
+   "id": "ik-14442",
+   "name": "Playdate",
+   "zone": "south",
+   "index": 2,
+   "what": "days FRI,SAT,SUN -> SAT only; 'select $8 drinks' -> '$8 cocktails all day'",
+   "source": "https://www.playdatenash.com/specialsandevents"
+  },
+  {
+   "id": "nv-pucketts-grocery-and-restaurant-murfreesboro-114",
+   "name": "Puckett's Grocery & Restaurant (Murfreesboro)",
+   "zone": "rutherford",
+   "index": 0,
+   "what": "Bites now fried pickles, half order of nachos, wings; fried green beans and smoked sliders dropped from the web page.",
+   "source": "https://www.puckettsrestaurant.com/murfreesboro"
+  },
+  {
+   "id": "nv-pucketts-restaurant-500",
+   "name": "Puckett's Restaurant",
+   "zone": "downtown",
+   "index": 0,
+   "what": "$8 bar bites: removed Fried Green Beans and Smoked Sliders; added half order of nachos",
+   "source": "https://www.puckettsrestaurant.com/nashville"
+  },
+  {
+   "id": "nv-ramones-oyster-bar-and-citrus-club-625",
+   "name": "Ramone's Oyster Bar & Citrus Club",
+   "zone": "south",
+   "index": 0,
+   "what": "start 16:00 -> 17:00; the page posts the happy hour again and adds $2 oysters",
+   "source": "https://www.mercadobtown.com/happy-hour"
+  },
+  {
+   "id": "nv-scouts-pub-158",
+   "name": "Scout's Pub",
+   "zone": "franklin",
+   "index": 0,
+   "what": "Added $6 well drinks; Puckett's Brew & featured beer $5 → $2 off; bites now Gringo Tacos, Korean Meatballs, small pizza, Loaded Tots (cheese curds and house chips no longer listed).",
+   "source": "https://www.scoutspub.com/bar-menu"
+  },
+  {
+   "id": "nv-the-iberian-pig-607",
+   "name": "The Iberian Pig",
+   "zone": "gulch",
+   "index": 0,
+   "what": "red and white wine specials now priced at $5",
+   "source": "https://www.iberianpig.com/nashville"
+  },
+  {
+   "id": "ik-17673",
+   "name": "Two Ten Jack",
+   "zone": "east",
+   "index": 0,
+   "what": "Friday added; the venue now posts this happy hour itself, but no items or prices, so the 2020 and 2022 deals are off",
+   "source": "https://www.twotenjack.com/eastnashville"
+  },
+  {
+   "id": "ik-11236",
+   "name": "Verna Café & Bar",
+   "zone": "gulch",
+   "index": 0,
+   "what": "wine $7 -> $10; $3 lager; more items at $3-$8",
+   "source": "https://www.vernanashville.com/menu"
+  },
+  {
+   "id": "nv-yolan-403",
+   "name": "Yolan",
+   "zone": "downtown",
+   "index": 0,
+   "what": "days and times same; added the aperitivo food items the page lists; no prices posted",
+   "source": "https://www.yolannashville.com/menus"
+  },
+  {
+   "id": "ik-19427",
+   "name": "ZuZu",
+   "zone": "downtown",
+   "index": 0,
+   "what": "the venue posts the days and times but no deals, and Nashville Guru no longer lists the four shown before",
+   "source": "https://experiencezuzu.com/nashville/"
+  }
+ ],
+ "removed_venues": [],
+ "became_no_hh": []
+}

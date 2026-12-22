@@ -1,5 +1,40 @@
 # Changelog
 
+## 2026-12-22 — BLOCK-hh-radar-fix41: holiday drift check and holiday note
+
+v2.13. TJ, 2026-12-22 16:18: "lets do another inkind and happy hour check." His picks: "Drift check (Recommended)" and
+"Holiday note (Recommended)".
+
+- **C1, inKind roster** (12,510 locations, 230 in Tennessee, 188 in the metro): 1 gone, 9 new, nothing else that matters
+  changed. **Removed: 51 North Taproom** (closed for good December 13, 2026, NewsChannel 5 and Google). **Added, no happy
+  hour found: 7** (Black Elm Coffee x3, The Cupcake Collection x2, Ingrassia & Sons, E+ROSE Wedgewood-Houston #2). CHERRIES
+  joined inKind and was already listed, so its record became the inKind one. 615chuTNey is on the roster but Google says
+  "Permanently closed": not added.
+- **C2, closure check on all 180 non-inKind venues:** 158 open on dated 2026 evidence, 20 unclear on the web but open on
+  Google, Henrietta Red still closing in April 2027, WeHo Provisions still temporarily closed. **No removals.**
+- **C3, drift check:** 8 of the 60 sampled windows had changed or gone (13%, over the block's limit of 7), so **every
+  window was re-opened**: 330 same, 39 changed, 4 gone, 5 couldn't load, 55 skipped (54 whose only source is a third
+  party that still says the same, so their dates stay; and WeHo). Hours: 182 same, 6 changed, 18 couldn't load, 50 skipped.
+  - Gone: JBJ's Bottoms Up Brunch, Playdate's Thursday $8 day, Ramone's Saturday happy hour, Verna's 5–7pm Backbar one.
+  - Added: The Detroit Cowboy's Late Night (Fri–Sat) and Industry Night (Mon), 9–11:30pm; and **Pooky Jane's Kitchen &
+    Pub** (Hermitage's first), whose own specials page now posts Wed–Fri 3–7pm and a Tuesday two-for-one.
+- **C4, watchlist:** every item re-checked and the list rewritten. Settled among others: Philippe Chow's opening time, The
+  Side Piece, Chauhan, Mojo's, Cheba Hut, Kayne Prime, Moto, and Turkey and The Wolf's own site.
+- **C5, posted holiday changes:** 83 venues have posted something. 76 dated closures (`temp_closed`) at 70 venues, and 26
+  windows at 21 venues are paused on a date the venue is open but shuts early (new `paused` field on the window, a
+  validator rule and tests). The card says "Closed Dec 25" or "No happy hour Dec 24". A window is paused when the posted
+  hours leave half or less of it.
+- **C6, holiday note:** "Holiday weeks: many happy hours pause Dec 24–25 and Dec 31–Jan 1. Check before you go." at the top
+  of NOW and the Day Grid, December 23 through January 2 on the page's clock, then gone.
+- **C7, spot check:** round 1, 18 of 20 (90%), so one round. The other two were Chauhan (the checker found only Apple Maps,
+  which says every day; the venue's home page, read in a browser, says Sunday–Thursday) and Kayne Prime (its site refuses
+  the fetch tools; read in a browser). No fixes.
+- **C8, chores:** `.gitignore` for `__pycache__/`; sitemap lastmod and `generated` are 2026-12-22; `og-preview.png` and the four
+  LinkedIn shots re-taken (Live now is still 212, but West, Gulch and Hermitage moved, and the old ones led with 51 North).
+- **Tests (279):** 5 new (the note's first day, last day and day after; pauses; the card line; the validator), and 13 counts
+  pinned to the data moved.
+- **Data:** 360 → 367 venues (inKind 180 → 187, non-inKind 180), 440 → 433 windows.
+
 ## 2026-12-10 — v2.12.1: two Jonathan's Grille locations in Murfreesboro & Smyrna (fix40 addendum)
 
 TJ, on the fix40 report ("Should I add the Smyrna and Murfreesboro Jonathan's to that zone as a small addendum?"):

@@ -1,0 +1,8046 @@
+[
+ {
+  "id": "nv-1799-kitchen-and-bar-room-130",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "SUN"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "All draft beers",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "6oz glass pours of wine",
+     "price": 9
+    },
+    {
+     "type": "drink",
+     "desc": "Cocktail specials",
+     "price": 9
+    },
+    {
+     "type": "food",
+     "desc": "Discounted bar bites",
+     "price": null
+    }
+   ],
+   "research_notes": "Venue home page; the page says the prices come from a social media post. Hours are Bar Room hours. Closed-search: OpenTable shows a diner visit Oct 2026; directory 'Closed' tags look stale. Dec 2026 re-check: wines by the glass $6 -> $9 (6oz); select drafts -> all drafts $6; signature cocktails -> cocktail specials $9; food now 'discounted bar bites' with no items named",
+   "sources": [
+    {
+     "url": "https://www.1799franklin.com/menu?location=1799+Kitchen+%26+Bar+Room&menu=happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.1799franklin.com/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: wines by the glass $6 -> $9 (6oz); select drafts -> all drafts $6; signature cocktails -> cocktail specials $9; food now 'discounted bar bites' with no items named"
+ },
+ {
+  "id": "nv-1799-kitchen-and-bar-room-130",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.1799franklin.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.1799franklin.com/"
+ },
+ {
+  "id": "ik-7491",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+   ]
+  },
+  "why": "same: https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+ },
+ {
+  "id": "ik-7491",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+   ]
+  },
+  "why": "same: https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+ },
+ {
+  "id": "ik-7491",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+   ]
+  },
+  "why": "same: https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+ },
+ {
+  "id": "ik-7491",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+   ]
+  },
+  "why": "same: https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+ },
+ {
+  "id": "ik-7491",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    "https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+   ]
+  },
+  "why": "same: https://312pizzaco.com/nashville-germantown-312-pizza-co-happy-hours-specials"
+ },
+ {
+  "id": "ik-13114",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.360bistro.com/menus/happy-hour",
+    "https://www.360bistro.com/"
+   ]
+  },
+  "why": "same: https://www.360bistro.com/menus/happy-hour"
+ },
+ {
+  "id": "nv-888-800",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://888nashville.com/wp-content/uploads/2026/09/888_Menus_Happy-Hour_08.27.26-1.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://888nashville.com",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://888nashville.com/wp-content/uploads/2026/09/888_Menus_Happy-Hour_08.27.26-1.pdf"
+ },
+ {
+  "id": "ik-16087",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.acmefeedandseed.com/floor-2-happy-hour"
+   ]
+  },
+  "why": "same: https://www.acmefeedandseed.com/floor-2-happy-hour"
+ },
+ {
+  "id": "ik-16087",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://www.acmefeedandseed.com/floor-2-happy-hour"
+   ]
+  },
+  "why": "same: https://www.acmefeedandseed.com/floor-2-happy-hour"
+ },
+ {
+  "id": "nv-alligator-bar-1001",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.unionstationhotelnashville.com/happening/happy-hour-at-alligator-bar/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.unionstationhotelnashville.com/happening/happy-hour-at-alligator-bar/"
+ },
+ {
+  "id": "nv-answer-132",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://static1.squarespace.com/static/582a3172ebbd1af7fed292c6/t/67c773f0400c4068c678e307/1741124593876/HH+2020.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.answerrestaurant.com/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.answerrestaurant.com/s/HH-2020-n8bf.pdf",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://static1.squarespace.com/static/582a3172ebbd1af7fed292c6/t/67c773f0400c4068c678e307/1741124593876/HH+2020.pdf"
+ },
+ {
+  "id": "nv-antler-bar-at-gathre-1810",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.gathrenashville.com/menu/beverages-copy/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.gathrenashville.com/menu/beverages-copy/"
+ },
+ {
+  "id": "ik-22072",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.eatavo.com/"
+   ]
+  },
+  "why": "same: https://www.eatavo.com/"
+ },
+ {
+  "id": "ik-18202",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.bagladys.com/our-menu",
+    "https://www.bagladys.com/visit"
+   ]
+  },
+  "why": "same: https://www.bagladys.com/our-menu"
+ },
+ {
+  "id": "ik-18202",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://www.bagladys.com/our-menu",
+    "https://www.bagladys.com/visit"
+   ]
+  },
+  "why": "same: https://www.bagladys.com/our-menu"
+ },
+ {
+  "id": "ik-18202",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    "https://www.bagladys.com/our-menu",
+    "https://www.bagladys.com/visit"
+   ]
+  },
+  "why": "same: https://www.bagladys.com/our-menu"
+ },
+ {
+  "id": "ik-18202",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    "https://www.bagladys.com/our-menu",
+    "https://www.bagladys.com/visit"
+   ]
+  },
+  "why": "same: https://www.bagladys.com/our-menu"
+ },
+ {
+  "id": "ik-2562",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://www.bakersfieldtacos.com/menu"
+   ]
+  },
+  "why": "same: https://www.bakersfieldtacos.com/menu"
+ },
+ {
+  "id": "ik-14147",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.thebazaar.com/location/bar-mar-nashville/",
+    "https://nashvilleguru.com/businesses/bar-mar-by-jose-andres"
+   ]
+  },
+  "why": "same: https://www.thebazaar.com/location/bar-mar-nashville/"
+ },
+ {
+  "id": "nv-barcelona-wine-bar-1200",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://barcelonawinebar.com/location/nashville/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/barcelona-wine-bar",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-27"
+    }
+   ]
+  },
+  "why": "same: https://barcelonawinebar.com/location/nashville/"
+ },
+ {
+  "id": "nv-barrel-house-restaurant-and-bar-3950",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.barrelhousemj.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-23",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://www.barrelhousemj.com/specials"
+ },
+ {
+  "id": "nv-barrel-proof-1010",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.barrelproofnash.com/menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.barrelproofnash.com/menu"
+ },
+ {
+  "id": "nv-barrel-proof-1010",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.barrelproofnash.com/menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.barrelproofnash.com/menu"
+ },
+ {
+  "id": "nv-bartaco-2526",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://bartaco.com/location/nashville-tn/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://bartaco.com/location/nashville-tn/"
+ },
+ {
+  "id": "nv-bastion-434",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.bastionnashville.com/bigbar",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.bastionnashville.com/bigbar"
+ },
+ {
+  "id": "nv-bavarian-bierhaus-121",
+  "window_index": 0,
+  "set": {
+   "confidence": "low",
+   "verify_reason": "Couldn't re-check in Dec 2026: the venue's specials page says it is being updated"
+  },
+  "annotate": true,
+  "why": "couldnt_load: [{\"url\": \"https://bavarianbierhaus.com/nashville-opry-mills-bavarian-bierhaus-happy-hours-specials\", \"what\": \"renders in browser but only the placeholder; no happy hour shown\"}, {\"url\": \"https://bavar"
+ },
+ {
+  "id": "nv-beyond-the-edge-112",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.beyondtheedge.net/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://docs.google.com/document/d/1Xefr42tOMcbAv1rjceFdZ1iUtPMZVXzB/edit?usp=sharing&ouid=113023358665780565588&rtpof=true&sd=true",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.beyondtheedge.net/"
+ },
+ {
+  "id": "nv-beyond-the-edge-112",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.beyondtheedge.net/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.beyondtheedge.net/"
+ },
+ {
+  "id": "nv-beyond-the-edge-112",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.beyondtheedge.net/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.beyondtheedge.net/"
+ },
+ {
+  "id": "nv-beyond-the-edge-112",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.beyondtheedge.net/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.beyondtheedge.net/"
+ },
+ {
+  "id": "ik-12184",
+  "window_index": 0,
+  "set": {
+   "confidence": "low",
+   "verify_reason": "Last confirmed in Dec 2023 press; Nashville Guru gives different times."
+  },
+  "annotate": true,
+  "why": "couldnt_load: [{\"url\": \"https://blacktap.com/best-happy-hour/east-nashville-tn/\", \"what\": \"now redirects to /burger-restaurant/east-nashville-tn/; no happy hour\"}, {\"url\": \"https://blacktap.com/best-happy-hour/down"
+ },
+ {
+  "id": "ik-8589",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://bluesushisakegrill.com/happy-hour-t2",
+    "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+    "https://www.bluesushisakegrill.com/locations/mcewen-northside"
+   ]
+  },
+  "why": "same: https://bluesushisakegrill.com/happy-hour-t2"
+ },
+ {
+  "id": "ik-8589",
+  "window_index": 1,
+  "set": {
+   "days": [
+    "SUN"
+   ],
+   "start": "12:00",
+   "end": "21:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "food",
+     "desc": "Steamed or charred edamame",
+     "price": "$5.25"
+    },
+    {
+     "type": "food",
+     "desc": "Mango Crab Rangoon",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Crispy Brussels Sprouts",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "Specialty nigiri: Blue Kani $6.75, Itchy Salmon $7.50, Cherry Bomb $8.75",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Not-raw maki: Crunchy Blue, Crunchy L.A., Cali Roll, Shrimp Tempura Maki",
+     "price": "$7.25-$7.75"
+    },
+    {
+     "type": "food",
+     "desc": "Raw maki: Sake, Tekka, Philadelphia, Cabo Roll, Hot Popper",
+     "price": "$8.50-$9.50"
+    },
+    {
+     "type": "food",
+     "desc": "Vegan maki: Veggie, Thai Hippie, Cowgirl, Crunchy Cabbage",
+     "price": "$7.50-$8"
+    },
+    {
+     "type": "food",
+     "desc": "Miso soup $4.25, house salad $4.75, cucumber sunomono $4",
+     "price": null
+    }
+   ],
+   "notes": "Location page today: \"Sun: All Day\". Sun hours 12:00-21:00. Dec 2026 re-check: no happy-hour drinks on Sunday at this location (the chain page: Sunday drinks are Naperville only)",
+   "sources": [
+    "https://bluesushisakegrill.com/happy-hour-t2",
+    "https://bluesushisakegrill.com/locations-home/franklin-mcewen-northside",
+    "https://www.bluesushisakegrill.com/locations/mcewen-northside"
+   ]
+  },
+  "why": "changed: no happy-hour drinks on Sunday at this location (the chain page: Sunday drinks are Naperville only)"
+ },
+ {
+  "id": "nv-bonefish-grill-cool-springs-3010",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "15:00",
+   "end": "18:30",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "food",
+     "desc": "$9 ahi tuna wonton crisps",
+     "price": 9
+    },
+    {
+     "type": "food",
+     "desc": "$9 shrimp toast",
+     "price": 9
+    },
+    {
+     "type": "food",
+     "desc": "$7 pickle chips, Bang Bang chicken bites or crispy cauliflower",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$7 cocktails: mango bourbon sour, blueberry lemon drop, coconut crush, fresh margarita",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$6 house wine, 6 oz ($9 for 9 oz)",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "Premium wines 6 oz $9, 9 oz $13 (Kim Crawford, Meiomi)",
+     "price": 9
+    },
+    {
+     "type": "drink",
+     "desc": "$7 select spirits (single-liquor mixed drinks)",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$1 off draft beer",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "Mini martini flight or Jefferson's Ocean old fashioned",
+     "price": 15
+    }
+   ],
+   "research_notes": "fix33: the executor opened the location page's 'Social Hour Menu' link, the Tennessee menu BSH-1-TN_0626.pdf (June 2026), and read it on the Mac: '3:00 PM - 6:30 PM | EVERY. SINGLE. DAY.', bites $7-$9, $7 cocktails, $6/$9 house wine, $9/$13 premium wine, $1 off drafts, $7 select spirits. The researcher had a 4 PM start and no end from the page text. Location hours: Mon-Thu 3-10, Fri 3-11, Sat 11-11, Sun 11-9. No 2026 closure found. Dec 2026 re-check: Times unchanged; added premium wines $9/$13 and a $15 martini flight / old fashioned (also 9 oz house wine $9).",
+   "sources": [
+    {
+     "url": "https://bonefishgrill-d8cba7f0a6b8gwd7.a02.azurefd.net/menu/BSH-1-TN_0626.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://locations.bonefishgrill.com/tennessee/franklin/3010-a.-mallory-lane",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: Times unchanged; added premium wines $9/$13 and a $15 martini flight / old fashioned (also 9 oz house wine $9)."
+ },
+ {
+  "id": "nv-boqueria-fifth-broadway-5005",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://boqueriarestaurant.com/tapas-bar-nashville-fifth-and-broadway/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://boqueriarestaurant.com/tapas-bar-nashville-fifth-and-broadway/"
+ },
+ {
+  "id": "nv-boqueria-fifth-broadway-5005",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://boqueriarestaurant.com/tapas-bar-nashville-fifth-and-broadway/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://boqueriarestaurant.com/tapas-bar-nashville-fifth-and-broadway/"
+ },
+ {
+  "id": "nv-boro-bourbon-and-brews-124",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.borobourbonandbrews.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "http://www.borobourbonandbrews.com/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: http://www.borobourbonandbrews.com/specials"
+ },
+ {
+  "id": "nv-boro-bourbon-and-brews-124",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.borobourbonandbrews.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "http://www.borobourbonandbrews.com/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: http://www.borobourbonandbrews.com/specials"
+ },
+ {
+  "id": "nv-bottle-cap-2403",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://bottlecapnashville.com/food-drink/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://bottlecapnashville.com/special-events/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://bottlecapnashville.com/wp-content/uploads/2026/06/Menu-Food-Drink-June-2026.pdf",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://bottlecapnashville.com/food-drink/"
+ },
+ {
+  "id": "nv-bottle-cap-2403",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://bottlecapnashville.com/special-events/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://bottlecapnashville.com/wp-content/uploads/2026/06/Menu-Food-Drink-June-2026.pdf",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://bottlecapnashville.com/special-events/"
+ },
+ {
+  "id": "nv-burger-up-franklin-401",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-drink-menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://burgerupfranklin.com/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-happy-hours-specials",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://burgerupfranklin.com/franklin-cool-springs-burger-up-franklin-drink-menu"
+ },
+ {
+  "id": "nv-butchertown-hall-1416",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.butchertownhall.com/s/NEWHappyWeb.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.butchertownhall.com/",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.butchertownhall.com/s/NEWHappyWeb.pdf"
+ },
+ {
+  "id": "ik-14146",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://event.marriott.com/bnawn-w-nashville/events/nashville/tacos-tequila-at-butterfly-nashville"
+   ]
+  },
+  "why": "same: https://event.marriott.com/bnawn-w-nashville/events/nashville/tacos-tequila-at-butterfly-nashville"
+ },
+ {
+  "id": "ik-14146",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://www.butterflybyjose.com/news-item/sunset-sips"
+   ]
+  },
+  "why": "same: https://www.butterflybyjose.com/news-item/sunset-sips"
+ },
+ {
+  "id": "nv-cafe-roze-1115",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$9 martinis: The Classic, Tuxedo No. 2, Martinez, The 50/50, Vesper, Dirty",
+     "price": 9
+    },
+    {
+     "type": "drink",
+     "desc": "$7 Prosecco and sparkling rosé",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$8 sparkling Lambrusco",
+     "price": 8
+    },
+    {
+     "type": "food",
+     "desc": "$2 oysters",
+     "price": 2
+    },
+    {
+     "type": "food",
+     "desc": "$5 crudite",
+     "price": 5
+    },
+    {
+     "type": "food",
+     "desc": "$3 french fries",
+     "price": 3
+    }
+   ],
+   "research_notes": "Venue site lists no happy hour (call 615-645-9100); no social post found. Guru business page shows Mon-Fri 4-6pm, last confirmed 10/27/26. Dec 2026 re-check: the venue's menus page now lists the Salt & Spirit Happy Hour, Mon-Fri 4-6pm, with prices (was Nashville Guru only) Dec 2026 re-check: added sparkling rosé at $7; other prices same",
+   "sources": [
+    {
+     "url": "https://www.caferoze.com/menus",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/cafe-roze",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-27"
+    },
+    {
+     "url": "https://www.caferoze.com",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: added sparkling rosé at $7; other prices same"
+ },
+ {
+  "id": "ik-13452",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$1 off all beer and wine",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$3 Bud Light, Coors Light and Miller Lite bottles",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "$5 Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$2 off select appetizers",
+     "price": null
+    }
+   ],
+   "notes": "Chain-wide menus page today (covers Hoover, Trussville, Huntsville, Franklin): \"3-6PM Monday through Friday, plus all day on Tuesdays\", $1 off beer and wine, $3 domestic bottles, $2 off select appetizers. Specific appetizer prices ($7 fried pickles, tuna dip; $9 spinach dip, sliders) from the earlier pass came from the 2025-06 bar menu PDF, which the fetch tool cannot open (robots), so they are dropped here and listed under disagreements. Dec 2026 re-check: added $5 shots (Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball)",
+   "sources": [
+    "https://cajunsteamer.com/menus/"
+   ]
+  },
+  "why": "changed: added $5 shots (Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball)"
+ },
+ {
+  "id": "ik-13452",
+  "window_index": 1,
+  "set": {
+   "days": [
+    "TUE"
+   ],
+   "start": "11:00",
+   "end": "21:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$1 off all beer and wine",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$3 Bud Light, Coors Light and Miller Lite bottles",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "$5 Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$2 off select appetizers",
+     "price": null
+    }
+   ],
+   "notes": "\"Fat Tuesday\": happy hour pricing 11AM to 9PM per the menus page today. Dec 2026 re-check: added $5 shots (Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball)",
+   "sources": [
+    "https://cajunsteamer.com/menus/"
+   ]
+  },
+  "why": "changed: added $5 shots (Jack Fire, Rumple Minze, Jagermeister, Fireball, Skrewball)"
+ },
+ {
+  "id": "ik-13452",
+  "window_index": 2,
+  "set": {
+   "days": [
+    "MON"
+   ],
+   "start": "11:00",
+   "end": "21:00",
+   "kind": "special",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Margarita Monday: $2 off all margaritas",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$5 Espolon Blanco",
+     "price": "$5"
+    }
+   ],
+   "notes": "Earlier record said $2 off all margaritas (PDF); menus page today says $5 House Margaritas and $5 Cuervo Gold. Dec 2026 re-check: $5 house margaritas and $5 Cuervo Gold → $2 off all margaritas and $5 Espolon Blanco",
+   "sources": [
+    "https://cajunsteamer.com/menus/"
+   ]
+  },
+  "why": "changed: $5 house margaritas and $5 Cuervo Gold → $2 off all margaritas and $5 Espolon Blanco"
+ },
+ {
+  "id": "ik-13452",
+  "window_index": 3,
+  "set": {
+   "days": [
+    "WED"
+   ],
+   "start": "11:00",
+   "end": "21:00",
+   "kind": "special",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Whiskey Wednesday: $2 off NOLA Fashioned",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$5 Jack Daniel's",
+     "price": "$5"
+    }
+   ],
+   "notes": "Menus page and Franklin location Instagram embed agree. Dec 2026 re-check: removed $2 off Maker's Mule",
+   "sources": [
+    "https://cajunsteamer.com/menus/",
+    "https://cajunsteamer.com/location/franklin-tn/"
+   ]
+  },
+  "why": "changed: removed $2 off Maker's Mule"
+ },
+ {
+  "id": "ik-13452",
+  "window_index": 4,
+  "set": {
+   "days": [
+    "THU"
+   ],
+   "start": "11:00",
+   "end": "21:00",
+   "kind": "special",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Tito's Thursday: $2 off Bayou Bellini",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$5 Tito's",
+     "price": "$5"
+    }
+   ],
+   "notes": "Menus page and Franklin location Instagram embed agree. Dec 2026 re-check: removed $2 off Bourbon Street Bloody Mary",
+   "sources": [
+    "https://cajunsteamer.com/menus/",
+    "https://cajunsteamer.com/location/franklin-tn/"
+   ]
+  },
+  "why": "changed: removed $2 off Bourbon Street Bloody Mary"
+ },
+ {
+  "id": "ik-13452",
+  "window_index": 5,
+  "set": {
+   "days": [
+    "FRI"
+   ],
+   "start": "11:00",
+   "end": "21:00",
+   "kind": "special",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "French Quarter Friday: $2 off all Hurricanes",
+     "price": null
+    }
+   ],
+   "notes": "Earlier record had $2 off Hurricane and French 75 only; menus page today adds $5 House Hurricanes. Dec 2026 re-check: now $2 off all Hurricanes; removed $2 off CS French 75 and the $5 house hurricanes",
+   "sources": [
+    "https://cajunsteamer.com/menus/"
+   ]
+  },
+  "why": "changed: now $2 off all Hurricanes; removed $2 off CS French 75 and the $5 house hurricanes"
+ },
+ {
+  "id": "ik-13452",
+  "window_index": 6,
+  "set": {
+   "sources": [
+    "https://cajunsteamer.com/menus/"
+   ]
+  },
+  "why": "same: https://cajunsteamer.com/menus/"
+ },
+ {
+  "id": "nv-carrabbas-italian-grill-533",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://carrabbasprod-esdja5eaccfgfnc7.a02.azurefd.net/assets/menus/HH-4-7-TN_0926.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://CarrabbasProd-esdja5eaccfgfnc7.a02.azurefd.net/assets/menus/HH-4-7-TN_0926.pdf",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://locations.carrabbas.com/tennessee/franklin/533-cool-springs-blvd",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://carrabbasprod-esdja5eaccfgfnc7.a02.azurefd.net/assets/menus/HH-4-7-TN_0926.pdf"
+ },
+ {
+  "id": "nv-cedar-glade-brews-906",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.cedargladebrews.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.cedargladebrews.com"
+ },
+ {
+  "id": "nv-champys-murfreesboro-1290",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://champyschicken.com/locations/murfreesboro-tn",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://champyschicken.com/locations/murfreesboro-tn"
+ },
+ {
+  "id": "nv-champys-smyrna-835",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://champyschicken.com/locations/smyrna-tn",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://champyschicken.com/locations/smyrna-tn"
+ },
+ {
+  "id": "nv-char-3988",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://nashville.charrestaurant.com/happy-hour/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashville.charrestaurant.com/nashville-happy-hour-pdf",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://nashville.charrestaurant.com/happy-hour/"
+ },
+ {
+  "id": "ik-14558",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "SUN"
+   ],
+   "start": "16:30",
+   "end": "17:30",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [],
+   "notes": "Official site now shows happy hour 4:30 to 5:30 pm listed under the Sunday-Thursday hours, with no deal details. Days narrowed from all 7 to SUN-THU because the page does not list it under Fri/Sat. The $6 drinks / bar-only detail is from Yelp and not on the official page. Dec 2026 re-check: days and times confirmed on the venue's home page; it no longer posts a price or a bar-only limit",
+   "sources": [
+    "https://www.chauhannashville.com/",
+    "https://www.yelp.com/biz/chauhan-ale-and-masala-house-nashville"
+   ],
+   "verify_reason": null,
+   "confidence": "med"
+  },
+  "why": "changed: days and times confirmed on the venue's home page; it no longer posts a price or a bar-only limit"
+ },
+ {
+  "id": "nv-cheba-hut-donelson-329",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.chebahut.com/locations/nashville-donelson",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.chebahut.com/locations/nashville-donelson/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.chebahut.com/locations/nashville-donelson"
+ },
+ {
+  "id": "nv-cherries-839",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://cherriesnashville.com/menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/cherries",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-19"
+    }
+   ]
+  },
+  "why": "same: https://cherriesnashville.com/menu"
+ },
+ {
+  "id": "nv-cherries-839",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://cherriesnashville.com/menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/cherries",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-19"
+    }
+   ]
+  },
+  "why": "same: https://cherriesnashville.com/menu"
+ },
+ {
+  "id": "nv-chilis-hendersonville-218",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.chilis.com/locations/us/tennessee/hendersonville/hendersonville"
+ },
+ {
+  "id": "nv-chilis-opry-mills-451",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.chilis.com/locations/us/tennessee/nashville/opry-mills",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.chilis.com/locations/us/tennessee/nashville/opry-mills"
+ },
+ {
+  "id": "nv-cilantro-mexican-grill-2330",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.cilantronashville.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.cilantronashville.com/"
+ },
+ {
+  "id": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg"
+ },
+ {
+  "id": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg"
+ },
+ {
+  "id": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg"
+ },
+ {
+  "id": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg"
+ },
+ {
+  "id": "nv-cinco-de-mayo-mexican-restaurant-smyrna-820",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.cincodemayomexicanrestaurant.com/drink-specials-low/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.cincodemayomexicanrestaurant.com/wp-content/uploads/2024/05/Drink-Specials-1-1-scaled.jpg"
+ },
+ {
+  "id": "ik-3389",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": "whole restaurant",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$10 Harvest cocktails and select wine pours",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "Half priced wings",
+     "price": "half price"
+    }
+   ],
+   "notes": "Official main page today: 'Join us Mondays through Friday 4-6pm for our Happy Hour food and drink specials ... including $10 Harvest cocktails and select wine pours, and food specials like half priced wings.' The restaurant sub-page says 'Every Monday through Friday 4-6 PM ... Half-Price Tap Wine!' Changes vs 09-05: Friday is now part of the happy hour (was Mon-Thu), and deals are now itemized. The two pages are the same publisher, so not counted as corroboration. Dec 2026 re-check: half-price tap wine is no longer on the venue's page",
+   "sources": [
+    "https://citywinery.com/pages/nashville-restaurant-and-winery",
+    "https://citywinery.com/nashville/restaurant-and-winery"
+   ]
+  },
+  "why": "changed: half-price tap wine is no longer on the venue's page"
+ },
+ {
+  "id": "nv-coal-town-public-house-187",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.coaltownpublichouse.com/happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.coaltownpublichouse.com/happy-hour"
+ },
+ {
+  "id": "ik-9590",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.cgnashville.com/menus/",
+    "https://www.cgnashville.com/common-ground-berry-hill/",
+    "https://nashvilleguru.com/businesses/common-ground-berry-hill"
+   ]
+  },
+  "why": "same: https://www.cgnashville.com/menus/"
+ },
+ {
+  "id": "nv-commons-club-1",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://virginhotels.com/media/v0hbew4l/new-cc-happy-hour-august-26.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://virginhotels.com/nashville/entertainment/local-love-happy-hour/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/commons-club",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-27"
+    }
+   ]
+  },
+  "why": "same: https://virginhotels.com/media/v0hbew4l/new-cc-happy-hour-august-26.pdf"
+ },
+ {
+  "id": "nv-condado-tacos-418",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://condadotacos.com/happyhour/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://locations.condadotacos.com/tn/418-11th-ave-n",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://condadotacos.com/happyhour/"
+ },
+ {
+  "id": "nv-connors-steak-and-seafood-1916",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.connorsrestaurant.com/pdf/cool-springs-social-hour.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.connorsrestaurant.com/pdf/cool-springs-bar-bites.pdf",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.connorsrestaurant.com/pdf/cool-springs-social-hour.pdf"
+ },
+ {
+  "id": "nv-connors-steak-and-seafood-1916",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.connorsrestaurant.com/pdf/cool-springs-social-hour.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.connorsrestaurant.com/franklin-tn-steakhouse",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.connorsrestaurant.com/pdf/cool-springs-social-hour.pdf"
+ },
+ {
+  "id": "nv-craigs-611",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "SUN"
+   ],
+   "start": "17:00",
+   "end": "close",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$5 beers",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "$4 off wines by the glass",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$4 off specialty cocktails",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$12 well cocktails",
+     "price": 12
+    },
+    {
+     "type": "food",
+     "desc": "Special happy hour food menu",
+     "price": null
+    }
+   ],
+   "research_notes": "Venue site craigsnash.com has no happy hour page; only guide entry (Nashville Guru business page, confirmed 10/28/26). Dec 2026 re-check: end close -> 21:00 (venue lists Sun-Mon 5-9pm); deals from guide, venue lists none Dec 2026 re-check: end 21:00 -> close (Sun-Mon); deals unchanged per Nashville Guru",
+   "sources": [
+    {
+     "url": "https://craigsnash.com/menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://craigsnash.com",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/craigs",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-28"
+    }
+   ]
+  },
+  "why": "changed: end 21:00 -> close (Sun-Mon); deals unchanged per Nashville Guru"
+ },
+ {
+  "id": "nv-craigs-611",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://craigsnash.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/craigs",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-28"
+    }
+   ]
+  },
+  "why": "same: https://craigsnash.com"
+ },
+ {
+  "id": "nv-craigs-611",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://craigsnash.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/craigs",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-28"
+    }
+   ]
+  },
+  "why": "same: https://craigsnash.com"
+ },
+ {
+  "id": "nv-culinary-dropout-4020",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.culinarydropout.com/locations/franklin-tn/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.culinarydropout.com/menus/?location=franklin-tn",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.culinarydropout.com/locations/franklin-tn/"
+ },
+ {
+  "id": "nv-dave-and-busters-540",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.daveandbusters.com/us/en/about/locations/nashville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.daveandbusters.com/us/en/about/locations/nashville"
+ },
+ {
+  "id": "nv-dave-and-busters-540",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.daveandbusters.com/us/en/about/locations/nashville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.daveandbusters.com/us/en/about/locations/nashville"
+ },
+ {
+  "id": "nv-del-friscos-grille-207",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/"
+ },
+ {
+  "id": "nv-del-friscos-grille-207",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.delfriscosgrille.com/location/del-friscos-grille-brentwood-tn/"
+ },
+ {
+  "id": "nv-del-friscos-grille-1201",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/"
+ },
+ {
+  "id": "nv-del-friscos-grille-1201",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.delfriscosgrille.com/location/del-friscos-grille-nashville-tn/"
+ },
+ {
+  "id": "ik-12498",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT"
+   ],
+   "start": "15:00",
+   "end": "19:00",
+   "area": "whole restaurant",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "$1 off any 3-pack of sliders",
+     "price": "$1 off"
+    },
+    {
+     "type": "drink",
+     "desc": "$2 off draft beer and wine",
+     "price": "$2 off"
+    },
+    {
+     "type": "food",
+     "desc": "$2 off shareables",
+     "price": "$2 off"
+    },
+    {
+     "type": "drink",
+     "desc": "$3 off Haus cocktails",
+     "price": "$3 off"
+    },
+    {
+     "type": "food",
+     "desc": "$3 off wings",
+     "price": "$3 off"
+    }
+   ],
+   "notes": "Official location page today: Happy Hour 'Monday - Saturday: 3PM - 7PM'. Dec 2026 re-check: deals changed from $1 off sliders/$2 off draft & wine/$2 off shareables/$3 off cocktails/$3 off wings to 50% off beer, wine and spirits, wings, onion strings, tenders and pickle chips; days and times same Dec 2026 re-check: deals are $1, $2 and $3 off, not 50% off",
+   "sources": [
+    "https://locations.doghaus.com/locations/tn/nashville/908-main-st"
+   ]
+  },
+  "why": "changed: deals are $1, $2 and $3 off, not 50% off"
+ },
+ {
+  "id": "ik-12498",
+  "window_index": 1,
+  "set": {
+   "days": [
+    "SUN"
+   ],
+   "start": "12:00",
+   "end": "19:00",
+   "area": "whole restaurant",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "$1 off any 3-pack of sliders",
+     "price": "$1 off"
+    },
+    {
+     "type": "drink",
+     "desc": "$2 off draft beer and wine",
+     "price": "$2 off"
+    },
+    {
+     "type": "food",
+     "desc": "$2 off shareables",
+     "price": "$2 off"
+    },
+    {
+     "type": "drink",
+     "desc": "$3 off Haus cocktails",
+     "price": "$3 off"
+    },
+    {
+     "type": "food",
+     "desc": "$3 off wings",
+     "price": "$3 off"
+    }
+   ],
+   "notes": "Official page today: 'Sunday: 12PM - 7PM'. Dec 2026 re-check: deals changed to 50% off beer, wine and spirits, wings, onion strings, tenders and pickle chips; days and times same Dec 2026 re-check: deals are $1, $2 and $3 off, not 50% off",
+   "sources": [
+    "https://locations.doghaus.com/locations/tn/nashville/908-main-st"
+   ]
+  },
+  "why": "changed: deals are $1, $2 and $3 off, not 50% off"
+ },
+ {
+  "id": "ik-15988",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104"
+   ]
+  },
+  "why": "same: https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104"
+ },
+ {
+  "id": "ik-15988",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104"
+   ]
+  },
+  "why": "same: https://locations.doghaus.com/locations/tn/franklin/755-crescent-centre-dr-ste-104"
+ },
+ {
+  "id": "nv-dos-santos-475",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://dossantostacos.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.dossantostacos.com/menu/happy-hour",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/dos-santos",
+     "kind": "guide",
+     "seen": "2026-11-04",
+     "confirmed": "2026-10-15"
+    }
+   ]
+  },
+  "why": "same: http://dossantostacos.com"
+ },
+ {
+  "id": "nv-dos-santos-475",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "http://dossantostacos.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.dossantostacos.com/menu/happy-hour",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: http://dossantostacos.com"
+ },
+ {
+  "id": "nv-drakes-cool-springs-553",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://drakescomeplay.com/event/happy-hour-5/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://drakescomeplay.com/nashville/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://drakescomeplay.com/event/happy-hour-5/"
+ },
+ {
+  "id": "nv-drakes-cool-springs-553",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://drakescomeplay.com/nashville/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://drakescomeplay.com/event/happy-hour-5/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://drakescomeplay.com/nashville/"
+ },
+ {
+  "id": "nv-drakes-murfreesboro-2614",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://drakescomeplay.com/event/happy-hour-6/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://drakescomeplay.com/event/happy-hour-6/"
+ },
+ {
+  "id": "nv-drakes-murfreesboro-2614",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://drakescomeplay.com/event/happy-hour-6/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://drakescomeplay.com/locations/drakes-murfreesboro-tn/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://drakescomeplay.com/event/happy-hour-6/"
+ },
+ {
+  "id": "nv-dukes-1000",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dukesbarnashville.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.dukesbarnashville.com/"
+ },
+ {
+  "id": "nv-dukes-1000",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dukesbarnashville.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.dukesbarnashville.com/"
+ },
+ {
+  "id": "nv-earls-kitchen-bar-26",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://earls.ca/locations/earls-nashville-yards/menu/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.earls.ca/locations/nashville-yards",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://earls.ca/locations/earls-nashville-yards/menu/"
+ },
+ {
+  "id": "nv-earls-kitchen-bar-26",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.earls.ca/locations/nashville-yards",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://earls.ca/locations/earls-nashville-yards/menu/",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.earls.ca/locations/nashville-yards"
+ },
+ {
+  "id": "nv-earls-kitchen-bar-26",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://earls.ca/locations/earls-nashville-yards/menu/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.earls.ca/locations/nashville-yards",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://earls.ca/locations/earls-nashville-yards/menu/"
+ },
+ {
+  "id": "nv-emmy-squared-pizza-3821",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://emmysquaredpizza.com/green-hills-menus",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://emmysquaredpizza.com/green-hills-menus"
+ },
+ {
+  "id": "nv-etc-3790",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://etc.restaurant/menus/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://etc.restaurant/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://etc.restaurant/menus/"
+ },
+ {
+  "id": "nv-etch-303",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "16:00",
+   "end": "18:30",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "food",
+     "desc": "Fried Brussels Sprouts",
+     "price": 8
+    },
+    {
+     "type": "food",
+     "desc": "Tempura Mushrooms",
+     "price": 8
+    },
+    {
+     "type": "food",
+     "desc": "Bread & Butter",
+     "price": 5
+    },
+    {
+     "type": "food",
+     "desc": "Chips & Dip",
+     "price": 4
+    },
+    {
+     "type": "food",
+     "desc": "Roasted Cauliflower",
+     "price": 10
+    },
+    {
+     "type": "drink",
+     "desc": "Draft beer (rotating local selections)",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "Featured wines (rotating)",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "Featured cocktails (silver lining, last light, the long goodnight)",
+     "price": 9
+    }
+   ],
+   "research_notes": "Etch Nashville menu page: happy hour Mon-Fri 4:00-6:30 PM, lounge area only. Dec 2026 re-check: featured cocktails rotated (same $9)",
+   "sources": [
+    {
+     "url": "https://etchrestaurant.com/nashville/menu/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: featured cocktails rotated (same $9)"
+ },
+ {
+  "id": "nv-etch-303",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://etchrestaurant.com/nashville/menu/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://etchrestaurant.com/nashville/menu/"
+ },
+ {
+  "id": "nv-etch-franklin-230",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://etchrestaurant.com/franklin/menu/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://etchrestaurant.com/franklin/menu/"
+ },
+ {
+  "id": "nv-fat-bottom-brewing-800",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://fatbottombrewing.com/taproom",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/fat-bottom-brewing",
+     "kind": "guide",
+     "seen": "2026-11-04",
+     "confirmed": "2026-10-15"
+    }
+   ]
+  },
+  "why": "same: https://fatbottombrewing.com/taproom"
+ },
+ {
+  "id": "nv-fat-bottom-brewing-800",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://fatbottombrewing.com/taproom",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/fat-bottom-brewing",
+     "kind": "guide",
+     "seen": "2026-11-04",
+     "confirmed": "2026-10-15"
+    }
+   ]
+  },
+  "why": "same: https://fatbottombrewing.com/taproom"
+ },
+ {
+  "id": "nv-fat-bottom-brewing-800",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://fatbottombrewing.com/taproom",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/fat-bottom-brewing",
+     "kind": "guide",
+     "seen": "2026-11-04",
+     "confirmed": "2026-10-15"
+    }
+   ]
+  },
+  "why": "same: https://fatbottombrewing.com/taproom"
+ },
+ {
+  "id": "nv-fat-bottom-brewing-800",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://fatbottombrewing.com/taproom",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://fatbottombrewing.com/taproom"
+ },
+ {
+  "id": "nv-fat-bottom-brewing-800",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://fatbottombrewing.com/taproom",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://fatbottombrewing.com/taproom"
+ },
+ {
+  "id": "nv-firebirds-wood-fired-grill-700",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://firebirdsrestaurants.com/brentwood/menu/firebar",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://firebirdsrestaurants.com/brentwood",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://firebirdsrestaurants.com/brentwood/menu/firebar"
+ },
+ {
+  "id": "nv-firebirds-wood-fired-grill-2532",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://firebirdsrestaurants.com/murfreesboro/menu/happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://firebirdsrestaurants.com/murfreesboro",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://firebirdsrestaurants.com/murfreesboro/menu/happy-hour"
+ },
+ {
+  "id": "nv-five-points-pizza-west-nashville-4100",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://fivepointspizza.com/west-nashville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "http://fivepointspizza.com/west-nashville",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://fivepointspizza.com/west-nashville"
+ },
+ {
+  "id": "nv-fogg-street-lawn-club-648",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.foggstreet.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: http://www.foggstreet.com/"
+ },
+ {
+  "id": "nv-folk-823",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.goodasfolk.com/menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.goodasfolk.com/contact",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.goodasfolk.com/menu"
+ },
+ {
+  "id": "ik-18627",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.fortunanashville.com/happyhour"
+   ]
+  },
+  "why": "same: https://www.fortunanashville.com/happyhour"
+ },
+ {
+  "id": "nv-friends-in-low-places-bar-and-honky-tonk-411",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://friendsbarnashville.com/menu/lunch-dinner",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://friendsbarnashville.com/menu/lunch-dinner"
+ },
+ {
+  "id": "nv-garage-sale-bar-east-nashville-747",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.garagesalebar.com/happyhour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/garage-sale-bar-east-nashville",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-27"
+    }
+   ]
+  },
+  "why": "same: http://www.garagesalebar.com/happyhour"
+ },
+ {
+  "id": "ik-13246",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:30",
+   "end": "18:30",
+   "area": "bar only",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$7 cocktails: GTC Old Fashioned, espresso martini, French 75, GTC margarita, TN lemonade",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "$7 happy hour wines by the glass: red, white, bubbles, rosé bubbles",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "$4 beers: TN Gold, Yazoo Gerst, Michelob Ultra, beer of the month",
+     "price": "$4"
+    },
+    {
+     "type": "food",
+     "desc": "HH burger $16",
+     "price": "$16"
+    },
+    {
+     "type": "food",
+     "desc": "French dip $14",
+     "price": "$14"
+    },
+    {
+     "type": "food",
+     "desc": "Shrimp ceviche $12",
+     "price": "$12"
+    },
+    {
+     "type": "food",
+     "desc": "GTC wings, five for $10",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "Veal ricotta meatballs $9 ($12 with a sub and fries)",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "Savory monkey bread $8",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Hummus $8 (add veggies $4 or guacamole $7)",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Parmesan fries $7",
+     "price": "$7"
+    }
+   ],
+   "notes": "Official footer: 'Happy Hour: Mon-Fri 3:30-6:30pm in bar'. Guru (last confirmed on 10/23/26): Tue-Fri 3:30pm to 6:30pm, bar area only, $7 cocktails and wines, $4 beer, food specials $7 to $25. Dec 2026 re-check: food is $7-$16 Tue-Fri; the $25 burger and bottle is Monday only",
+   "sources": [
+    "https://germantowncafe.com/happy-hour",
+    "https://germantowncafe.com/",
+    "https://nashvilleguru.com/businesses/germantown-cafe"
+   ]
+  },
+  "why": "changed: food is $7-$16 Tue-Fri; the $25 burger and bottle is Monday only"
+ },
+ {
+  "id": "ik-13246",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://germantowncafe.com/",
+    "https://nashvilleguru.com/businesses/germantown-cafe"
+   ]
+  },
+  "why": "same: https://germantowncafe.com/"
+ },
+ {
+  "id": "ik-13246",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    "https://germantowncafe.com/",
+    "https://nashvilleguru.com/businesses/germantown-cafe"
+   ]
+  },
+  "why": "same: https://germantowncafe.com/"
+ },
+ {
+  "id": "nv-germantown-pub-708",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://www.thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials"
+ },
+ {
+  "id": "nv-germantown-pub-708",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://www.thegermantownpub.com/nashville-germantown-germantown-pub-happy-hours-specials"
+ },
+ {
+  "id": "ik-11135",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://static.wixstatic.com/media/ccedb8_62821f0a05e6492f8d42de049b18faa1~mv2.jpg/v1/crop/x_0,y_6,w_769,h_1989/fill/w_769,h_1989,al_c,q_90/1_edited.jpg",
+    "https://www.grandpabar.com/menus",
+    "https://nashvillelifestyles.com/dining/food-and-drink/15-happy-hour-s-in-town/"
+   ]
+  },
+  "why": "same: https://static.wixstatic.com/media/ccedb8_62821f0a05e6492f8d42de049b18faa1~mv2.jpg/v1/crop/x_0,y_6,w_769,h_1989/fill/w_769,h_1989,al_c,q_90/1_edited.jpg"
+ },
+ {
+  "id": "nv-halls-catch-1600",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://hallscatchnashville.com/nashville-west-end-halls-catch-nashville-food-menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://hallscatchnashville.com",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://hallscatchnashville.com/nashville-west-end-halls-catch-nashville-food-menu"
+ },
+ {
+  "id": "nv-halls-catch-1600",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://hallscatchnashville.com/nashville-west-end-halls-catch-nashville-food-menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://hallscatchnashville.com",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://hallscatchnashville.com/nashville-west-end-halls-catch-nashville-food-menu"
+ },
+ {
+  "id": "nv-halls-catch-1600",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://hallscatchnashville.com/nashville-west-end-halls-catch-nashville-food-menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://hallscatchnashville.com",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://hallscatchnashville.com/nashville-west-end-halls-catch-nashville-food-menu"
+ },
+ {
+  "id": "nv-hard-rock-cafe-nashville-100",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://cafe.hardrock.com/nashville/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://cafe.hardrock.com/nashville/"
+ },
+ {
+  "id": "nv-hard-rock-cafe-nashville-100",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://cafe.hardrock.com/nashville/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://cafe.hardrock.com/nashville/"
+ },
+ {
+  "id": "nv-harpers-steakhouse-2",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.harpersnashville.com/menu/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.harpersnashville.com/menu/"
+ },
+ {
+  "id": "nv-hearts-2701",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://heartsnashville.com/menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://heartsnashville.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://heartsnashville.com/menu"
+ },
+ {
+  "id": "nv-henley-2023",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.henleynashville.com/hours-location",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.henleynashville.com/hours-location"
+ },
+ {
+  "id": "nv-henrietta-red-1200",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://henriettared.com/s/HRBeverageBook1002.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.henriettared.com/contactus",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "http://www.henriettared.com",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.henriettared.com/menu",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://henriettared.com/s/HRBeverageBook1002.pdf"
+ },
+ {
+  "id": "nv-hop-house-tennessee-taps-117",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.hophousetntaps.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.hophousetntaps.com"
+ },
+ {
+  "id": "nv-hopdoddy-burger-bar-1805",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.hopdoddy.com/locations/nashvillebelcourt",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.hopdoddy.com/locations/nashvillebelcourt"
+ },
+ {
+  "id": "nv-hops-crafts-319",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.hopscrafts.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.hopscrafts.com/"
+ },
+ {
+  "id": "nv-hops-crafts-319",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.hopscrafts.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.hopscrafts.com/"
+ },
+ {
+  "id": "nv-hops-crafts-319",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.hopscrafts.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.hopscrafts.com/"
+ },
+ {
+  "id": "nv-hops-crafts-319",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.hopscrafts.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.hopscrafts.com/"
+ },
+ {
+  "id": "nv-hops-crafts-319",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.hopscrafts.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.hopscrafts.com/"
+ },
+ {
+  "id": "ik-19203",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://jar10nashville.com"
+   ]
+  },
+  "why": "same: https://jar10nashville.com"
+ },
+ {
+  "id": "ik-20959",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://jashannashville.com/lunch"
+   ]
+  },
+  "why": "same: https://jashannashville.com/lunch"
+ },
+ {
+  "id": "nv-jaspers-1918",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://jaspers.restaurant/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://jaspers.restaurant/"
+ },
+ {
+  "id": "ik-14440",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://www.jbjsnash.com/"
+   ]
+  },
+  "why": "same: https://www.jbjsnash.com/"
+ },
+ {
+  "id": "ik-14440",
+  "window_index": 2,
+  "set": {
+   "days": [
+    "SAT",
+    "SUN"
+   ],
+   "start": "10:00",
+   "end": "21:00",
+   "area": "4th floor",
+   "kind": "special",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$8 drinks during college football and NFL games",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "$10 food menu during games",
+     "price": "$10"
+    }
+   ],
+   "notes": "OpenTable lists football specials during college football and NFL games including Sunday Ticket. Venue site only has a FOOTBALL tile linking to reservations. Days and times are game dependent; 11:00 start is a placeholder. Dec 2026 re-check: start 11:00 → 10:00; end close → 21:00",
+   "sources": [
+    "https://www.visitmusiccity.com/nashville-events/saturday-and-sunday-football-specials/b4f98acfc69211f1a7f2",
+    "https://www.opentable.com/r/jbjs-nashville"
+   ],
+   "verify_reason": "Only Visit Music City's listing shows this; the venue's site doesn't",
+   "confidence": "low"
+  },
+  "why": "changed: start 11:00 → 10:00; end close → 21:00"
+ },
+ {
+  "id": "nv-jeffersons-214",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://jeffersons.com/all-locations/brentwood",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://jeffersons.com/all-locations/brentwood"
+ },
+ {
+  "id": "ik-19673",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.margaritavillenashville.com/happy-hour-2024"
+   ]
+  },
+  "why": "same: https://www.margaritavillenashville.com/happy-hour-2024"
+ },
+ {
+  "id": "nv-jimmy-kellys-217",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.jimmykellys.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/jimmy-kellys",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-28"
+    }
+   ]
+  },
+  "why": "same: http://www.jimmykellys.com"
+ },
+ {
+  "id": "ik-15614",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.jinyaramenbar.com/menu/tn/nashville/happy_hour",
+    "https://www.jinyaramenbar.com/locations/nashville/",
+    "https://nashvilleguru.com/businesses/jinya-ramen-bar"
+   ]
+  },
+  "why": "same: https://www.jinyaramenbar.com/menu/tn/nashville/happy_hour"
+ },
+ {
+  "id": "nv-jjs-wine-bar-206",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jjswinebar.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jjswinebar.com/"
+ },
+ {
+  "id": "ik-14947",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.jojosfishhouse.com/__l5e/assets-v1/fbc857c0-d2df-4f49-8b8f-2961fe4b7d72/bar-seating.jpeg",
+    "https://www.instagram.com/p/DfPau4nASTq/"
+   ],
+   "confidence": "low",
+   "verify_reason": "Only an undated chalkboard photo on the venue's site shows this, and it gives no days"
+  },
+  "why": "same: https://www.jojosfishhouse.com/__l5e/assets-v1/fbc857c0-d2df-4f49-8b8f-2961fe4b7d72/bar-seating.jpeg"
+ },
+ {
+  "id": "nv-jonathans-grille-7135",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials-1",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/late-night-menu",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials-1"
+ },
+ {
+  "id": "nv-jonathans-grille-7135",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials-1",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials-1"
+ },
+ {
+  "id": "nv-jonathans-grille-7135",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials-1",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials-1"
+ },
+ {
+  "id": "nv-jonathans-grille-7135",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials-1",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials-1"
+ },
+ {
+  "id": "nv-jonathans-grille-7135",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials-1",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials-1"
+ },
+ {
+  "id": "nv-jonathans-grille-7135",
+  "window_index": 5,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials-1",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials-1"
+ },
+ {
+  "id": "nv-jonathans-grille-gallatin-224",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-gallatin-224",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-gallatin-224",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-gallatin-224",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-gallatin-224",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-gallatin-224",
+  "window_index": 5,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-hendersonville-307",
+  "window_index": 5,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-mt-juliet-613",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-mt-juliet-613",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-mt-juliet-613",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-mt-juliet-613",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-mt-juliet-613",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-mt-juliet-613",
+  "window_index": 5,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-murfreesboro-2911",
+  "window_index": 5,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-smyrna-160",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-smyrna-160",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-smyrna-160",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-smyrna-160",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-smyrna-160",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jonathans-grille-smyrna-160",
+  "window_index": 5,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.jonathansgrille.com/daily-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.jonathansgrille.com/locations",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.jonathansgrille.com/daily-specials"
+ },
+ {
+  "id": "nv-jwb-grill-425",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$12 specialty cocktails",
+     "price": 12
+    },
+    {
+     "type": "drink",
+     "desc": "$5 all beers",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "$10 Fins Up Margarita",
+     "price": 10
+    },
+    {
+     "type": "drink",
+     "desc": "$12 wines by the glass",
+     "price": 12
+    }
+   ],
+   "research_notes": "Margaritaville Hotel Nashville page for JWB Grill happy hour; page is undated and gives no general operating hours. Dec 2026 re-check: 16:00-18:00 -> 17:00-19:00 per the venue; the venue lists no deals, so the deals stay from Nashville Guru (June 2026) Dec 2026 re-check: start 17:00 -> 16:00; end 19:00 -> 18:00; deals unchanged (deals from Nashville Guru, not the venue page)",
+   "sources": [
+    {
+     "url": "https://www.margaritavilleresorts.com/margaritaville-hotel-nashville/eat-drink/jwb-grill",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.margaritavilleresorts.com/margaritaville-hotel-nashville/experiences/destination-guide/event-calendar/happy-hour-at-jwb-grill",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ],
+   "verify_reason": "The venue posts the times but no deals; the deals are from an older guide listing",
+   "confidence": "low"
+  },
+  "why": "changed: start 17:00 -> 16:00; end 19:00 -> 18:00; deals unchanged (deals from Nashville Guru, not the venue page)"
+ },
+ {
+  "id": "ik-13244",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://karringtonrowe.com/brentwood-brentwood-karrington-rowe-happy-hour",
+    "https://karringtonrowe.com/"
+   ]
+  },
+  "why": "same: https://karringtonrowe.com/brentwood-brentwood-karrington-rowe-happy-hour"
+ },
+ {
+  "id": "ik-9315",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU"
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "area": "bar & lounge seating only",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Social Hour classic cocktails (Blueberry Sour, Bacon Old Fashioned, Spritz)",
+     "price": "$12"
+    },
+    {
+     "type": "drink",
+     "desc": "Wines by the glass (Prosecco, Pinot Noir, Chardonnay, Cabernet)",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "Complimentary snack",
+     "price": null
+    }
+   ],
+   "notes": "Official home and events pages fetched today list no Social Hour text (the events calendar appears to be script-rendered). Earlier read (2026-09-05) of the live events calendar showed Mon-Thu 5-6pm bar and lounge, $11 select cocktails/wine plus complimentary snack. Not re-confirmed today; last_verified unchanged. Dec 2026 re-check: cocktails $11 -> $12; wine now $10 by the glass",
+   "sources": [
+    "https://www.kayneprimenashville.com/events",
+    "https://kayneprimenashville.com/events"
+   ]
+  },
+  "why": "changed: cocktails $11 -> $12; wine now $10 by the glass"
+ },
+ {
+  "id": "ik-9315",
+  "window_index": 1,
+  "set": {
+   "days": [
+    "FRI"
+   ],
+   "start": "16:30",
+   "end": "18:00",
+   "area": "bar & lounge seating only",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Social Hour classic cocktails (Blueberry Sour, Bacon Old Fashioned, Spritz)",
+     "price": "$12"
+    },
+    {
+     "type": "drink",
+     "desc": "Wines by the glass (Prosecco, Pinot Noir, Chardonnay, Cabernet)",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "Complimentary snack",
+     "price": null
+    }
+   ],
+   "notes": "Same as Mon-Thu window: Friday 4:30-6pm per the 2026-09-05 read of the events calendar, not visible in today's fetches. Dec 2026 re-check: cocktails $11 -> $12; wine now $10 by the glass",
+   "sources": [
+    "https://www.kayneprimenashville.com/events",
+    "https://kayneprimenashville.com/events"
+   ]
+  },
+  "why": "changed: cocktails $11 -> $12; wine now $10 by the glass"
+ },
+ {
+  "id": "ik-19732",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.instagram.com/p/De17qWvlBYq/",
+    "https://www.instagram.com/p/Dd_-SI1kU68/"
+   ]
+  },
+  "why": "same: https://www.instagram.com/p/De17qWvlBYq/"
+ },
+ {
+  "id": "nv-lions-share-tavern-4410",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.lionssharetavern.com/menus/happy-hour.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.lionssharetavern.com",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.lionssharetavern.com/menus",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.lionssharetavern.com/menus/happy-hour.pdf"
+ },
+ {
+  "id": "ik-12245",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://liveoaknashville.com/menu",
+    "https://nashvilleguru.com/businesses/live-oak",
+    "https://www.instagram.com/thelocalnash/",
+    "https://www.instagram.com/liveoaknashville/"
+   ]
+  },
+  "why": "same: https://liveoaknashville.com/menu"
+ },
+ {
+  "id": "nv-lockeland-table-1520",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://lockelandtable.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/lockeland-table",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-15"
+    }
+   ]
+  },
+  "why": "same: http://lockelandtable.com"
+ },
+ {
+  "id": "nv-lola-spanish-restaurant-and-bar-4401",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.lolanashville.com/menu-",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.lolanashville.com",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.lolanashville.com/menu-"
+ },
+ {
+  "id": "nv-lona-200",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.lonanashville.com/happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.lonanashville.com/happy-hour"
+ },
+ {
+  "id": "nv-lona-200",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.lonanashville.com/happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.lonanashville.com/happy-hour"
+ },
+ {
+  "id": "ik-12246",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": "whole restaurant",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Wells, wines and drafts",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Montucky Cold Snacks",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "Aperitivo spritz",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "Cazadores blanco margarita or paloma",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "Cazadores reposado margarita or paloma",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Dip trio: chips, salsa, queso, French onion dip",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "Kettle cooked chips with caramelized French onion dip",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped ricotta dip",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped goat cheese dip",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Hummus",
+     "price": "$7"
+    }
+   ],
+   "notes": "Do615 recurring listing (event instance 12/24/25) re-read today; text unchanged. Official site and menu page have no HH text, Guru page failed to load. Dec 2026 re-check: half-off wine and drafts replaced by a $3-$9 list",
+   "sources": [
+    "https://images.squarespace-cdn.com/content/v1/6484d02c8f362142f5141ed6/c1090b45-163f-4497-a014-db6fa012091c/new+cocktail+menu.PNG",
+    "https://www.loveandexile.bar/menu",
+    "https://do615.com/events/weekly/wed/happy-hour-at-love-and-exile-1753390204"
+   ]
+  },
+  "why": "changed: half-off wine and drafts replaced by a $3-$9 list"
+ },
+ {
+  "id": "ik-12246",
+  "window_index": 1,
+  "set": {
+   "days": [
+    "MON"
+   ],
+   "start": "16:00",
+   "end": "close",
+   "area": "whole restaurant",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Wells, wines and drafts",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Montucky Cold Snacks",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "Aperitivo spritz",
+     "price": "$6"
+    },
+    {
+     "type": "drink",
+     "desc": "Cazadores blanco margarita or paloma",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "Cazadores reposado margarita or paloma",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Dip trio: chips, salsa, queso, French onion dip",
+     "price": "$9"
+    },
+    {
+     "type": "food",
+     "desc": "Kettle cooked chips with caramelized French onion dip",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped ricotta dip",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Whipped goat cheese dip",
+     "price": "$7"
+    },
+    {
+     "type": "food",
+     "desc": "Hummus",
+     "price": "$7"
+    }
+   ],
+   "notes": "Listing says \"monday / all night\" and the wording is unclear (it also mentions mimosas across the weekend). End set to Monday close. Dec 2026 re-check: Monday carries the full happy hour list all day",
+   "sources": [
+    "https://www.loveandexile.bar/menu",
+    "https://do615.com/events/weekly/wed/happy-hour-at-love-and-exile-1753390204"
+   ]
+  },
+  "why": "changed: Monday carries the full happy hour list all day"
+ },
+ {
+  "id": "ik-12246",
+  "window_index": 2,
+  "set": {
+   "days": [
+    "SAT",
+    "SUN"
+   ],
+   "start": "12:00",
+   "end": "close",
+   "area": "whole restaurant",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "2-for-1 mimosas (menu everyday special)",
+     "price": "$12"
+    }
+   ],
+   "notes": "Labeled \"all weekend (Saturday & Sunday)\" with no clock times, so mapped to weekend open hours through close. Dec 2026 re-check: the weekend list is gone from the menu; 2-for-1 mimosas are what it posts for Sat-Sun",
+   "sources": [
+    "https://www.loveandexile.bar/menu",
+    "https://do615.com/events/weekly/wed/happy-hour-at-love-and-exile-1753390204"
+   ]
+  },
+  "why": "changed: the weekend list is gone from the menu; 2-for-1 mimosas are what it posts for Sat-Sun"
+ },
+ {
+  "id": "nv-lyra-935",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://static1.squarespace.com/static/644b09713009f80c939c008c/t/678fe8458c3a0e0e74a07a78/1737484357715/Happy+Hour+Spring+2025.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://lyranashville.com/s/Happy-Hour-Spring-2025.pdf",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://lyranashville.com/",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://static1.squarespace.com/static/644b09713009f80c939c008c/t/678fe8458c3a0e0e74a07a78/1737484357715/Happy+Hour+Spring+2025.pdf"
+ },
+ {
+  "id": "nv-m-l-rose-gallatin-2145",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/gallatin/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials/"
+ },
+ {
+  "id": "nv-m-l-rose-gallatin-2145",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/gallatin/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials/"
+ },
+ {
+  "id": "nv-m-l-rose-gallatin-2145",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/gallatin/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials/"
+ },
+ {
+  "id": "nv-m-l-rose-mt-juliet-401",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/mt-juliet/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials/"
+ },
+ {
+  "id": "nv-m-l-rose-mt-juliet-401",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/mt-juliet/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials/"
+ },
+ {
+  "id": "nv-m-l-rose-mt-juliet-401",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/mt-juliet/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials/"
+ },
+ {
+  "id": "nv-m-l-rose-neighborhood-pub-murfreesboro-2108",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/murfreesboro/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials/"
+ },
+ {
+  "id": "nv-m-l-rose-neighborhood-pub-murfreesboro-2108",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/murfreesboro/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/murfreesboro/"
+ },
+ {
+  "id": "nv-m-l-rose-neighborhood-pub-melrose-2535",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/locations/melrose",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials"
+ },
+ {
+  "id": "nv-m-l-rose-neighborhood-pub-melrose-2535",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/locations/melrose",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials"
+ },
+ {
+  "id": "nv-m-l-rose-neighborhood-pub-melrose-2535",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials"
+ },
+ {
+  "id": "nv-m-l-rose-3084",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/franklin",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/specials/"
+ },
+ {
+  "id": "nv-m-l-rose-3084",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mlrose.com/franklin",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mlrose.com/specials/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mlrose.com/franklin"
+ },
+ {
+  "id": "nv-maggies-place-905",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.maggiesplacenashville.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/maggies-place",
+     "kind": "guide",
+     "seen": "2026-11-04",
+     "confirmed": "2026-10-23"
+    },
+    {
+     "url": "https://www.maggiesplacenashville.com",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.maggiesplacenashville.com/specials"
+ },
+ {
+  "id": "nv-maggies-place-905",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.maggiesplacenashville.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.maggiesplacenashville.com"
+ },
+ {
+  "id": "nv-marsh-house-401",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.marshhouserestaurant.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.marshhouserestaurant.com/"
+ },
+ {
+  "id": "nv-marsh-house-401",
+  "venue_set": {
+   "hours": {
+    "SUN": [
+     [
+      "08:00",
+      "14:00"
+     ],
+     [
+      "17:00",
+      "21:00"
+     ]
+    ],
+    "MON": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "07:00",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "08:00",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "08:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-22 (med confidence): https://www.marshhouserestaurant.com/",
+   "hours_confidence": "med"
+  },
+  "why": "hours changed: Brunch Friday - Sunday: 8AM - 2PM; Dinner Sunday - Thursday: 5PM - 9PM; no Sunday bar hours"
+ },
+ {
+  "id": "nv-mccrearys-irish-pub-and-eatery-414",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mccrearyspub.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mccrearyspub.com/specials"
+ },
+ {
+  "id": "nv-mccrearys-irish-pub-and-eatery-414",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mccrearyspub.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mccrearyspub.com/specials"
+ },
+ {
+  "id": "nv-mellow-mushroom-franklin-317",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mellowmushroom.com/locations/tn/franklin/317-main-st"
+ },
+ {
+  "id": "nv-mellow-mushroom-franklin-317",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mellowmushroom.com/locations/tn/franklin/317-main-st"
+ },
+ {
+  "id": "nv-mellow-mushroom-franklin-317",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mellowmushroom.com/locations/tn/franklin/317-main-st"
+ },
+ {
+  "id": "nv-mellow-mushroom-franklin-317",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mellowmushroom.com/locations/tn/franklin/317-main-st",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mellowmushroom.com/locations/tn/franklin/317-main-st"
+ },
+ {
+  "id": "nv-melrose-billiard-parlor-2600",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dirtymelrose.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.dirtymelrose.com/"
+ },
+ {
+  "id": "nv-melrose-billiard-parlor-2600",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dirtymelrose.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.dirtymelrose.com/"
+ },
+ {
+  "id": "nv-melrose-billiard-parlor-2600",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.dirtymelrose.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.dirtymelrose.com/"
+ },
+ {
+  "id": "nv-memories-bar-and-grill-574",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://memoriesbargrill.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://memoriesbargrill.com/specials"
+ },
+ {
+  "id": "nv-memories-bar-and-grill-574",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://memoriesbargrill.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://memoriesbargrill.com/specials"
+ },
+ {
+  "id": "nv-mere-bulles-5201",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://merebulles.com/food-menu?menu_id=212830",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://merebulles.com/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://merebulles.com/food-menu?menu_id=212830"
+ },
+ {
+  "id": "ik-17564",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "area": "lounge",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Martini: vodka, gin, vesper or manhattan",
+     "price": "$12"
+    },
+    {
+     "type": "drink",
+     "desc": "Wine: red, white or rosé",
+     "price": "$9"
+    },
+    {
+     "type": "drink",
+     "desc": "Beer: rotating selection",
+     "price": "$6"
+    }
+   ],
+   "notes": "Dec 2026 re-check: found on https://cdn.prod.website-files.com/6a186d169db7bb536356aec4/6b04c29c7e888412a136605e_MID-Middleman-Food-Menu-Website-HH-NOV-26.pdf. HAPPY HOUR 4PM TO 6PM SUNDAY-THURSDAY: Martini 12, Wine 9, Beer 6 Dec 2026 re-check: in the lounge; days, times and prices unchanged",
+   "sources": [
+    "https://www.middlemannashville.com/",
+    "https://cdn.prod.website-files.com/6a186d169db7bb536356aec4/6b04c29c7e888412a136605e_MID-Middleman-Food-Menu-Website-HH-NOV-26.pdf"
+   ]
+  },
+  "why": "changed: in the lounge; days, times and prices unchanged"
+ },
+ {
+  "id": "nv-miel-restaurant-343",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.mielrestaurant.com/thebar",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.mielrestaurant.com/thebar"
+ },
+ {
+  "id": "nv-modern-love-401",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://fairlanehotel.com/happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/modern-love",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-27"
+    }
+   ]
+  },
+  "why": "same: https://fairlanehotel.com/happy-hour"
+ },
+ {
+  "id": "nv-mojos-tacos-230",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://mojostacos.com/drink-menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://mojostacos.com/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://mojostacos.com/drink-menu?menu_id=1166624",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://mojostacos.com/drink-menu"
+ },
+ {
+  "id": "ik-17565",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.momotaronashville.com/"
+   ]
+  },
+  "why": "same: https://www.momotaronashville.com/"
+ },
+ {
+  "id": "ik-9316",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT"
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Select wines",
+     "price": "$9"
+    },
+    {
+     "type": "drink",
+     "desc": "Select cocktails",
+     "price": "$9"
+    },
+    {
+     "type": "drink",
+     "desc": "40% off all bottles under $100",
+     "price": null
+    }
+   ],
+   "notes": "The official /events/happy-hour page loaded today but showed only the restaurant hours, with no happy hour text (it did on 2026-09-05 per the earlier record). Only the undated Guru line remains: 'Happy hour from 5:00pm to 6:00pm includes $9 select wines, $9 select cocktails, and 40% off all bottles under $100.' Days WED-FRI come from the earlier record's reading of the official page. Dec 2026 re-check: now Tue-Sat, not Wed-Fri; same time and deals",
+   "sources": [
+    "https://www.motonashville.com/events",
+    "https://nashvilleguru.com/businesses/moto"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  "why": "changed: now Tue-Sat, not Wed-Fri; same time and deals"
+ },
+ {
+  "id": "ik-16870",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.mrjsoriginal.com/menu",
+    "https://www.mrjsoriginal.com/menu#dinner",
+    "https://mrjsoriginal.com/menus/dinner-specials?location=mr-js-original"
+   ]
+  },
+  "why": "same: https://www.mrjsoriginal.com/menu"
+ },
+ {
+  "id": "ik-16869",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.mrjsoriginal.com/menu",
+    "https://mrjsoriginal.com/menus/dinner-specials?location=mr-js-original"
+   ]
+  },
+  "why": "same: https://www.mrjsoriginal.com/menu"
+ },
+ {
+  "id": "ik-18564",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.plamedia.com/right-in-your-backyard-music-row-bar-grill/",
+    "https://www.opentable.com/r/music-row-bar-and-grill-nashville"
+   ]
+  },
+  "why": "same: https://www.plamedia.com/right-in-your-backyard-music-row-bar-grill/"
+ },
+ {
+  "id": "nv-nelsons-green-brier-distillery-1414",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.greenbrierdistillery.com/restaurant",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.greenbrierdistillery.com/visit/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.greenbrierdistillery.com/restaurant"
+ },
+ {
+  "id": "nv-nelsons-green-brier-distillery-1414",
+  "venue_set": {
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "18:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "18:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "18:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-22 (med confidence): https://www.greenbrierdistillery.com/visit/",
+   "hours_confidence": "med"
+  },
+  "why": "hours changed: Distillery Bar: Mon-Thu 11am-5pm | Fri-Sun 11am-6pm"
+ },
+ {
+  "id": "ik-5323",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "food",
+     "desc": "$5: marinated olives, garlic bread, focaccia meatball slider",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "$5: Italian spritz (your pick), Chicago handshake",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "$10: antipasto, margherita or pepperoni pizza",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "$10: Negroni, martini (vodka or gin), frozen espresso martini",
+     "price": "$10"
+    }
+   ],
+   "notes": "Official site still promotes 'the best happy hour in the Nations' (Peroni on tap, classic cocktails) without times or prices. Nashville Guru (confirmed 06/22/26) lists a daily 5-6pm happy hour with $5 and $10 select bites and drinks, though its day breakdown shows no happy hour on Sat/Sun. last_verified left at the earlier date. Dec 2026 re-check: Mon-Fri, not daily, with $5 and $10 lists (the venue's Instagram highlight); paused for December",
+   "sources": [
+    "https://www.instagram.com/stories/highlights/17933110116070597/",
+    "https://nickysnashville.com",
+    "https://nashvilleguru.com/businesses/nickys-coal-fired",
+    "https://www.yelp.com/biz/nickys-coal-fired-nashville"
+   ],
+   "verify_reason": null,
+   "confidence": "med"
+  },
+  "why": "changed: Mon-Fri, not daily, with $5 and $10 lists (the venue's Instagram highlight); paused for December"
+ },
+ {
+  "id": "ik-5323",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    "https://www.instagram.com/stories/highlights/18082124179925928/",
+    "https://nashvilleguru.com/businesses/nickys-coal-fired"
+   ]
+  },
+  "why": "same: https://www.instagram.com/stories/highlights/18082124179925928/"
+ },
+ {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour"
+ },
+ {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour"
+ },
+ {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour"
+ },
+ {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour"
+ },
+ {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour"
+ },
+ {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "window_index": 5,
+  "set": {
+   "sources": [
+    {
+     "url": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour"
+ },
+ {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "window_index": 6,
+  "set": {
+   "sources": [
+    {
+     "url": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour"
+ },
+ {
+  "id": "nv-nobles-kitchen-and-beer-hall-east-974",
+  "window_index": 7,
+  "set": {
+   "sources": [
+    {
+     "url": "https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: https://east.noblesbeerhall.com/nashville-east-nashville-noble-s-east-happy-hour"
+ },
+ {
+  "id": "nv-north-italia-2159",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.northitalia.com/wp-content/uploads/2025/08/NOR-Fall-2026-HH-Menu-V1.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.northitalia.com/locations/nashville-tn/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.northitalia.com/wp-content/uploads/2025/08/NOR_HH_SPRING-2026-NMRO_V3.pdf",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.northitalia.com/wp-content/uploads/2025/08/NOR-Fall-2026-HH-Menu-V1.pdf"
+ },
+ {
+  "id": "nv-north-italia-4041",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.northitalia.com/locations/franklin-tn/?menu=happy-hour#menus",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.northitalia.com/locations/franklin-tn/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.northitalia.com/locations/franklin-tn/menus/happy-hour-menu/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: http://www.northitalia.com/locations/franklin-tn/?menu=happy-hour#menus"
+ },
+ {
+  "id": "ik-19205",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.nowherespecialnash.com/happy-hour",
+    "http://www.nowherespecialnash.com/happy-hour"
+   ]
+  },
+  "why": "same: https://www.nowherespecialnash.com/happy-hour"
+ },
+ {
+  "id": "ik-9130",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://ocean-prime.com/locations-menus/nashville/",
+    "https://ocean-prime.com/locations-menus/nashville/nashville-menu/lounge-menu/",
+    "https://nashvilleguru.com/businesses/ocean-prime"
+   ]
+  },
+  "why": "same: https://ocean-prime.com/locations-menus/nashville/"
+ },
+ {
+  "id": "ik-9130",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://ocean-prime.com/locations-menus/nashville/"
+   ]
+  },
+  "why": "same: https://ocean-prime.com/locations-menus/nashville/"
+ },
+ {
+  "id": "nv-otaku-ramen-1104",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://otakuramen.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://otakuramen.com/"
+ },
+ {
+  "id": "nv-otaku-ramen-230",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://otakuramen.com/locations/franklin",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://factoryatfranklin.com/?p=1218",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://otakuramen.com/locations/franklin"
+ },
+ {
+  "id": "nv-ottos-bar-4210",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://ottosnashville.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://ottosnashville.com"
+ },
+ {
+  "id": "nv-ottos-bar-4210",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://ottosnashville.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://ottosnashville.com"
+ },
+ {
+  "id": "nv-ottos-bar-4210",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://ottosnashville.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://ottosnashville.com"
+ },
+ {
+  "id": "nv-ottos-bar-4210",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    {
+     "url": "https://ottosnashville.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://ottosnashville.com"
+ },
+ {
+  "id": "nv-ottos-bar-4210",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    {
+     "url": "https://ottosnashville.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://ottosnashville.com"
+ },
+ {
+  "id": "nv-ottos-bar-4210",
+  "window_index": 5,
+  "set": {
+   "sources": [
+    {
+     "url": "https://ottosnashville.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://ottosnashville.com"
+ },
+ {
+  "id": "nv-p-f-changs-439",
+  "window_index": 0,
+  "set": {
+   "confidence": "low",
+   "verify_reason": "Deals match the chain's Dec 2026 menu, but it posts no times for this location"
+  },
+  "annotate": true,
+  "why": "couldnt_load: [{\"url\": \"https://locations.pfchangs.com/us/tn/franklin/439-cool-springs-blvd/9914-cool-springs.html\", \"what\": \"redirects to the location locator\"}, {\"url\": \"https://locations.pfchangs.com/tn/franklin"
+ },
+ {
+  "id": "ik-13245",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://parkcafenashville.com/nashville-park-cafe-park-cafe-happy-hour",
+    "https://parkcafenashville.com/",
+    "https://nashvilleguru.com/businesses/park-cafe"
+   ]
+  },
+  "why": "same: https://parkcafenashville.com/nashville-park-cafe-park-cafe-happy-hour"
+ },
+ {
+  "id": "ik-13245",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://parkcafenashville.com/",
+    "https://nashvilleguru.com/businesses/park-cafe"
+   ]
+  },
+  "why": "same: https://parkcafenashville.com/"
+ },
+ {
+  "id": "nv-parthenon-grille-1962",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.parthenongrille.com/specials?week=current",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.parthenongrille.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-23",
+    "to": "2026-12-27"
+   }
+  },
+  "why": "same: https://www.parthenongrille.com/specials?week=current"
+ },
+ {
+  "id": "nv-parthenon-grille-1962",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.parthenongrille.com/specials?week=current",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.parthenongrille.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-23",
+    "to": "2026-12-27"
+   }
+  },
+  "why": "same: https://www.parthenongrille.com/specials?week=current"
+ },
+ {
+  "id": "ik-20004",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://pearldivernashville.com/specials",
+    "https://pearldivernashville.com/",
+    "https://www.visitmusiccity.com/media/press-release/2026/pearl-diver-announces-next-chapter-after-brief-reset-bringing-fresh-energy"
+   ],
+   "posted_week": {
+    "from": "2026-12-21",
+    "to": "2026-12-25"
+   }
+  },
+  "why": "same: https://pearldivernashville.com/specials"
+ },
+ {
+  "id": "ik-20004",
+  "window_index": 1,
+  "set": {
+   "days": [
+    "WED"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "kind": "special",
+   "area": null,
+   "deals": [
+    {
+     "type": "food",
+     "desc": "Wing Wednesday: wings, six-wing minimum",
+     "price": "$0.75 each"
+    }
+   ],
+   "notes": "Specials page lists it under Wednesday, October 21 only; unclear whether it recurs every week. Dec 2026 re-check: Wing Wednesday is on the specials page again for Dec 9, so it recurs; a week-specific post (posted_week), med per the fix35 rule Dec 2026 re-check: the Dec 23 post ends it at 6pm",
+   "sources": [
+    "https://pearldivernashville.com/specials"
+   ],
+   "posted_week": {
+    "from": "2026-12-21",
+    "to": "2026-12-25"
+   }
+  },
+  "why": "changed: the Dec 23 post ends it at 6pm"
+ },
+ {
+  "id": "nv-pennepazze-3826",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://pennepazze.net/weekly-happenings/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://pennepazze.net/weekly-happenings/"
+ },
+ {
+  "id": "nv-pennepazze-3826",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://pennepazze.net/weekly-happenings/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://pennepazze.net/weekly-happenings/"
+ },
+ {
+  "id": "nv-perrys-steakhouse-and-grille-cool-springs-5028",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://perryssteakhouse.com/specials/social-hour-79-at-perrys-bar-79/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://perryssteakhouse.com/locations/tn/nashville/cool-springs/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://perryssteakhouse.com/wp-content/uploads/2026/09/26PER05-024-Social-Hour-Insert_Main-1.pdf",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://perryssteakhouse.com/specials/social-hour-79-at-perrys-bar-79/"
+ },
+ {
+  "id": "ik-9357",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "16:30",
+   "end": "18:00",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Martini; Margarita",
+     "price": "$11"
+    },
+    {
+     "type": "drink",
+     "desc": "Espresso Martini",
+     "price": "$13"
+    },
+    {
+     "type": "drink",
+     "desc": "Old Fashioned; Featured Cocktail",
+     "price": "$14"
+    },
+    {
+     "type": "drink",
+     "desc": "Wine by the glass, 6 oz: sparkling, rose, white, red",
+     "price": "$10"
+    },
+    {
+     "type": "drink",
+     "desc": "Beer",
+     "price": "$6"
+    },
+    {
+     "type": "food",
+     "desc": "Philippe's Chicken Satay",
+     "price": "$11"
+    },
+    {
+     "type": "food",
+     "desc": "Philippe's Beef Satay",
+     "price": "$13"
+    },
+    {
+     "type": "food",
+     "desc": "Signature Salt & Pepper Calamari",
+     "price": "$12"
+    },
+    {
+     "type": "food",
+     "desc": "Lettuce Wrap (chicken $11, beef $13)",
+     "price": "$11"
+    },
+    {
+     "type": "food",
+     "desc": "Dumplings (vegetable $10, chicken $11, pork $11)",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "Crispy Vegetable Spring Rolls",
+     "price": "$9"
+    }
+   ],
+   "notes": "Nashville Guru still lists 'Daily, 5:00pm to 7:00pm ... $9 signature cocktails, $9 wine, $9 beer, and $9 Beijing-inspired bites', last confirmed 06/25/26. Today's fetch of the official menu page returned only the New Year's Eve and menu links, not the happy hour section (seen on 2026-09-05), so last_verified stays at 2026-09-05. Dec 2026 re-check: hours 17:00-19:00 -> 16:30-18:00; everything was $9, now cocktails $11-$14, wine $10, beer $6, bites $9-$13; honey-glazed ribs, duck spring rolls, wonton soup and tasting board no longer listed Dec 2026 re-check: chicken satay $13 → $11; beef satay $11 → $13; chicken lettuce wrap $9 → $11",
+   "sources": [
+    "https://www.philippechow.com/nashville-menu/",
+    "https://nashvilleguru.com/businesses/philippe-chow",
+    "https://www.newschannel5.com/talk-of-the-town/philippe-chow-rolls-out-upscale-chinese-happy-hour-menu"
+   ]
+  },
+  "why": "changed: chicken satay $13 → $11; beef satay $11 → $13; chicken lettuce wrap $9 → $11"
+ },
+ {
+  "id": "ik-9357",
+  "venue_set": {
+   "hours": {
+    "MON": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "16:30",
+      "22:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "16:30",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-22 (med confidence): https://www.philippechow.com/nashville/",
+   "hours_confidence": "med"
+  },
+  "why": "hours changed: Sun-Thu 4:30-9:00 PM, Fri-Sat 4:30-10:00 PM"
+ },
+ {
+  "id": "nv-pinewood-social-33",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://pinewoodsocial.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/pinewood-social",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-20"
+    }
+   ]
+  },
+  "why": "same: https://pinewoodsocial.com"
+ },
+ {
+  "id": "ik-20463",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.pinsbar.com/locations/nashville/menu"
+   ]
+  },
+  "why": "same: https://www.pinsbar.com/locations/nashville/menu"
+ },
+ {
+  "id": "nv-plane-jane-1315",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.planejanebar.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.planejanebar.com/"
+ },
+ {
+  "id": "nv-plane-jane-1315",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.planejanebar.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.planejanebar.com/"
+ },
+ {
+  "id": "nv-plane-jane-1315",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.planejanebar.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.planejanebar.com/"
+ },
+ {
+  "id": "ik-14442",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.playdatenash.com/menu",
+    "https://www.playdatenash.com/specialsandevents",
+    "https://nashvilleguru.com/businesses/playdate"
+   ]
+  },
+  "why": "same: https://www.playdatenash.com/menu"
+ },
+ {
+  "id": "ik-14442",
+  "window_index": 2,
+  "set": {
+   "days": [
+    "SAT"
+   ],
+   "start": "09:00",
+   "end": "close",
+   "area": "whole restaurant",
+   "kind": "special",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$8 cocktails all day",
+     "price": "$8"
+    }
+   ],
+   "notes": "All-day special: all drinks $8 all day, as the venue posts it. Fri-Sun open at 9am; $8 cocktails also during Saturday's 4-8pm DJ party. Dec 2026 re-check: all drinks $8 -> select $8 drinks (Guru wording); venue homepage calls it the 'home of the $8 drink menu' Dec 2026 re-check: days FRI,SAT,SUN -> SAT only; 'select $8 drinks' -> '$8 cocktails all day'",
+   "sources": [
+    "https://www.playdatenash.com/specialsandevents",
+    "https://nashvilleguru.com/businesses/playdate"
+   ]
+  },
+  "why": "changed: days FRI,SAT,SUN -> SAT only; 'select $8 drinks' -> '$8 cocktails all day'"
+ },
+ {
+  "id": "ik-10507",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.liveinthepresenttense.com/eat"
+   ]
+  },
+  "why": "same: https://www.liveinthepresenttense.com/eat"
+ },
+ {
+  "id": "nv-pucketts-grocery-and-restaurant-murfreesboro-114",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$2 off all draft and bottle beers",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$7 A. Marshall Family Wines",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$2 off all other wines and Puckett's Cocktails",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "$8 bites: fried pickles, half order of nachos, half dozen wings",
+     "price": 8
+    }
+   ],
+   "research_notes": "Murfreesboro location page: Mon-Fri 3-6pm with these deals. fix39: the executor read the linked bar menu PDF (footer 'BORO 071326', July 2026) on the Mac, page 4: 'BLUE RAIDER HAPPY HOUR MONDAY-FRIDAY, 3-6PM', $2 off draft and bottle beers, $7 A. Marshall Family Wines, $2 off other wines and Puckett's cocktails, $8 happy hour bites. Same as the page; a 2026 menu, so high. Dec 2026 re-check: Bites now fried pickles, half order of nachos, wings; fried green beans and smoked sliders dropped from the web page.",
+   "sources": [
+    {
+     "url": "https://www.puckettsrestaurant.com/murfreesboro",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.puckettsrestaurant.com/s/071326-Murfreesboro-Bar-Menu.pdf",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: Bites now fried pickles, half order of nachos, wings; fried green beans and smoked sliders dropped from the web page."
+ },
+ {
+  "id": "nv-pucketts-restaurant-500",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$2 off all draft and bottle beers",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$7 A. Marshall Family Wines",
+     "price": 7
+    },
+    {
+     "type": "drink",
+     "desc": "$2 off all other wines and Puckett's Cocktails",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "$8 bar bites: Fried Pickles, Half Order of Nachos, 1/2 Dozen Cherrywood-Smoked Wings",
+     "price": 8
+    }
+   ],
+   "research_notes": "Puckett's Nashville page: Mon-Fri 3-6 PM. Lead site puckettsgro.com redirects to puckettsrestaurant.com. Dec 2026 re-check: $8 bar bites: removed Fried Green Beans and Smoked Sliders; added half order of nachos",
+   "sources": [
+    {
+     "url": "https://www.puckettsrestaurant.com/nashville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: $8 bar bites: removed Fried Green Beans and Smoked Sliders; added half order of nachos"
+ },
+ {
+  "id": "nv-pucketts-restaurant-120",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.puckettsrestaurant.com/franklin",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.puckettsrestaurant.com/franklin"
+ },
+ {
+  "id": "nv-puesto-991",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.eatpuesto.com/nashville-menus/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.eatpuesto.com/nashville/",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.eatpuesto.com/nashville-menus/"
+ },
+ {
+  "id": "nv-puesto-991",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.eatpuesto.com/nashville-menus/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.eatpuesto.com/nashville/",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.eatpuesto.com/nashville-menus/"
+ },
+ {
+  "id": "ik-12065",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.punkwok.com/"
+   ]
+  },
+  "why": "same: https://www.punkwok.com/"
+ },
+ {
+  "id": "ik-12065",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://www.punkwok.com/menus"
+   ]
+  },
+  "why": "same: https://www.punkwok.com/menus"
+ },
+ {
+  "id": "ik-16483",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://puttshack.com/food-and-drink/nashville/",
+    "https://puttshack.com/promotions/",
+    "https://puttshack.com/locations/nashville/"
+   ]
+  },
+  "why": "same: https://puttshack.com/food-and-drink/nashville/"
+ },
+ {
+  "id": "ik-16483",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://puttshack.com/promotions/"
+   ]
+  },
+  "why": "same: https://puttshack.com/promotions/"
+ },
+ {
+  "id": "ik-16483",
+  "venue_set": {
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "23:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "11:00",
+      "01:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-22 (med confidence): https://puttshack.com/locations/nashville/",
+   "hours_confidence": "med"
+  },
+  "why": "hours changed: Friday–Saturday 11:00 am – 1:00 am"
+ },
+ {
+  "id": "nv-ramones-oyster-bar-and-citrus-club-625",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU"
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "food",
+     "desc": "$2 Blue Point oysters (in the page highlights only)",
+     "price": 2
+    },
+    {
+     "type": "food",
+     "desc": "House Salsas & Chips $5",
+     "price": 5
+    },
+    {
+     "type": "food",
+     "desc": "Queso $8 small, $12 large",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Chips & Guac $9",
+     "price": 9
+    },
+    {
+     "type": "food",
+     "desc": "Brisket Nachos $14",
+     "price": 14
+    },
+    {
+     "type": "food",
+     "desc": "Pork Riblets $14",
+     "price": 14
+    },
+    {
+     "type": "food",
+     "desc": "French Fries $5",
+     "price": 5
+    },
+    {
+     "type": "food",
+     "desc": "Girl Dinner $21",
+     "price": 21
+    },
+    {
+     "type": "food",
+     "desc": "Tacos two for $10, or three for $14",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Smoked Brisket Sandwich with fries $12",
+     "price": 12
+    },
+    {
+     "type": "food",
+     "desc": "Burger with fries $12",
+     "price": 12
+    },
+    {
+     "type": "drink",
+     "desc": "Margarita de Casa $6",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "Paloma de Casa $6",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "Gin & Tonic $8",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Daiquiri $8",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Dirty Martini $8",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Old-Fashioned $8",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "Select Cerveza $5",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "Wine by the glass $6",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "Pitcher of Cerveza $20",
+     "price": 20
+    },
+    {
+     "type": "drink",
+     "desc": "Margarita or Paloma Carafe $33",
+     "price": 33
+    }
+   ],
+   "research_notes": "Venue happy-hour page (Mercado) lists Mon-Thu 4-6pm and Sat 1-4pm, and says the specials also apply at Ramone's rooftop. Fri and Sun not listed. Page highlights mention $2 Blue Point oysters and $5 Carne Asada Tacos but the menu detail does not, so they are left out. Ramone's own page shows Mon-Sat 4-10pm, so the Saturday 1-4pm window is a Mercado hour. Dec 2026 re-check: start 16:00 -> 17:00; the page posts the happy hour again and adds $2 oysters",
+   "sources": [
+    {
+     "url": "https://www.mercadobtown.com/happy-hour",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ],
+   "verify_reason": "The page lists Mon–Thu but also says \"Closed Mondays\"",
+   "confidence": "low"
+  },
+  "why": "changed: start 16:00 -> 17:00; the page posts the happy hour again and adds $2 oysters"
+ },
+ {
+  "id": "nv-rare-bird-rooftop-bar-200",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.noelle-nashville.com/dine-drink/rare-bird-rooftop-bar/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.noelle-nashville.com/dine-drink/rare-bird-rooftop-bar/"
+ },
+ {
+  "id": "nv-reunion-105",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.reunionnashville.com/bar",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.reunionnashville.com/bar"
+ },
+ {
+  "id": "nv-rockn-dough-pizza-and-brewery-2145",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.rockndough.com/locations/gallatin/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.rockndough.com/locations/gallatin/"
+ },
+ {
+  "id": "nv-rockn-dough-pizza-and-brewery-2145",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.rockndough.com/locations/gallatin/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.rockndough.com/locations/gallatin/"
+ },
+ {
+  "id": "nv-rockn-dough-pizza-and-brewery-2145",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.rockndough.com/locations/gallatin/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.rockndough.com/locations/gallatin/"
+ },
+ {
+  "id": "nv-sadies-1200",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://www.sadiesnashville.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: http://www.sadiesnashville.com/"
+ },
+ {
+  "id": "ik-16088",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.saffirerestaurant.com/menu-happy-hour"
+   ]
+  },
+  "why": "same: https://www.saffirerestaurant.com/menu-happy-hour"
+ },
+ {
+  "id": "ik-9314",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.saintanejonashville.com/files/saint-hh-pdf.pdf",
+    "https://nashvilleguru.com/businesses/saint-anejo"
+   ]
+  },
+  "why": "same: https://www.saintanejonashville.com/files/saint-hh-pdf.pdf"
+ },
+ {
+  "id": "ik-9314",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://www.saintanejonashville.com/files/saint-hh-pdf.pdf",
+    "https://nashvilleguru.com/businesses/saint-anejo"
+   ]
+  },
+  "why": "same: https://www.saintanejonashville.com/files/saint-hh-pdf.pdf"
+ },
+ {
+  "id": "nv-saltgrass-steak-house-514",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.saltgrass.com/location/saltgrass-nashville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.saltgrass.com/bar/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.saltgrass.com/location/saltgrass-nashville"
+ },
+ {
+  "id": "nv-santo-3998",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.santonashville.com/menushappyhourcocktialwinebarnashville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.santonashville.com/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.santonashville.com/contact",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.santonashville.com/menushappyhourcocktialwinebarnashville"
+ },
+ {
+  "id": "nv-scouts-pub-158",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "$6 Well Drinks",
+     "price": 6
+    },
+    {
+     "type": "drink",
+     "desc": "$8 Scout's Sangria",
+     "price": 8
+    },
+    {
+     "type": "drink",
+     "desc": "$2 off Puckett's Brew & featured beer",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$7 A. Marshall Wines",
+     "price": 7
+    },
+    {
+     "type": "food",
+     "desc": "$8 each Bar Bites: Gringo Tacos, Korean Meatballs, Small Margherita or Pepperoni Pizza, Loaded Tots",
+     "price": 8
+    }
+   ],
+   "research_notes": "Bar menu page and home page agree on Mon-Fri 3-6 PM; pages undated. Closed-search: June 2026 item describes it as operating. Dec 2026 re-check: Added $6 well drinks; Puckett's Brew & featured beer $5 → $2 off; bites now Gringo Tacos, Korean Meatballs, small pizza, Loaded Tots (cheese curds and house chips no longer listed).",
+   "sources": [
+    {
+     "url": "https://www.scoutspub.com/bar-menu",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.scoutspub.com/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: Added $6 well drinks; Puckett's Brew & featured beer $5 → $2 off; bites now Gringo Tacos, Korean Meatballs, small pizza, Loaded Tots (cheese curds and house chips no longer listed)."
+ },
+ {
+  "id": "nv-sedona-taphouse-1120",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://sedonataphouse.com/wp-content/uploads/2019/01/HappyHourMenu_Nashville_11.09.26.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://sedonataphouse.com/locations/nashville-tn/",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    },
+    {
+     "url": "https://sedonataphouse.com/menu/nashville-tennessee",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    },
+    {
+     "url": "https://sedonataphouse.com/wp-content/uploads/2019/01/HappyHourMenu_Nashville_3.17.26.pdf",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://sedonataphouse.com/wp-content/uploads/2019/01/HappyHourMenu_Nashville_11.09.26.pdf"
+ },
+ {
+  "id": "nv-serratos-steakhouse-3046",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://serratossteakhouse.com/serratos-steakhouse-franklin-tn/happy-hour-menu/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://serratossteakhouse.com/serratos-steakhouse-franklin-tn/happy-hour-menu/"
+ },
+ {
+  "id": "nv-sidecar-bar-1318",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://sidecarbarnash.com/drinks",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://sidecarbarnash.com/drinks"
+ },
+ {
+  "id": "nv-silo-920",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6a0263ac9fcce826af326a66/117c1bb7-7dd8-4234-927d-f1a0d9b0f51a/HAPPY+HOUR_final+%285+x+12+in%29.jpg",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.silogulch.com/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/silo-gulch",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-06-19"
+    }
+   ]
+  },
+  "why": "same: https://images.squarespace-cdn.com/content/v1/6a0263ac9fcce826af326a66/117c1bb7-7dd8-4234-927d-f1a0d9b0f51a/HAPPY+HOUR_final+%285+x+12+in%29.jpg"
+ },
+ {
+  "id": "nv-silo-920",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://images.squarespace-cdn.com/content/v1/6a0263ac9fcce826af326a66/117c1bb7-7dd8-4234-927d-f1a0d9b0f51a/HAPPY+HOUR_final+%285+x+12+in%29.jpg",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.silogulch.com/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/silo-gulch",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-06-19"
+    }
+   ],
+   "confidence": "low",
+   "verify_reason": "The venue's flyer says daily 10–11pm, but its posted hours end at 10pm most nights"
+  },
+  "why": "same: https://images.squarespace-cdn.com/content/v1/6a0263ac9fcce826af326a66/117c1bb7-7dd8-4234-927d-f1a0d9b0f51a/HAPPY+HOUR_final+%285+x+12+in%29.jpg"
+ },
+ {
+  "id": "ik-18632",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.singletreebbq.com/menu",
+    "https://singletreebbq.com/menu",
+    "https://singletreebbq.com"
+   ],
+   "confidence": "low",
+   "verify_reason": "The venue's menu gives the lunch hours and price but no days"
+  },
+  "why": "same: https://www.singletreebbq.com/menu"
+ },
+ {
+  "id": "nv-smokers-abbey-604",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://smokersabbey.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://smokersabbey.com/"
+ },
+ {
+  "id": "nv-smokers-abbey-604",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://smokersabbey.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://smokersabbey.com/"
+ },
+ {
+  "id": "nv-sportsmans-grille-5405",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://sportsmansgrilletn.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://sportsmansgrilletn.com/wp-content/uploads/2025/05/SG-MENU-5-25.pdf",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://sportsmansgrilletn.com/"
+ },
+ {
+  "id": "nv-sportsmans-grille-1640",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://sportsmansgrilletn.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://sportsmansgrilletn.com/"
+ },
+ {
+  "id": "nv-standard-proof-whiskey-co-219",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.standardproofwhiskey.com/nashville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.standardproofwhiskey.com/nashville"
+ },
+ {
+  "id": "nv-stk-nashville-700",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://stksteakhouse.com/venues/nashville/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://stksteakhouse.com/venues/nashville/happy-hour",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://stksteakhouse.com/venues/nashville/"
+ },
+ {
+  "id": "nv-stk-nashville-700",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://stksteakhouse.com/venues/nashville/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://stksteakhouse.com/venues/nashville/happy-hour",
+     "kind": "venue",
+     "seen": "2026-11-03",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://stksteakhouse.com/venues/nashville/"
+ },
+ {
+  "id": "nv-streetcar-taps-and-garden-germantown-1325",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "http://germantown.streetcartaps.com/specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/streetcar-taps-and-garden-germantown",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-26"
+    }
+   ],
+   "posted_week": {
+    "from": "2026-12-22",
+    "to": "2026-12-28"
+   }
+  },
+  "why": "same: http://germantown.streetcartaps.com/specials"
+ },
+ {
+  "id": "ik-17961",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://static1.squarespace.com/static/6508ca797db40562b8b4ddee/t/6a97325f1c91876b08f08131/1788293727865/Bev9.26.pdf",
+    "https://www.tantisimo.com/menus"
+   ]
+  },
+  "why": "same: https://static1.squarespace.com/static/6508ca797db40562b8b4ddee/t/6a97325f1c91876b08f08131/1788293727865/Bev9.26.pdf"
+ },
+ {
+  "id": "ik-10968",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://theamsterdamian.com/menu"
+   ]
+  },
+  "why": "same: https://theamsterdamian.com/menu"
+ },
+ {
+  "id": "ik-11912",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://the-authentique.com/"
+   ]
+  },
+  "why": "same: https://the-authentique.com/"
+ },
+ {
+  "id": "ik-11912",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://the-authentique.com/"
+   ]
+  },
+  "why": "same: https://the-authentique.com/"
+ },
+ {
+  "id": "nv-the-cheesecake-factory-1800",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://menu.thecheesecakefactory.com/tn/franklin-182/happy-hour/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://locations.thecheesecakefactory.com/tn/franklin-182.html",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://menu.thecheesecakefactory.com/tn/franklin-182/happy-hour/"
+ },
+ {
+  "id": "nv-the-cheesecake-factory-opry-mills-253",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://locations.thecheesecakefactory.com/tn/nashville-220.html",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://menu.thecheesecakefactory.com/tn/opry-mills-220/happy-hour/"
+ },
+ {
+  "id": "ik-13100",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://thedetroitcowboy.com/events",
+    "https://thedetroitcowboy.com/nashville-the-detroit-cowboy-food-menu",
+    "https://nashvilleguru.com/businesses/the-detroit-cowboy"
+   ]
+  },
+  "why": "same: https://thedetroitcowboy.com/events"
+ },
+ {
+  "id": "ik-13100",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://thedetroitcowboy.com/events",
+    "https://thedetroitcowboy.com/nashville-the-detroit-cowboy-food-menu",
+    "https://nashvilleguru.com/businesses/the-detroit-cowboy"
+   ]
+  },
+  "why": "same: https://thedetroitcowboy.com/events"
+ },
+ {
+  "id": "ik-13100",
+  "add_window": {
+   "days": [
+    "FRI",
+    "SAT"
+   ],
+   "start": "21:00",
+   "end": "23:30",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Half-off Golden Hour drinks",
+     "price": "half price"
+    },
+    {
+     "type": "food",
+     "desc": "Specially priced late-night food (prices not posted)",
+     "price": null
+    }
+   ],
+   "sources": [
+    "https://thedetroitcowboy.com/events"
+   ],
+   "corroborated": false,
+   "confidence": "med",
+   "notes": "Late Night, with live music."
+  },
+  "why": "on the venue's events page, 2026-12-22"
+ },
+ {
+  "id": "ik-13100",
+  "add_window": {
+   "days": [
+    "MON"
+   ],
+   "start": "21:00",
+   "end": "23:30",
+   "area": null,
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Cocktails",
+     "price": "$8"
+    },
+    {
+     "type": "food",
+     "desc": "Specially priced plates, such as Detroit Style Cheesesteak Tacos and the Hunter House Burger (prices not posted)",
+     "price": null
+    }
+   ],
+   "sources": [
+    "https://thedetroitcowboy.com/events"
+   ],
+   "corroborated": false,
+   "confidence": "med",
+   "notes": "Industry Night."
+  },
+  "why": "on the venue's events page, 2026-12-22"
+ },
+ {
+  "id": "nv-the-finch-111",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.thefinchnashville.com/menus/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.thefinchnashville.com/menus/"
+ },
+ {
+  "id": "nv-the-goat-germantown-1220",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.lcgoat.com/s/Goat-New-Happy-Hour-Menu-kred.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://www.lcgoat.com/locations/germantown/",
+     "kind": "venue",
+     "seen": "2026-12-08",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.lcgoat.com/s/Goat-New-Happy-Hour-Menu-kred.pdf"
+ },
+ {
+  "id": "nv-the-gumbo-bros-505",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.thegumbobros.com/menu-2-1-1",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/gumbo-bros",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-27"
+    }
+   ]
+  },
+  "why": "same: https://www.thegumbobros.com/menu-2-1-1"
+ },
+ {
+  "id": "nv-the-gumbo-bros-505",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.thegumbobros.com/menu-2-1-1",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/gumbo-bros",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-27"
+    }
+   ]
+  },
+  "why": "same: https://www.thegumbobros.com/menu-2-1-1"
+ },
+ {
+  "id": "ik-2613",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.thehamptonsocial.com/events/weekday-happy-hour",
+    "https://thehamptonsocial.com/events/weekday-happy-hour",
+    "https://thehamptonsocial.com/nashville-happenings",
+    "https://www.opentable.de/r/the-hampton-social-nashville",
+    "https://nashvilleguru.com/businesses/the-hampton-social"
+   ]
+  },
+  "why": "same: https://www.thehamptonsocial.com/events/weekday-happy-hour"
+ },
+ {
+  "id": "ik-2613",
+  "venue_set": {
+   "hours": {
+    "MON": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "WED": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "THU": [
+     [
+      "11:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "10:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "09:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-22 (med confidence): https://www.thehamptonsocial.com/nashville",
+   "hours_confidence": "med"
+  },
+  "why": "hours changed: Thu 11AM-10PM, Sun 9AM-9PM"
+ },
+ {
+  "id": "ik-18919",
+  "window_index": 0,
+  "set": {
+   "confidence": "low",
+   "verify_reason": "Couldn't re-check in Dec 2026: the venue's site is a placeholder and its recent posts don't mention it"
+  },
+  "annotate": true,
+  "why": "couldnt_load: [{\"url\": \"https://www.facebook.com/theherbanunderground\", \"what\": \"logged-out view shows a few posts (Jan-Jul 2026); none mentions a Friday 15% off\"}, {\"url\": \"https://www.instagram.com/the.herban.und"
+ },
+ {
+  "id": "nv-the-iberian-pig-607",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "food",
+     "desc": "Jamón Happy Hour charcuterie and tapas specials",
+     "price": null
+    },
+    {
+     "type": "drink",
+     "desc": "$5 sangria",
+     "price": 5
+    },
+    {
+     "type": "drink",
+     "desc": "$5 red and white wine",
+     "price": 5
+    }
+   ],
+   "research_notes": "Venue page: every day 4 PM to 6 PM; $5 sangria plus red and white wine; food prices in a separate PDF not read; page undated. Dec 2026 re-check: red and white wine specials now priced at $5",
+   "sources": [
+    {
+     "url": "https://www.iberianpig.com/nashville",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: red and white wine specials now priced at $5"
+ },
+ {
+  "id": "ik-20285",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://loadingdocknashville.com/"
+   ]
+  },
+  "why": "same: https://loadingdocknashville.com/"
+ },
+ {
+  "id": "ik-12668",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.mockingbirdnashville.com/menus/happy-hour-ordering",
+    "https://www.opentable.com/r/the-mockingbird-nashville"
+   ]
+  },
+  "why": "same: https://www.mockingbirdnashville.com/menus/happy-hour-ordering"
+ },
+ {
+  "id": "ik-17384",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://images.squarespace-cdn.com/content/v1/67a126287e75be0959d5b7ff/11565493-8ce7-4398-8282-f0de73def865/side+piece+happy+hour.jpg",
+    "https://www.thesidepiecenashville.com/events-2-1"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  "why": "same: https://images.squarespace-cdn.com/content/v1/67a126287e75be0959d5b7ff/11565493-8ce7-4398-8282-f0de73def865/side+piece+happy+hour.jpg"
+ },
+ {
+  "id": "nv-the-skylight-230",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://theskylight.com/event/happy-hour-2/2026-11-05/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://theskylight.com/",
+     "kind": "venue",
+     "seen": "2026-11-04",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://theskylight.com/event/happy-hour-2/2026-11-05/"
+ },
+ {
+  "id": "nv-the-slider-house-1907",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://sliderhousensh.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://sliderhousensh.com"
+ },
+ {
+  "id": "nv-the-slider-house-1907",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://sliderhousensh.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://sliderhousensh.com"
+ },
+ {
+  "id": "nv-the-slider-house-1907",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    {
+     "url": "https://sliderhousensh.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://sliderhousensh.com"
+ },
+ {
+  "id": "ik-16089",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.thesouthernnashville.com/drinks",
+    "https://www.facebook.com/TheSouthernNashville/posts/our-daily-oyster-happy-hour-is-serving-up-25-shuckers-choice-oysters-from-3-pm-5/940267601480761/"
+   ]
+  },
+  "why": "same: https://www.thesouthernnashville.com/drinks"
+ },
+ {
+  "id": "nv-the-white-alligator-230",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://thewhitealligator.com/franklin-the-white-alligator-happy-hours-specials",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://thewhitealligator.com/franklin-the-white-alligator-happy-hours-specials"
+ },
+ {
+  "id": "nv-thistle-and-rye-1620",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.thistleandrye.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.thistleandrye.com/"
+ },
+ {
+  "id": "nv-tin-roof-broadway-316",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.tinroofbroadway.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.tinroofbroadway.com"
+ },
+ {
+  "id": "nv-tin-roof-broadway-316",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://www.tinroofbroadway.com",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://www.tinroofbroadway.com"
+ },
+ {
+  "id": "nv-tonys-eat-and-drink-1000",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://tonyseatanddrink.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://tonyseatanddrink.com/"
+ },
+ {
+  "id": "nv-toots-broad-street-860",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://toots.com/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf"
+ },
+ {
+  "id": "nv-toots-smyrna-301",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://toots.com/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf"
+ },
+ {
+  "id": "nv-toots-south-2992",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://toots.com/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf"
+ },
+ {
+  "id": "nv-toots-west-4213",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://toots.com/",
+     "kind": "venue",
+     "seen": "2026-12-10",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://toots.com/wp-content/uploads/2025/08/Toots-Drink-Menu-2025.pdf"
+ },
+ {
+  "id": "ik-6336",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-8-Summer.pdf",
+    "https://www.truefoodkitchen.com/menus/happy-hour/"
+   ]
+  },
+  "why": "same: https://www.truefoodkitchen.com/wp-content/uploads/2026/07/Combo-8-Summer.pdf"
+ },
+ {
+  "id": "nv-twenty-first-1602",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://twentyfirstnashville.com/happy-hours",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://twentyfirstnashville.com/happy-hours"
+ },
+ {
+  "id": "nv-twenty-first-1602",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://twentyfirstnashville.com/happy-hours",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://twentyfirstnashville.com/happy-hours"
+ },
+ {
+  "id": "ik-8946",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.twohandshospitality.com/location/two-hands-franklin/"
+   ]
+  },
+  "why": "same: https://www.twohandshospitality.com/location/two-hands-franklin/"
+ },
+ {
+  "id": "ik-4949",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://www.twohandshospitality.com/location/two-hands-nashville/"
+   ]
+  },
+  "why": "same: https://www.twohandshospitality.com/location/two-hands-nashville/"
+ },
+ {
+  "id": "ik-4949",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://www.twohandshospitality.com/location/two-hands-nashville/"
+   ]
+  },
+  "why": "same: https://www.twohandshospitality.com/location/two-hands-nashville/"
+ },
+ {
+  "id": "ik-17673",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [],
+   "notes": "Nashville Scene (published 2022-02-17): 'from 4 to 6 p.m. Monday through Thursday', edamame $3, tuna on crispy rice tots $5, shochu $5. do615 (page metadata 2020-05-06): 'Happy Hour Monday - Thursday from 4:00pm - 6:00'. Both are old; neither the official site (JS-only) nor Guru (no happy hour text) confirms it today. Beer 2-for-1 and $5 wine/punch items carried from the prior record. Dec 2026 re-check: Friday added; the venue now posts this happy hour itself, but no items or prices, so the 2020 and 2022 deals are off",
+   "sources": [
+    "https://www.twotenjack.com/eastnashville",
+    "https://www.nashvillescene.com/food_drink/features/happiest-hours-a-roundup-of-swell-local-early-evening-deals/article_2682ea16-8ea7-11ec-a5c5-8774dee761ac.html",
+    "https://do615.com/events/weekly/wed/happy-hour-at-two-ten-jack-1572637049"
+   ],
+   "confidence": "med",
+   "verify_reason": null
+  },
+  "why": "changed: Friday added; the venue now posts this happy hour itself, but no items or prices, so the 2020 and 2022 deals are off"
+ },
+ {
+  "id": "ik-22400",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    "https://updownarcadebar.com/nashville/",
+    {
+     "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-23"
+    }
+   ]
+  },
+  "why": "same: https://updownarcadebar.com/nashville/"
+ },
+ {
+  "id": "ik-22400",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    "https://updownarcadebar.com/nashville/",
+    {
+     "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-23"
+    }
+   ]
+  },
+  "why": "same: https://updownarcadebar.com/nashville/"
+ },
+ {
+  "id": "ik-22400",
+  "window_index": 2,
+  "set": {
+   "sources": [
+    "https://updownarcadebar.com/nashville/",
+    {
+     "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-23"
+    }
+   ]
+  },
+  "why": "same: https://updownarcadebar.com/nashville/"
+ },
+ {
+  "id": "ik-22400",
+  "window_index": 3,
+  "set": {
+   "sources": [
+    "https://updownarcadebar.com/nashville/",
+    {
+     "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-23"
+    }
+   ]
+  },
+  "why": "same: https://updownarcadebar.com/nashville/"
+ },
+ {
+  "id": "ik-22400",
+  "window_index": 4,
+  "set": {
+   "sources": [
+    "https://updownarcadebar.com/nashville/",
+    {
+     "url": "https://nashvilleguru.com/businesses/up-down-nashville",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-23"
+    }
+   ]
+  },
+  "why": "same: https://updownarcadebar.com/nashville/"
+ },
+ {
+  "id": "ik-13144",
+  "venue_set": {
+   "hours": {
+    "MON": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "TUE": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "WED": [
+     [
+      "16:00",
+      "21:00"
+     ]
+    ],
+    "THU": [
+     [
+      "16:00",
+      "22:00"
+     ]
+    ],
+    "FRI": [
+     [
+      "16:00",
+      "23:00"
+     ]
+    ],
+    "SAT": [
+     [
+      "15:00",
+      "23:00"
+     ]
+    ],
+    "SUN": [
+     [
+      "15:00",
+      "21:00"
+     ]
+    ]
+   },
+   "hours_source": "researched 2026-12-22 (med confidence): https://v.restaurant/nashville/",
+   "hours_confidence": "med"
+  },
+  "why": "hours changed: 4:00 PM - 9:00 PM MONDAY – WEDNESDAY; 4:00 PM - 10:00 PM THURSDAY; 3:00 PM - 9:00 PM SUNDAY"
+ },
+ {
+  "id": "ik-11236",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "area": "cafe",
+   "kind": "happy_hour",
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Tiny Tini (classic, dirty, or espresso)",
+     "price": "$5"
+    },
+    {
+     "type": "drink",
+     "desc": "Spritz, Negroni Frappé, Togarashi Paloma, Red-Eye Old Fashioned, Dirty Martini Highball",
+     "price": "$8"
+    },
+    {
+     "type": "drink",
+     "desc": "N/A cocktails: dirty martini, frappé, or spritz",
+     "price": "$7"
+    },
+    {
+     "type": "drink",
+     "desc": "Lager",
+     "price": "$3"
+    },
+    {
+     "type": "drink",
+     "desc": "Wine",
+     "price": "$10"
+    },
+    {
+     "type": "food",
+     "desc": "French fries",
+     "price": "$3"
+    },
+    {
+     "type": "food",
+     "desc": "Warm olives",
+     "price": "$5"
+    },
+    {
+     "type": "food",
+     "desc": "Happy Meal (burger & fries); karaage chicken or tofu; snack pack (tiny tini & fries)",
+     "price": "$8"
+    }
+   ],
+   "notes": "Cafe happy hour. Site: \"Thursday to Monday 3pm-6pm\" (today); Guru itemization confirmed 08/07/26. Guru shows Mon, Thu-Sun, matching. Dec 2026 re-check: wine $7 -> $10; $3 lager; more items at $3-$8",
+   "sources": [
+    "https://www.vernanashville.com/menu",
+    "https://www.vernanashville.com/",
+    "https://nashvilleguru.com/businesses/verna-cafe-bar"
+   ]
+  },
+  "why": "changed: wine $7 -> $10; $3 lager; more items at $3-$8"
+ },
+ {
+  "id": "ik-13745",
+  "window_index": 0,
+  "set": {
+   "confidence": "low",
+   "verify_reason": "Couldn't re-check in Dec 2026: the venue's happy-hour page is a placeholder"
+  },
+  "annotate": true,
+  "why": "couldnt_load: [{\"url\": \"https://vintagevine100.com/\", \"what\": \"home has no happy hour text; 'Happy Hour' link goes to the placeholder\"}, {\"url\": \"https://vintagevine100.com/happy-hour\", \"what\": \"placeholder\"}, {\"ur"
+ },
+ {
+  "id": "nv-von-elrods-beer-hall-and-kitchen-1004",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://vonelrods.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://vonelrods.com/"
+ },
+ {
+  "id": "nv-von-elrods-beer-hall-and-kitchen-1004",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://vonelrods.com/",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://vonelrods.com/"
+ },
+ {
+  "id": "nv-waldos-chicken-and-beer-germantown-1120",
+  "window_index": 0,
+  "set": {
+   "sources": [
+    {
+     "url": "https://waldoschicken.com/germantown",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "same: https://waldoschicken.com/germantown"
+ },
+ {
+  "id": "nv-waldos-chicken-and-beer-germantown-1120",
+  "window_index": 1,
+  "set": {
+   "sources": [
+    {
+     "url": "https://waldoschicken.com/germantown",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    },
+    {
+     "url": "https://nashvilleguru.com/businesses/waldos-chicken-and-beer",
+     "kind": "guide",
+     "seen": "2026-11-03",
+     "confirmed": "2026-10-27"
+    }
+   ]
+  },
+  "why": "same: https://waldoschicken.com/germantown"
+ },
+ {
+  "id": "nv-yolan-403",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT",
+    "SUN"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "kind": "happy_hour",
+   "area": null,
+   "deals": [
+    {
+     "type": "drink",
+     "desc": "Seasonal spritzes, highballs, and a signature Old Fashioned",
+     "price": null
+    },
+    {
+     "type": "food",
+     "desc": "Focaccia with spreads, fried Castelvetrano olives, roasted squash, seasonal mushrooms",
+     "price": null
+    }
+   ],
+   "research_notes": "Venue menus page lists Aperitivo 3-5 pm daily with spritzes, highballs and cocktails; no prices. Nashville Guru (confirmed 2026-11-02) calls it happy hour, same window. The venue does not use the words happy hour. Dec 2026 re-check: days and times same; added the aperitivo food items the page lists; no prices posted",
+   "sources": [
+    {
+     "url": "https://www.yolannashville.com/menus",
+     "kind": "venue",
+     "seen": "2026-12-22",
+     "confirmed": null
+    }
+   ]
+  },
+  "why": "changed: days and times same; added the aperitivo food items the page lists; no prices posted"
+ },
+ {
+  "id": "ik-19427",
+  "window_index": 0,
+  "set": {
+   "days": [
+    "TUE",
+    "WED",
+    "THU",
+    "FRI"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "area": "bar",
+   "kind": "happy_hour",
+   "deals": [],
+   "notes": "Times and days disagree across official pages: /Nashville says Monday-Friday 4-6pm; /nashville/ says Tuesday-Friday 5-7pm (FAQ: happy hour and dinner at the bar). Guru (undated, no confirmed-on date) says 4-6pm with the deals listed here, days not stated. Deals come from the Guru meta text only; official pages list no deals or prices. TJ ruling 2026-10-25 (fix24 C3 lean): Tue-Fri 5-7pm, the official /nashville/ reading; it fits the posted 5pm opening and Monday closed. Dec 2026 re-check: the venue posts the days and times but no deals, and Nashville Guru no longer lists the four shown before",
+   "sources": [
+    "https://experiencezuzu.com/nashville/",
+    "https://experiencezuzu.com/Nashville",
+    "https://nashvilleguru.com/?p=161879"
+   ],
+   "verify_reason": "The venue posts 5–7pm, but its FAQ says 5–6pm",
+   "confidence": "low"
+  },
+  "why": "changed: the venue posts the days and times but no deals, and Nashville Guru no longer lists the four shown before"
+ },
+ {
+  "id": "ik-14440",
+  "remove_window": 3,
+  "reason": "Dec 2026 re-check: no longer posted (Venue brunch menu and OpenTable page show no Bottoms Up Brunch.)"
+ },
+ {
+  "id": "ik-14442",
+  "remove_window": 1,
+  "reason": "Dec 2026 re-check: no longer posted (Specials page names only Saturday for $8 cocktails all day. Homepage still says 'home of the $8 drink menu' without days, so this is a judgment call.)"
+ },
+ {
+  "id": "nv-ramones-oyster-bar-and-citrus-club-625",
+  "remove_window": 1,
+  "reason": "Dec 2026 re-check: no longer posted (No Saturday happy hour posted.)"
+ },
+ {
+  "id": "ik-11236",
+  "remove_window": 1,
+  "reason": "Dec 2026 re-check: no longer posted (the Backbar 5-7pm happy hour is off the home page, menus and Instagram)"
+ }
+]

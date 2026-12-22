@@ -1,0 +1,163 @@
+{"group":"f3","checked_at":"2026-12-22","venues":[
+{"id":"nv-etch-303","name":"Etch","windows":[
+{"index":1,"result":"same","source_opened":"https://etchrestaurant.com/nashville/menu/","quote":"saturday: 4pm – 5:30pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,
+"holiday":[
+{"date":"2026-12-24","what":"closed","detail":"Special hours section: christmas eve closed (no year printed)","url":"https://etchrestaurant.com/nashville/menu/","quote":"christmas eve ... closed"},
+{"date":"2026-12-25","what":"closed","detail":"Special hours section: christmas day closed (no year printed)","url":"https://etchrestaurant.com/nashville/menu/","quote":"christmas day ... closed"}],
+"notes":"Featured cocktail names rotated to silver lining, last light, the long goodnight (still $9). The page also shows a Mon-Fri 4:00-6:30pm lounge happy hour, not among the windows given here."},
+{"id":"nv-fogg-street-lawn-club-648","name":"Fogg Street Lawn Club","windows":[
+{"index":0,"result":"same","source_opened":"http://www.foggstreet.com/","quote":"Happy Hour: Monday through Thursday, 3pm to 6pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"http://www.foggstreet.com/","new_hours":null,"quote":"Mon-Thu 3pm-10pm; Fri 11am-12am; Sat 10am-12am; Sun 10am-10pm"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-friends-in-low-places-bar-and-honky-tonk-411","name":"Friends in Low Places Bar & Honky-Tonk","windows":[
+{"index":0,"result":"same","source_opened":"https://friendsbarnashville.com/menu/lunch-dinner","quote":"Happy Hour: Monday through Thursday, 3PM-6PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-hard-rock-cafe-nashville-100","name":"Hard Rock Cafe Nashville","windows":[
+{"index":0,"result":"same","source_opened":"https://cafe.hardrock.com/nashville/","quote":"Offer available only at the bar and 2nd Ave patio.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://cafe.hardrock.com/nashville/","quote":"Friday and Saturday, 4 PM-8 PM (Rooftop Patio): $5 beers, seltzers, wells, and shots","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Ticketed New Year's Eve event Dec 31, 9pm-1am; no closure or happy hour pause posted."},
+{"id":"ik-19673","name":"Jimmy Buffett's Margaritaville - Nashville","windows":[
+{"index":0,"result":"same","source_opened":"https://www.margaritavillenashville.com/happy-hour-2024","quote":"every Friday from 3pm to 7pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://margaritavillenashville.com/","new_hours":null,"quote":"Restaurant Hours: Sun-Thu 11am-11pm; Fri-Sat 11am-12am"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Happy hour page mentions signature margaritas and bites generically, no prices. Homepage banner says 10pm close Sun-Thu while its Restaurant Hours section says 11pm."},
+{"id":"nv-junies-311","name":"Junie's","windows":[
+{"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/junies","quote":"runs every day from 4:00 to 6:00 p.m.","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"http://www.juniesnashville.com/","what":"loads; no happy hour"},{"url":"http://www.juniesnashville.com/menus/","what":"loads; no happy hour"}],"gone_evidence":null}],
+"hours":{"result":"same","source":"http://www.juniesnashville.com/","new_hours":null,"quote":"Sunday-Thursday 7am-10pm; Friday & Saturday 7am-11pm"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Settled only by a third-party page (Nashville Guru, last confirmed 08/18/26); the venue's site shows no happy hour."},
+{"id":"ik-19732","name":"LinQ Social Kitchen","windows":[
+{"index":0,"result":"same","source_opened":"https://www.instagram.com/p/De17qWvlBYq/","quote":"Happy Hour, 5 PM to 10 PM; $1 wings, $2 tacos, $150 bottles, 2-4-1","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Source is the Oct 23 Instagram post."},
+{"id":"nv-lona-200","name":"Lona","windows":[
+{"index":0,"result":"same","source_opened":"https://www.lonanashville.com/happy-hour","quote":"Sunday through Thursday, 5-7 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.lonanashville.com/happy-hour","quote":"Friday and Saturday, 4-6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.lonanashville.com/","new_hours":null,"quote":"Mon-Thu Dinner 5-10; Fri 4-11; Sat brunch 11-2, dinner 4-11; Sun brunch 11-2, dinner 5-10"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Page banner says weekend brunch 10am-3pm, conflicting with the 11-2 in its Hours section."},
+{"id":"nv-modern-love-401","name":"Modern Love","windows":[
+{"index":0,"result":"same","source_opened":"https://fairlanehotel.com/happy-hour","quote":"Daily, 4 PM to 7 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-pucketts-restaurant-500","name":"Puckett's Restaurant","windows":[
+{"index":0,"result":"changed","source_opened":"https://www.puckettsrestaurant.com/nashville","quote":"Happy Hour Bar Bites ($8): Fried Pickles, half order of nachos, half dozen cherrywood-smoked wings","new":{"days":["MON","TUE","WED","THU","FRI"],"start":"15:00","end":"18:00","area":null,"kind":"happy_hour","deals":[
+{"type":"drink","desc":"$2 off all draft and bottle beers","price":null},
+{"type":"drink","desc":"$7 A. Marshall Family Wines","price":"$7"},
+{"type":"drink","desc":"$2 off all other wines and Puckett's Cocktails","price":null},
+{"type":"food","desc":"$8 bar bites: Fried Pickles, Half Order of Nachos, 1/2 Dozen Cherrywood-Smoked Wings","price":"$8"}]},
+"what_changed":"$8 bar bites: removed Fried Green Beans and Smoked Sliders; added half order of nachos","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.puckettsrestaurant.com/nashville","new_hours":null,"quote":"Sunday-Thursday 7 AM-10 PM; Friday-Saturday 7 AM-11 PM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"New Year's Eve and Jan 1 live shows listed; no closure or hour change."},
+{"id":"nv-rare-bird-rooftop-bar-200","name":"Rare Bird Rooftop Bar","windows":[
+{"index":0,"result":"same","source_opened":"https://www.noelle-nashville.com/dine-drink/rare-bird-rooftop-bar/","quote":"Golden Hour: Monday through Thursday, 2 PM to 6 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.noelle-nashville.com/dine-drink/rare-bird-rooftop-bar/","new_hours":null,"quote":"Mon-Thu 2pm-10pm; Fri-Sat noon-10pm; Sun noon-10pm (weather permitting)"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"The bar's other site, https://www.rarebirdrooftop.com/nashville/menu, says Fri-Sat noon to midnight."},
+{"id":"nv-standard-proof-whiskey-co-219","name":"Standard Proof Whiskey Co.","windows":[
+{"index":0,"result":"same","source_opened":"https://www.standardproofwhiskey.com/nashville","quote":"Happy Hour (Monday to Friday, 4 PM to 7 PM): flight $17 instead of $27","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.standardproofwhiskey.com/nashville","new_hours":null,"quote":"Sunday to Thursday 12-9 PM; Friday and Saturday 12-11 PM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-stateside-kitchen-210","name":"Stateside Kitchen","windows":[
+{"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/stateside-kitchen-at-dream-hotel","quote":"Daily, 3:00pm to 5:00pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.hyatt.com/dream-hotels/en-US/bnadz-dream-nashville/dining","what":"403"},{"url":"https://www.dreamhotels.com/nashville/dining-nightlife/stateside-kitchen","what":"redirects to the generic Hyatt Dream Hotels page"}],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Settled only by a third-party page (Nashville Guru, last confirmed 10/15/26). Search snippets from other aggregators give conflicting times."},
+{"id":"nv-tennessee-brew-works-809","name":"Tennessee Brew Works","windows":[
+{"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/tennessee-brew-works","quote":"Happy Hour (Mon-Fri, 3:00-6:00pm)","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.tnbrew.com/","what":"loads; day specials only, no 3-6 happy hour"}],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,
+"holiday":[
+{"date":"2026-12-24","what":"early_close","detail":"Nashville taproom closes 4pm","url":"https://www.tnbrew.com/","quote":"Open December 24 until 4pm. Closed Christmas Day."},
+{"date":"2026-12-25","what":"closed","detail":"Closed Christmas Day","url":"https://www.tnbrew.com/","quote":"Open December 24 until 4pm. Closed Christmas Day."}],
+"notes":"Settled only by a third-party page (Nashville Guru, confirmed 12/07/26). Missing day specials, listed on Guru and the venue site: Mon $5 off pitchers, Wed 2-for-1 craft beers; the venue site also lists Tue top-shelf spirit specials."},
+{"id":"nv-the-ariston-508","name":"The Ariston","windows":[
+{"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/the-ariston","quote":"Monday through Thursday, 2:00pm to 5:00pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"http://thearistonbar.com","what":"loads; no happy hour on the homepage"}],"gone_evidence":null}],
+"hours":{"result":"same","source":"http://thearistonbar.com","new_hours":null,"quote":"Open daily, 12 pm to 12 am"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Settled only by a third-party page (Nashville Guru, last confirmed 11/18/26)."},
+{"id":"ik-18919","name":"The Herban Perk & Pantry","windows":[
+{"index":0,"result":"couldnt_load","source_opened":"https://www.facebook.com/theherbanunderground","quote":"","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.facebook.com/theherbanunderground","what":"truncated; mentions a happy hour post but no days, times or deals"},{"url":"https://www.instagram.com/the.herban.underground/","what":"login wall / restricted profile"},{"url":"https://www.yelp.com/biz/the-herban-underground-nashville","what":"403"},{"url":"https://theherbanunderground.com/","what":"Coming Soon placeholder"}],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"The venue's website is now only an under-construction placeholder."},
+{"id":"nv-the-listening-room-cafe-618","name":"The Listening Room Café","windows":[
+{"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/the-listening-room-caf","quote":"Thursday and Friday, 4:00 to 5:00 PM, at the front bar","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://listeningroomcafe.com/nashville","what":"loads; no happy hour"}],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Settled only by a third-party page (Nashville Guru, last confirmed 10/27/26)."},
+{"id":"ik-16089","name":"The Southern Steak & Oyster","windows":[
+{"index":0,"result":"same","source_opened":"https://www.thesouthernnashville.com/drinks","quote":"Daily Oyster Happy Hour: 2 PM - 4 PM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"The page's hours section also says '$1 Oyster Happy Hour 2 - 4 pm', conflicting with '$25 a Dozen' in the drinks listing."},
+{"id":"nv-tin-roof-broadway-316","name":"Tin Roof Broadway","windows":[
+{"index":0,"result":"same","source_opened":"https://www.tinroofbroadway.com","quote":"Monday through Friday, until 4 PM; 50% off appetizers, beers, well and call liquors","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.tinroofbroadway.com","quote":"Monday through Friday, until 4 PM; Friday opens 10 AM","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.tinroofbroadway.com","new_hours":null,"quote":"Monday-Thursday 11 AM-3 AM; Friday-Sunday 10 AM-3 AM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"New Year's Eve party from 7pm on Dec 31; no closure posted."},
+{"id":"nv-yolan-403","name":"Yolan","windows":[
+{"index":0,"result":"changed","source_opened":"https://www.yolannashville.com/menus","quote":"Daily, 3 pm to 5 pm","new":{"days":["MON","TUE","WED","THU","FRI","SAT","SUN"],"start":"15:00","end":"17:00","area":null,"kind":"happy_hour","deals":[
+{"type":"drink","desc":"Seasonal spritzes, highballs, and a signature Old Fashioned","price":null},
+{"type":"food","desc":"Focaccia with spreads, fried Castelvetrano olives, roasted squash, seasonal mushrooms","price":null}]},
+"what_changed":"days and times same; added the aperitivo food items the page lists; no prices posted","posted_week_now":null,"venue_source":null,"tried":[{"url":"https://www.thejosephnashville.com/resourcefiles/pdf/yolan-aperitivo-menu.pdf","what":"403"}],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.yolannashville.com/menus","new_hours":null,"quote":"Espresso bar daily 6 am to 3 pm; Dinner nightly 5 pm to 10 pm"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Food items are aperitivo menu offerings with no discount stated."},
+{"id":"ik-19427","name":"ZuZu","windows":[
+{"index":0,"result":"changed","source_opened":"https://experiencezuzu.com/nashville/","quote":"Tuesday – Friday : 5pm-7pm","new":{"days":["TUE","WED","THU","FRI"],"start":"17:00","end":"19:00","area":"bar","kind":"happy_hour","deals":[]},
+"what_changed":"days and times as before; the four listed deals are no longer shown on any page opened (venue pages list none; Nashville Guru page no longer carries them)","posted_week_now":null,"venue_source":null,"tried":[{"url":"https://nashvilleguru.com/?p=161879","what":"loads; no happy hour details"},{"url":"https://nashvilleguru.com/businesses/zuzu","what":"loads; no happy hour details"}],"gone_evidence":null}],
+"hours":{"result":"skipped","source":null,"new_hours":null,"quote":null},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"The official page's FAQ section now says Tuesday-Friday 5pm-6pm while the header says 5pm-7pm (also on /Nashville). Kept 5-7 per the earlier ruling. Deal removal rests on text extraction of the pages; keeping the old Guru deals is a judgment call."},
+{"id":"nv-beyond-the-edge-112","name":"Beyond The Edge","windows":[
+{"index":0,"result":"same","source_opened":"https://www.beyondtheedge.net/","quote":"Happy Hour Monday-Friday: 2:00pm-6:00pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.beyondtheedge.net/","quote":"Tuesday: 2 for 1 Yazoos, 6-11pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":2,"result":"same","source_opened":"https://www.beyondtheedge.net/","quote":"Thursday: 2 for 1 drafts, 6-11pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":3,"result":"same","source_opened":"https://www.beyondtheedge.net/","quote":"Sunday: 2 for 1 beer, all day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":4,"result":"same","source_opened":"https://docs.google.com/document/d/1Xefr42tOMcbAv1rjceFdZ1iUtPMZVXzB/mobilebasic","quote":"Late Night Happy Hour (11 PM-2 AM): 2-for-1 domestics","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.beyondtheedge.net/","new_hours":null,"quote":"Daily 11am-3am"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"The beverage doc also lists a Monday Night 2-for-1 house beer with no times (possible missing window). The site says weekends open at 10am during football season. The doc gives Sunday as 11am-11pm."},
+{"id":"nv-cafe-roze-1115","name":"Cafe Roze","windows":[
+{"index":0,"result":"changed","source_opened":"https://www.caferoze.com/menus","quote":"$7: Prosecco and Sparkling Rosé","new":{"days":["MON","TUE","WED","THU","FRI"],"start":"16:00","end":"18:00","area":null,"kind":"happy_hour","deals":[
+{"type":"drink","desc":"$9 martinis: The Classic, Tuxedo No. 2, Martinez, The 50/50, Vesper, Dirty","price":"$9"},
+{"type":"drink","desc":"$7 Prosecco and sparkling rosé","price":"$7"},
+{"type":"drink","desc":"$8 sparkling Lambrusco","price":"$8"},
+{"type":"food","desc":"$2 oysters","price":"$2"},
+{"type":"food","desc":"$5 crudite","price":"$5"},
+{"type":"food","desc":"$3 french fries","price":"$3"}]},
+"what_changed":"added sparkling rosé at $7; other prices same","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.caferoze.com","new_hours":null,"quote":"Monday through Sunday | 8am-10pm"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""},
+{"id":"nv-crazy-gnome-brewery-1005","name":"Crazy Gnome Brewery","windows":[
+{"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/crazy-gnome-brewery","quote":"Wednesday, Thursday, and Friday, 4:00pm to 7:00pm; $5 pints","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"http://www.cgbrewing.com/","what":"loads (truncated); no happy hour seen"}],"gone_evidence":null}],
+"hours":{"result":"same","source":"http://www.cgbrewing.com/","new_hours":null,"quote":"Wed-Thu 4 to 10 p.m.; Fri-Sun noon to 10 p.m."},
+"watch_answer":null,"closure_sign":null,
+"holiday":[
+{"date":"2026-12-24","what":"closed","detail":"Closed 12/23/26-12/25/26","url":"http://www.cgbrewing.com/","quote":"CLOSED: Thanksgiving Day & Christmas Day ... 12/23/26-12/25/26"},
+{"date":"2026-12-25","what":"closed","detail":"Closed 12/23/26-12/25/26","url":"http://www.cgbrewing.com/","quote":"CLOSED: Thanksgiving Day & Christmas Day ... 12/23/26-12/25/26"}],
+"notes":"Window settled only by a third-party page (Nashville Guru, last confirmed 10/28/26). Also closed Wed Dec 23."},
+{"id":"ik-12498","name":"Dog Haus - East Nashville (Biergarten)","windows":[
+{"index":0,"result":"changed","source_opened":"https://locations.doghaus.com/locations/tn/nashville/908-main-st","quote":"\"$1 OFF\" Any 3-Pack of Sliders; \"$2 OFF\" Draft Beer & Wine; Monday - Saturday: 3PM - 7PM","new":{"days":["MON","TUE","WED","THU","FRI","SAT"],"start":"15:00","end":"19:00","area":"whole restaurant","kind":"happy_hour","deals":[
+{"type":"food","desc":"$1 off any 3-pack of sliders","price":"$1 off"},
+{"type":"drink","desc":"$2 off draft beer and wine","price":"$2 off"},
+{"type":"food","desc":"$2 off shareables","price":"$2 off"},
+{"type":"drink","desc":"$3 off Haus cocktails","price":"$3 off"},
+{"type":"food","desc":"$3 off wings","price":"$3 off"}]},
+"what_changed":"deals are back to $1 off sliders, $2 off draft/wine and shareables, $3 off cocktails and wings; no 50% off anywhere; days and times same","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"changed","source_opened":"https://locations.doghaus.com/locations/tn/nashville/908-main-st","quote":"Sunday: 12PM - 7PM","new":{"days":["SUN"],"start":"12:00","end":"19:00","area":"whole restaurant","kind":"happy_hour","deals":[
+{"type":"food","desc":"$1 off any 3-pack of sliders","price":"$1 off"},
+{"type":"drink","desc":"$2 off draft beer and wine","price":"$2 off"},
+{"type":"food","desc":"$2 off shareables","price":"$2 off"},
+{"type":"drink","desc":"$3 off Haus cocktails","price":"$3 off"},
+{"type":"food","desc":"$3 off wings","price":"$3 off"}]},
+"what_changed":"same deal change as Mon-Sat; time same","posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"changed","source":"https://locations.doghaus.com/locations/tn/nashville/908-main-st","new_hours":{"MON":[["11:00","23:00"]],"TUE":[["11:00","23:00"]],"WED":[["11:00","23:00"]],"THU":[["11:00","16:00"]],"SAT":[["08:00","02:00"]],"SUN":[["08:00","23:00"]]},"quote":"Thursday 11:00 AM - 4:00 PM; Friday Closed"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"DO NOT apply Thu/Fri as regular hours without review: Thu closing 4pm and Fri closed are most likely this week's Dec 24/25 overrides (page does not label them, so holiday left empty). All other days match. The deals contradict the Dec re-check's 50% off; worth a browser check."},
+{"id":"nv-dukes-1000","name":"Duke's","windows":[
+{"index":0,"result":"same","source_opened":"https://www.dukesbarnashville.com/","quote":"Happy Hour (Monday-Friday, noon-7pm): draft beer and well drinks $1 off","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null},
+{"index":1,"result":"same","source_opened":"https://www.dukesbarnashville.com/","quote":"$7 beer and shot specials all day, every day","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"https://www.dukesbarnashville.com/","new_hours":null,"quote":"Open 7 days a week, 365 days a year, noon to 3am"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"Page says open 365 days a year."},
+{"id":"nv-game-terminal-201","name":"Game Terminal","windows":[
+{"index":0,"result":"same","source_opened":"https://nashvilleguru.com/businesses/game-terminal","quote":"Monday through Friday, 3:00pm to 7:00pm","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[{"url":"https://gameterminal.com/menus/","what":"loads; happy hour menu is an image with no readable days, times or prices"}],"gone_evidence":null}],
+"hours":{"result":"changed","source":"https://gameterminal.com/menus/","new_hours":{"TUE":[["11:00","22:00"]],"WED":[["11:00","22:00"]],"THU":[["11:00","19:00"]],"SAT":[["11:00","01:00"]],"SUN":[["11:00","22:00"]]},"quote":"Tuesday 11:00 AM - 10:00 PM; Thursday 11:00 AM - 7:00 PM; Friday Closed"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":"DO NOT apply without review: Thu 7pm close and Fri closed (and possibly the 11am weekday opening) look like holiday-week hours; the text extraction showed no label. A Holiday Special Menu image is on the page. Follow-up fetches were rate-limited. Window settled only by a third-party page (Nashville Guru, 10/20/26); Guru lists Mon-Fri, the venue is closed Monday."},
+{"id":"nv-garage-sale-bar-east-nashville-747","name":"Garage Sale Bar East Nashville","windows":[
+{"index":0,"result":"same","source_opened":"http://www.garagesalebar.com/happyhour","quote":"Monday through Friday, 3-6 PM; half off food; $8 beer + shot specials","new":null,"what_changed":null,"posted_week_now":null,"venue_source":null,"tried":[],"gone_evidence":null}],
+"hours":{"result":"same","source":"http://www.garagesalebar.com/","new_hours":null,"quote":"Mon-Thu 11 AM-12 AM; Fri 11 AM-2 AM; Sat 10 AM-2 AM; Sun 10 AM-12 AM"},
+"watch_answer":null,"closure_sign":null,"holiday":[],"notes":""}
+]}
